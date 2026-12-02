@@ -36,7 +36,7 @@ cp .env.example .env.local
 | `NEXT_PUBLIC_SITE_URL` | No | `https://linktoprompt.com` | Canonical site URL for SEO metadata |
 | `NEXT_PUBLIC_GTM_ID` | No | `GTM-W6NC9DBX` | Google Tag Manager container ID |
 | `SCREENSHOT_API_URL` | No (screenshots) | — | Upstream screenshot API endpoint (server-only) |
-| `SCREENSHOT_API_KEY` | No (screenshots) | — | Upstream screenshot API key (server-only; never expose to the client) |
+| `SCREENSHOT_API_KEY` | No | — | Optional upstream API key (server-only; omitted when unset; never expose to the client) |
 
 ```bash
 pnpm dev
@@ -79,5 +79,5 @@ Server proxy to `SCREENSHOT_API_URL` with `x-api-key`. Returns JPEG image bytes 
 - Reads publicly available HTML only; JavaScript-rendered apps may yield sparse content
 - Private/local/metadata addresses are blocked
 - Response body capped (~2 MB), fetch timeout 10s, max 3 redirects
-- Screenshots require `SCREENSHOT_API_URL` and `SCREENSHOT_API_KEY`; if missing, the UI shows a muted notice and prompt generation still works
+- Screenshots require `SCREENSHOT_API_URL` only; `SCREENSHOT_API_KEY` is optional. If the preview is missing or fails, prompt generation still works and the UI shows a muted “Preview unavailable” notice
 - Screenshots are not sent to OpenAI

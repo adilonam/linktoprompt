@@ -17,7 +17,7 @@ async function handleScreenshot(request: Request, url: string, fullPage: boolean
   const apiUrl = process.env.SCREENSHOT_API_URL?.trim();
   const apiKey = process.env.SCREENSHOT_API_KEY?.trim();
 
-  if (!apiUrl || !apiKey) {
+  if (!apiUrl) {
     return errorResponse("Screenshots are not configured", 503);
   }
 
@@ -48,7 +48,7 @@ async function handleScreenshot(request: Request, url: string, fullPage: boolean
       signal: controller.signal,
       headers: {
         "Content-Type": "application/json",
-        "x-api-key": apiKey,
+        ...(apiKey ? { "x-api-key": apiKey } : {}),
       },
       body: JSON.stringify({
         url: safeUrl,

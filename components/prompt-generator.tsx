@@ -108,11 +108,10 @@ export function PromptGenerator() {
           if (previous?.startsWith("blob:")) URL.revokeObjectURL(previous);
           return objectUrl;
         });
-      } catch (err) {
+      } catch {
+        // Never surface screenshot failures as a blocking error — prompt still stands alone.
         setActiveScreenshotSrc(null);
-        setScreenshotError(
-          err instanceof Error ? err.message : "Screenshot unavailable"
-        );
+        setScreenshotError("Preview unavailable");
       } finally {
         setScreenshotLoading(false);
       }
@@ -388,10 +387,11 @@ export function PromptGenerator() {
                 className="mt-0.5 h-4 w-4 rounded border-navy/30 text-brand focus:ring-brand"
               />
               <span>
-                <span className="font-semibold">Include screenshot with prompt</span>
+                <span className="font-semibold">Include optional screenshot</span>
                 <span className="mt-0.5 block text-navy/65">
-                  Capture a preview of the public page beside your generated prompt.
-                  The image is not sent to OpenAI.
+                  Show a preview of the public page beside your prompt. Generation
+                  never waits on this, and the image is not sent to OpenAI. If the
+                  preview fails, you still get the text prompt.
                 </span>
               </span>
             </label>
@@ -584,12 +584,9 @@ export function PromptGenerator() {
                 )}
 
                 {!screenshotLoading && screenshotError && (
-                  <div className="flex aspect-[16/10] flex-col items-center justify-center gap-2 px-4 text-center text-sm text-navy/55">
-                    <ImageIcon className="h-5 w-5 text-navy/35" aria-hidden />
-                    <p>{screenshotError}</p>
-                    <p className="text-xs text-navy/45">
-                      Your prompt still works — only the preview is unavailable.
-                    </p>
+                  <div className="flex aspect-[16/10] flex-col items-center justify-center gap-1 px-4 text-center text-sm text-navy/45">
+                    <ImageIcon className="h-5 w-5 text-navy/30" aria-hidden />
+                    <p>Preview unavailable</p>
                   </div>
                 )}
 

@@ -31,7 +31,7 @@ Languages: en | fr | es | ar | de
   - In-memory per-IP rate limit (~10 / 10 min) in `lib/rate-limit.ts`
 - **Screenshot proxy**: `app/api/screenshot/route.ts`
   - Reuses `assertSafeUrl` SSRF checks and the same rate-limit style
-  - Calls `SCREENSHOT_API_URL` with server-only `SCREENSHOT_API_KEY`
+  - Calls `SCREENSHOT_API_URL`; sends server-only `SCREENSHOT_API_KEY` only if set
   - Never expose the key to the client; never send screenshots to OpenAI
 - **Config**: `lib/config.ts` — `NEXT_PUBLIC_SITE_URL` defaults to `https://linktoprompt.com`
 - **No accounts / no database** — do not add server-side persistence of URLs, prompts, or screenshots
