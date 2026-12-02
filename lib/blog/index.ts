@@ -1,0 +1,61 @@
+import type { BlogPost } from "./types";
+import { post as turnWebsiteIntoAiPrompt } from "./posts/turn-website-into-ai-prompt";
+import { post as cloneWebAppUiWithAi } from "./posts/clone-web-app-ui-with-ai";
+import { post as websiteToPromptChatgptClaude } from "./posts/website-to-prompt-chatgpt-claude";
+import { post as rebuildLandingPagePrompt } from "./posts/rebuild-landing-page-prompt";
+import { post as copyWebsiteDesignSystemAi } from "./posts/copy-website-design-system-ai";
+import { post as promptEngineeringAiCodingTools } from "./posts/prompt-engineering-ai-coding-tools";
+
+const posts: BlogPost[] = [
+  turnWebsiteIntoAiPrompt,
+  cloneWebAppUiWithAi,
+  websiteToPromptChatgptClaude,
+  rebuildLandingPagePrompt,
+  copyWebsiteDesignSystemAi,
+  promptEngineeringAiCodingTools,
+];
+
+export function getAllPosts(): BlogPost[] {
+  return [...posts].sort(
+    (a, b) =>
+      new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime(),
+  );
+}
+
+export function getPostBySlug(slug: string): BlogPost | undefined {
+  return posts.find((p) => p.slug === slug);
+}
+
+export function getRelatedPosts(
+  slug: string,
+  limit = 3,
+): BlogPost[] {
+  const current = getPostBySlug(slug);
+  if (!current) {
+    return getAllPosts()
+      .filter((p) => p.slug !== slug)
+      .slice(0, limit);
+  }
+
+  const currentKeywords = new Set(current.keywords);
+
+  const scored = posts
+    .filter((p) => p.slug !== slug)
+    .map((p) => {
+      const overlap = p.keywords.filter((k) => currentKeywords.has(k)).length;
+      return { post: p, overlap };
+    })
+    .sort((a, b) => {
+      if (b.overlap !== a.overlap) {
+        return b.overlap - a.overlap;
+      }
+      return (
+        new Date(b.post.publishedAt).getTime() -
+        new Date(a.post.publishedAt).getTime()
+      );
+    });
+
+  return scored.slice(0, limit).map((s) => s.post);
+}
+
+export type { BlogPost, BlogSection, BlogFaq } from "./types";

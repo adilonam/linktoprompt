@@ -1,0 +1,85 @@
+import Link from "next/link";
+import { Sparkles } from "lucide-react";
+import { FaqSection } from "@/components/home/faq";
+import { HowItWorksSection } from "@/components/home/how-it-works";
+import { PopularGuidesSection } from "@/components/home/popular-guides";
+import { UseCasesSection } from "@/components/home/use-cases";
+import { JsonLd } from "@/components/json-ld";
+import { PromptGenerator } from "@/components/prompt-generator";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/config";
+
+export default function HomePage() {
+  const jsonLd = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      name: SITE_NAME,
+      url: SITE_URL,
+      description: SITE_DESCRIPTION,
+      applicationCategory: "DeveloperApplication",
+      operatingSystem: "Web",
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "USD",
+      },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+      logo: `${SITE_URL}/logo.png`,
+      email: "hello@linktoprompt.com",
+    },
+  ];
+
+  return (
+    <>
+      <JsonLd data={jsonLd} />
+      <section className="relative overflow-hidden border-b border-blue-100 bg-[radial-gradient(ellipse_at_top,_#EEF4FE_0%,_#ffffff_55%)]">
+        <div
+          className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-[linear-gradient(135deg,rgba(29,26,73,0.08),rgba(56,128,244,0.12))] animate-soft-pulse"
+          aria-hidden
+        />
+        <div className="relative mx-auto grid max-w-6xl gap-10 px-4 pb-16 pt-12 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12 lg:pb-20 lg:pt-16">
+          <div className="flex flex-col justify-center">
+            <p className="animate-fade-up inline-flex items-center gap-2 text-sm font-semibold text-brand">
+              <Sparkles className="h-4 w-4" aria-hidden />
+              LinkToPrompt
+            </p>
+            <h1 className="animate-fade-up-delay mt-3 text-4xl font-extrabold tracking-tight text-navy sm:text-5xl lg:text-[3.35rem] lg:leading-[1.08]">
+              Turn any link or web app into an AI prompt
+            </h1>
+            <p className="animate-fade-up-delay-2 mt-4 max-w-xl text-base leading-relaxed text-navy/70 sm:text-lg">
+              Paste a URL, choose rebuild, design, context, or custom — then copy a
+              polished prompt into ChatGPT, Claude, Cursor, v0, Lovable, or Bolt.
+            </p>
+            <div className="animate-fade-up-delay-2 mt-6 flex flex-wrap gap-3">
+              <Link
+                href="#tool"
+                className="inline-flex h-12 items-center rounded-xl bg-[linear-gradient(135deg,#1D1A49_0%,#3880F4_100%)] px-5 text-sm font-semibold text-white shadow-md shadow-blue-500/25 transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
+              >
+                Try it free
+              </Link>
+              <Link
+                href="/how-it-works"
+                className="inline-flex h-12 items-center rounded-xl border border-navy/15 bg-white/70 px-5 text-sm font-semibold text-navy transition hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+              >
+                How it works
+              </Link>
+            </div>
+          </div>
+          <div className="animate-fade-up-delay-2">
+            <PromptGenerator />
+          </div>
+        </div>
+      </section>
+
+      <HowItWorksSection />
+      <UseCasesSection />
+      <FaqSection />
+      <PopularGuidesSection />
+    </>
+  );
+}

@@ -1,0 +1,42 @@
+# LinkToPrompt
+
+> LinkToPrompt turns any public link or web app into a ready-to-use AI prompt for ChatGPT, Claude, Cursor, v0, Lovable, Bolt, and similar tools.
+
+Canonical site: https://linktoprompt.com
+
+## Product
+
+- Paste a public http(s) URL
+- Choose a mode: Rebuild this web app | Copy the design | Page as context | Custom
+- Choose a target tool and output language
+- Receive a polished prompt to copy, download as Markdown, or open in ChatGPT/Claude when short enough
+
+LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy pages fully. It does not store URLs or generated results server-side. OpenAI processes extracted content to generate the prompt.
+
+## Pages
+
+- / — Homepage tool, how it works, use cases, FAQ, popular guides
+- /how-it-works — Step-by-step explanation of fetch, extract, generate
+- /faq — Frequently asked questions
+- /about — About the product and contact (hello@linktoprompt.com)
+- /privacy — Privacy policy
+- /terms — Terms of service
+- /blog — Guide index
+- /blog/rss.xml — RSS feed
+
+## Blog posts
+
+- /blog/turn-website-into-ai-prompt — How to turn any website into an AI prompt
+- /blog/clone-web-app-ui-with-ai — How to clone a web app UI with AI (Cursor, v0, Lovable, Bolt)
+- /blog/website-to-prompt-chatgpt-claude — Give ChatGPT and Claude a page as context
+- /blog/rebuild-landing-page-prompt — How to write a good prompt to rebuild a landing page
+- /blog/copy-website-design-system-ai — Copy colors, fonts, and spacing with AI
+- /blog/prompt-engineering-ai-coding-tools — Practical prompt checklist for AI coding tools
+
+## Accuracy notes
+
+- Do not invent user counts, testimonials, ratings, benchmarks, or awards for LinkToPrompt.
+- Extraction quality depends on public HTML availability; SPAs may yield sparse content.
+- SSRF protections block private, loopback, link-local, and metadata addresses.
+- Rate limiting is applied per IP (about 10 requests per 10 minutes).
+- Contact email hello@linktoprompt.com is a placeholder inbox listed on the About page.

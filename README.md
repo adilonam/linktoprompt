@@ -1,3 +1,73 @@
 # LinkToPrompt
 
-Turn any link or web app into a ready-to-use AI prompt. https://linktoprompt.com
+Turn any link or web app into a ready-to-use AI prompt.  
+Production: [https://linktoprompt.com](https://linktoprompt.com)
+
+## Features
+
+- Paste a public URL and generate prompts in four modes: **Rebuild**, **Copy the design**, **Page as context**, or **Custom**
+- Target ChatGPT, Claude, Cursor, v0, Lovable, Bolt, or Generic
+- Output languages: English, French, Spanish, Arabic, German
+- Streaming generation, copy, character/word counts, Download `.md`, and Open in ChatGPT/Claude when the prompt is short enough
+- SSRF-protected HTML fetch, cheerio extraction, OpenAI generation
+- No accounts and no database — URLs and results are not stored server-side
+
+## Stack
+
+- Next.js (App Router) + TypeScript
+- Tailwind CSS v4
+- pnpm
+- OpenAI SDK, Zod, Cheerio, lucide-react
+
+## Setup
+
+```bash
+pnpm install
+cp .env.example .env.local
+```
+
+### Environment variables
+
+| Variable | Required | Default | Description |
+| --- | --- | --- | --- |
+| `OPENAI_API_KEY` | Yes (for generation) | — | OpenAI API key. Never commit this value. |
+| `OPENAI_MODEL` | No | `gpt-4o-mini` | Chat model used by `/api/generate` |
+| `NEXT_PUBLIC_SITE_URL` | No | `https://linktoprompt.com` | Canonical site URL for SEO metadata |
+
+```bash
+pnpm dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## Scripts
+
+```bash
+pnpm lint
+pnpm exec tsc --noEmit
+pnpm build
+pnpm start
+```
+
+## API
+
+`POST /api/generate`
+
+```json
+{
+  "url": "https://example.com",
+  "mode": "rebuild",
+  "targetTool": "cursor",
+  "language": "en",
+  "customGoal": "",
+  "stream": true
+}
+```
+
+Rate limit: about 10 requests per IP per 10 minutes.
+
+## Limitations
+
+- Reads publicly available HTML only; JavaScript-rendered apps may yield sparse content
+- Private/local/metadata addresses are blocked
+- Response body capped (~2 MB), fetch timeout 10s, max 3 redirects

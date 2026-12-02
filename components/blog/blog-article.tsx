@@ -1,0 +1,199 @@
+import Link from "next/link";
+import type { ReactNode } from "react";
+import { JsonLd } from "@/components/json-ld";
+import type { BlogPost } from "@/lib/blog";
+import { getRelatedPosts } from "@/lib/blog";
+import { SITE_NAME, SITE_URL } from "@/lib/config";
+import { formatDate } from "@/lib/utils";
+
+function renderInline(text: string): ReactNode[] {
+  const nodes: ReactNode[] = [];
+  const pattern =
+    /(\*\*[^*]+\*\*|\[([^\]]+)\]\((\/#tool|https:\/\/linktoprompt\.com(?:\/[^\s)]*)?|\/blog\/[a-z0-9-]+)\))/g;
+  let last = 0;
+  let match: RegExpExecArray | null;
+  let key = 0;
+
+  while ((match = pattern.exec(text)) !== null) {
+    if (match.index > last) {
+      nodes.push(text.slice(last, match.index));
+    }
+
+    const token = match[0];
+    if (token.startsWith("**")) {
+      nodes.push(
+        <strong key={`b-${key++}`} className="font-semibold text-navy">
+          {token.slice(2, -2)}
+        </strong>
+      );
+    } else {
+      const label = match[2];
+      const href = match[3];
+      nodes.push(
+        <Link
+          key={`a-${key++}`}
+          href={href}
+          className="font-semibold text-brand hover:underline"
+        >
+          {label}
+        </Link>
+      );
+    }
+    last = match.index + token.length;
+  }
+
+  if (last < text.length) nodes.push(text.slice(last));
+  return nodes;
+}
+
+export function BlogArticle({ post }: { post: BlogPost }) {
+  const related = getRelatedPosts(post.slug, 3);
+  const pageUrl = `${SITE_URL}/blog/${post.slug}`;
+
+  const blogPosting = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.description,
+    datePublished: post.publishedAt,
+    dateModified: post.updatedAt || post.publishedAt,
+    author: { "@type": "Organization", name: SITE_NAME },
+    publisher: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png` },
+    },
+    mainEntityOfPage: pageUrl,
+    keywords: post.keywords.join(", "),
+  };
+
+  const breadcrumbs = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+      { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+      { "@type": "ListItem", position: 3, name: post.title, item: pageUrl },
+    ],
+  };
+
+  const faqLd =
+    post.faq.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: post.faq.map((item) => ({
+            "@type": "Question",
+            name: item.question,
+            acceptedAnswer: { "@type": "Answer", text: item.answer },
+          })),
+        }
+      : null;
+
+  return (
+    <article className="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20">
+      <JsonLd data={blogPosting} />
+      <JsonLd data={breadcrumbs} />
+      {faqLd && <JsonLd data={faqLd} />}
+
+      <nav className="text-sm text-navy/55" aria-label="Breadcrumb">
+        <Link href="/" className="hover:text-brand">
+          Home
+        </Link>
+        <span className="mx-2">/</span>
+        <Link href="/blog" className="hover:text-brand">
+          Blog
+        </Link>
+        <span className="mx-2">/</span>
+        <span className="text-navy/80">{post.title}</span>
+      </nav>
+
+      <header className="mt-6">
+        <p className="text-sm text-navy/55">
+          {formatDate(post.publishedAt)}
+          {post.updatedAt ? ` · Updated ${formatDate(post.updatedAt)}` : ""} ·{" "}
+          {post.readingTime} read
+        </p>
+        <h1 className="mt-3 text-4xl font-extrabold tracking-tight text-navy sm:text-[2.6rem]">
+          {post.title}
+        </h1>
+        <p className="mt-4 text-lg text-navy/70">{post.description}</p>
+      </header>
+
+      <div className="mt-10 space-y-10">
+        {post.sections.map((section) => (
+          <section key={section.heading}>
+            <h2 className="text-2xl font-bold text-navy">{section.heading}</h2>
+            {section.paragraphs.map((paragraph) => (
+              <p
+                key={paragraph.slice(0, 64)}
+                className="mt-3 leading-relaxed text-navy/75"
+              >
+                {renderInline(paragraph)}
+              </p>
+            ))}
+            {section.bullets && section.bullets.length > 0 && (
+              <ul className="mt-3 list-disc space-y-2 pl-5 text-navy/75">
+                {section.bullets.map((bullet) => (
+                  <li key={bullet.slice(0, 64)}>{renderInline(bullet)}</li>
+                ))}
+              </ul>
+            )}
+          </section>
+        ))}
+      </div>
+
+      {post.faq.length > 0 && (
+        <section className="mt-14">
+          <h2 className="text-2xl font-bold text-navy">FAQ</h2>
+          <div className="mt-5 space-y-4">
+            {post.faq.map((item) => (
+              <div
+                key={item.question}
+                className="rounded-2xl border border-blue-100 bg-soft-blue/40 p-5"
+              >
+                <h3 className="font-bold text-navy">{item.question}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-navy/70">
+                  {item.answer}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section className="mt-14 rounded-2xl bg-[linear-gradient(135deg,#1D1A49,#3880F4)] p-7 text-white shadow-lg">
+        <h2 className="text-2xl font-bold">Try LinkToPrompt</h2>
+        <p className="mt-2 text-blue-50/90">
+          Paste a URL and generate a rebuild, design, context, or custom prompt
+          in seconds.
+        </p>
+        <Link
+          href="/#tool"
+          className="mt-5 inline-flex h-11 items-center rounded-xl bg-white px-4 text-sm font-semibold text-navy transition hover:bg-blue-50"
+        >
+          Open the tool
+        </Link>
+      </section>
+
+      {related.length > 0 && (
+        <section className="mt-14">
+          <h2 className="text-2xl font-bold text-navy">Related guides</h2>
+          <ul className="mt-5 grid gap-4 sm:grid-cols-3">
+            {related.map((item) => (
+              <li key={item.slug}>
+                <Link
+                  href={`/blog/${item.slug}`}
+                  className="block h-full rounded-2xl border border-blue-100 p-4 transition hover:border-brand/30 hover:shadow-sm"
+                >
+                  <p className="font-semibold text-navy">{item.title}</p>
+                  <p className="mt-2 text-xs text-navy/55">{item.readingTime}</p>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </article>
+  );
+}

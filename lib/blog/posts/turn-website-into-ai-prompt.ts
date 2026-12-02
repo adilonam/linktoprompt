@@ -1,0 +1,107 @@
+import type { BlogPost } from "../types";
+
+export const post: BlogPost = {
+  slug: "turn-website-into-ai-prompt",
+  title: "How to Turn Any Website Into an AI Prompt",
+  description:
+    "A practical workflow for converting a public web page into structured context for ChatGPT, Claude, and coding agents—without copying HTML by hand.",
+  publishedAt: "2025-12-05",
+  keywords: [
+    "website to prompt",
+    "URL to AI context",
+    "HTML extraction",
+    "LinkToPrompt",
+    "prompt from URL",
+  ],
+  readingTime: "11 min",
+  sections: [
+    {
+      heading: "Why a link beats a screenshot for AI work",
+      paragraphs: [
+        "When you want an AI model to understand a web page, the instinct is often to paste a screenshot or manually copy visible text. Screenshots lose structure: headings, button labels, and form fields become pixels the model has to guess about. Copy-pasting from the browser gives you fragments with no hierarchy and often includes navigation chrome you do not care about.",
+        "A better approach is to turn the page into a **prompt-shaped document**: title, sections, calls to action, color and typography cues, and layout notes the model can act on. That is what LinkToPrompt is built for. Paste a public URL at [https://linktoprompt.com](https://linktoprompt.com) or use [the tool on the homepage](/#tool), pick a mode and target tool, and you get markdown you can drop into ChatGPT, Claude, Cursor, or v0.",
+        "This guide walks through what that conversion actually does, where it works well, and how to tighten the output before you ask the model to rebuild, redesign, or reason about the page.",
+      ],
+    },
+    {
+      heading: "What LinkToPrompt reads (and what it does not)",
+      paragraphs: [
+        "LinkToPrompt fetches **publicly available HTML** over HTTP. It parses the document structure—headings, paragraphs, links, images with alt text, and common meta tags—and summarizes design signals such as primary colors and font families when they appear in CSS or inline styles.",
+        "It does **not** execute JavaScript the way a full browser does. Single-page apps that render almost everything client-side may return sparse content. Paywalled pages, login-only dashboards, and localhost URLs are out of scope. The service also does **not** store your URLs or generated prompts; each run is ephemeral from your session’s perspective.",
+        "Knowing those limits upfront saves time. If the extracted text looks empty, open the same URL in a private window without logging in. If it is still thin, complement the prompt with your own notes or a static marketing URL instead of an authenticated app shell.",
+      ],
+      bullets: [
+        "Works well: marketing sites, blogs, documentation, simple landing pages",
+        "Mixed results: heavy client-rendered apps; try a public landing or docs URL",
+        "Does not apply: pages that require authentication or non-HTML responses",
+      ],
+    },
+    {
+      heading: "Step-by-step: from URL to usable prompt",
+      paragraphs: [
+        "Start with the **goal**, not the URL. Rebuilding the whole product needs the Rebuild mode and a coding-oriented target like Cursor. Explaining the page to ChatGPT for a sales brief needs Context mode. Copying look-and-feel needs Design mode. The tool tailors section headings and instructions in the output for that intent.",
+        "Paste the URL and generate. Scan the markdown for missing hero copy, wrong nav labels, or duplicated footer links. Edit those lines directly in the output before you send it onward—small fixes beat a vague follow-up message to the model.",
+        "Add constraints in one short block at the top of your message: tech stack, “do not invent pricing,” responsive breakpoints, or accessibility requirements. The extracted page gives **what** exists; your constraints give **how** the model should use it.",
+        "For coding tools, pair the generated prompt with a repo or framework note (“Next.js App Router, Tailwind”). For chat tools, ask the model to confirm assumptions before drafting. If you are cloning UI patterns, read [How to clone a web app UI with AI](/blog/clone-web-app-ui-with-ai) for tool-specific phrasing.",
+      ],
+    },
+    {
+      heading: "Choosing mode and target tool",
+      paragraphs: [
+        "**Rebuild** emphasizes layout regions, component boundaries, and interactive elements so an agent can recreate a working interface. **Design** stresses tokens—colors, type scale, spacing—and visual hierarchy for design-system work; see [Copy a website’s design system with AI](/blog/copy-website-design-system-ai). **Context** flattens the page into readable narrative suitable for analysis, summaries, or product questions in ChatGPT and Claude—covered in more detail in [Website-to-prompt for ChatGPT and Claude](/blog/website-to-prompt-chatgpt-claude). **Custom** lets you steer with your own instruction line.",
+        "Target tool presets adjust tone: Cursor prompts mention files and components; v0 and Bolt lean toward UI generation; generic stays neutral. You can still edit the final text; the preset is a starting point, not a cage.",
+      ],
+      bullets: [
+        "Rebuild → new codebase or feature parity from a reference page",
+        "Design → style guide or Tailwind theme from an existing site",
+        "Context → research, critique, or content rewrite from live copy",
+        "Custom → odd jobs (accessibility audit outline, competitor teardown)",
+      ],
+    },
+    {
+      heading: "Quality checks before you hit send",
+      paragraphs: [
+        "Verify **critical strings**: product name, pricing, legal disclaimers, and CTA wording. Extraction can miss text inside images or canvas elements; replace those manually.",
+        "Collapse noise: mega-menus and repetitive blog sidebars add tokens without value. Delete extra sections or ask the model to ignore nav/footer in your preamble.",
+        "Check **links and assets**: note which images matter for brand fidelity versus decorative stock. If fonts are wrong, add a line with the correct Google Fonts or Adobe kit name.",
+        "If the page is a landing page you plan to recreate, combine this workflow with [How to write a prompt to rebuild a landing page](/blog/rebuild-landing-page-prompt) so your structure and conversion elements stay explicit.",
+      ],
+    },
+    {
+      heading: "When to regenerate versus hand-edit",
+      paragraphs: [
+        "Regenerate when you change mode or target tool—that rewrites the framing paragraphs at the top of the prompt. Hand-edit when the structure is right but a few facts are wrong; that is faster and keeps stable section boundaries the model already saw.",
+        "For iterative design in a coding agent, save the cleaned prompt as a file in your repo (for example `reference-page.md`) and diff edits across iterations. Agents handle file context better than repeated chat pastes.",
+        "Prompt quality still matters after extraction. Use the checklist in [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools) to add acceptance criteria, file boundaries, and test steps so the model does not wander.",
+        "Turning a website into a prompt is not magic—it is structured copying with intent. LinkToPrompt handles the tedious fetch and parse step honestly; you supply judgment, constraints, and the next action you want the AI to take.",
+      ],
+    },
+  ],
+  faq: [
+    {
+      question: "Can LinkToPrompt access pages behind a login?",
+      answer:
+        "No. It only retrieves public HTML. If content appears only after sign-in, export what you need manually or use a public staging URL.",
+    },
+    {
+      question: "Does it run JavaScript on the page?",
+      answer:
+        "No. It parses the initial HTML response. Client-rendered sites may need a different public URL or extra notes from you.",
+    },
+    {
+      question: "Are my URLs saved on your servers?",
+      answer:
+        "LinkToPrompt is designed not to store submitted URLs or generated prompt text for later retrieval. Treat outputs like any sensitive draft and store them where you prefer.",
+    },
+    {
+      question: "Which mode should I use first?",
+      answer:
+        "Use Context to explore unknown pages, Design for visual extraction, and Rebuild when you want code-like structure. You can switch modes and compare outputs.",
+    },
+    {
+      question: "Can I use the prompt commercially?",
+      answer:
+        "The prompt describes a third-party site’s public content. Respect trademarks, copyrights, and terms of use of the site you reference; LinkToPrompt does not grant rights to copy that site.",
+    },
+  ],
+};
