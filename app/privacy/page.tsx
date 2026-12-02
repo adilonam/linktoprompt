@@ -31,20 +31,27 @@ export default function PrivacyPage() {
             (with SSRF protections) and extract signals such as title, meta tags, headings, and visible text.
           </li>
           <li>
+            <strong>Optional page screenshot</strong> — when you request a screenshot, we ask a
+            screenshot service to capture the public page so we can show a preview beside your prompt.
+            LinkToPrompt does not store that image.
+          </li>
+          <li>
             <strong>Technical data</strong> — standard request metadata such as IP address may be used
             temporarily for an in-memory rate limit. We do not operate user accounts.
           </li>
         </ul>
         <h2 className="text-xl font-bold text-navy">What we do not store</h2>
         <p>
-          There is no product database of accounts, saved URLs, or generated prompts. Request data is
-          processed to fulfill your generation request and is not retained as a user history feature.
+          There is no product database of accounts, saved URLs, generated prompts, or screenshots.
+          Request data is processed to fulfill your generation or screenshot request and is not retained
+          as a user history feature.
         </p>
         <h2 className="text-xl font-bold text-navy">OpenAI processing</h2>
         <p>
           Extracted page content and your options are sent to OpenAI to generate the prompt, using the
-          configured model (default gpt-4o-mini). OpenAI processes that content according to its own
-          terms and policies. Do not submit URLs or goals that include secrets you are not allowed to share.
+          configured model (default gpt-4o-mini). Screenshots are not sent to OpenAI by LinkToPrompt.
+          OpenAI processes prompt-generation content according to its own terms and policies. Do not
+          submit URLs or goals that include secrets you are not allowed to share.
         </p>
         <h2 className="text-xl font-bold text-navy">Cookies and analytics</h2>
         <p>

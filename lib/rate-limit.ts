@@ -15,18 +15,22 @@ function prune(now: number) {
   }
 }
 
-export function checkRateLimit(ip: string): {
+export function checkRateLimit(
+  ip: string,
+  namespace: "generate" | "screenshot" = "generate"
+): {
   allowed: boolean;
   remaining: number;
   resetAt: number;
 } {
   const now = Date.now();
   prune(now);
+  const key = `${namespace}:${ip}`;
 
-  const existing = buckets.get(ip);
+  const existing = buckets.get(key);
   if (!existing || existing.resetAt <= now) {
     const resetAt = now + WINDOW_MS;
-    buckets.set(ip, { count: 1, resetAt });
+    buckets.set(key, { count: 1, resetAt });
     return { allowed: true, remaining: MAX_REQUESTS - 1, resetAt };
   }
 
@@ -35,7 +39,7 @@ export function checkRateLimit(ip: string): {
   }
 
   existing.count += 1;
-  buckets.set(ip, existing);
+  buckets.set(key, existing);
   return {
     allowed: true,
     remaining: MAX_REQUESTS - existing.count,

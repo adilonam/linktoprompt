@@ -69,6 +69,22 @@ export function isBlockedIp(ip: string): boolean {
   return true;
 }
 
+export async function assertSafeUrl(inputUrl: string): Promise<string> {
+  let parsed: URL;
+  try {
+    parsed = new URL(inputUrl);
+  } catch {
+    throw new Error("Invalid URL.");
+  }
+
+  if (parsed.protocol !== "http:" && parsed.protocol !== "https:") {
+    throw new Error("Only http and https URLs are allowed.");
+  }
+
+  await assertSafeHostname(parsed.hostname);
+  return parsed.toString();
+}
+
 async function assertSafeHostname(hostname: string): Promise<void> {
   const host = hostname.replace(/^\[|\]$/g, "").toLowerCase();
 

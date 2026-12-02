@@ -22,15 +22,19 @@ Languages: en | fr | es | ar | de
 
 - **Framework**: Next.js App Router, TypeScript, Tailwind CSS v4, pnpm
 - **UI**: `components/` (header, footer, prompt generator, home sections, blog article)
-- **API**: `app/api/generate/route.ts` (Node runtime)
+- **API**: `app/api/generate/route.ts`
   - Zod validation (`lib/schema.ts`)
   - SSRF-safe fetch (`lib/ssrf.ts`)
   - HTML extraction with cheerio (`lib/extract.ts`)
   - Prompt construction (`lib/prompts.ts`)
   - OpenAI SDK (`lib/openai.ts`) using `OPENAI_API_KEY` + `OPENAI_MODEL` (default `gpt-4o-mini`)
   - In-memory per-IP rate limit (~10 / 10 min) in `lib/rate-limit.ts`
+- **Screenshot proxy**: `app/api/screenshot/route.ts`
+  - Reuses `assertSafeUrl` SSRF checks and the same rate-limit style
+  - Calls `SCREENSHOT_API_URL` with server-only `SCREENSHOT_API_KEY`
+  - Never expose the key to the client; never send screenshots to OpenAI
 - **Config**: `lib/config.ts` — `NEXT_PUBLIC_SITE_URL` defaults to `https://linktoprompt.com`
-- **No accounts / no database** — do not add server-side persistence of URLs or prompts
+- **No accounts / no database** — do not add server-side persistence of URLs, prompts, or screenshots
 
 ## Blog workflow
 
@@ -49,7 +53,7 @@ Languages: en | fr | es | ar | de
 
 ## Security notes
 
-- Never hardcode or log `OPENAI_API_KEY`
+- Never hardcode or log `OPENAI_API_KEY` or `SCREENSHOT_API_KEY`
 - Keep `.env*` ignored except `.env.example`
 - SSRF checks must remain on every fetch hop (DNS + private/link-local/metadata ranges)
 

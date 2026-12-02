@@ -1,14 +1,17 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   AlertCircle,
   Check,
   Copy,
   Download,
   ExternalLink,
+  ImageIcon,
   Loader2,
+  Maximize2,
   Sparkles,
+  X,
 } from "lucide-react";
 import {
   LANGUAGE_LABELS,
@@ -30,6 +33,14 @@ type GenerateMeta = {
   page?: { title: string; url: string; stats: Record<string, number> };
 };
 
+function buildScreenshotSrc(targetUrl: string, fullPage: boolean) {
+  const params = new URLSearchParams({
+    url: targetUrl,
+    full: fullPage ? "1" : "0",
+  });
+  return `/api/screenshot?${params.toString()}`;
+}
+
 export function PromptGenerator() {
   const [url, setUrl] = useState("");
   const [mode, setMode] = useState<Mode>("rebuild");
@@ -41,10 +52,77 @@ export function PromptGenerator() {
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [includeScreenshot, setIncludeScreenshot] = useState(true);
+  const [fullPage, setFullPage] = useState(false);
+  const [screenshotUrl, setScreenshotUrl] = useState<string | null>(null);
+  const [activeScreenshotSrc, setActiveScreenshotSrc] = useState<string | null>(
+    null
+  );
+  const [screenshotLoading, setScreenshotLoading] = useState(false);
+  const [screenshotError, setScreenshotError] = useState<string | null>(null);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
 
   const chars = prompt.length;
   const words = useMemo(() => countWords(prompt), [prompt]);
   const canOpenInChat = prompt.length > 0 && prompt.length <= MAX_OPEN_IN_URL_CHARS;
+  const showOutput = Boolean(prompt || loading || screenshotUrl || screenshotLoading || screenshotError);
+  const showChatAttachHint =
+    includeScreenshot &&
+    (targetTool === "chatgpt" || targetTool === "claude") &&
+    Boolean(activeScreenshotSrc);
+
+  useEffect(() => {
+    if (!lightboxOpen) return;
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") setLightboxOpen(false);
+    }
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [lightboxOpen]);
+
+  function startScreenshot(targetUrl: string, useFullPage: boolean) {
+    const src = buildScreenshotSrc(targetUrl, useFullPage);
+    setScreenshotUrl(targetUrl);
+    setActiveScreenshotSrc(null);
+    setScreenshotError(null);
+    setScreenshotLoading(true);
+
+    // Prefetch via fetch so we can surface JSON errors instead of a broken <img>
+    void (async () => {
+      try {
+        const response = await fetch(src);
+        if (!response.ok) {
+          const data = (await response.json().catch(() => null)) as {
+            error?: string;
+          } | null;
+          throw new Error(
+            data?.error ||
+              (response.status === 503
+                ? "Screenshots are not configured"
+                : "Screenshot unavailable")
+          );
+        }
+        const blob = await response.blob();
+        const objectUrl = URL.createObjectURL(blob);
+        setActiveScreenshotSrc((previous) => {
+          if (previous?.startsWith("blob:")) URL.revokeObjectURL(previous);
+          return objectUrl;
+        });
+      } catch (err) {
+        setActiveScreenshotSrc(null);
+        setScreenshotError(
+          err instanceof Error ? err.message : "Screenshot unavailable"
+        );
+      } finally {
+        setScreenshotLoading(false);
+      }
+    })();
+  }
+
+  function onToggleFullPage(next: boolean) {
+    setFullPage(next);
+    if (screenshotUrl) startScreenshot(screenshotUrl, next);
+  }
 
   async function onGenerate(event: React.FormEvent) {
     event.preventDefault();
@@ -52,6 +130,20 @@ export function PromptGenerator() {
     setNotices([]);
     setPrompt("");
     setLoading(true);
+    setLightboxOpen(false);
+
+    // Kick off screenshot in parallel — never block prompt generation
+    if (includeScreenshot) {
+      startScreenshot(url, fullPage);
+    } else {
+      setScreenshotUrl(null);
+      setActiveScreenshotSrc((previous) => {
+        if (previous?.startsWith("blob:")) URL.revokeObjectURL(previous);
+        return null;
+      });
+      setScreenshotError(null);
+      setScreenshotLoading(false);
+    }
 
     try {
       const response = await fetch("/api/generate", {
@@ -143,6 +235,14 @@ export function PromptGenerator() {
     a.download = "linktoprompt.md";
     a.click();
     URL.revokeObjectURL(href);
+  }
+
+  function downloadScreenshot() {
+    if (!activeScreenshotSrc) return;
+    const a = document.createElement("a");
+    a.href = activeScreenshotSrc;
+    a.download = "linktoprompt-screenshot.jpg";
+    a.click();
   }
 
   return (
@@ -279,6 +379,32 @@ export function PromptGenerator() {
             </div>
           </div>
 
+          <div className="space-y-2">
+            <label className="flex items-start gap-3 rounded-2xl border border-blue-100 bg-soft-blue/40 px-4 py-3 text-sm text-navy">
+              <input
+                type="checkbox"
+                checked={includeScreenshot}
+                onChange={(e) => setIncludeScreenshot(e.target.checked)}
+                className="mt-0.5 h-4 w-4 rounded border-navy/30 text-brand focus:ring-brand"
+              />
+              <span>
+                <span className="font-semibold">Include screenshot with prompt</span>
+                <span className="mt-0.5 block text-navy/65">
+                  Capture a preview of the public page beside your generated prompt.
+                  The image is not sent to OpenAI.
+                </span>
+              </span>
+            </label>
+            {includeScreenshot &&
+              (targetTool === "chatgpt" || targetTool === "claude") && (
+                <p className="rounded-xl bg-blue-50 px-3 py-2 text-xs text-navy/70">
+                  Tip: after generating, download the screenshot and paste or attach it
+                  in {targetTool === "chatgpt" ? "ChatGPT" : "Claude"} with the prompt
+                  for better visual results.
+                </p>
+              )}
+          </div>
+
           <Button type="submit" size="lg" className="w-full sm:w-auto" disabled={loading}>
             {loading ? (
               <>
@@ -318,73 +444,228 @@ export function PromptGenerator() {
           </div>
         )}
 
-        {(prompt || loading) && (
-          <div className="mt-6 space-y-3">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <p className="text-sm font-semibold text-navy">Generated prompt</p>
-              <p className="text-xs text-navy/55" aria-live="polite">
-                {chars.toLocaleString()} characters · {words.toLocaleString()} words
-              </p>
-            </div>
+        {showOutput && (
+          <div className="mt-6 grid gap-5 lg:grid-cols-[1.15fr_0.85fr]">
+            <div className="space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <p className="text-sm font-semibold text-navy">Generated prompt</p>
+                <p className="text-xs text-navy/55" aria-live="polite">
+                  {chars.toLocaleString()} characters · {words.toLocaleString()} words
+                </p>
+              </div>
 
-            <div className="relative">
-              <pre
-                className="max-h-[28rem] overflow-auto rounded-2xl border border-blue-100 bg-navy/[0.03] p-4 font-mono text-[13px] leading-relaxed text-navy whitespace-pre-wrap"
-                tabIndex={0}
-              >
-                {prompt || (loading ? "Streaming prompt…" : "")}
-              </pre>
-            </div>
+              <div className="relative">
+                <pre
+                  className="max-h-[28rem] overflow-auto rounded-2xl border border-blue-100 bg-navy/[0.03] p-4 font-mono text-[13px] leading-relaxed text-navy whitespace-pre-wrap"
+                  tabIndex={0}
+                >
+                  {prompt || (loading ? "Streaming prompt…" : "Prompt will appear here.")}
+                </pre>
+              </div>
 
-            <div className="flex flex-wrap gap-2">
-              <Button type="button" onClick={copyPrompt} disabled={!prompt} variant="secondary">
-                {copied ? (
+              <div className="flex flex-wrap gap-2">
+                <Button type="button" onClick={copyPrompt} disabled={!prompt} variant="secondary">
+                  {copied ? (
+                    <>
+                      <Check className="h-4 w-4" aria-hidden />
+                      Copied
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="h-4 w-4" aria-hidden />
+                      Copy
+                    </>
+                  )}
+                </Button>
+                <Button
+                  type="button"
+                  onClick={downloadMarkdown}
+                  disabled={!prompt}
+                  variant="outline"
+                >
+                  <Download className="h-4 w-4" aria-hidden />
+                  Download .md
+                </Button>
+                {canOpenInChat && (
                   <>
-                    <Check className="h-4 w-4" aria-hidden />
-                    Copied
-                  </>
-                ) : (
-                  <>
-                    <Copy className="h-4 w-4" aria-hidden />
-                    Copy
+                    <a
+                      href={`https://chatgpt.com/?q=${encodeURIComponent(prompt)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex h-11 items-center gap-2 rounded-xl border border-navy/15 px-4 text-sm font-semibold text-navy transition hover:bg-blue-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+                    >
+                      Open in ChatGPT
+                      <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+                    </a>
+                    <a
+                      href={`https://claude.ai/new?q=${encodeURIComponent(prompt)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex h-11 items-center gap-2 rounded-xl border border-navy/15 px-4 text-sm font-semibold text-navy transition hover:bg-blue-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+                    >
+                      Open in Claude
+                      <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+                    </a>
                   </>
                 )}
-              </Button>
-              <Button
-                type="button"
-                onClick={downloadMarkdown}
-                disabled={!prompt}
-                variant="outline"
-              >
-                <Download className="h-4 w-4" aria-hidden />
-                Download .md
-              </Button>
-              {canOpenInChat && (
-                <>
-                  <a
-                    href={`https://chatgpt.com/?q=${encodeURIComponent(prompt)}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex h-11 items-center gap-2 rounded-xl border border-navy/15 px-4 text-sm font-semibold text-navy transition hover:bg-blue-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
-                  >
-                    Open in ChatGPT
-                    <ExternalLink className="h-3.5 w-3.5" aria-hidden />
-                  </a>
-                  <a
-                    href={`https://claude.ai/new?q=${encodeURIComponent(prompt)}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex h-11 items-center gap-2 rounded-xl border border-navy/15 px-4 text-sm font-semibold text-navy transition hover:bg-blue-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
-                  >
-                    Open in Claude
-                    <ExternalLink className="h-3.5 w-3.5" aria-hidden />
-                  </a>
-                </>
+              </div>
+
+              {showChatAttachHint && (
+                <p className="text-xs text-navy/60">
+                  Attach the downloaded screenshot in your chat alongside the copied
+                  prompt for stronger visual context.
+                </p>
               )}
             </div>
+
+            <aside className="space-y-3" aria-label="Website screenshot">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <p className="inline-flex items-center gap-1.5 text-sm font-semibold text-navy">
+                  <ImageIcon className="h-4 w-4 text-brand" aria-hidden />
+                  Screenshot
+                </p>
+                <div
+                  role="group"
+                  aria-label="Screenshot mode"
+                  className="inline-flex rounded-xl bg-soft-blue/80 p-1"
+                >
+                  <button
+                    type="button"
+                    onClick={() => onToggleFullPage(false)}
+                    className={cn(
+                      "rounded-lg px-2.5 py-1.5 text-xs font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand",
+                      !fullPage ? "bg-white text-navy shadow-sm" : "text-navy/60"
+                    )}
+                  >
+                    Viewport
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => onToggleFullPage(true)}
+                    className={cn(
+                      "rounded-lg px-2.5 py-1.5 text-xs font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand",
+                      fullPage ? "bg-white text-navy shadow-sm" : "text-navy/60"
+                    )}
+                  >
+                    Full page
+                  </button>
+                </div>
+              </div>
+
+              <div className="overflow-hidden rounded-2xl border border-blue-100 bg-soft-blue/40">
+                {screenshotLoading && (
+                  <div
+                    className="flex aspect-[16/10] animate-pulse flex-col items-center justify-center gap-2 bg-gradient-to-br from-soft-blue to-blue-100/80 text-sm text-navy/50"
+                    aria-busy="true"
+                    aria-label="Loading screenshot"
+                  >
+                    <Loader2 className="h-5 w-5 animate-spin text-brand" aria-hidden />
+                    Capturing page…
+                  </div>
+                )}
+
+                {!screenshotLoading && activeScreenshotSrc && (
+                  <button
+                    type="button"
+                    onClick={() => setLightboxOpen(true)}
+                    className="group relative block w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+                  >
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={activeScreenshotSrc}
+                      alt="Screenshot of the analyzed website"
+                      className="max-h-[28rem] w-full object-cover object-top"
+                    />
+                    <span className="absolute inset-x-0 bottom-0 flex items-center justify-center gap-1 bg-navy/70 py-2 text-xs font-semibold text-white opacity-0 transition group-hover:opacity-100">
+                      <Maximize2 className="h-3.5 w-3.5" aria-hidden />
+                      Open larger view
+                    </span>
+                  </button>
+                )}
+
+                {!screenshotLoading && screenshotError && (
+                  <div className="flex aspect-[16/10] flex-col items-center justify-center gap-2 px-4 text-center text-sm text-navy/55">
+                    <ImageIcon className="h-5 w-5 text-navy/35" aria-hidden />
+                    <p>{screenshotError}</p>
+                    <p className="text-xs text-navy/45">
+                      Your prompt still works — only the preview is unavailable.
+                    </p>
+                  </div>
+                )}
+
+                {!screenshotLoading &&
+                  !activeScreenshotSrc &&
+                  !screenshotError &&
+                  includeScreenshot && (
+                    <div className="flex aspect-[16/10] items-center justify-center text-sm text-navy/45">
+                      Screenshot will appear after you generate.
+                    </div>
+                  )}
+
+                {!includeScreenshot && !screenshotLoading && !activeScreenshotSrc && (
+                  <div className="flex aspect-[16/10] items-center justify-center px-4 text-center text-sm text-navy/45">
+                    Enable “Include screenshot with prompt” to capture a preview.
+                  </div>
+                )}
+              </div>
+
+              <div className="flex flex-wrap gap-2">
+                <Button
+                  type="button"
+                  onClick={downloadScreenshot}
+                  disabled={!activeScreenshotSrc}
+                  variant="outline"
+                  size="sm"
+                >
+                  <Download className="h-4 w-4" aria-hidden />
+                  Download
+                </Button>
+                {activeScreenshotSrc && (
+                  <a
+                    href={activeScreenshotSrc}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex h-9 items-center gap-2 rounded-xl border border-navy/15 px-3 text-sm font-semibold text-navy transition hover:bg-blue-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+                  >
+                    Open tab
+                    <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+                  </a>
+                )}
+              </div>
+            </aside>
           </div>
         )}
       </div>
+
+      {lightboxOpen && activeScreenshotSrc && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-navy/70 p-4 backdrop-blur-sm"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Screenshot lightbox"
+          onClick={() => setLightboxOpen(false)}
+        >
+          <div
+            className="relative max-h-[90vh] max-w-5xl overflow-auto rounded-2xl bg-white p-2 shadow-2xl"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <button
+              type="button"
+              onClick={() => setLightboxOpen(false)}
+              className="absolute right-3 top-3 z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-navy/80 text-white transition hover:bg-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+              aria-label="Close screenshot"
+            >
+              <X className="h-4 w-4" />
+            </button>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={activeScreenshotSrc}
+              alt="Enlarged website screenshot"
+              className="max-h-[85vh] w-full rounded-xl object-contain"
+            />
+          </div>
+        </div>
+      )}
     </section>
   );
 }

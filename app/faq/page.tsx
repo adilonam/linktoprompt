@@ -25,7 +25,7 @@ const EXTRA_FAQS = [
   {
     question: "Who processes the page content?",
     answer:
-      "OpenAI processes extracted page content to generate the prompt. LinkToPrompt itself does not keep a server-side store of URLs or outputs.",
+      "OpenAI processes extracted page content to generate the prompt. Optional screenshots are captured through a screenshot service for display only and are not sent to OpenAI. LinkToPrompt itself does not keep a server-side store of URLs, prompts, or screenshots.",
   },
   {
     question: "Which languages are supported for output?",

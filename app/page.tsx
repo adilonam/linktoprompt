@@ -42,8 +42,8 @@ export default function HomePage() {
           className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-[linear-gradient(135deg,rgba(29,26,73,0.08),rgba(56,128,244,0.12))] animate-soft-pulse"
           aria-hidden
         />
-        <div className="relative mx-auto grid max-w-6xl gap-10 px-4 pb-16 pt-12 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12 lg:pb-20 lg:pt-16">
-          <div className="flex flex-col justify-center">
+        <div className="relative mx-auto max-w-6xl px-4 pb-16 pt-12 sm:px-6 lg:pb-20 lg:pt-16">
+          <div className="mx-auto max-w-3xl text-center">
             <p className="animate-fade-up inline-flex items-center gap-2 text-sm font-semibold text-brand">
               <Sparkles className="h-4 w-4" aria-hidden />
               LinkToPrompt
@@ -51,11 +51,12 @@ export default function HomePage() {
             <h1 className="animate-fade-up-delay mt-3 text-4xl font-extrabold tracking-tight text-navy sm:text-5xl lg:text-[3.35rem] lg:leading-[1.08]">
               Turn any link or web app into an AI prompt
             </h1>
-            <p className="animate-fade-up-delay-2 mt-4 max-w-xl text-base leading-relaxed text-navy/70 sm:text-lg">
+            <p className="animate-fade-up-delay-2 mx-auto mt-4 max-w-2xl text-base leading-relaxed text-navy/70 sm:text-lg">
               Paste a URL, choose rebuild, design, context, or custom — then copy a
-              polished prompt into ChatGPT, Claude, Cursor, v0, Lovable, or Bolt.
+              polished prompt and optional page screenshot into ChatGPT, Claude, Cursor,
+              v0, Lovable, or Bolt.
             </p>
-            <div className="animate-fade-up-delay-2 mt-6 flex flex-wrap gap-3">
+            <div className="animate-fade-up-delay-2 mt-6 flex flex-wrap justify-center gap-3">
               <Link
                 href="#tool"
                 className="inline-flex h-12 items-center rounded-xl bg-[linear-gradient(135deg,#1D1A49_0%,#3880F4_100%)] px-5 text-sm font-semibold text-white shadow-md shadow-blue-500/25 transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
@@ -70,7 +71,7 @@ export default function HomePage() {
               </Link>
             </div>
           </div>
-          <div className="animate-fade-up-delay-2">
+          <div className="animate-fade-up-delay-2 mx-auto mt-10 max-w-5xl">
             <PromptGenerator />
           </div>
         </div>

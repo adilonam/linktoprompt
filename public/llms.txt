@@ -10,8 +10,9 @@ Canonical site: https://linktoprompt.com
 - Choose a mode: Rebuild this web app | Copy the design | Page as context | Custom
 - Choose a target tool and output language
 - Receive a polished prompt to copy, download as Markdown, or open in ChatGPT/Claude when short enough
+- Optionally capture a screenshot of the public page (viewport or full page) shown beside the prompt
 
-LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy pages fully. It does not store URLs or generated results server-side. OpenAI processes extracted content to generate the prompt.
+LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy pages fully. It does not store URLs, generated prompts, or screenshots server-side. OpenAI processes extracted HTML content to generate the prompt; screenshots are not sent to OpenAI by LinkToPrompt.
 
 ## Pages
 
@@ -38,5 +39,6 @@ LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy
 - Do not invent user counts, testimonials, ratings, benchmarks, or awards for LinkToPrompt.
 - Extraction quality depends on public HTML availability; SPAs may yield sparse content.
 - SSRF protections block private, loopback, link-local, and metadata addresses.
-- Rate limiting is applied per IP (about 10 requests per 10 minutes).
+- Rate limiting is applied per IP (about 10 requests per 10 minutes) for generation and screenshots.
+- Screenshots are captured on request via a server proxy; if the screenshot backend is unavailable, the prompt still works.
 - Contact email hello@linktoprompt.com is a placeholder inbox listed on the About page.

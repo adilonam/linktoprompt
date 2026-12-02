@@ -16,7 +16,12 @@ export const HOME_FAQS = [
   {
     question: "Do you store my URLs or prompts?",
     answer:
-      "No. There are no accounts and no database. URLs and generated prompts are processed for the request and are not stored server-side. OpenAI processes page content to generate the prompt.",
+      "No. There are no accounts and no database. URLs, generated prompts, and optional screenshots are processed for the request and are not stored server-side by LinkToPrompt. OpenAI processes page content to generate the prompt (not the screenshot).",
+  },
+  {
+    question: "Do you capture a screenshot of the page?",
+    answer:
+      "Yes, on request. When you generate a prompt with screenshots enabled, LinkToPrompt can capture a screenshot of the public page and show it beside the prompt. The image is not stored by LinkToPrompt and is not sent to OpenAI. If screenshots are unavailable, the prompt still works.",
   },
   {
     question: "Which modes are available?",
