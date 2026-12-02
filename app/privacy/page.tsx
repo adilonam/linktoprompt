@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { CONTACT_EMAIL } from "@/lib/config";
+import { CONTACT_EMAIL, GTM_ID } from "@/lib/config";
 import { absoluteUrl } from "@/lib/utils";
 
 export const metadata: Metadata = {
@@ -55,8 +55,11 @@ export default function PrivacyPage() {
         </p>
         <h2 className="text-xl font-bold text-navy">Cookies and analytics</h2>
         <p>
-          The core tool does not require an account cookie. If hosting or analytics providers set
-          standard technical cookies or logs, they are used to operate and secure the site.
+          The core tool does not require an account cookie. LinkToPrompt uses Google Tag Manager
+          (container {GTM_ID}) to load analytics and related tags. Google may set cookies or
+          collect usage data (such as pages viewed and approximate location derived from IP)
+          according to Google’s policies. Hosting providers may also keep standard technical logs
+          used to operate and secure the site.
         </p>
         <h2 className="text-xl font-bold text-navy">Contact</h2>
         <p>

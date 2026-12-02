@@ -2,6 +2,8 @@ export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
   "https://linktoprompt.com";
 
+export const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-W6NC9DBX";
+
 export const SITE_NAME = "LinkToPrompt";
 
 export const SITE_DESCRIPTION =

@@ -34,6 +34,7 @@ cp .env.example .env.local
 | `OPENAI_API_KEY` | Yes (for generation) | — | OpenAI API key. Never commit this value. |
 | `OPENAI_MODEL` | No | `gpt-4o-mini` | Chat model used by `/api/generate` |
 | `NEXT_PUBLIC_SITE_URL` | No | `https://linktoprompt.com` | Canonical site URL for SEO metadata |
+| `NEXT_PUBLIC_GTM_ID` | No | `GTM-W6NC9DBX` | Google Tag Manager container ID |
 | `SCREENSHOT_API_URL` | No (screenshots) | — | Upstream screenshot API endpoint (server-only) |
 | `SCREENSHOT_API_KEY` | No (screenshots) | — | Upstream screenshot API key (server-only; never expose to the client) |
 
