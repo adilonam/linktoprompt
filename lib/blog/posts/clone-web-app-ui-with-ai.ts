@@ -1,0 +1,119 @@
+import type { BlogPost } from "../types";
+
+export const post: BlogPost = {
+  slug: "clone-web-app-ui-with-ai",
+  title: "How to Clone a Web App UI With AI",
+  description:
+    "A prompt playbook for recreating interfaces with Cursor, v0, Lovable, and Bolt—starting from a real page, not guesswork.",
+  publishedAt: "2025-12-12",
+  keywords: [
+    "clone UI",
+    "AI coding",
+    "Cursor",
+    "v0",
+    "Lovable",
+    "Bolt",
+    "rebuild interface",
+  ],
+  readingTime: "12 min",
+  sections: [
+    {
+      heading: "Cloning UI is a specification problem",
+      paragraphs: [
+        "“Make it look like this app” fails because models fill gaps with generic patterns: rounded cards, purple gradients, and tables that do not match your reference. Cloning is really **specification**: you supply structure, hierarchy, component boundaries, and visual tokens so the tool has less room to improvise.",
+        "A public page is a concrete spec if you convert it into prompt form. Use [LinkToPrompt](https://linktoprompt.com) or [the homepage tool](/#tool) in **Rebuild** mode, then route the markdown to the generator you already use. You are not asking the AI to browse the live site—you hand it a frozen snapshot of text and layout cues.",
+        "This article focuses on Cursor, v0, Lovable, and Bolt. The same extracted prompt travels across them; what changes is how you frame files, iterations, and constraints. For the extraction step itself, see [How to turn any website into an AI prompt](/blog/turn-website-into-ai-prompt).",
+      ],
+    },
+    {
+      heading: "Prepare the reference before you prompt",
+      paragraphs: [
+        "Pick a **single screen** first: dashboard home, settings panel, or onboarding step—not an entire product. LinkToPrompt reads public HTML and does not fully execute JS-heavy shells, so choose a URL where critical copy and structure appear in the initial document.",
+        "After generation, edit the prompt: remove duplicate nav items, fix product naming, and mark optional regions (“footer can be simplified”). Add viewport notes (“desktop-first, 1280px content width”) and stack (“React + Tailwind” or “plain HTML for v0”).",
+        "List **non-goals** explicitly: no auth, no live API, use mock data. That prevents agents from building half of a backend you never wanted. For visual fidelity without full rebuild depth, cross-read [Copy a website’s design system with AI](/blog/copy-website-design-system-ai) and paste a short token block into the same thread.",
+      ],
+      bullets: [
+        "One screen per prompt iteration",
+        "Mock data fixtures named in the prompt",
+        "Explicit non-goals (auth, billing, admin)",
+        "Edited markdown, not raw tool output",
+      ],
+    },
+    {
+      heading: "Cursor: files, components, and diffs",
+      paragraphs: [
+        "Cursor works best when the prompt defines **file boundaries**. Ask for `components/sidebar.tsx`, `app/(dashboard)/page.tsx`, and a `lib/mock-data.ts` in the first message. Paste the LinkToPrompt rebuild section as a fenced block labeled `reference spec`.",
+        "Tell Cursor to **match hierarchy before polish**: section order, column grid, primary CTA placement. Request a short plan, then implementation. Ask for a checklist against the spec (“nav items match labels in reference”).",
+        "Use follow-ups as surgical diffs: “increase label contrast,” “align table column headers to reference,” not “redo the page.” Keep the reference markdown in the repo so @-mentions stay stable across sessions.",
+        "If you are rebuilding marketing pages rather than app chrome, combine this with [How to write a prompt to rebuild a landing page](/blog/rebuild-landing-page-prompt) for hero and conversion structure.",
+      ],
+    },
+    {
+      heading: "v0: fast UI generation from structure",
+      paragraphs: [
+        "v0 favors **component-level** output. Trim the rebuild prompt to the hero, feature grid, and one interactive widget. Put design tokens at the top (primary hex, font, border radius). v0 will still invent spacing unless you cite “8px grid” or copy token lines from Design mode.",
+        "Iterate in the v0 thread with screenshots of your running dev server compared to the reference—not the live competitor URL, which the model cannot fetch mid-chat. Accept that v0 may use shadcn defaults; override with a second message listing departures from defaults.",
+        "Export code into your app and treat v0 as a **layout accelerator**, not the final source of truth. Run accessibility and responsive checks locally; generators often ship desktop-only layouts.",
+      ],
+    },
+    {
+      heading: "Lovable and Bolt: full-stack shells",
+      paragraphs: [
+        "Lovable and Bolt want **product language**: user stories, data models, and screens. Feed the LinkToPrompt output as “Screen: Settings” with fields enumerated from the HTML. Pair each field with type and validation hints you infer (email, required, max length).",
+        "Scope databases narrowly: one table for demo rows. Ask for seed data matching strings from the reference so labels look right in demos. Both tools may add auth templates; disable them in the prompt if you only need UI parity.",
+        "When the generated app diverges, paste a **diff-style** message: “Sidebar should have five items: …” quoting exact strings from your cleaned spec. Avoid vague aesthetics-only feedback until structure matches.",
+      ],
+    },
+    {
+      heading: "Mapping HTML regions to components",
+      paragraphs: [
+        "Read the LinkToPrompt rebuild output as a **region list**: header, main landmarks, aside, repeated card patterns, and form clusters. Draw a quick box diagram on paper or in Excalidraw before you prompt—agents mirror your decomposition.",
+        "Name components after **function**, not DOM depth: `PricingCard` instead of `Div7`. Map each reference button to an intent: submit, navigate, open modal. If the HTML uses generic `<div onClick>` patterns you cannot see in static extraction, describe behavior in plain language.",
+        "State data dependencies per region: “Feature grid items are `{ title, description, iconName }[]` from mock data.” Typed props reduce one-off string literals sprinkled through JSX.",
+        "When labels repeat across locales or products, specify which strings must match the reference verbatim for QA. Everything else can be placeholder Latin if you label it as such.",
+      ],
+      bullets: [
+        "One React/Vue/Svelte component per visual band on the reference",
+        "Props interface in the first prompt for data-driven sections",
+        "Behavior notes for elements not visible in static HTML",
+        "String fidelity list for QA-critical labels",
+      ],
+    },
+    {
+      heading: "Review checklist shared across tools",
+      paragraphs: [
+        "Compare **information architecture**: same number of primary nav entries, same section order, same heading levels. Typography scale and color roles come second but still matter for believable clones.",
+        "Watch for invented **business logic**—pricing tiers, fake metrics, or compliance badges. Delete them in code and in copy; the reference page’s public text is your allowed source unless you add fictional disclaimers.",
+        "Document what you cloned and why. Teams confuse “inspired by” with licensed copy; keep internal notes on which elements are placeholders.",
+        "Sharpen every workflow with [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools): acceptance criteria, test steps, and stop conditions keep clones from creeping into new features.",
+      ],
+    },
+  ],
+  faq: [
+    {
+      question: "Is it legal to clone another site’s UI?",
+      answer:
+        "Public HTML helps you describe layout for learning and prototyping. Copyright, trademark, and trade dress still apply to distinctive designs. Use clones privately for practice or with original branding unless you have permission.",
+    },
+    {
+      question: "Why does my JS-heavy app extract poorly?",
+      answer:
+        "LinkToPrompt does not run the full browser JavaScript environment. Use a static marketing URL, docs page, or add manual copy for missing regions.",
+    },
+    {
+      question: "Which tool is fastest for a pixel-perfect copy?",
+      answer:
+        "None guarantee pixel perfection. v0 is quick for components; Cursor is stronger for integrated repos. Expect manual polish for spacing and responsive behavior.",
+    },
+    {
+      question: "Should I use Rebuild or Design mode?",
+      answer:
+        "Rebuild for component structure and screen regions; Design for tokens and visual hierarchy. Many teams run both and merge the sections into one master prompt.",
+    },
+    {
+      question: "How do I avoid infinite AI refactors?",
+      answer:
+        "Lock structure first, then visual tweaks. Define done criteria (nav labels match, hero CTA text matches) before asking for color or shadow adjustments.",
+    },
+  ],
+};
