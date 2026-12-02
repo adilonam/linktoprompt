@@ -33,10 +33,10 @@ type GenerateMeta = {
   page?: { title: string; url: string; stats: Record<string, number> };
 };
 
-function buildScreenshotSrc(targetUrl: string, fullPage: boolean) {
+function buildScreenshotSrc(targetUrl: string) {
   const params = new URLSearchParams({
     url: targetUrl,
-    full: fullPage ? "1" : "0",
+    full: "true",
   });
   return `/api/screenshot?${params.toString()}`;
 }
@@ -53,7 +53,6 @@ export function PromptGenerator() {
   const [loading, setLoading] = useState(false);
   const [copied, setCopied] = useState(false);
   const [includeScreenshot, setIncludeScreenshot] = useState(true);
-  const [fullPage, setFullPage] = useState(false);
   const [screenshotUrl, setScreenshotUrl] = useState<string | null>(null);
   const [activeScreenshotSrc, setActiveScreenshotSrc] = useState<string | null>(
     null
@@ -80,8 +79,8 @@ export function PromptGenerator() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [lightboxOpen]);
 
-  function startScreenshot(targetUrl: string, useFullPage: boolean) {
-    const src = buildScreenshotSrc(targetUrl, useFullPage);
+  function startScreenshot(targetUrl: string) {
+    const src = buildScreenshotSrc(targetUrl);
     setScreenshotUrl(targetUrl);
     setActiveScreenshotSrc(null);
     setScreenshotError(null);
@@ -118,11 +117,6 @@ export function PromptGenerator() {
     })();
   }
 
-  function onToggleFullPage(next: boolean) {
-    setFullPage(next);
-    if (screenshotUrl) startScreenshot(screenshotUrl, next);
-  }
-
   async function onGenerate(event: React.FormEvent) {
     event.preventDefault();
     setError(null);
@@ -133,7 +127,7 @@ export function PromptGenerator() {
 
     // Kick off screenshot in parallel — never block prompt generation
     if (includeScreenshot) {
-      startScreenshot(url, fullPage);
+      startScreenshot(url);
     } else {
       setScreenshotUrl(null);
       setActiveScreenshotSrc((previous) => {
@@ -524,32 +518,6 @@ export function PromptGenerator() {
                   <ImageIcon className="h-4 w-4 text-brand" aria-hidden />
                   Screenshot
                 </p>
-                <div
-                  role="group"
-                  aria-label="Screenshot mode"
-                  className="inline-flex rounded-xl bg-soft-blue/80 p-1"
-                >
-                  <button
-                    type="button"
-                    onClick={() => onToggleFullPage(false)}
-                    className={cn(
-                      "rounded-lg px-2.5 py-1.5 text-xs font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand",
-                      !fullPage ? "bg-white text-navy shadow-sm" : "text-navy/60"
-                    )}
-                  >
-                    Viewport
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => onToggleFullPage(true)}
-                    className={cn(
-                      "rounded-lg px-2.5 py-1.5 text-xs font-semibold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand",
-                      fullPage ? "bg-white text-navy shadow-sm" : "text-navy/60"
-                    )}
-                  >
-                    Full page
-                  </button>
-                </div>
               </div>
 
               <div className="overflow-hidden rounded-2xl border border-blue-100 bg-soft-blue/40">

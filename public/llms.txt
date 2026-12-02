@@ -10,7 +10,7 @@ Canonical site: https://linktoprompt.com
 - Choose a mode: Rebuild this web app | Copy the design | Page as context | Custom
 - Choose a target tool and output language
 - Receive a polished prompt to copy, download as Markdown, or open in ChatGPT/Claude when short enough
-- Optionally capture a screenshot of the public page (viewport or full page) shown beside the prompt
+- Optionally capture a full-page screenshot of the public page shown beside the prompt
 
 LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy pages fully. It does not store URLs, generated prompts, or screenshots server-side. OpenAI processes extracted HTML content to generate the prompt; screenshots are not sent to OpenAI by LinkToPrompt.
 

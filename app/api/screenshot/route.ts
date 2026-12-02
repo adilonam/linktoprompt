@@ -8,12 +8,7 @@ function errorResponse(message: string, status: number) {
   return NextResponse.json({ error: message }, { status });
 }
 
-function parseFullPage(value: string | null): boolean {
-  if (!value) return false;
-  return value === "1" || value.toLowerCase() === "true";
-}
-
-async function handleScreenshot(request: Request, url: string, fullPage: boolean) {
+async function handleScreenshot(request: Request, url: string) {
   const apiUrl = process.env.SCREENSHOT_API_URL?.trim();
   const apiKey = process.env.SCREENSHOT_API_KEY?.trim();
 
@@ -54,7 +49,7 @@ async function handleScreenshot(request: Request, url: string, fullPage: boolean
         url: safeUrl,
         width: 1280,
         height: 800,
-        fullPage,
+        fullPage: true,
         format: "jpeg",
         quality: 75,
       }),
@@ -106,6 +101,5 @@ export async function GET(request: Request) {
   if (!url) {
     return errorResponse("URL is required.", 400);
   }
-  const fullPage = parseFullPage(searchParams.get("full"));
-  return handleScreenshot(request, url, fullPage);
+  return handleScreenshot(request, url);
 }

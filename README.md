@@ -9,7 +9,7 @@ Production: [https://linktoprompt.com](https://linktoprompt.com)
 - Target ChatGPT, Claude, Cursor, v0, Lovable, Bolt, or Generic
 - Output languages: English, French, Spanish, Arabic, German
 - Streaming generation, copy, character/word counts, Download `.md`, and Open in ChatGPT/Claude when the prompt is short enough
-- Optional page screenshot beside the prompt (viewport or full page), with download / lightbox
+- Optional full-page screenshot beside the prompt, with download / lightbox
 - SSRF-protected HTML fetch, cheerio extraction, OpenAI generation
 - No accounts and no database — URLs, prompts, and screenshots are not stored server-side
 
@@ -70,9 +70,9 @@ pnpm start
 
 Rate limit: about 10 requests per IP per 10 minutes.
 
-`GET /api/screenshot?url=...&full=0|1`
+`GET /api/screenshot?url=...` (always captures a full-page screenshot; `full=true` is accepted and implied)
 
-Server proxy to `SCREENSHOT_API_URL` with `x-api-key`. Returns JPEG image bytes or JSON `{ error }`. Same SSRF checks and per-IP rate-limit style as generation.
+Server proxy to `SCREENSHOT_API_URL` (sends `x-api-key` only if `SCREENSHOT_API_KEY` is set). Returns JPEG image bytes or JSON `{ error }`. Same SSRF checks and per-IP rate-limit style as generation.
 
 ## Limitations
 
