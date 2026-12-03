@@ -3,7 +3,13 @@ import { IBM_Plex_Mono, Plus_Jakarta_Sans } from "next/font/google";
 import Script from "next/script";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
-import { GTM_ID, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/config";
+import {
+  GTM_ID,
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TITLE,
+  SITE_URL,
+} from "@/lib/config";
 import "./globals.css";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -22,13 +28,14 @@ const ibmPlexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "LinkToPrompt: Turn Any Link or Web App into an AI Prompt",
-    template: `%s | ${SITE_NAME}`,
+    default: SITE_TITLE,
+    template: `%s | ${SITE_NAME} — Prompt + Screenshot`,
   },
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
   keywords: [
     "website to prompt",
+    "website screenshot",
     "AI prompt generator",
     "clone website with AI",
     "ChatGPT prompt",
@@ -48,12 +55,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: "LinkToPrompt: Turn Any Link or Web App into an AI Prompt",
+    title: SITE_TITLE,
     description: SITE_DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
-    title: "LinkToPrompt: Turn Any Link or Web App into an AI Prompt",
+    title: SITE_TITLE,
     description: SITE_DESCRIPTION,
   },
   robots: {

@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "LinkToPrompt — Turn any link into an AI prompt";
+export const alt =
+  "LinkToPrompt — Turn any website into an AI prompt + screenshot";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -52,8 +53,8 @@ export default function OpenGraphImage() {
           LinkToPrompt
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
-          <div style={{ fontSize: 64, fontWeight: 800, lineHeight: 1.1, maxWidth: 980 }}>
-            Turn any link or web app into an AI prompt
+          <div style={{ fontSize: 58, fontWeight: 800, lineHeight: 1.1, maxWidth: 980 }}>
+            Turn any website into an AI prompt + screenshot
           </div>
           <div style={{ fontSize: 28, opacity: 0.9, maxWidth: 860 }}>
             Rebuild · Copy design · Page as context · Custom

@@ -18,6 +18,12 @@ export default function HomePage() {
       description: SITE_DESCRIPTION,
       applicationCategory: "DeveloperApplication",
       operatingSystem: "Web",
+      featureList: [
+        "Convert any public URL into an AI-ready prompt",
+        "Capture a full-page screenshot of the website",
+        "Modes: rebuild, design, context, custom",
+        "Targets: ChatGPT, Claude, Cursor, v0, Lovable, Bolt",
+      ],
       offers: {
         "@type": "Offer",
         price: "0",
@@ -49,11 +55,11 @@ export default function HomePage() {
               LinkToPrompt
             </p>
             <h1 className="animate-fade-up-delay mt-3 text-4xl font-extrabold tracking-tight text-navy sm:text-5xl lg:text-[3.35rem] lg:leading-[1.08]">
-              Turn any link or web app into an AI prompt
+              Turn any website into an AI prompt + screenshot
             </h1>
             <p className="animate-fade-up-delay-2 mx-auto mt-4 max-w-2xl text-base leading-relaxed text-navy/70 sm:text-lg">
               Paste a URL, choose rebuild, design, context, or custom — then copy a
-              polished prompt and optional page screenshot into ChatGPT, Claude, Cursor,
+              polished prompt and a full-page screenshot into ChatGPT, Claude, Cursor,
               v0, Lovable, or Bolt.
             </p>
             <div className="animate-fade-up-delay-2 mt-6 flex flex-wrap justify-center gap-3">
