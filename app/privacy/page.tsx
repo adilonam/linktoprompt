@@ -14,11 +14,11 @@ export default function PrivacyPage() {
     <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20">
       <p className="text-sm font-semibold uppercase tracking-wider text-brand">Legal</p>
       <h1 className="mt-2 text-4xl font-extrabold tracking-tight text-navy">Privacy Policy</h1>
-      <p className="mt-3 text-sm text-navy/55">Last updated: March 2, 2026</p>
+      <p className="mt-3 text-sm text-navy/55">Last updated: December 3, 2026</p>
       <div className="prose-like mt-8 space-y-5 text-navy/75 leading-relaxed">
         <p>
           LinkToPrompt (“we”, “us”) provides a web tool that turns a public URL into an AI prompt.
-          This policy explains what information is processed when you use https://linktoprompt.com.
+          This policy explains what information is processed when you use https://www.linktoprompt.com.
         </p>
         <h2 className="text-xl font-bold text-navy">Information we process</h2>
         <ul className="list-disc space-y-2 pl-5">

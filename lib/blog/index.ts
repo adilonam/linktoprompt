@@ -5,6 +5,7 @@ import { post as websiteToPromptChatgptClaude } from "./posts/website-to-prompt-
 import { post as rebuildLandingPagePrompt } from "./posts/rebuild-landing-page-prompt";
 import { post as copyWebsiteDesignSystemAi } from "./posts/copy-website-design-system-ai";
 import { post as promptEngineeringAiCodingTools } from "./posts/prompt-engineering-ai-coding-tools";
+import { post as screenshotToPromptWebsiteRebuild } from "./posts/screenshot-to-prompt-website-rebuild";
 
 const posts: BlogPost[] = [
   turnWebsiteIntoAiPrompt,
@@ -13,6 +14,7 @@ const posts: BlogPost[] = [
   rebuildLandingPagePrompt,
   copyWebsiteDesignSystemAi,
   promptEngineeringAiCodingTools,
+  screenshotToPromptWebsiteRebuild,
 ];
 
 export function getAllPosts(): BlogPost[] {

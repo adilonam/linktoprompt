@@ -5,7 +5,8 @@ export const post: BlogPost = {
   title: "How to Turn Any Website Into an AI Prompt",
   description:
     "A practical workflow for converting a public web page into structured context for ChatGPT, Claude, and coding agents—without copying HTML by hand.",
-  publishedAt: "2025-12-05",
+  publishedAt: "2026-12-02",
+  updatedAt: "2026-12-03",
   keywords: [
     "website to prompt",
     "URL to AI context",
@@ -19,8 +20,8 @@ export const post: BlogPost = {
       heading: "Why a link beats a screenshot for AI work",
       paragraphs: [
         "When you want an AI model to understand a web page, the instinct is often to paste a screenshot or manually copy visible text. Screenshots lose structure: headings, button labels, and form fields become pixels the model has to guess about. Copy-pasting from the browser gives you fragments with no hierarchy and often includes navigation chrome you do not care about.",
-        "A better approach is to turn the page into a **prompt-shaped document**: title, sections, calls to action, color and typography cues, and layout notes the model can act on. That is what LinkToPrompt is built for. Paste a public URL at [https://linktoprompt.com](https://linktoprompt.com) or use [the tool on the homepage](/#tool), pick a mode and target tool, and you get markdown you can drop into ChatGPT, Claude, Cursor, or v0.",
-        "This guide walks through what that conversion actually does, where it works well, and how to tighten the output before you ask the model to rebuild, redesign, or reason about the page.",
+        "A better approach is to turn the page into a **prompt-shaped document**: title, sections, calls to action, color and typography cues, and layout notes the model can act on. That is what LinkToPrompt is built for. Paste a public URL at [https://www.linktoprompt.com](https://www.linktoprompt.com) or use [the tool on the homepage](/#tool), pick a mode and target tool, and you get markdown you can drop into ChatGPT, Claude, Cursor, or v0.",
+        "For rebuilds that need visual fidelity, pair that markdown with the optional full-page screenshot—covered in [Screenshot to prompt: why pair a full-page screenshot with a text prompt](/blog/screenshot-to-prompt-website-rebuild). This guide walks through what the text conversion actually does, where it works well, and how to tighten the output before you ask the model to rebuild, redesign, or reason about the page.",
       ],
     },
     {

@@ -1,7 +1,7 @@
 # LinkToPrompt
 
 Turn any link or web app into a ready-to-use AI prompt.  
-Production: [https://linktoprompt.com](https://linktoprompt.com)
+Production: [https://www.linktoprompt.com](https://www.linktoprompt.com)
 
 ## Features
 
@@ -33,7 +33,7 @@ cp .env.example .env.local
 | --- | --- | --- | --- |
 | `OPENAI_API_KEY` | Yes (for generation) | — | OpenAI API key. Never commit this value. |
 | `OPENAI_MODEL` | No | `gpt-4o-mini` | Chat model used by `/api/generate` |
-| `NEXT_PUBLIC_SITE_URL` | No | `https://linktoprompt.com` | Canonical site URL for SEO metadata |
+| `NEXT_PUBLIC_SITE_URL` | No | `https://www.linktoprompt.com` | Canonical site URL for SEO metadata |
 | `NEXT_PUBLIC_GTM_ID` | No | `GTM-W6NC9DBX` | Google Tag Manager container ID |
 | `SCREENSHOT_API_URL` | No (screenshots) | — | Upstream screenshot API endpoint (server-only) |
 | `SCREENSHOT_API_KEY` | No | — | Optional upstream API key (server-only; omitted when unset; never expose to the client) |

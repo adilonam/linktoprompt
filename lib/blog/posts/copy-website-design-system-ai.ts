@@ -5,7 +5,7 @@ export const post: BlogPost = {
   title: "Copy a Website's Design System With AI",
   description:
     "Extract colors, typography, spacing, and component patterns from a public page into prompts Tailwind, CSS variables, and coding agents can implement.",
-  publishedAt: "2026-01-10",
+  publishedAt: "2026-12-02",
   keywords: [
     "design system",
     "design tokens",
@@ -20,7 +20,7 @@ export const post: BlogPost = {
       heading: "Design systems are more than a color picker",
       paragraphs: [
         "Copying a website’s look means capturing **roles**: primary action color, muted text, surface elevation, border treatment, type scale for H1 through caption, and spacing rhythm between sections. Screenshots hide those roles behind lighting and compression.",
-        "LinkToPrompt’s **Design** mode reads public HTML and associated style hints—inline styles, class names, and linked CSS when present in the initial response—and organizes them into a prompt-friendly summary. Use [https://linktoprompt.com](https://linktoprompt.com) or [/#tool](/#tool) on the same URL you would open in DevTools, then edit the tokens before sending them to an AI tool.",
+        "LinkToPrompt’s **Design** mode reads public HTML and associated style hints—inline styles, class names, and linked CSS when present in the initial response—and organizes them into a prompt-friendly summary. Use [https://www.linktoprompt.com](https://www.linktoprompt.com) or [/#tool](/#tool) on the same URL you would open in DevTools, then edit the tokens before sending them to an AI tool.",
         "Extraction is honest but incomplete: it does not run the full browser, does not see computed styles from complex JS themes, and does not store your URL. Treat output as a **draft token file**, not authoritative brand guidelines from the owner of the site.",
       ],
     },

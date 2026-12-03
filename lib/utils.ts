@@ -7,7 +7,7 @@ export function cn(...inputs: ClassValue[]) {
 export function absoluteUrl(path = "/"): string {
   const base =
     process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-    "https://linktoprompt.com";
+    "https://www.linktoprompt.com";
   if (!path || path === "/") return base;
   return `${base}${path.startsWith("/") ? path : `/${path}`}`;
 }

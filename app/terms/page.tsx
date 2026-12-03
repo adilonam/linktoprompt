@@ -14,10 +14,10 @@ export default function TermsPage() {
     <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20">
       <p className="text-sm font-semibold uppercase tracking-wider text-brand">Legal</p>
       <h1 className="mt-2 text-4xl font-extrabold tracking-tight text-navy">Terms of Service</h1>
-      <p className="mt-3 text-sm text-navy/55">Last updated: March 2, 2026</p>
+      <p className="mt-3 text-sm text-navy/55">Last updated: December 3, 2026</p>
       <div className="mt-8 space-y-5 text-navy/75 leading-relaxed">
         <p>
-          By using LinkToPrompt at https://linktoprompt.com you agree to these terms.
+          By using LinkToPrompt at https://www.linktoprompt.com you agree to these terms.
         </p>
         <h2 className="text-xl font-bold text-navy">The service</h2>
         <p>

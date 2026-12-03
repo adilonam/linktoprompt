@@ -4,7 +4,10 @@ import { SITE_URL } from "@/lib/config";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
-  const latestPost = posts[0]?.updatedAt || posts[0]?.publishedAt || "2026-03-02";
+  const latestPost =
+    posts[0]?.updatedAt || posts[0]?.publishedAt || "2026-12-03";
+  // Static marketing/legal pages refreshed with the SEO/GEO www canonical pass.
+  const sitePagesUpdated = "2026-12-03";
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {
@@ -15,31 +18,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${SITE_URL}/how-it-works`,
-      lastModified: new Date("2026-03-02"),
+      lastModified: new Date(sitePagesUpdated),
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/faq`,
-      lastModified: new Date("2026-03-02"),
+      lastModified: new Date(sitePagesUpdated),
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${SITE_URL}/about`,
-      lastModified: new Date("2026-03-02"),
+      lastModified: new Date(sitePagesUpdated),
       changeFrequency: "monthly",
       priority: 0.6,
     },
     {
       url: `${SITE_URL}/privacy`,
-      lastModified: new Date("2026-03-02"),
+      lastModified: new Date(sitePagesUpdated),
       changeFrequency: "yearly",
       priority: 0.3,
     },
     {
       url: `${SITE_URL}/terms`,
-      lastModified: new Date("2026-03-02"),
+      lastModified: new Date(sitePagesUpdated),
       changeFrequency: "yearly",
       priority: 0.3,
     },

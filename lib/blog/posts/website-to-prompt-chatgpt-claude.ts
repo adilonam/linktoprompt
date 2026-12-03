@@ -5,7 +5,7 @@ export const post: BlogPost = {
   title: "Website-to-Prompt for ChatGPT and Claude",
   description:
     "Give chat models a faithful page snapshot as context—without pasting messy HTML or unreliable screenshots.",
-  publishedAt: "2025-12-18",
+  publishedAt: "2026-12-02",
   keywords: [
     "ChatGPT",
     "Claude",
@@ -20,7 +20,7 @@ export const post: BlogPost = {
       heading: "Chat models cannot open your URL",
       paragraphs: [
         "Pasting a link into ChatGPT or Claude does not fetch that page into the model’s context. You get a string, not the site. Browsing features, when available, vary by plan and policy—and they still may not return the structure you need for careful analysis.",
-        "Website-to-prompt means converting a **public web page** into a readable document: headings, body copy, lists, and metadata the model can quote and reason about. LinkToPrompt at [https://linktoprompt.com](https://linktoprompt.com) and [the on-site generator](/#tool) produce that document in **Context** mode, tuned for long-form chat rather than code generation.",
+        "Website-to-prompt means converting a **public web page** into a readable document: headings, body copy, lists, and metadata the model can quote and reason about. LinkToPrompt at [https://www.linktoprompt.com](https://www.linktoprompt.com) and [the on-site generator](/#tool) produce that document in **Context** mode, tuned for long-form chat rather than code generation.",
         "This workflow is ideal for competitive notes, summarizing documentation, drafting FAQs from live help centers, or preparing briefs before a rebuild. For coding-oriented extraction, see [How to turn any website into an AI prompt](/blog/turn-website-into-ai-prompt).",
       ],
     },

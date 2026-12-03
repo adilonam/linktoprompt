@@ -9,7 +9,7 @@ import { formatDate } from "@/lib/utils";
 function renderInline(text: string): ReactNode[] {
   const nodes: ReactNode[] = [];
   const pattern =
-    /(\*\*[^*]+\*\*|\[([^\]]+)\]\((\/#tool|https:\/\/linktoprompt\.com(?:\/[^\s)]*)?|\/blog\/[a-z0-9-]+)\))/g;
+    /(\*\*[^*]+\*\*|\[([^\]]+)\]\((\/#tool|https:\/\/(?:www\.)?linktoprompt\.com(?:\/[^\s)]*)?|\/blog\/[a-z0-9-]+)\))/g;
   let last = 0;
   let match: RegExpExecArray | null;
   let key = 0;

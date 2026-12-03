@@ -5,8 +5,7 @@ export const post: BlogPost = {
   title: "How to Write a Good Prompt to Rebuild a Landing Page",
   description:
     "Turn a reference landing page into clear rebuild instructions—structure, conversion elements, and constraints AI coding tools can follow.",
-  publishedAt: "2026-01-03",
-  updatedAt: "2026-01-08",
+  publishedAt: "2026-12-02",
   keywords: [
     "landing page",
     "rebuild",
@@ -21,7 +20,7 @@ export const post: BlogPost = {
       heading: "Landing pages need a conversion map",
       paragraphs: [
         "A landing page is not a generic homepage. It has a **single primary action**, supporting proof, and a narrative arc: problem, solution, credibility, objection handling, CTA. When you ask AI to rebuild one, models default to template hero-plus-three-columns unless you spell out that arc.",
-        "Start from a real reference URL. [LinkToPrompt](https://linktoprompt.com) in **Rebuild** mode extracts section order, headlines, bullet lists, and button labels from public HTML. Use [the tool section on the homepage](/#tool) when you are already on the site. Pair that output with your own conversion map so the model knows which sections are sacred versus decorative.",
+        "Start from a real reference URL. [LinkToPrompt](https://www.linktoprompt.com) in **Rebuild** mode extracts section order, headlines, bullet lists, and button labels from public HTML. Use [the tool section on the homepage](/#tool) when you are already on the site. Pair that output with your own conversion map so the model knows which sections are sacred versus decorative.",
         "If you have not converted a URL before, read [How to turn any website into an AI prompt](/blog/turn-website-into-ai-prompt). This article focuses on the rebuild prompt layer on top of extraction.",
       ],
     },

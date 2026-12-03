@@ -12,7 +12,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## Product
 
-LinkToPrompt (https://linktoprompt.com) turns a public URL into a ready-to-use AI prompt.
+LinkToPrompt (https://www.linktoprompt.com) turns a public URL into a ready-to-use AI prompt.
 
 Modes: rebuild | design | context | custom  
 Target tools: chatgpt | claude | cursor | v0 | lovable | bolt | generic  
@@ -33,7 +33,7 @@ Languages: en | fr | es | ar | de
   - Reuses `assertSafeUrl` SSRF checks and the same rate-limit style
   - Calls `SCREENSHOT_API_URL`; sends server-only `SCREENSHOT_API_KEY` only if set
   - Never expose the key to the client; never send screenshots to OpenAI
-- **Config**: `lib/config.ts` — `NEXT_PUBLIC_SITE_URL` defaults to `https://linktoprompt.com`
+- **Config**: `lib/config.ts` — `NEXT_PUBLIC_SITE_URL` defaults to `https://www.linktoprompt.com`
 - **No accounts / no database** — do not add server-side persistence of URLs, prompts, or screenshots
 
 ## Blog workflow
@@ -42,7 +42,7 @@ Languages: en | fr | es | ar | de
 2. Register it in `lib/blog/index.ts`
 3. Required fields: slug, title, description, publishedAt, keywords, readingTime, sections, faq
 4. Sitemap, RSS (`/blog/rss.xml`), and `public/llms.txt` should stay in sync when posts change
-5. Cross-link the tool (`/#tool` or https://linktoprompt.com) and at least two other posts
+5. Cross-link the tool (`/#tool` or https://www.linktoprompt.com) and at least two other posts
 
 ## Content rules
 
