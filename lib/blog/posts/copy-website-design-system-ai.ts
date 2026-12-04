@@ -6,6 +6,7 @@ export const post: BlogPost = {
   description:
     "Extract colors, typography, spacing, and component patterns from a public page into prompts Tailwind, CSS variables, and coding agents can implement.",
   publishedAt: "2026-12-02",
+  updatedAt: "2026-12-04",
   keywords: [
     "design system",
     "design tokens",
@@ -45,7 +46,7 @@ export const post: BlogPost = {
         "Ask the agent to output `tailwind.config` theme extensions and a `globals.css` with `:root` variables **sourced from the token table**. Require that utilities reference variables, not scattered hex literals.",
         "Include **contrast notes**: “primary on white must meet WCAG AA for body text; if not, darken primary in tokens.” Models rarely self-check contrast unless asked.",
         "Component recipes come after tokens: “Card uses `surface-elevated`, `radius-card`, `shadow-md`, padding `space-6`.” One recipe block per component type beats vague “make cards look like the site.”",
-        "When starting from any URL, [How to turn any website into an AI prompt](/blog/turn-website-into-ai-prompt) explains mode selection and cleanup before you focus on tokens.",
+        "When starting from any URL, [How to turn any website into an AI prompt](/blog/turn-website-into-ai-prompt) explains mode selection and cleanup before you focus on tokens. If you will paste into Lovable, Bolt, or v0 next, keep tokens short and attach them after the rebuild body—see [website to Lovable, Bolt or v0 prompts](/blog/website-to-lovable-bolt-v0-prompt).",
       ],
     },
     {

@@ -5,9 +5,9 @@ import { SITE_URL } from "@/lib/config";
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
   const latestPost =
-    posts[0]?.updatedAt || posts[0]?.publishedAt || "2026-12-03";
-  // Static marketing/legal pages refreshed with the SEO/GEO www canonical pass.
-  const sitePagesUpdated = "2026-12-03";
+    posts[0]?.updatedAt || posts[0]?.publishedAt || "2026-12-04";
+  // Homepage guides/footer and /blog index refreshed for internal linking + new post.
+  const sitePagesUpdated = "2026-12-04";
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {

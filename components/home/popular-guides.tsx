@@ -1,10 +1,25 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { getAllPosts } from "@/lib/blog";
+import { getAllPosts, getPostBySlug } from "@/lib/blog";
 import { formatDate } from "@/lib/utils";
 
+/** Prioritize guides that need crawl discovery, then fill with newest remaining. */
+const FEATURED_SLUGS = [
+  "website-to-lovable-bolt-v0-prompt",
+  "screenshot-to-prompt-website-rebuild",
+  "copy-website-design-system-ai",
+  "prompt-engineering-ai-coding-tools",
+  "clone-web-app-ui-with-ai",
+  "turn-website-into-ai-prompt",
+] as const;
+
 export function PopularGuidesSection() {
-  const posts = getAllPosts().slice(0, 6);
+  const featured = FEATURED_SLUGS.map((slug) => getPostBySlug(slug)).filter(
+    (post): post is NonNullable<typeof post> => Boolean(post),
+  );
+  const featuredSlugs = new Set(featured.map((p) => p.slug));
+  const extras = getAllPosts().filter((p) => !featuredSlugs.has(p.slug));
+  const posts = [...featured, ...extras].slice(0, 6);
 
   return (
     <section

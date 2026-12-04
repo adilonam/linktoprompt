@@ -27,6 +27,7 @@ LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy
 
 ## Blog posts
 
+- /blog/website-to-lovable-bolt-v0-prompt — Turn any website into a prompt for Lovable, Bolt, or v0
 - /blog/screenshot-to-prompt-website-rebuild — Screenshot to prompt: pair a full-page screenshot with a text prompt
 - /blog/turn-website-into-ai-prompt — How to turn any website into an AI prompt
 - /blog/clone-web-app-ui-with-ai — How to clone a web app UI with AI (Cursor, v0, Lovable, Bolt)

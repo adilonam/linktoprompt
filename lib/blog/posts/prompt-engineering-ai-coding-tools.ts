@@ -6,6 +6,7 @@ export const post: BlogPost = {
   description:
     "A practical checklist for specs that Cursor, v0, Lovable, and Bolt can execute—especially when your starting point is a LinkToPrompt export.",
   publishedAt: "2026-12-02",
+  updatedAt: "2026-12-04",
   keywords: [
     "prompt engineering",
     "AI coding",
@@ -109,7 +110,7 @@ export const post: BlogPost = {
       paragraphs: [
         "**Cursor**: name files, request plans, use @-files for the saved reference markdown. Prefer incremental diffs.",
         "**v0**: shorten reference to one component group; iterate visually with your local preview screenshots.",
-        "**Lovable / Bolt**: define one mock table and seed rows; reject auth scaffolding unless requested.",
+        "**Lovable / Bolt**: define one mock table and seed rows; reject auth scaffolding unless requested. For paste-ready steps from a live URL, see [website to Lovable, Bolt or v0 prompts](/blog/website-to-lovable-bolt-v0-prompt).",
         "Regardless of tool, disclose limits of URL extraction: public HTML only, incomplete JS sites, no stored URLs on LinkToPrompt’s side.",
         "Prompt engineering is not tricking the model—it is removing degrees of freedom so the right solution is the easiest one to generate.",
       ],

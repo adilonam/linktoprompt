@@ -1,27 +1,47 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { JsonLd } from "@/components/json-ld";
 import { getAllPosts } from "@/lib/blog";
+import { SITE_URL } from "@/lib/config";
 import { absoluteUrl, formatDate } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Blog",
+  title: "Blog: Website to AI Prompt & Screenshot Guides",
   description:
-    "Practical guides on turning websites into AI prompts for ChatGPT, Claude, Cursor, v0, Lovable, and Bolt.",
+    "Guides on turning public websites into AI-ready prompts and full-page screenshots for ChatGPT, Claude, Cursor, v0, Lovable, and Bolt.",
   alternates: { canonical: absoluteUrl("/blog") },
 };
 
 export default function BlogIndexPage() {
   const posts = getAllPosts();
 
+  const breadcrumbs = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+      { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+    ],
+  };
+
   return (
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
-      <div className="max-w-2xl">
+      <JsonLd data={breadcrumbs} />
+      <nav className="text-sm text-navy/55" aria-label="Breadcrumb">
+        <Link href="/" className="hover:text-brand">
+          Home
+        </Link>
+        <span className="mx-2">/</span>
+        <span className="text-navy/80">Blog</span>
+      </nav>
+      <div className="mt-6 max-w-2xl">
         <p className="text-sm font-semibold uppercase tracking-wider text-brand">Blog</p>
         <h1 className="mt-2 text-4xl font-extrabold tracking-tight text-navy">
           Guides for website-to-prompt workflows
         </h1>
         <p className="mt-4 text-lg text-navy/70">
-          Practical articles on rebuild prompts, design systems, page context, and AI coding tools.
+          Practical articles on AI prompts and full-page screenshots—rebuilds,
+          design systems, page context, and coding tools like Lovable, Bolt, and v0.
         </p>
       </div>
       <ul className="mt-12 grid gap-5 md:grid-cols-2">

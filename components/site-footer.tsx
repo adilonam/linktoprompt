@@ -14,8 +14,22 @@ const columns = [
     title: "Learn",
     links: [
       { href: "/blog", label: "Blog" },
-      { href: "/blog/turn-website-into-ai-prompt", label: "Website to prompt" },
-      { href: "/blog/clone-web-app-ui-with-ai", label: "Clone UI with AI" },
+      {
+        href: "/blog/website-to-lovable-bolt-v0-prompt",
+        label: "Lovable, Bolt & v0",
+      },
+      {
+        href: "/blog/screenshot-to-prompt-website-rebuild",
+        label: "Screenshot to prompt",
+      },
+      {
+        href: "/blog/copy-website-design-system-ai",
+        label: "Design system with AI",
+      },
+      {
+        href: "/blog/prompt-engineering-ai-coding-tools",
+        label: "Prompt engineering",
+      },
     ],
   },
   {

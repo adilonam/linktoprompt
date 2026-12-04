@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "A practical workflow for converting a public web page into structured context for ChatGPT, Claude, and coding agents—without copying HTML by hand.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   keywords: [
     "website to prompt",
     "URL to AI context",
@@ -50,7 +50,7 @@ export const post: BlogPost = {
       heading: "Choosing mode and target tool",
       paragraphs: [
         "**Rebuild** emphasizes layout regions, component boundaries, and interactive elements so an agent can recreate a working interface. **Design** stresses tokens—colors, type scale, spacing—and visual hierarchy for design-system work; see [Copy a website’s design system with AI](/blog/copy-website-design-system-ai). **Context** flattens the page into readable narrative suitable for analysis, summaries, or product questions in ChatGPT and Claude—covered in more detail in [Website-to-prompt for ChatGPT and Claude](/blog/website-to-prompt-chatgpt-claude). **Custom** lets you steer with your own instruction line.",
-        "Target tool presets adjust tone: Cursor prompts mention files and components; v0 and Bolt lean toward UI generation; generic stays neutral. You can still edit the final text; the preset is a starting point, not a cage.",
+        "Target tool presets adjust tone: Cursor prompts mention files and components; v0, Lovable, and Bolt lean toward UI generation; generic stays neutral. You can still edit the final text; the preset is a starting point, not a cage. For builder-specific paste steps, see [How to turn any website into a prompt for Lovable, Bolt or v0](/blog/website-to-lovable-bolt-v0-prompt).",
       ],
       bullets: [
         "Rebuild → new codebase or feature parity from a reference page",

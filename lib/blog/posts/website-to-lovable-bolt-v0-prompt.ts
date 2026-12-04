@@ -1,0 +1,111 @@
+import type { BlogPost } from "../types";
+
+export const post: BlogPost = {
+  slug: "website-to-lovable-bolt-v0-prompt",
+  title:
+    "How to Turn Any Website into a Prompt for Lovable, Bolt or v0",
+  description:
+    "Step-by-step: generate an AI-ready prompt and optional full-page screenshot from a public URL, then paste into Lovable, Bolt, or v0 to rebuild the page.",
+  publishedAt: "2026-12-04",
+  keywords: [
+    "Lovable prompt",
+    "Bolt prompt",
+    "v0 prompt",
+    "website to Lovable",
+    "website to Bolt",
+    "website to v0",
+    "AI app builder",
+    "URL to prompt",
+    "LinkToPrompt",
+  ],
+  readingTime: "11 min",
+  sections: [
+    {
+      heading: "Why Lovable, Bolt, and v0 need a page-shaped prompt",
+      paragraphs: [
+        "Lovable, Bolt, and v0 are strong at turning a short brief into a working UI—but a one-line ask like “clone this SaaS landing page” leaves them guessing labels, section order, and visual hierarchy. A **website-to-prompt** workflow fixes that: you convert a public URL into a structured markdown brief the builder can follow.",
+        "With [LinkToPrompt](https://www.linktoprompt.com) (or [the homepage tool](/#tool)), you paste a public page, choose **Rebuild** (or **Design**), set the target to Lovable, Bolt, or v0, and get an AI-ready text prompt. Optionally keep the full-page screenshot on and download it to attach beside the text when the builder accepts images.",
+        "This guide is a practical paste-and-iterate path for those three builders. For a broader Cursor-inclusive playbook, see [How to clone a web app UI with AI](/blog/clone-web-app-ui-with-ai). For why text + screenshot work better together, see [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild).",
+      ],
+    },
+    {
+      heading: "Step 1: Generate the prompt (and optional screenshot)",
+      paragraphs: [
+        "Open [/#tool](/#tool). Paste a **public http(s) URL** where the important copy and layout appear in the initial HTML—marketing pages and docs usually work better than heavily client-rendered shells.",
+        "Choose mode **Rebuild this web app** when you want structure, regions, and CTAs. Choose **Copy the design** when you mainly need colors, type, and spacing cues. Set the target tool to **Lovable**, **Bolt**, or **v0** so the framing text matches that builder. Leave the optional screenshot enabled if you plan to attach a visual reference.",
+        "Generate, then skim the markdown: fix product names, delete noisy footer/legal noise, and add one stack line if needed (“React + Tailwind,” “keep layout desktop-first”). Download the screenshot when it appears. If the image fails, the **text prompt still works**—generation does not depend on the screenshot.",
+      ],
+      bullets: [
+        "One public reference URL per first pass",
+        "Target tool set to Lovable, Bolt, or v0 before generate",
+        "Edit the markdown before you paste into a builder",
+        "Screenshot optional; text prompt is the core deliverable",
+      ],
+    },
+    {
+      heading: "Step 2: What to paste into Lovable",
+      paragraphs: [
+        "In Lovable’s chat, paste the **edited LinkToPrompt export** as the first message. Lead with a one-line goal: “Rebuild this single screen as a demo with mock data; no auth.” Then paste the full markdown block.",
+        "If Lovable accepts images in your session, attach the downloaded full-page screenshot in the **same** turn. Tell it: use the text for exact strings and section order; use the image for spacing and visual weight; do not invent pricing, testimonials, or metrics that are not in the prompt.",
+        "Scope the first ask tightly: one landing page or one app screen. Ask Lovable to list the sections it will build before writing code, then confirm. Follow up with diffs (“Hero H1 must match the prompt string,” “Feature grid is three cards, not four”) instead of “make it closer.”",
+      ],
+    },
+    {
+      heading: "Step 3: What to paste into Bolt",
+      paragraphs: [
+        "Bolt works well when the prompt reads like a **product brief**: screen name, user goal, fields, and primary actions. Keep the LinkToPrompt rebuild body, then prepend two short lines: the stack you want and explicit non-goals (no payments, no live APIs, mock rows only).",
+        "Paste the cleaned prompt into Bolt’s builder chat. Attach the screenshot when the UI allows images; otherwise copy two visual notes from the capture into bullets (content width feel, card density, hero crop).",
+        "After the first generation, compare nav labels and CTA verbs to the prompt. Reply with a checklist of mismatches rather than a full rewrite. For design-token polish, generate a short Design-mode excerpt from the same URL and paste only the token section—see [Copy a website’s design system with AI](/blog/copy-website-design-system-ai).",
+      ],
+    },
+    {
+      heading: "Step 4: What to paste into v0",
+      paragraphs: [
+        "v0 tends to shine on **component-sized** prompts. Trim the LinkToPrompt export to the bands you care about first—hero, feature grid, pricing strip—rather than dumping a long multi-page dump into one message.",
+        "Put design tokens near the top (primary color hex if present, font family, border radius). Paste into v0, attach the screenshot if available, and ask for a single React page or component group that matches the section order in the text.",
+        "Treat v0 as a layout accelerator: export the code into your repo, then fix responsive gaps and accessibility locally. Iterate with local preview screenshots plus the original prompt—not by asking v0 to “open” the live competitor URL mid-thread.",
+      ],
+    },
+    {
+      heading: "Tips for iterating without losing the reference",
+      paragraphs: [
+        "Keep the cleaned markdown in a file (`reference.md`) so every follow-up quotes the same source of truth. When the builder drifts, paste only the mismatched section—not the whole document again—and cite acceptance criteria: “Primary CTA label matches the prompt,” “Sidebar has five items listed in the rebuild section.”",
+        "Separate **structure** passes from **visual** passes. First match headings, CTAs, and card counts; then adjust spacing and color against the screenshot. Mixing both in every message invites the model to rewrite working layout.",
+        "Honest limits: LinkToPrompt reads public HTML and does not fully run JavaScript-heavy apps; it does not store your URLs, prompts, or screenshots server-side; OpenAI processes extracted content for the text prompt, and screenshots are not sent to OpenAI by LinkToPrompt. For a general engineering checklist after the paste, use [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
+      ],
+      bullets: [
+        "One screen per generation when possible",
+        "Structure first, polish second",
+        "Checklist replies beat vague “make it better”",
+        "Verify facts from the prompt before shipping copy",
+      ],
+    },
+  ],
+  faq: [
+    {
+      question: "Can LinkToPrompt generate a prompt aimed at Lovable, Bolt, or v0?",
+      answer:
+        "Yes. In the tool, set the target tool to Lovable, Bolt, or v0. The export is still editable markdown—you can paste the same cleaned text into any of the three builders.",
+    },
+    {
+      question: "Do I need the screenshot for Lovable, Bolt, or v0?",
+      answer:
+        "No. The text prompt is generated on its own. The full-page screenshot is optional visual grounding. If the screenshot is unavailable, continue with the text prompt and note any visual unknowns yourself.",
+    },
+    {
+      question: "Should I use Rebuild or Design mode for these tools?",
+      answer:
+        "Use Rebuild when you want section structure, CTAs, and component regions. Use Design when you mainly need colors, type, and spacing. Many workflows run Rebuild first, then paste a short Design excerpt for tokens.",
+    },
+    {
+      question: "Will Lovable, Bolt, or v0 fetch the live website for me?",
+      answer:
+        "Do not rely on that. Paste the LinkToPrompt markdown (and attach the screenshot when you can) so the builder has a frozen page-shaped brief instead of a bare URL.",
+    },
+    {
+      question: "Is this the same as cloning a competitor pixel-perfect?",
+      answer:
+        "No. The workflow gives a specification aid for rebuilding with your own product identity. Copyright, trademark, and trade dress still apply to distinctive designs. Use references for learning and prototyping unless you have permission.",
+    },
+  ],
+};

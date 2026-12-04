@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "A prompt playbook for recreating interfaces with Cursor, v0, Lovable, and Bolt—starting from a real page, not guesswork.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   keywords: [
     "clone UI",
     "AI coding",
@@ -23,7 +23,7 @@ export const post: BlogPost = {
       paragraphs: [
         "“Make it look like this app” fails because models fill gaps with generic patterns: rounded cards, purple gradients, and tables that do not match your reference. Cloning is really **specification**: you supply structure, hierarchy, component boundaries, and visual tokens so the tool has less room to improvise.",
         "A public page is a concrete spec if you convert it into prompt form. Use [LinkToPrompt](https://www.linktoprompt.com) or [the homepage tool](/#tool) in **Rebuild** mode, then route the markdown to the generator you already use. You are not asking the AI to browse the live site—you hand it a frozen snapshot of text and layout cues.",
-        "Download the optional full-page screenshot with the prompt and attach both in the builder when the tool accepts images; see [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild). This article focuses on Cursor, v0, Lovable, and Bolt. The same extracted prompt travels across them; what changes is how you frame files, iterations, and constraints. For the extraction step itself, see [How to turn any website into an AI prompt](/blog/turn-website-into-ai-prompt).",
+        "Download the optional full-page screenshot with the prompt and attach both in the builder when the tool accepts images; see [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild). This article focuses on Cursor, v0, Lovable, and Bolt. For a paste-first walkthrough aimed only at those three builders, see [How to turn any website into a prompt for Lovable, Bolt or v0](/blog/website-to-lovable-bolt-v0-prompt). The same extracted prompt travels across them; what changes is how you frame files, iterations, and constraints. For the extraction step itself, see [How to turn any website into an AI prompt](/blog/turn-website-into-ai-prompt).",
       ],
     },
     {

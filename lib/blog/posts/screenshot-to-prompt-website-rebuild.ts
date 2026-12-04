@@ -7,6 +7,7 @@ export const post: BlogPost = {
   description:
     "How to use a website screenshot to code prompt workflow—pairing LinkToPrompt’s text export with a full-page image in ChatGPT, Claude, Cursor, v0, Lovable, or Bolt.",
   publishedAt: "2026-12-03",
+  updatedAt: "2026-12-04",
   keywords: [
     "screenshot to prompt",
     "website screenshot to code prompt",
@@ -67,7 +68,7 @@ export const post: BlogPost = {
       paragraphs: [
         "**ChatGPT and Claude:** Paste the prompt, then upload or paste the downloaded screenshot in the same message. Vision-capable chats use the image for layout while the text keeps labels exact. LinkToPrompt surfaces this tip when ChatGPT or Claude is selected as the target.",
         "**Cursor:** Keep the cleaned prompt as a repo file (for example `reference-page.md`) and drop the screenshot into an `references/` folder. Mention both in the agent message (`@reference-page.md` plus the image). Ask for structure first, then visual polish against the screenshot.",
-        "**v0, Lovable, and Bolt:** Paste the rebuild or design prompt into the builder chat, then attach the screenshot if the UI accepts images. If a builder is text-only in your plan, still use the text prompt and describe one or two visual cues from the screenshot in a short bullet list (max content width, card gap feel, hero image crop).",
+        "**v0, Lovable, and Bolt:** Paste the rebuild or design prompt into the builder chat, then attach the screenshot if the UI accepts images. If a builder is text-only in your plan, still use the text prompt and describe one or two visual cues from the screenshot in a short bullet list (max content width, card gap feel, hero image crop). For a builder-by-builder paste checklist, see [How to turn any website into a prompt for Lovable, Bolt or v0](/blog/website-to-lovable-bolt-v0-prompt).",
         "Across tools, prefer **acceptance criteria** that cite both sources: “H1 matches the prompt string” and “hero stacking matches the screenshot on desktop.” That checklist style is expanded in [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
     },
