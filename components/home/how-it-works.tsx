@@ -1,4 +1,5 @@
-import { ClipboardPaste, Sparkles, Wand2 } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, ClipboardPaste, Sparkles, Wand2 } from "lucide-react";
 
 const steps = [
   {
@@ -21,14 +22,23 @@ const steps = [
 export function HowItWorksSection() {
   return (
     <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20" aria-labelledby="how-heading">
-      <div className="max-w-2xl">
-        <p className="text-sm font-semibold uppercase tracking-wider text-brand">How it works</p>
-        <h2 id="how-heading" className="mt-2 text-3xl font-bold tracking-tight text-navy sm:text-4xl">
-          Three steps from link to prompt
-        </h2>
-        <p className="mt-3 text-navy/65">
-          No account required. Nothing is stored server-side — your URL and generated prompt stay in the request.
-        </p>
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div className="max-w-2xl">
+          <p className="text-sm font-semibold uppercase tracking-wider text-brand">How it works</p>
+          <h2 id="how-heading" className="mt-2 text-3xl font-bold tracking-tight text-navy sm:text-4xl">
+            Three steps from link to prompt
+          </h2>
+          <p className="mt-3 text-navy/65">
+            No account required. Nothing is stored server-side — your URL and generated prompt stay in the request.
+          </p>
+        </div>
+        <Link
+          href="/how-it-works"
+          className="inline-flex items-center gap-1 text-sm font-semibold text-brand hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand rounded"
+        >
+          Full how-it-works guide
+          <ArrowRight className="h-4 w-4" aria-hidden />
+        </Link>
       </div>
       <ol className="mt-10 grid gap-6 md:grid-cols-3">
         {steps.map((step, index) => (

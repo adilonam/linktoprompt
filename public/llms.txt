@@ -1,6 +1,6 @@
 # LinkToPrompt
 
-> LinkToPrompt turns any public website into a ready-to-use AI prompt and full-page screenshot for ChatGPT, Claude, Cursor, v0, Lovable, Bolt, and similar tools.
+> LinkToPrompt (Link to Prompt) turns any public website into a ready-to-use AI prompt and full-page screenshot for ChatGPT, Claude, Cursor, v0, Lovable, Bolt, and similar tools.
 
 Canonical site: https://www.linktoprompt.com
 
@@ -17,7 +17,7 @@ LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy
 ## Pages
 
 - / — Homepage tool, how it works, use cases, FAQ, popular guides
-- /how-it-works — Step-by-step explanation of fetch, extract, generate
+- /how-it-works — Step-by-step explanation of fetch, extract, generate, optional screenshot
 - /faq — Frequently asked questions
 - /about — About the product and contact (hello@linktoprompt.com)
 - /privacy — Privacy policy
@@ -27,6 +27,7 @@ LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy
 
 ## Blog posts
 
+- /blog/clone-website-with-cursor — How to clone a website with Cursor: URL to prompt + screenshot workflow
 - /blog/website-to-lovable-bolt-v0-prompt — Turn any website into a prompt for Lovable, Bolt, or v0
 - /blog/screenshot-to-prompt-website-rebuild — Screenshot to prompt: pair a full-page screenshot with a text prompt
 - /blog/turn-website-into-ai-prompt — How to turn any website into an AI prompt

@@ -25,7 +25,7 @@ export const post: BlogPost = {
       paragraphs: [
         "Lovable, Bolt, and v0 are strong at turning a short brief into a working UI—but a one-line ask like “clone this SaaS landing page” leaves them guessing labels, section order, and visual hierarchy. A **website-to-prompt** workflow fixes that: you convert a public URL into a structured markdown brief the builder can follow.",
         "With [LinkToPrompt](https://www.linktoprompt.com) (or [the homepage tool](/#tool)), you paste a public page, choose **Rebuild** (or **Design**), set the target to Lovable, Bolt, or v0, and get an AI-ready text prompt. Optionally keep the full-page screenshot on and download it to attach beside the text when the builder accepts images.",
-        "This guide is a practical paste-and-iterate path for those three builders. For a broader Cursor-inclusive playbook, see [How to clone a web app UI with AI](/blog/clone-web-app-ui-with-ai). For why text + screenshot work better together, see [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild).",
+        "This guide is a practical paste-and-iterate path for those three builders. For a Cursor-native repo workflow, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For a broader multi-tool UI playbook, see [How to clone a web app UI with AI](/blog/clone-web-app-ui-with-ai). For why text + screenshot work better together, see [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild).",
       ],
     },
     {

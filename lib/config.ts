@@ -7,7 +7,7 @@ export const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-W6NC9DBX";
 export const SITE_NAME = "LinkToPrompt";
 
 export const SITE_DESCRIPTION =
-  "Turn any website into a ready-to-use AI prompt and full-page screenshot for ChatGPT, Claude, Cursor, v0, Lovable, Bolt, and more.";
+  "Link to Prompt turns any website into a ready-to-use AI prompt and full-page screenshot for ChatGPT, Claude, Cursor, v0, Lovable, Bolt, and more.";
 
 export const SITE_TITLE =
   "LinkToPrompt: Website to AI Prompt + Screenshot";

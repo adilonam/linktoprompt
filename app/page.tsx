@@ -55,12 +55,12 @@ export default function HomePage() {
               LinkToPrompt
             </p>
             <h1 className="animate-fade-up-delay mt-3 text-4xl font-extrabold tracking-tight text-navy sm:text-5xl lg:text-[3.35rem] lg:leading-[1.08]">
-              Turn any website into an AI prompt + screenshot
+              Link to Prompt: any website → AI prompt + screenshot
             </h1>
             <p className="animate-fade-up-delay-2 mx-auto mt-4 max-w-2xl text-base leading-relaxed text-navy/70 sm:text-lg">
-              Paste a URL, choose rebuild, design, context, or custom — then copy a
-              polished prompt and a full-page screenshot into ChatGPT, Claude, Cursor,
-              v0, Lovable, or Bolt.
+              Paste a URL into Link to Prompt, choose rebuild, design, context, or
+              custom — then copy a polished prompt and a full-page screenshot into
+              ChatGPT, Claude, Cursor, v0, Lovable, or Bolt.
             </p>
             <div className="animate-fade-up-delay-2 mt-6 flex flex-wrap justify-center gap-3">
               <Link
@@ -74,6 +74,12 @@ export default function HomePage() {
                 className="inline-flex h-12 items-center rounded-xl border border-navy/15 bg-white/70 px-5 text-sm font-semibold text-navy transition hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
               >
                 How it works
+              </Link>
+              <Link
+                href="/blog"
+                className="inline-flex h-12 items-center rounded-xl border border-navy/15 bg-white/70 px-5 text-sm font-semibold text-navy transition hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+              >
+                Blog guides
               </Link>
             </div>
           </div>

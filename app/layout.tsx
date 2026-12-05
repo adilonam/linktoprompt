@@ -34,10 +34,13 @@ export const metadata: Metadata = {
   description: SITE_DESCRIPTION,
   applicationName: SITE_NAME,
   keywords: [
+    "link to prompt",
+    "LinkToPrompt",
     "website to prompt",
     "website screenshot",
     "AI prompt generator",
     "clone website with AI",
+    "clone website with Cursor",
     "ChatGPT prompt",
     "Claude prompt",
     "Cursor prompt",

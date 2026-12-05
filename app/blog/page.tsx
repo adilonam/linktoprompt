@@ -41,7 +41,19 @@ export default function BlogIndexPage() {
         </h1>
         <p className="mt-4 text-lg text-navy/70">
           Practical articles on AI prompts and full-page screenshots—rebuilds,
-          design systems, page context, and coding tools like Lovable, Bolt, and v0.
+          design systems, page context, and coding tools like Cursor, Lovable, Bolt,
+          and v0. Start from{" "}
+          <Link href="/#tool" className="font-semibold text-brand hover:underline">
+            the homepage tool
+          </Link>{" "}
+          or read{" "}
+          <Link
+            href="/how-it-works"
+            className="font-semibold text-brand hover:underline"
+          >
+            how it works
+          </Link>
+          .
         </p>
       </div>
       <ul className="mt-12 grid gap-5 md:grid-cols-2">

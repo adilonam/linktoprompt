@@ -21,7 +21,7 @@ export const post: BlogPost = {
       heading: "Specs beat vibes for coding agents",
       paragraphs: [
         "Coding agents optimize for **plausible code**, not your product intent. A vague prompt yields a working demo that wrong-foots auth, data modeling, and naming. Prompt engineering for coding tools is mostly **specification discipline**: scope, constraints, acceptance tests, and explicit non-goals.",
-        "When your spec includes a reference page, generate structure with [LinkToPrompt](https://www.linktoprompt.com) at [/#tool](/#tool) before you add engineering requirements. The export is input, not the whole prompt. Articles on [turning a website into a prompt](/blog/turn-website-into-ai-prompt) and [cloning UI with AI](/blog/clone-web-app-ui-with-ai) cover that upstream step.",
+        "When your spec includes a reference page, generate structure with [LinkToPrompt](https://www.linktoprompt.com) at [/#tool](/#tool) before you add engineering requirements. The export is input, not the whole prompt. Articles on [turning a website into a prompt](/blog/turn-website-into-ai-prompt), [cloning a website with Cursor](/blog/clone-website-with-cursor), and [cloning UI with AI](/blog/clone-web-app-ui-with-ai) cover that upstream step.",
         "This checklist applies across tools. Adapt tone for Cursor’s file-oriented chat versus v0’s component loops, but keep the same skeleton.",
       ],
     },

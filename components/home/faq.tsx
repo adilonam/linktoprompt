@@ -62,6 +62,17 @@ export function FaqSection() {
           <Link href="/faq" className="font-semibold text-brand hover:underline">
             FAQ page
           </Link>
+          , read{" "}
+          <Link
+            href="/how-it-works"
+            className="font-semibold text-brand hover:underline"
+          >
+            how it works
+          </Link>
+          , or browse the{" "}
+          <Link href="/blog" className="font-semibold text-brand hover:underline">
+            blog
+          </Link>
           .
         </p>
       </div>
