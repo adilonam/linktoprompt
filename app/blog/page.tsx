@@ -8,8 +8,15 @@ import { absoluteUrl, formatDate } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Blog: Website to AI Prompt & Screenshot Guides",
   description:
-    "Guides on turning public websites into AI-ready prompts and full-page screenshots for ChatGPT, Claude, Cursor, v0, Lovable, and Bolt.",
+    "Guides on turning public websites into AI-ready prompts and full-page screenshots for ChatGPT, Claude, Cursor, v0, Lovable, and Bolt—including free URL screenshot tips.",
   alternates: { canonical: absoluteUrl("/blog") },
+  openGraph: {
+    title: "Blog: Website to AI Prompt & Screenshot Guides",
+    description:
+      "Guides on turning public websites into AI-ready prompts and full-page screenshots for ChatGPT, Claude, Cursor, v0, Lovable, and Bolt.",
+    url: absoluteUrl("/blog"),
+    type: "website",
+  },
 };
 
 export default function BlogIndexPage() {

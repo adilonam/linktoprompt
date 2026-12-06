@@ -5,12 +5,12 @@ import { formatDate } from "@/lib/utils";
 
 /** Prioritize guides that need crawl discovery, then fill with newest remaining. */
 const FEATURED_SLUGS = [
-  "clone-website-with-cursor",
+  "full-page-website-screenshot-free",
   "prompt-engineering-ai-coding-tools",
+  "clone-website-with-cursor",
   "website-to-lovable-bolt-v0-prompt",
   "screenshot-to-prompt-website-rebuild",
-  "clone-web-app-ui-with-ai",
-  "copy-website-design-system-ai",
+  "turn-website-into-ai-prompt",
 ] as const;
 
 export function PopularGuidesSection() {

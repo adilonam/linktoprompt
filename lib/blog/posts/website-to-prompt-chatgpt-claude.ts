@@ -2,26 +2,29 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "website-to-prompt-chatgpt-claude",
-  title: "Website-to-Prompt for ChatGPT and Claude",
+  title: "URL to Prompt for ChatGPT & Claude (Free)",
   description:
-    "Give chat models a faithful page snapshot as context—without pasting messy HTML or unreliable screenshots.",
+    "ChatGPT and Claude cannot read a bare link. Convert any public webpage into clean URL-to-prompt context you can paste—grounded answers without messy HTML.",
   publishedAt: "2026-12-02",
+  updatedAt: "2026-12-06",
   keywords: [
     "ChatGPT",
     "Claude",
     "page context",
     "URL to prompt",
+    "website to prompt",
     "AI research",
     "LinkToPrompt",
+    "prompt engineering",
   ],
   readingTime: "10 min",
   sections: [
     {
-      heading: "Chat models cannot open your URL",
+      heading: "Short answer: give chat models the page, not just the link",
       paragraphs: [
-        "Pasting a link into ChatGPT or Claude does not fetch that page into the model’s context. You get a string, not the site. Browsing features, when available, vary by plan and policy—and they still may not return the structure you need for careful analysis.",
-        "Website-to-prompt means converting a **public web page** into a readable document: headings, body copy, lists, and metadata the model can quote and reason about. LinkToPrompt at [https://www.linktoprompt.com](https://www.linktoprompt.com) and [the on-site generator](/#tool) produce that document in **Context** mode, tuned for long-form chat rather than code generation.",
-        "This workflow is ideal for competitive notes, summarizing documentation, drafting FAQs from live help centers, or preparing briefs before a rebuild. For coding-oriented extraction, see [How to turn any website into an AI prompt](/blog/turn-website-into-ai-prompt).",
+        "**URL to prompt** for ChatGPT and Claude means converting a public webpage into readable markdown—headings, body copy, lists, and metadata—then pasting that block as context. A bare link is only a string; most chats do not fetch the page for you. Use LinkToPrompt at [https://www.linktoprompt.com](https://www.linktoprompt.com) or [the on-site generator](/#tool) in **Context** mode to produce that document free, with no account.",
+        "Browsing features, when available, vary by plan and policy—and they still may not return the structure you need for careful analysis. A cleaned Context export is easier to ground: instruct the model to quote section headings and say when information is missing.",
+        "This workflow fits competitive notes, summarizing documentation, drafting FAQs from live help centers, or preparing briefs before a rebuild. For coding-oriented extraction, see [Website to prompt: turn any URL into AI context](/blog/turn-website-into-ai-prompt). After analysis, tighten build specs with [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
     },
     {

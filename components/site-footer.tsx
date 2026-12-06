@@ -15,12 +15,12 @@ const columns = [
     links: [
       { href: "/blog", label: "Blog" },
       {
-        href: "/blog/clone-website-with-cursor",
-        label: "Clone a site with Cursor",
+        href: "/blog/full-page-website-screenshot-free",
+        label: "Free full-page screenshot",
       },
       {
-        href: "/blog/website-to-lovable-bolt-v0-prompt",
-        label: "Lovable, Bolt & v0",
+        href: "/blog/clone-website-with-cursor",
+        label: "Clone a site with Cursor",
       },
       {
         href: "/blog/screenshot-to-prompt-website-rebuild",

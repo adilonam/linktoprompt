@@ -2,26 +2,28 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "turn-website-into-ai-prompt",
-  title: "How to Turn Any Website Into an AI Prompt",
+  title: "Website to Prompt: Turn Any URL Into AI Context",
   description:
-    "A practical workflow for converting a public web page into structured context for ChatGPT, Claude, and coding agents—without copying HTML by hand.",
+    "Paste a public URL and get a structured website-to-prompt export—sections, CTAs, layout cues—for ChatGPT, Claude, Cursor, and more. Free; no account required.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-06",
   keywords: [
     "website to prompt",
+    "URL to prompt",
     "URL to AI context",
     "HTML extraction",
     "LinkToPrompt",
     "prompt from URL",
+    "prompt engineering",
   ],
   readingTime: "11 min",
   sections: [
     {
-      heading: "Why a link beats a screenshot for AI work",
+      heading: "Short answer: website to prompt in one paste",
       paragraphs: [
+        "**Website to prompt** means converting a public URL into a structured, AI-ready document—title, sections, CTAs, and layout cues—instead of pasting messy HTML or relying on a screenshot alone. Paste the link at [https://www.linktoprompt.com](https://www.linktoprompt.com) or [the homepage tool](/#tool), pick a mode and target tool, and copy markdown for ChatGPT, Claude, Cursor, or v0.",
         "When you want an AI model to understand a web page, the instinct is often to paste a screenshot or manually copy visible text. Screenshots lose structure: headings, button labels, and form fields become pixels the model has to guess about. Copy-pasting from the browser gives you fragments with no hierarchy and often includes navigation chrome you do not care about.",
-        "A better approach is to turn the page into a **prompt-shaped document**: title, sections, calls to action, color and typography cues, and layout notes the model can act on. That is what LinkToPrompt is built for. Paste a public URL at [https://www.linktoprompt.com](https://www.linktoprompt.com) or use [the tool on the homepage](/#tool), pick a mode and target tool, and you get markdown you can drop into ChatGPT, Claude, Cursor, or v0.",
-        "For rebuilds that need visual fidelity, pair that markdown with the optional full-page screenshot—covered in [Screenshot to prompt: why pair a full-page screenshot with a text prompt](/blog/screenshot-to-prompt-website-rebuild). This guide walks through what the text conversion actually does, where it works well, and how to tighten the output before you ask the model to rebuild, redesign, or reason about the page.",
+        "For rebuilds that need visual fidelity, pair that markdown with the optional full-page screenshot—covered in [Screenshot to prompt: why pair a full-page screenshot with a text prompt](/blog/screenshot-to-prompt-website-rebuild) and [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). This guide walks through what the text conversion actually does, where it works well, and how to tighten the output before you ask the model to rebuild, redesign, or reason about the page.",
       ],
     },
     {

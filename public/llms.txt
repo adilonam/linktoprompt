@@ -27,12 +27,13 @@ LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy
 
 ## Blog posts
 
+- /blog/full-page-website-screenshot-free — Free full-page website screenshot from any URL (browser tools + LinkToPrompt)
 - /blog/clone-website-with-cursor — How to clone a website with Cursor: URL to prompt + screenshot workflow
 - /blog/website-to-lovable-bolt-v0-prompt — Turn any website into a prompt for Lovable, Bolt, or v0
 - /blog/screenshot-to-prompt-website-rebuild — Screenshot to prompt: pair a full-page screenshot with a text prompt
-- /blog/turn-website-into-ai-prompt — How to turn any website into an AI prompt
+- /blog/turn-website-into-ai-prompt — Website to prompt: turn any URL into AI context
 - /blog/clone-web-app-ui-with-ai — How to clone a web app UI with AI (Cursor, v0, Lovable, Bolt)
-- /blog/website-to-prompt-chatgpt-claude — Give ChatGPT and Claude a page as context
+- /blog/website-to-prompt-chatgpt-claude — URL to prompt for ChatGPT and Claude
 - /blog/rebuild-landing-page-prompt — How to write a good prompt to rebuild a landing page
 - /blog/copy-website-design-system-ai — Copy colors, fonts, and spacing with AI
 - /blog/prompt-engineering-ai-coding-tools — Practical prompt checklist for AI coding tools

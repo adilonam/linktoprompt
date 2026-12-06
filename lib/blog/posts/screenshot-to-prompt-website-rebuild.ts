@@ -7,7 +7,7 @@ export const post: BlogPost = {
   description:
     "How to use a website screenshot to code prompt workflow—pairing LinkToPrompt’s text export with a full-page image in ChatGPT, Claude, Cursor, v0, Lovable, or Bolt.",
   publishedAt: "2026-12-03",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-06",
   keywords: [
     "screenshot to prompt",
     "website screenshot to code prompt",
@@ -15,6 +15,7 @@ export const post: BlogPost = {
     "full-page screenshot",
     "rebuild website with AI",
     "LinkToPrompt",
+    "prompt engineering",
   ],
   readingTime: "10 min",
   sections: [
@@ -23,7 +24,7 @@ export const post: BlogPost = {
       paragraphs: [
         "When you rebuild a website with AI, a **text prompt** tells the model what the page says and how it is structured. A **full-page screenshot** shows how those pieces actually look together: spacing, alignment, contrast, and visual weight that HTML summaries often flatten.",
         "Pairing both is the practical answer to “screenshot to prompt” and “website screenshot to code prompt” workflows. Paste a public URL into [LinkToPrompt](https://www.linktoprompt.com) or use [the homepage tool](/#tool). You get an AI-ready text prompt from the page’s public HTML, plus an optional full-page screenshot you can download and attach in the same chat or builder session.",
-        "This guide explains what each artifact is good for, how LinkToPrompt produces them, and how to hand both to ChatGPT, Claude, Cursor, v0, Lovable, or Bolt without inventing missing details.",
+        "For free capture options—including Chrome/Firefox built-ins versus a URL workflow—see [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). This guide explains what each artifact is good for, how LinkToPrompt produces them, and how to hand both to ChatGPT, Claude, Cursor, v0, Lovable, or Bolt without inventing missing details.",
       ],
     },
     {
