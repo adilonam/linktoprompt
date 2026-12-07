@@ -2,12 +2,14 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-web-app-ui-with-ai",
-  title: "How to Clone a Web App UI With AI",
+  title: "Web App Clone With AI: Prompt Playbook for Any UI",
   description:
-    "A prompt playbook for recreating interfaces with Cursor, v0, Lovable, and Bolt—starting from a real page, not guesswork.",
+    "Clone a web app with AI: turn a public page into a rebuild prompt (+ screenshot) for Cursor, v0, Lovable, and Bolt—structure first, then polish.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-04",
+  updatedAt: "2026-12-07",
   keywords: [
+    "web app clone",
+    "clone web app with AI",
     "clone UI",
     "AI coding",
     "Cursor",
@@ -23,7 +25,7 @@ export const post: BlogPost = {
       paragraphs: [
         "“Make it look like this app” fails because models fill gaps with generic patterns: rounded cards, purple gradients, and tables that do not match your reference. Cloning is really **specification**: you supply structure, hierarchy, component boundaries, and visual tokens so the tool has less room to improvise.",
         "A public page is a concrete spec if you convert it into prompt form. Use [LinkToPrompt](https://www.linktoprompt.com) or [the homepage tool](/#tool) in **Rebuild** mode, then route the markdown to the generator you already use. You are not asking the AI to browse the live site—you hand it a frozen snapshot of text and layout cues.",
-        "Download the optional full-page screenshot with the prompt and attach both in the builder when the tool accepts images; see [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild). This article focuses on Cursor, v0, Lovable, and Bolt. For a Cursor-only URL → prompt + screenshot workflow, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For a paste-first walkthrough aimed at Lovable, Bolt, and v0, see [How to turn any website into a prompt for Lovable, Bolt or v0](/blog/website-to-lovable-bolt-v0-prompt). The same extracted prompt travels across them; what changes is how you frame files, iterations, and constraints. For the extraction step itself, see [How to turn any website into an AI prompt](/blog/turn-website-into-ai-prompt).",
+        "Download the optional full-page screenshot with the prompt and attach both in the builder when the tool accepts images; see [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild) and [how to capture a free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). This article focuses on Cursor, v0, Lovable, and Bolt. For a reusable clone-prompt skeleton (goal, sections, tokens, constraints), see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For a Cursor-only URL → prompt + screenshot workflow, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For a paste-first walkthrough aimed at Lovable, Bolt, and v0, see [How to turn any website into a prompt for Lovable, Bolt or v0](/blog/website-to-lovable-bolt-v0-prompt). The same extracted prompt travels across them; what changes is how you frame files, iterations, and constraints. For the extraction step itself, see [Website to prompt: free URL to AI prompt + screenshot](/blog/turn-website-into-ai-prompt).",
       ],
     },
     {

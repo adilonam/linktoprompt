@@ -7,9 +7,9 @@ import { formatDate } from "@/lib/utils";
 const FEATURED_SLUGS = [
   "full-page-website-screenshot-free",
   "prompt-engineering-ai-coding-tools",
+  "web-app-clone-prompt-template",
   "clone-website-with-cursor",
   "website-to-lovable-bolt-v0-prompt",
-  "screenshot-to-prompt-website-rebuild",
   "turn-website-into-ai-prompt",
 ] as const;
 

@@ -9,6 +9,7 @@ import { post as screenshotToPromptWebsiteRebuild } from "./posts/screenshot-to-
 import { post as websiteToLovableBoltV0Prompt } from "./posts/website-to-lovable-bolt-v0-prompt";
 import { post as cloneWebsiteWithCursor } from "./posts/clone-website-with-cursor";
 import { post as fullPageWebsiteScreenshotFree } from "./posts/full-page-website-screenshot-free";
+import { post as webAppClonePromptTemplate } from "./posts/web-app-clone-prompt-template";
 
 const posts: BlogPost[] = [
   turnWebsiteIntoAiPrompt,
@@ -21,6 +22,7 @@ const posts: BlogPost[] = [
   websiteToLovableBoltV0Prompt,
   cloneWebsiteWithCursor,
   fullPageWebsiteScreenshotFree,
+  webAppClonePromptTemplate,
 ];
 
 export function getAllPosts(): BlogPost[] {

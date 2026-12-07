@@ -7,6 +7,7 @@ export const post: BlogPost = {
   description:
     "Step-by-step: generate an AI-ready prompt and optional full-page screenshot from a public URL, then paste into Lovable, Bolt, or v0 to rebuild the page.",
   publishedAt: "2026-12-04",
+  updatedAt: "2026-12-07",
   keywords: [
     "Lovable prompt",
     "Bolt prompt",
@@ -24,8 +25,8 @@ export const post: BlogPost = {
       heading: "Why Lovable, Bolt, and v0 need a page-shaped prompt",
       paragraphs: [
         "Lovable, Bolt, and v0 are strong at turning a short brief into a working UI—but a one-line ask like “clone this SaaS landing page” leaves them guessing labels, section order, and visual hierarchy. A **website-to-prompt** workflow fixes that: you convert a public URL into a structured markdown brief the builder can follow.",
-        "With [LinkToPrompt](https://www.linktoprompt.com) (or [the homepage tool](/#tool)), you paste a public page, choose **Rebuild** (or **Design**), set the target to Lovable, Bolt, or v0, and get an AI-ready text prompt. Optionally keep the full-page screenshot on and download it to attach beside the text when the builder accepts images.",
-        "This guide is a practical paste-and-iterate path for those three builders. For a Cursor-native repo workflow, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For a broader multi-tool UI playbook, see [How to clone a web app UI with AI](/blog/clone-web-app-ui-with-ai). For why text + screenshot work better together, see [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild).",
+        "With [LinkToPrompt](https://www.linktoprompt.com) (or [the homepage tool](/#tool)), you paste a public page, choose **Rebuild** (or **Design**), set the target to Lovable, Bolt, or v0, and get an AI-ready text prompt. Optionally keep the full-page screenshot on and download it to attach beside the text when the builder accepts images—or capture with browser tools as in [free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free).",
+        "This guide is a practical paste-and-iterate path for those three builders. For a reusable **web app clone prompt** skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For a Cursor-native repo workflow, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For a broader multi-tool UI playbook, see [Web app clone with AI: prompt playbook](/blog/clone-web-app-ui-with-ai). For why text + screenshot work better together, see [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild).",
       ],
     },
     {

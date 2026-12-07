@@ -19,6 +19,10 @@ const columns = [
         label: "Free full-page screenshot",
       },
       {
+        href: "/blog/web-app-clone-prompt-template",
+        label: "Web app clone prompt template",
+      },
+      {
         href: "/blog/clone-website-with-cursor",
         label: "Clone a site with Cursor",
       },
