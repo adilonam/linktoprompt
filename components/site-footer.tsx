@@ -23,16 +23,16 @@ const columns = [
         label: "Web app clone prompt template",
       },
       {
-        href: "/blog/clone-website-with-cursor",
-        label: "Clone a site with Cursor",
-      },
-      {
-        href: "/blog/screenshot-to-prompt-website-rebuild",
-        label: "Screenshot to prompt",
-      },
-      {
         href: "/blog/prompt-engineering-ai-coding-tools",
         label: "Prompt engineering",
+      },
+      {
+        href: "/blog/clone-website-with-claude-code",
+        label: "Clone a site with Claude Code",
+      },
+      {
+        href: "/blog/clone-website-with-cursor",
+        label: "Clone a site with Cursor",
       },
     ],
   },
@@ -56,8 +56,9 @@ export function SiteFooter() {
             <span className="text-lg font-bold">LinkToPrompt</span>
           </Link>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-blue-100/80">
-            Turn any public link or web app into a ready-to-use AI prompt for
-            ChatGPT, Claude, Cursor, v0, Lovable, Bolt, and more.
+            Turn any public URL into an AI-ready text prompt and an optional
+            full-page screenshot for ChatGPT, Claude, Cursor, v0, Lovable, Bolt,
+            and more.
           </p>
         </div>
         {columns.map((column) => (

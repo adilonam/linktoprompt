@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "A Cursor-first workflow: turn a public URL into an AI prompt and optional full-page screenshot, then rebuild the page in your repo with clear acceptance criteria.",
   publishedAt: "2026-12-05",
-  updatedAt: "2026-12-07",
+  updatedAt: "2026-12-08",
   keywords: [
     "clone website with Cursor",
     "Cursor prompt from website",
@@ -22,8 +22,8 @@ export const post: BlogPost = {
       heading: "Why Cursor needs a page-shaped brief—not a bare URL",
       paragraphs: [
         "Asking Cursor to “clone this website” from a URL alone usually fails: the agent cannot reliably fetch and interpret the live page the way you expect, and it fills gaps with generic layouts. A better path is **URL → structured prompt (+ optional screenshot) → Cursor**, so the model gets frozen copy, section order, and visual cues before it touches your files.",
-        "[Link to Prompt](https://www.linktoprompt.com) (LinkToPrompt) is built for that handoff. Paste a **public http(s) URL** into [the homepage tool](/#tool), choose **Rebuild** (or **Design**), set the target to **Cursor**, and generate. You get an AI-ready text prompt from public HTML via OpenAI, plus an optional full-page screenshot you can download. The screenshot is **not** sent to OpenAI by LinkToPrompt; if the image is unavailable, the **text prompt still works**.",
-        "This guide is Cursor-specific: files to create, how to @-mention the reference, and iteration rules. For a reusable clone-prompt template you can fill once and paste anywhere, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For multi-tool UI cloning (v0, Lovable, Bolt included), see [Web app clone with AI: prompt playbook](/blog/clone-web-app-ui-with-ai). For free URL or browser full-page captures, see [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). For why text and screenshot pair well, see [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild).",
+        "[Link to Prompt](https://www.linktoprompt.com/) (LinkToPrompt) is built for that handoff. Paste a **public http(s) URL** into [the homepage tool](/#tool), choose **Rebuild** (or **Design**), set the target to **Cursor**, and generate. You get an AI-ready text prompt from public HTML via OpenAI, plus an optional full-page screenshot you can download. The screenshot is **not** sent to OpenAI by LinkToPrompt; if the image is unavailable, the **text prompt still works**.",
+        "This guide is Cursor-specific: files to create, how to @-mention the reference, and iteration rules. For Claude Code or Windsurf, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For a reusable clone-prompt template, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For multi-tool UI cloning, see [Clone a web app with AI: URL to rebuild prompt](/blog/clone-web-app-ui-with-ai). For free URL or browser full-page captures, see [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free).",
       ],
     },
     {

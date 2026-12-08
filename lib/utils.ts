@@ -8,7 +8,8 @@ export function absoluteUrl(path = "/"): string {
   const base =
     process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
     "https://www.linktoprompt.com";
-  if (!path || path === "/") return base;
+  // Homepage canonical matches Google's indexed URL (trailing slash).
+  if (!path || path === "/") return `${base}/`;
   return `${base}${path.startsWith("/") ? path : `/${path}`}`;
 }
 

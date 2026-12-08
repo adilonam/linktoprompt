@@ -4,7 +4,7 @@ import { JsonLd } from "@/components/json-ld";
 import type { BlogPost } from "@/lib/blog";
 import { getRelatedPosts } from "@/lib/blog";
 import { SITE_NAME, SITE_URL } from "@/lib/config";
-import { formatDate } from "@/lib/utils";
+import { absoluteUrl, formatDate } from "@/lib/utils";
 
 function renderInline(text: string): ReactNode[] {
   const nodes: ReactNode[] = [];
@@ -71,8 +71,8 @@ export function BlogArticle({ post }: { post: BlogPost }) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-      { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+      { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
+      { "@type": "ListItem", position: 2, name: "Blog", item: absoluteUrl("/blog") },
       { "@type": "ListItem", position: 3, name: post.title, item: pageUrl },
     ],
   };

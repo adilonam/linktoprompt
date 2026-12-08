@@ -2,14 +2,15 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-web-app-ui-with-ai",
-  title: "Web App Clone With AI: Prompt Playbook for Any UI",
+  title: "Clone a Web App With AI: URL to Rebuild Prompt",
   description:
-    "Clone a web app with AI: turn a public page into a rebuild prompt (+ screenshot) for Cursor, v0, Lovable, and Bolt—structure first, then polish.",
+    "Clone a web app with AI using a URL-to-prompt (+ screenshot). Structure-first rebuild playbook for Cursor, v0, Lovable, and Bolt.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-07",
+  updatedAt: "2026-12-08",
   keywords: [
     "web app clone",
     "clone web app with AI",
+    "web app clone prompt",
     "clone UI",
     "AI coding",
     "Cursor",
@@ -23,9 +24,9 @@ export const post: BlogPost = {
     {
       heading: "Cloning UI is a specification problem",
       paragraphs: [
-        "“Make it look like this app” fails because models fill gaps with generic patterns: rounded cards, purple gradients, and tables that do not match your reference. Cloning is really **specification**: you supply structure, hierarchy, component boundaries, and visual tokens so the tool has less room to improvise.",
-        "A public page is a concrete spec if you convert it into prompt form. Use [LinkToPrompt](https://www.linktoprompt.com) or [the homepage tool](/#tool) in **Rebuild** mode, then route the markdown to the generator you already use. You are not asking the AI to browse the live site—you hand it a frozen snapshot of text and layout cues.",
-        "Download the optional full-page screenshot with the prompt and attach both in the builder when the tool accepts images; see [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild) and [how to capture a free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). This article focuses on Cursor, v0, Lovable, and Bolt. For a reusable clone-prompt skeleton (goal, sections, tokens, constraints), see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For a Cursor-only URL → prompt + screenshot workflow, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For a paste-first walkthrough aimed at Lovable, Bolt, and v0, see [How to turn any website into a prompt for Lovable, Bolt or v0](/blog/website-to-lovable-bolt-v0-prompt). The same extracted prompt travels across them; what changes is how you frame files, iterations, and constraints. For the extraction step itself, see [Website to prompt: free URL to AI prompt + screenshot](/blog/turn-website-into-ai-prompt).",
+        "A **web app clone** request like “make it look like this app” fails because models fill gaps with generic patterns: rounded cards, purple gradients, and tables that do not match your reference. Cloning is really **specification**: you supply structure, hierarchy, component boundaries, and visual tokens so the tool has less room to improvise.",
+        "A public page is a concrete spec if you convert it into a **web app clone prompt**. Use [LinkToPrompt](https://www.linktoprompt.com/) or [the homepage tool](/#tool) in **Rebuild** mode, then route the markdown to the generator you already use. You are not asking the AI to browse the live site—you hand it a frozen snapshot of text and layout cues.",
+        "Download the optional full-page screenshot with the prompt and attach both in the builder when the tool accepts images; see [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild) and [how to capture a free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). This article focuses on Cursor, v0, Lovable, and Bolt. For a reusable clone-prompt skeleton (goal, sections, tokens, constraints), see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For a Cursor-only URL → prompt + screenshot workflow, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For Claude Code or Windsurf, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Lovable, Bolt, and v0, see [Website to Lovable, Bolt & v0: URL to prompt](/blog/website-to-lovable-bolt-v0-prompt). For the extraction step itself, see [Website to prompt: free URL to AI prompt tool](/blog/turn-website-into-ai-prompt).",
       ],
     },
     {

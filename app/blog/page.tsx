@@ -2,18 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
 import { getAllPosts } from "@/lib/blog";
-import { SITE_URL } from "@/lib/config";
 import { absoluteUrl, formatDate } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Blog: Website to AI Prompt & Screenshot Guides",
+  title: "Blog: Website to Prompt & Screenshot Guides",
   description:
-    "Guides on turning public websites into AI-ready prompts and full-page screenshots for ChatGPT, Claude, Cursor, v0, Lovable, and Bolt—including free URL screenshot tips.",
+    "Guides on URL-to-prompt workflows and full-page screenshots for ChatGPT, Claude, Cursor, Claude Code, Windsurf, v0, Lovable, and Bolt.",
   alternates: { canonical: absoluteUrl("/blog") },
   openGraph: {
-    title: "Blog: Website to AI Prompt & Screenshot Guides",
+    title: "Blog: Website to Prompt & Screenshot Guides",
     description:
-      "Guides on turning public websites into AI-ready prompts and full-page screenshots for ChatGPT, Claude, Cursor, v0, Lovable, and Bolt.",
+      "Guides on URL-to-prompt workflows and full-page screenshots for ChatGPT, Claude, Cursor, Claude Code, Windsurf, v0, Lovable, and Bolt.",
     url: absoluteUrl("/blog"),
     type: "website",
   },
@@ -26,8 +25,8 @@ export default function BlogIndexPage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-      { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+      { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
+      { "@type": "ListItem", position: 2, name: "Blog", item: absoluteUrl("/blog") },
     ],
   };
 

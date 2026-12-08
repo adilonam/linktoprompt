@@ -6,6 +6,7 @@ export const post: BlogPost = {
   description:
     "Capture a full-page website screenshot free—Chrome/Firefox tools or paste a URL into LinkToPrompt for an image plus AI prompt. No extension or account.",
   publishedAt: "2026-12-06",
+  updatedAt: "2026-12-08",
   keywords: [
     "full page screenshot of website",
     "website screenshot from url free",
@@ -19,8 +20,8 @@ export const post: BlogPost = {
     {
       heading: "Short answer: how to capture a full-page website screenshot free",
       paragraphs: [
-        "You can capture a **full-page screenshot of a website** for free in two ways: use your browser’s built-in tools (Chrome DevTools “Capture full size screenshot,” or Firefox “Take Screenshot → Save full page”), or paste a public URL into [LinkToPrompt](https://www.linktoprompt.com) / [the homepage tool](/#tool) to get an optional full-page image **plus** an AI-ready text prompt—no browser extension and no sign-up.",
-        "The text prompt is the core product: LinkToPrompt fetches public HTML and generates a polished prompt with OpenAI. The screenshot is optional. If the screenshot is unavailable, you still get the prompt. This guide compares browser-native capture with the URL workflow, and explains why pairing the image with text helps ChatGPT, Claude, Cursor, v0, Lovable, and Bolt rebuild or analyze a page.",
+        "You can capture a **full-page screenshot of a website** for free in two ways: use your browser’s built-in tools (Chrome DevTools “Capture full size screenshot,” or Firefox “Take Screenshot → Save full page”), or paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) / [the homepage tool](/#tool) to get an optional full-page image **plus** an AI-ready text prompt—no browser extension and no sign-up.",
+        "The text prompt is the core product: LinkToPrompt fetches public HTML and generates a polished prompt with OpenAI. The screenshot is optional. If the screenshot is unavailable, you still get the prompt. Pair captures with [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild), a [web app clone prompt template](/blog/web-app-clone-prompt-template), or agent workflows for [Cursor](/blog/clone-website-with-cursor) and [Claude Code / Windsurf](/blog/clone-website-with-claude-code). More guides live on the [Blog](/blog).",
       ],
     },
     {

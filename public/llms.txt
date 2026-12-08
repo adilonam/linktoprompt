@@ -1,8 +1,8 @@
 # LinkToPrompt
 
-> LinkToPrompt (Link to Prompt) turns any public website into a ready-to-use AI prompt and full-page screenshot for ChatGPT, Claude, Cursor, v0, Lovable, Bolt, and similar tools.
+> LinkToPrompt (Link to Prompt) turns any public website into a ready-to-use AI prompt and full-page screenshot for ChatGPT, Claude, Cursor, Claude Code, Windsurf, v0, Lovable, Bolt, and similar tools.
 
-Canonical site: https://www.linktoprompt.com
+Canonical site: https://www.linktoprompt.com/
 
 ## Product
 
@@ -12,7 +12,7 @@ Canonical site: https://www.linktoprompt.com
 - Receive a polished prompt to copy, download as Markdown, or open in ChatGPT/Claude when short enough
 - Capture a full-page screenshot of the public page shown beside the prompt
 
-LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy pages fully. It does not store URLs, generated prompts, or screenshots server-side. OpenAI processes extracted HTML content to generate the prompt; screenshots are not sent to OpenAI by LinkToPrompt.
+LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy pages fully. It does not store URLs, generated prompts, or screenshots server-side. OpenAI processes extracted HTML content to generate the prompt; screenshots are not sent to OpenAI by LinkToPrompt. The text prompt still works if the screenshot is unavailable.
 
 ## Pages
 
@@ -22,18 +22,19 @@ LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy
 - /about — About the product and contact (hello@linktoprompt.com)
 - /privacy — Privacy policy
 - /terms — Terms of service
-- /blog — Guide index
+- /blog — Guide index (website-to-prompt and screenshot workflows)
 - /blog/rss.xml — RSS feed
 
 ## Blog posts
 
+- /blog/clone-website-with-claude-code — Clone a website with Claude Code or Windsurf: URL to prompt + screenshot
 - /blog/web-app-clone-prompt-template — Web app clone prompt: a copy-paste template to clone any site with AI
 - /blog/full-page-website-screenshot-free — Free full-page website screenshot from any URL (browser tools + LinkToPrompt)
 - /blog/clone-website-with-cursor — How to clone a website with Cursor: URL to prompt + screenshot workflow
-- /blog/website-to-lovable-bolt-v0-prompt — Turn any website into a prompt for Lovable, Bolt, or v0
+- /blog/website-to-lovable-bolt-v0-prompt — Website to Lovable, Bolt & v0: URL to prompt
 - /blog/screenshot-to-prompt-website-rebuild — Screenshot to prompt: pair a full-page screenshot with a text prompt
-- /blog/turn-website-into-ai-prompt — Website to prompt: free URL to AI prompt + screenshot
-- /blog/clone-web-app-ui-with-ai — Web app clone with AI: prompt playbook for Cursor, v0, Lovable, Bolt
+- /blog/turn-website-into-ai-prompt — Website to prompt: free URL to AI prompt tool
+- /blog/clone-web-app-ui-with-ai — Clone a web app with AI: URL to rebuild prompt for Cursor, v0, Lovable, Bolt
 - /blog/website-to-prompt-chatgpt-claude — URL to prompt for ChatGPT and Claude
 - /blog/rebuild-landing-page-prompt — How to write a good prompt to rebuild a landing page
 - /blog/copy-website-design-system-ai — Copy colors, fonts, and spacing with AI

@@ -10,6 +10,7 @@ import {
   SITE_TITLE,
   SITE_URL,
 } from "@/lib/config";
+import { absoluteUrl } from "@/lib/utils";
 import "./globals.css";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -51,12 +52,12 @@ export const metadata: Metadata = {
   authors: [{ name: SITE_NAME }],
   creator: SITE_NAME,
   alternates: {
-    canonical: "/",
+    canonical: absoluteUrl("/"),
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: SITE_URL,
+    url: absoluteUrl("/"),
     siteName: SITE_NAME,
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,

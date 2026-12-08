@@ -7,6 +7,7 @@ import { UseCasesSection } from "@/components/home/use-cases";
 import { JsonLd } from "@/components/json-ld";
 import { PromptGenerator } from "@/components/prompt-generator";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/config";
+import { absoluteUrl } from "@/lib/utils";
 
 export default function HomePage() {
   const jsonLd = [
@@ -14,7 +15,7 @@ export default function HomePage() {
       "@context": "https://schema.org",
       "@type": "WebApplication",
       name: SITE_NAME,
-      url: SITE_URL,
+      url: absoluteUrl("/"),
       description: SITE_DESCRIPTION,
       applicationCategory: "DeveloperApplication",
       operatingSystem: "Web",
@@ -34,7 +35,7 @@ export default function HomePage() {
       "@context": "https://schema.org",
       "@type": "Organization",
       name: SITE_NAME,
-      url: SITE_URL,
+      url: absoluteUrl("/"),
       logo: `${SITE_URL}/logo.png`,
       email: "hello@linktoprompt.com",
     },
@@ -55,12 +56,12 @@ export default function HomePage() {
               LinkToPrompt
             </p>
             <h1 className="animate-fade-up-delay mt-3 text-4xl font-extrabold tracking-tight text-navy sm:text-5xl lg:text-[3.35rem] lg:leading-[1.08]">
-              Link to Prompt: any website → AI prompt + screenshot
+              Link to Prompt: any URL → AI prompt + full-page screenshot
             </h1>
             <p className="animate-fade-up-delay-2 mx-auto mt-4 max-w-2xl text-base leading-relaxed text-navy/70 sm:text-lg">
-              Paste a URL into Link to Prompt, choose rebuild, design, context, or
-              custom — then copy a polished prompt and a full-page screenshot into
-              ChatGPT, Claude, Cursor, v0, Lovable, or Bolt.
+              Paste a public website URL, choose rebuild, design, context, or
+              custom — then copy an AI-ready text prompt and an optional full-page
+              screenshot into ChatGPT, Claude, Cursor, v0, Lovable, or Bolt.
             </p>
             <div className="animate-fade-up-delay-2 mt-6 flex flex-wrap justify-center gap-3">
               <Link

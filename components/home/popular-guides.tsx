@@ -8,9 +8,9 @@ const FEATURED_SLUGS = [
   "full-page-website-screenshot-free",
   "prompt-engineering-ai-coding-tools",
   "web-app-clone-prompt-template",
+  "clone-website-with-claude-code",
   "clone-website-with-cursor",
   "website-to-lovable-bolt-v0-prompt",
-  "turn-website-into-ai-prompt",
 ] as const;
 
 export function PopularGuidesSection() {
