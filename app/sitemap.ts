@@ -11,8 +11,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {
-      // Match homepage canonical (trailing slash), same as absoluteUrl("/").
-      url: `${SITE_URL}/`,
+      // Match homepage canonical exactly (Next emits no trailing slash).
+      url: SITE_URL,
       lastModified: new Date(latestPost),
       changeFrequency: "weekly",
       priority: 1,

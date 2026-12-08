@@ -2,7 +2,7 @@
 
 > LinkToPrompt (Link to Prompt) turns any public website into a ready-to-use AI prompt and full-page screenshot for ChatGPT, Claude, Cursor, Claude Code, Windsurf, v0, Lovable, Bolt, and similar tools.
 
-Canonical site: https://www.linktoprompt.com/
+Canonical site: https://www.linktoprompt.com
 
 ## Product
 
