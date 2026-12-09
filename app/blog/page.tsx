@@ -7,12 +7,12 @@ import { absoluteUrl, formatDate } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Blog: Website to Prompt & Screenshot Guides",
   description:
-    "Guides on URL-to-prompt workflows and full-page screenshots for ChatGPT, Claude, Cursor, Claude Code, Windsurf, v0, Lovable, and Bolt.",
+    "Guides on URL-to-prompt workflows and full-page screenshots for ChatGPT, Claude, Cursor, Claude Code, Windsurf, Replit Agent, v0, Lovable, and Bolt.",
   alternates: { canonical: absoluteUrl("/blog") },
   openGraph: {
     title: "Blog: Website to Prompt & Screenshot Guides",
     description:
-      "Guides on URL-to-prompt workflows and full-page screenshots for ChatGPT, Claude, Cursor, Claude Code, Windsurf, v0, Lovable, and Bolt.",
+      "Guides on URL-to-prompt workflows and full-page screenshots for ChatGPT, Claude, Cursor, Claude Code, Windsurf, Replit Agent, v0, Lovable, and Bolt.",
     url: absoluteUrl("/blog"),
     type: "website",
   },

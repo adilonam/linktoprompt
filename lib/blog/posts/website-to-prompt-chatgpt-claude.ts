@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "website-to-prompt-chatgpt-claude",
-  title: "URL to Prompt for ChatGPT & Claude (Free)",
+  title: "Website to Prompt for ChatGPT & Claude Analysis",
   description:
-    "ChatGPT and Claude cannot read a bare link. Convert any public webpage into clean URL-to-prompt context you can paste—grounded answers without messy HTML.",
+    "ChatGPT and Claude need page text, not a bare link. Convert any public URL into clean URL-to-prompt context you can paste—no messy HTML dump.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-06",
+  updatedAt: "2026-12-09",
   keywords: [
     "ChatGPT",
     "Claude",
@@ -22,9 +22,9 @@ export const post: BlogPost = {
     {
       heading: "Short answer: give chat models the page, not just the link",
       paragraphs: [
-        "**URL to prompt** for ChatGPT and Claude means converting a public webpage into readable markdown—headings, body copy, lists, and metadata—then pasting that block as context. A bare link is only a string; most chats do not fetch the page for you. Use LinkToPrompt at [https://www.linktoprompt.com](https://www.linktoprompt.com) or [the on-site generator](/#tool) in **Context** mode to produce that document free, with no account.",
+        "**Website to prompt** for ChatGPT and Claude means converting a public webpage into readable markdown—headings, body copy, lists, and metadata—then pasting that **URL to prompt** block as context. A bare link is only a string; most chats do not fetch the page for you. Use [LinkToPrompt](https://www.linktoprompt.com/) or [the on-site generator](/#tool) in **Context** mode to produce that document free, with no account. An optional full-page screenshot can sit beside the text when you later hand off to a rebuild tool.",
         "Browsing features, when available, vary by plan and policy—and they still may not return the structure you need for careful analysis. A cleaned Context export is easier to ground: instruct the model to quote section headings and say when information is missing.",
-        "This workflow fits competitive notes, summarizing documentation, drafting FAQs from live help centers, or preparing briefs before a rebuild. For coding-oriented extraction, see [Website to prompt: turn any URL into AI context](/blog/turn-website-into-ai-prompt). After analysis, tighten build specs with [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
+        "This workflow fits competitive notes, summarizing documentation, drafting FAQs from live help centers, or preparing briefs before a rebuild. For coding-oriented extraction, see [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Pair visuals with [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). Before coding, use [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template), [How to clone a website with Claude Code](/blog/clone-website-with-claude-code), [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), or [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
     },
     {

@@ -31,6 +31,10 @@ const columns = [
         label: "Clone a site with Claude Code",
       },
       {
+        href: "/blog/clone-website-with-windsurf-replit-agent",
+        label: "Clone with Windsurf or Replit",
+      },
+      {
         href: "/blog/clone-website-with-cursor",
         label: "Clone a site with Cursor",
       },

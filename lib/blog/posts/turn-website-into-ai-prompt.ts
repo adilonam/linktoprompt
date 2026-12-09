@@ -2,14 +2,15 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "turn-website-into-ai-prompt",
-  title: "Website to Prompt: Free URL to AI Prompt Tool",
+  title: "Turn a Website Into an AI Prompt (URL to Prompt)",
   description:
-    "Turn a public URL into a website-to-prompt brief: AI-ready markdown and optional screenshot. Free, no signup—works even if the image fails.",
+    "Turn any public URL into an AI-ready website-to-prompt brief. Free markdown for ChatGPT, Claude, or Cursor—plus an optional full-page screenshot.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-08",
+  updatedAt: "2026-12-09",
   keywords: [
     "website to prompt",
     "URL to prompt",
+    "turn website into AI prompt",
     "URL to AI prompt",
     "URL to AI context",
     "HTML extraction",
@@ -22,9 +23,9 @@ export const post: BlogPost = {
     {
       heading: "Short answer: website to prompt in one paste",
       paragraphs: [
-        "**Website to prompt** (also called **URL to prompt**) means converting a public URL into a structured, AI-ready document—title, sections, CTAs, and layout cues—instead of pasting messy HTML or relying on a screenshot alone. Paste the link at [https://www.linktoprompt.com](https://www.linktoprompt.com/) or [the homepage tool](/#tool), pick a mode and target tool, and copy markdown for ChatGPT, Claude, Cursor, or v0—free, with an optional full-page screenshot beside the prompt.",
+        "**Website to prompt** (also called **URL to prompt** or **turn a website into an AI prompt**) means converting a public URL into structured, AI-ready markdown—title, sections, CTAs, and layout cues—instead of dumping raw HTML or relying on a screenshot alone. Paste the link at [https://www.linktoprompt.com](https://www.linktoprompt.com/) or [the homepage tool](/#tool), pick a mode and target tool, and copy the prompt for ChatGPT, Claude, Cursor, or v0. An optional full-page screenshot appears beside the text; if capture fails, the prompt still works.",
         "When you want an AI model to understand a web page, the instinct is often to paste a screenshot or manually copy visible text. Screenshots lose structure: headings, button labels, and form fields become pixels the model has to guess about. Copy-pasting from the browser gives you fragments with no hierarchy and often includes navigation chrome you do not care about.",
-        "For rebuilds that need visual fidelity, pair that markdown with the optional full-page screenshot—covered in [Screenshot to prompt: why pair a full-page screenshot with a text prompt](/blog/screenshot-to-prompt-website-rebuild) and [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). For a reusable **web app clone prompt** skeleton after extraction, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Browse more workflows on the [Blog](/blog), including [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). This guide walks through what the text conversion actually does, where it works well, and how to tighten the output before you ask the model to rebuild, redesign, or reason about the page.",
+        "For rebuilds that need visual fidelity, pair that markdown with the optional full-page screenshot—covered in [Screenshot to prompt: why pair a full-page screenshot with a text prompt](/blog/screenshot-to-prompt-website-rebuild) and [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). For a reusable **web app clone prompt** skeleton after extraction, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For agent handoffs, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code) and [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Browse more workflows on the [Blog](/blog), including [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
     },
     {

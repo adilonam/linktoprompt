@@ -11,6 +11,7 @@ import { post as cloneWebsiteWithCursor } from "./posts/clone-website-with-curso
 import { post as fullPageWebsiteScreenshotFree } from "./posts/full-page-website-screenshot-free";
 import { post as webAppClonePromptTemplate } from "./posts/web-app-clone-prompt-template";
 import { post as cloneWebsiteWithClaudeCode } from "./posts/clone-website-with-claude-code";
+import { post as cloneWebsiteWithWindsurfReplitAgent } from "./posts/clone-website-with-windsurf-replit-agent";
 
 const posts: BlogPost[] = [
   turnWebsiteIntoAiPrompt,
@@ -25,6 +26,7 @@ const posts: BlogPost[] = [
   fullPageWebsiteScreenshotFree,
   webAppClonePromptTemplate,
   cloneWebsiteWithClaudeCode,
+  cloneWebsiteWithWindsurfReplitAgent,
 ];
 
 export function getAllPosts(): BlogPost[] {

@@ -2,12 +2,14 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "rebuild-landing-page-prompt",
-  title: "How to Write a Good Prompt to Rebuild a Landing Page",
+  title: "Landing Page Rebuild Prompt AI Coding Tools Need",
   description:
-    "Turn a reference landing page into clear rebuild instructions—structure, conversion elements, and constraints AI coding tools can follow.",
+    "Write a landing-page rebuild prompt AI tools follow: section map, CTAs, and acceptance checks. Start from a public URL when you need structure extraction.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-07",
+  updatedAt: "2026-12-09",
   keywords: [
+    "landing page rebuild prompt",
+    "rebuild landing page",
     "landing page",
     "rebuild",
     "AI prompt",
@@ -18,11 +20,11 @@ export const post: BlogPost = {
   readingTime: "11 min",
   sections: [
     {
-      heading: "Landing pages need a conversion map",
+      heading: "Short answer: a landing page rebuild prompt maps conversion",
       paragraphs: [
-        "A landing page is not a generic homepage. It has a **single primary action**, supporting proof, and a narrative arc: problem, solution, credibility, objection handling, CTA. When you ask AI to rebuild one, models default to template hero-plus-three-columns unless you spell out that arc.",
-        "Start from a real reference URL. [LinkToPrompt](https://www.linktoprompt.com) in **Rebuild** mode extracts section order, headlines, bullet lists, and button labels from public HTML. Use [the tool section on the homepage](/#tool) when you are already on the site. Pair that output with your own conversion map so the model knows which sections are sacred versus decorative.",
-        "If you have not converted a URL before, read [Website to prompt: free URL to AI prompt + screenshot](/blog/turn-website-into-ai-prompt). For a reusable multi-section **clone prompt** skeleton (goal, layout, components, tokens, constraints), see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). This article focuses on the landing-page rebuild layer on top of extraction.",
+        "A **landing page rebuild prompt** tells an AI coding tool the conversion map—primary CTA, section order, proof blocks, and acceptance checks—so it does not invent a generic hero-plus-three-columns layout. Start from a real reference URL when you need extraction: [LinkToPrompt](https://www.linktoprompt.com/) in **Rebuild** mode (or [the homepage tool](/#tool)) pulls section order, headlines, bullets, and button labels from public HTML; pair that with your own “sacred vs decorative” notes.",
+        "A landing page is not a generic homepage. It has a **single primary action**, supporting proof, and a narrative arc: problem, solution, credibility, objection handling, CTA. Spell that arc out, or the model will fill gaps with template patterns.",
+        "If you have not converted a URL before, read [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). For a reusable multi-section **clone prompt** skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). This article focuses on the landing-page rebuild layer on top of extraction.",
       ],
     },
     {
