@@ -2,12 +2,13 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "rebuild-landing-page-prompt",
-  title: "Landing Page Rebuild Prompt AI Coding Tools Need",
+  title: "Prompt for Landing Page Rebuilds (AI Coding Tools)",
   description:
-    "Write a landing-page rebuild prompt AI tools follow: section map, CTAs, and acceptance checks. Start from a public URL when you need structure extraction.",
+    "Write a prompt for landing page rebuilds AI tools follow: section map, CTAs, and acceptance checks. Start from a public URL when you need structure extraction.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   keywords: [
+    "prompt for landing page",
     "landing page rebuild prompt",
     "rebuild landing page",
     "landing page",
@@ -20,11 +21,11 @@ export const post: BlogPost = {
   readingTime: "11 min",
   sections: [
     {
-      heading: "Short answer: a landing page rebuild prompt maps conversion",
+      heading: "Short answer: a prompt for landing page rebuilds maps conversion",
       paragraphs: [
-        "A **landing page rebuild prompt** tells an AI coding tool the conversion map—primary CTA, section order, proof blocks, and acceptance checks—so it does not invent a generic hero-plus-three-columns layout. Start from a real reference URL when you need extraction: [LinkToPrompt](https://www.linktoprompt.com/) in **Rebuild** mode (or [the homepage tool](/#tool)) pulls section order, headlines, bullets, and button labels from public HTML; pair that with your own “sacred vs decorative” notes.",
+        "A **prompt for landing page** rebuilds tells an AI coding tool the conversion map—primary CTA, section order, proof blocks, and acceptance checks—so it does not invent a generic hero-plus-three-columns layout. Start from a real reference URL when you need extraction: [LinkToPrompt](https://www.linktoprompt.com/) in **Rebuild** mode (or [the homepage tool](/#tool)) pulls section order, headlines, bullets, and button labels from public HTML; pair that with your own “sacred vs decorative” notes.",
         "A landing page is not a generic homepage. It has a **single primary action**, supporting proof, and a narrative arc: problem, solution, credibility, objection handling, CTA. Spell that arc out, or the model will fill gaps with template patterns.",
-        "If you have not converted a URL before, read [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). For a reusable multi-section **clone prompt** skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). This article focuses on the landing-page rebuild layer on top of extraction.",
+        "If you have not converted a URL before, read [Website cloning prompt: free URL to AI prompt + screenshot](/blog/turn-website-into-ai-prompt). For a reusable multi-section **clone prompt** skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). This article focuses on the landing-page rebuild layer on top of extraction.",
       ],
     },
     {

@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-web-app-ui-with-ai",
-  title: "Clone Web App UI With AI: URL to Rebuild Prompt",
+  title: "Web App Clone With AI: URL to Rebuild Prompt",
   description:
-    "Clone a web app UI with AI: convert a public URL into a rebuild prompt (+ optional screenshot), then recreate structure in Cursor, v0, Lovable, or Bolt.",
+    "Web app clone with AI: turn a public URL into a rebuild prompt (+ optional screenshot), then recreate structure in Cursor, Copilot, v0, Lovable, or Bolt.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   keywords: [
     "web app clone",
     "clone web app UI with AI",
@@ -23,11 +23,11 @@ export const post: BlogPost = {
   readingTime: "12 min",
   sections: [
     {
-      heading: "Short answer: clone a web app UI from a URL-to-prompt",
+      heading: "Short answer: a web app clone from a URL-to-prompt",
       paragraphs: [
-        "To **clone a web app UI with AI**, turn a public URL into a **web app clone** rebuild prompt—then paste that frozen brief into Cursor, v0, Lovable, or Bolt. A vague “make it look like this app” fails because models invent generic cards and layouts; a URL-to-prompt gives structure, hierarchy, labels, and optional visual grounding instead.",
+        "A **web app clone** with AI starts by turning a public URL into a rebuild prompt—then pasting that frozen brief into Cursor, GitHub Copilot, v0, Lovable, or Bolt. A vague “make it look like this app” fails because models invent generic cards and layouts; a URL-to-prompt gives structure, hierarchy, labels, and optional visual grounding instead.",
         "Use [LinkToPrompt](https://www.linktoprompt.com/) or [the homepage tool](/#tool) in **Rebuild** mode, edit the markdown, and route it to the generator you already use. You are not asking the AI to browse the live site—you hand it a snapshot of text and layout cues. Download the optional full-page screenshot and attach both when the builder accepts images; if capture fails, the text prompt still works.",
-        "See [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild) and [free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For Cursor, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For Claude Code, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Windsurf or Replit Agent, see [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). For Lovable, Bolt, and v0, see [Turn a website into a Lovable, Bolt or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). For extraction basics, see [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Sharpen stop conditions with [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
+        "See [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild) and [free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For Cursor, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For GitHub Copilot agent mode, see [How to clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). For Claude Code, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Windsurf or Replit Agent, see [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). For Lovable, Bolt, and v0, see [Turn a website into a Lovable, Bolt or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). For extraction basics, see [Website cloning prompt: free URL to AI prompt + screenshot](/blog/turn-website-into-ai-prompt). Sharpen stop conditions with [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
     },
     {

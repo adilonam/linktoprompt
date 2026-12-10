@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "A reusable web app clone prompt template—goal, layout, components, tokens, stack, constraints—plus how to fill it from a URL with LinkToPrompt.",
   publishedAt: "2026-12-07",
-  updatedAt: "2026-12-08",
+  updatedAt: "2026-12-10",
   keywords: [
     "clone prompt",
     "web app clone",
@@ -26,8 +26,8 @@ export const post: BlogPost = {
       heading: "What a “clone prompt” actually is",
       paragraphs: [
         "A **clone prompt** is a structured brief that tells an AI coding tool what to rebuild: the goal, pages or sections, layout, components, design tokens, interactions, tech stack, and hard constraints. Without that skeleton, “clone this web app” usually produces a generic dashboard—wrong labels, invented metrics, and purple-card defaults.",
-        "This guide gives you a **copy-paste web app clone prompt template** you can reuse for any public reference page. Fill the blanks from a real site with [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)): paste a public URL, generate an AI-ready text prompt, and optionally download a full-page screenshot. Then adapt the same filled template for Cursor, Claude Code, Windsurf, v0, Lovable, Bolt, ChatGPT, or Claude.",
-        "It is intentionally different from our tool-specific playbooks. For Cursor file boundaries and @-mentions, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For Claude Code or Windsurf, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For multi-tool UI iteration tactics, see [Clone a web app with AI: URL to rebuild prompt](/blog/clone-web-app-ui-with-ai). Pair the filled template with [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools) and browse the [Blog](/blog) for more guides.",
+        "This guide gives you a **copy-paste web app clone prompt template** you can reuse for any public reference page. Fill the blanks from a real site with [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)): paste a public URL, generate an AI-ready text prompt, and optionally download a full-page screenshot. Then adapt the same filled template for Cursor, GitHub Copilot, Claude Code, Windsurf, Replit Agent, v0, Lovable, Bolt, ChatGPT, or Claude.",
+        "It is intentionally different from our tool-specific playbooks. For Cursor file boundaries and @-mentions, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For GitHub Copilot agent mode, see [How to clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). For Claude Code or Windsurf, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Windsurf or Replit Agent, see [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). For multi-tool UI iteration tactics, see [Web app clone with AI: URL to rebuild prompt](/blog/clone-web-app-ui-with-ai). Pair the filled template with [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools) and browse the [Blog](/blog) for more guides.",
       ],
     },
     {

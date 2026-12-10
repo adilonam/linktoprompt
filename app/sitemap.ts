@@ -7,7 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const latestPost =
     posts[0]?.updatedAt || posts[0]?.publishedAt || "2026-12-04";
   // Homepage guides/footer and /blog index refreshed for internal linking + new post.
-  const sitePagesUpdated = "2026-12-09";
+  const sitePagesUpdated = "2026-12-10";
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {

@@ -144,6 +144,64 @@ export default function HowItWorksPage() {
       </div>
 
       <section className="mt-14">
+        <h2 className="text-2xl font-bold text-navy">Guides</h2>
+        <p className="mt-2 text-navy/70">
+          After you understand the fetch → extract → generate loop, these
+          website-to-prompt playbooks show tool-specific handoffs:
+        </p>
+        <ul className="mt-5 space-y-2 text-navy/70">
+          <li>
+            <Link
+              href="/blog/clone-website-with-github-copilot"
+              className="font-semibold text-brand hover:underline"
+            >
+              Clone a website with GitHub Copilot (agent mode)
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/blog/clone-website-with-claude-code"
+              className="font-semibold text-brand hover:underline"
+            >
+              Clone a website with Claude Code or Windsurf
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/blog/clone-website-with-windsurf-replit-agent"
+              className="font-semibold text-brand hover:underline"
+            >
+              Clone a website with Windsurf or Replit Agent
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/blog/web-app-clone-prompt-template"
+              className="font-semibold text-brand hover:underline"
+            >
+              Web app clone prompt template
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/blog/full-page-website-screenshot-free"
+              className="font-semibold text-brand hover:underline"
+            >
+              Free full-page website screenshot
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/blog/prompt-engineering-ai-coding-tools"
+              className="font-semibold text-brand hover:underline"
+            >
+              Prompt engineering for AI coding tools
+            </Link>
+          </li>
+        </ul>
+      </section>
+
+      <section className="mt-14">
         <h2 className="text-2xl font-bold text-navy">FAQ</h2>
         <div className="mt-5 space-y-4">
           {faqs.map((faq) => (

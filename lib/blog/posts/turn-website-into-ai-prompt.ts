@@ -2,12 +2,14 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "turn-website-into-ai-prompt",
-  title: "Turn a Website Into an AI Prompt (URL to Prompt)",
+  title: "Website Cloning Prompt: Free URL to AI Prompt + Screenshot",
   description:
-    "Turn any public URL into an AI-ready website-to-prompt brief. Free markdown for ChatGPT, Claude, or Cursor—plus an optional full-page screenshot.",
+    "Get a website cloning prompt from any public URL—AI-ready markdown plus an optional full-page screenshot. Free clone prompt for ChatGPT, Claude, Cursor, and more.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   keywords: [
+    "website cloning prompt",
+    "clone prompt",
     "website to prompt",
     "URL to prompt",
     "turn website into AI prompt",
@@ -21,11 +23,11 @@ export const post: BlogPost = {
   readingTime: "11 min",
   sections: [
     {
-      heading: "Short answer: website to prompt in one paste",
+      heading: "Short answer: a website cloning prompt from one URL",
       paragraphs: [
-        "**Website to prompt** (also called **URL to prompt** or **turn a website into an AI prompt**) means converting a public URL into structured, AI-ready markdown—title, sections, CTAs, and layout cues—instead of dumping raw HTML or relying on a screenshot alone. Paste the link at [https://www.linktoprompt.com](https://www.linktoprompt.com/) or [the homepage tool](/#tool), pick a mode and target tool, and copy the prompt for ChatGPT, Claude, Cursor, or v0. An optional full-page screenshot appears beside the text; if capture fails, the prompt still works.",
+        "A **website cloning prompt** (also called a **clone prompt**, **website to prompt**, or **URL to prompt**) turns a public page into structured, AI-ready markdown—title, sections, CTAs, and layout cues—so you can rebuild or analyze the page without dumping raw HTML. Paste the link at [https://www.linktoprompt.com](https://www.linktoprompt.com/) or [the homepage tool](/#tool), pick a mode and target tool, and copy the prompt. You also get an **optional full-page screenshot** beside the text; if capture fails, the **clone prompt still works**.",
         "When you want an AI model to understand a web page, the instinct is often to paste a screenshot or manually copy visible text. Screenshots lose structure: headings, button labels, and form fields become pixels the model has to guess about. Copy-pasting from the browser gives you fragments with no hierarchy and often includes navigation chrome you do not care about.",
-        "For rebuilds that need visual fidelity, pair that markdown with the optional full-page screenshot—covered in [Screenshot to prompt: why pair a full-page screenshot with a text prompt](/blog/screenshot-to-prompt-website-rebuild) and [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). For a reusable **web app clone prompt** skeleton after extraction, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For agent handoffs, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code) and [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Browse more workflows on the [Blog](/blog), including [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
+        "For rebuilds that need visual fidelity, pair that markdown with the optional full-page screenshot—covered in [Screenshot to prompt: why pair a full-page screenshot with a text prompt](/blog/screenshot-to-prompt-website-rebuild) and [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). For a reusable **web app clone prompt** skeleton after extraction, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For agent handoffs, see [How to clone a website with Cursor](/blog/clone-website-with-cursor), [How to clone a website with GitHub Copilot (agent mode)](/blog/clone-website-with-github-copilot), [How to clone a website with Claude Code](/blog/clone-website-with-claude-code), and [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Browse more workflows on the [Blog](/blog), including [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
     },
     {
@@ -42,7 +44,7 @@ export const post: BlogPost = {
       ],
     },
     {
-      heading: "Step-by-step: from URL to usable prompt",
+      heading: "Step-by-step: from URL to usable clone prompt",
       paragraphs: [
         "Start with the **goal**, not the URL. Rebuilding the whole product needs the Rebuild mode and a coding-oriented target like Cursor. Explaining the page to ChatGPT for a sales brief needs Context mode. Copying look-and-feel needs Design mode. The tool tailors section headings and instructions in the output for that intent.",
         "Paste the URL and generate. Scan the markdown for missing hero copy, wrong nav labels, or duplicated footer links. Edit those lines directly in the output before you send it onward—small fixes beat a vague follow-up message to the model.",
@@ -83,6 +85,16 @@ export const post: BlogPost = {
     },
   ],
   faq: [
+    {
+      question: "What is a website cloning prompt?",
+      answer:
+        "A website cloning prompt is structured, AI-ready markdown derived from a public URL—headings, CTAs, layout cues, and copy signals—so coding or chat tools can rebuild or analyze the page. LinkToPrompt also offers an optional full-page screenshot beside that text.",
+    },
+    {
+      question: "Does LinkToPrompt give a clone prompt and a screenshot?",
+      answer:
+        "Yes. Every run produces an AI-ready text prompt from public HTML. A full-page screenshot is optional and shown beside the prompt when capture succeeds. If the screenshot fails, the text clone prompt still works.",
+    },
     {
       question: "Can LinkToPrompt access pages behind a login?",
       answer:

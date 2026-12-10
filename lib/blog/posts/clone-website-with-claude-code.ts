@@ -6,6 +6,7 @@ export const post: BlogPost = {
   description:
     "Clone a website with Claude Code or Windsurf: turn a public URL into a prompt + screenshot, then rebuild layout for your own project.",
   publishedAt: "2026-12-08",
+  updatedAt: "2026-12-10",
   keywords: [
     "clone website with Claude Code",
     "clone website with Windsurf",
@@ -24,7 +25,7 @@ export const post: BlogPost = {
       paragraphs: [
         "Asking Claude Code or Windsurf’s Cascade to “clone this website” from a bare URL often stalls: the agent may not fetch the live page the way you expect, or it invents layout and copy. A clearer path is **URL → structured prompt (+ optional full-page screenshot) → agent**, so the model gets frozen labels, section order, and visual cues before it edits your repo.",
         "[LinkToPrompt](https://www.linktoprompt.com/) is built for that handoff. Paste a **public http(s) URL** into [the homepage tool](/#tool), choose **Rebuild** (or **Design**), set a coding-oriented target (Claude or Generic work well), and generate. You get an AI-ready text prompt from public HTML via OpenAI, plus an optional full-page screenshot you can download. Screenshots are **not** sent to OpenAI by LinkToPrompt. If the image is unavailable, the **text prompt still works**.",
-        "This guide is for Claude Code and Windsurf. For Cursor file @-mentions, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For multi-tool UI tactics, see [Clone a web app with AI: URL to rebuild prompt](/blog/clone-web-app-ui-with-ai).",
+        "This guide is for Claude Code and Windsurf. For Cursor file @-mentions, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For GitHub Copilot agent mode, see [How to clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). For Windsurf Cascade or Replit Agent alone, see [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For multi-tool UI tactics, see [Web app clone with AI: URL to rebuild prompt](/blog/clone-web-app-ui-with-ai).",
       ],
     },
     {

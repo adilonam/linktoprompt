@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "A practical checklist for specs that Cursor, v0, Lovable, and Bolt can execute—especially when your starting point is a LinkToPrompt export.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-08",
+  updatedAt: "2026-12-10",
   keywords: [
     "prompt engineering",
     "AI coding",
@@ -23,7 +23,7 @@ export const post: BlogPost = {
       heading: "Specs beat vibes for coding agents",
       paragraphs: [
         "Coding agents optimize for **plausible code**, not your product intent. A vague prompt yields a working demo that wrong-foots auth, data modeling, and naming. Prompt engineering for coding tools is mostly **specification discipline**: scope, constraints, acceptance tests, and explicit non-goals.",
-        "When your spec includes a reference page, generate structure with [LinkToPrompt](https://www.linktoprompt.com/) at [/#tool](/#tool) before you add engineering requirements. The export is input, not the whole prompt. Articles on [turning a website into a prompt](/blog/turn-website-into-ai-prompt), [cloning a website with Cursor](/blog/clone-website-with-cursor), [cloning with Claude Code or Windsurf](/blog/clone-website-with-claude-code), and [cloning UI with AI](/blog/clone-web-app-ui-with-ai) cover that upstream step. For a reusable clone skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template).",
+        "When your spec includes a reference page, generate structure with [LinkToPrompt](https://www.linktoprompt.com/) at [/#tool](/#tool) before you add engineering requirements. The export is input, not the whole prompt. Articles on [website cloning prompts](/blog/turn-website-into-ai-prompt), [cloning a website with Cursor](/blog/clone-website-with-cursor), [cloning with GitHub Copilot](/blog/clone-website-with-github-copilot), [cloning with Claude Code or Windsurf](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), and [web app clone with AI](/blog/clone-web-app-ui-with-ai) cover that upstream step. For a reusable clone skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For free full-page captures, see [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free).",
         "This checklist applies across tools. Adapt tone for Cursor’s file-oriented chat, Claude Code, Windsurf Cascade, or v0’s component loops, but keep the same skeleton. More guides are listed on the [Blog](/blog).",
       ],
     },

@@ -35,6 +35,10 @@ const columns = [
         label: "Clone with Windsurf or Replit",
       },
       {
+        href: "/blog/clone-website-with-github-copilot",
+        label: "Clone with GitHub Copilot",
+      },
+      {
         href: "/blog/clone-website-with-cursor",
         label: "Clone a site with Cursor",
       },
@@ -61,8 +65,8 @@ export function SiteFooter() {
           </Link>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-blue-100/80">
             Turn any public URL into an AI-ready text prompt and an optional
-            full-page screenshot for ChatGPT, Claude, Cursor, v0, Lovable, Bolt,
-            and more.
+            full-page screenshot for ChatGPT, Claude, Cursor, Copilot, v0,
+            Lovable, Bolt, and more.
           </p>
         </div>
         {columns.map((column) => (

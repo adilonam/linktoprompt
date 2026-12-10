@@ -1,6 +1,6 @@
 # LinkToPrompt
 
-> LinkToPrompt (Link to Prompt) turns any public website into a ready-to-use AI prompt and full-page screenshot for ChatGPT, Claude, Cursor, Claude Code, Windsurf, Replit Agent, v0, Lovable, Bolt, and similar tools.
+> LinkToPrompt (Link to Prompt) turns any public website into a ready-to-use AI prompt and full-page screenshot for ChatGPT, Claude, Cursor, GitHub Copilot, Claude Code, Windsurf, Replit Agent, v0, Lovable, Bolt, and similar tools.
 
 Canonical site: https://www.linktoprompt.com
 
@@ -27,6 +27,7 @@ LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy
 
 ## Blog posts
 
+- /blog/clone-website-with-github-copilot — How to clone a website with GitHub Copilot (agent mode): URL to prompt + optional screenshot
 - /blog/clone-website-with-windsurf-replit-agent — Clone a website with Windsurf or Replit Agent using a URL-to-prompt (+ optional screenshot)
 - /blog/clone-website-with-claude-code — Clone a website with Claude Code or Windsurf: URL to prompt + screenshot
 - /blog/web-app-clone-prompt-template — Web app clone prompt: a copy-paste template to clone any site with AI
@@ -34,10 +35,10 @@ LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy
 - /blog/clone-website-with-cursor — How to clone a website with Cursor: URL to prompt + screenshot workflow
 - /blog/website-to-lovable-bolt-v0-prompt — Turn a website into a Lovable, Bolt or v0 prompt from a URL
 - /blog/screenshot-to-prompt-website-rebuild — Screenshot to prompt: pair a full-page screenshot with a text prompt
-- /blog/turn-website-into-ai-prompt — Turn a website into an AI prompt (website to prompt / URL to prompt)
-- /blog/clone-web-app-ui-with-ai — Clone a web app UI with AI: URL to rebuild prompt for Cursor, v0, Lovable, Bolt
+- /blog/turn-website-into-ai-prompt — Website cloning prompt: free URL to AI prompt + screenshot
+- /blog/clone-web-app-ui-with-ai — Web app clone with AI: URL to rebuild prompt for Cursor, Copilot, v0, Lovable, Bolt
 - /blog/website-to-prompt-chatgpt-claude — Website to prompt for ChatGPT and Claude analysis
-- /blog/rebuild-landing-page-prompt — Landing page rebuild prompt for AI coding tools
+- /blog/rebuild-landing-page-prompt — Prompt for landing page rebuilds for AI coding tools
 - /blog/copy-website-design-system-ai — Copy colors, fonts, and spacing with AI
 - /blog/prompt-engineering-ai-coding-tools — Practical prompt checklist for AI coding tools
 

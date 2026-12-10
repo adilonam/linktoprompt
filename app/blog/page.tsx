@@ -7,12 +7,12 @@ import { absoluteUrl, formatDate } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Blog: Website to Prompt & Screenshot Guides",
   description:
-    "Guides on URL-to-prompt workflows and full-page screenshots for ChatGPT, Claude, Cursor, Claude Code, Windsurf, Replit Agent, v0, Lovable, and Bolt.",
+    "Guides on URL-to-prompt workflows and full-page screenshots for ChatGPT, Claude, Cursor, GitHub Copilot, Claude Code, Windsurf, Replit Agent, v0, Lovable, and Bolt.",
   alternates: { canonical: absoluteUrl("/blog") },
   openGraph: {
     title: "Blog: Website to Prompt & Screenshot Guides",
     description:
-      "Guides on URL-to-prompt workflows and full-page screenshots for ChatGPT, Claude, Cursor, Claude Code, Windsurf, Replit Agent, v0, Lovable, and Bolt.",
+      "Guides on URL-to-prompt workflows and full-page screenshots for ChatGPT, Claude, Cursor, GitHub Copilot, Claude Code, Windsurf, Replit Agent, v0, Lovable, and Bolt.",
     url: absoluteUrl("/blog"),
     type: "website",
   },
@@ -47,8 +47,8 @@ export default function BlogIndexPage() {
         </h1>
         <p className="mt-4 text-lg text-navy/70">
           Practical articles on AI prompts and full-page screenshots—rebuilds,
-          design systems, page context, and coding tools like Cursor, Lovable, Bolt,
-          and v0. Start from{" "}
+          design systems, page context, and coding tools like Cursor, GitHub
+          Copilot, Lovable, Bolt, and v0. Start from{" "}
           <Link href="/#tool" className="font-semibold text-brand hover:underline">
             the homepage tool
           </Link>{" "}

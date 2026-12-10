@@ -6,6 +6,7 @@ export const post: BlogPost = {
   description:
     "Clone a website with Windsurf Cascade or Replit Agent: paste a URL into LinkToPrompt, copy the prompt (+ optional screenshot), then iterate in the agent.",
   publishedAt: "2026-12-09",
+  updatedAt: "2026-12-10",
   keywords: [
     "clone website with Windsurf",
     "clone website with Replit Agent",
@@ -24,7 +25,7 @@ export const post: BlogPost = {
       paragraphs: [
         "To **clone a website with Windsurf or Replit Agent** using a URL-to-prompt workflow: paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), copy the generated AI-ready text prompt and optional full-page screenshot, then paste those artifacts into Windsurf’s Cascade chat or Replit Agent and iterate. A bare “clone this site” message leaves agents guessing labels and layout; a frozen brief keeps them grounded.",
         "LinkToPrompt fetches public HTML, builds the text prompt with OpenAI, and can show a full-page screenshot from its screenshot API. Screenshots are **not** sent to OpenAI by LinkToPrompt. The screenshot is optional—if capture fails, the **text prompt still works**.",
-        "This guide focuses on Windsurf Cascade and Replit Agent. For Cursor file @-mentions, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For Claude Code (and a Windsurf overlap path), see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Lovable, Bolt, and v0, see [Turn a website into a Lovable, Bolt or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template).",
+        "This guide focuses on Windsurf Cascade and Replit Agent. For Cursor file @-mentions, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For GitHub Copilot agent mode, see [How to clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). For Claude Code (and a Windsurf overlap path), see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Lovable, Bolt, and v0, see [Turn a website into a Lovable, Bolt or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template).",
       ],
     },
     {
@@ -93,7 +94,7 @@ export const post: BlogPost = {
     {
       heading: "Related workflows",
       paragraphs: [
-        "Need Cursor-specific @-mention habits? See [How to clone a website with Cursor](/blog/clone-website-with-cursor). Prefer Claude Code with a shared Windsurf path? See [How to clone a website with Claude Code](/blog/clone-website-with-claude-code).",
+        "Need Cursor-specific @-mention habits? See [How to clone a website with Cursor](/blog/clone-website-with-cursor). Prefer GitHub Copilot in VS Code? See [How to clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). Prefer Claude Code with a shared Windsurf path? See [How to clone a website with Claude Code](/blog/clone-website-with-claude-code).",
         "Building in Lovable, Bolt, or v0 instead? See [Turn a website into a Lovable, Bolt or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). Want a fill-in skeleton before any agent? See [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template).",
         "Start again anytime from [the homepage tool](/#tool) or browse the [Blog](/blog) for more website-to-prompt guides.",
       ],
