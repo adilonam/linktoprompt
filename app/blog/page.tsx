@@ -2,17 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
 import { getAllPosts } from "@/lib/blog";
+import { SITE_NAME, SITE_URL } from "@/lib/config";
 import { absoluteUrl, formatDate } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Blog: Website to Prompt & Screenshot Guides",
+  title: "Blog: Website to Prompt & Full-Page Screenshot Guides",
   description:
-    "Guides on URL-to-prompt workflows and full-page screenshots for ChatGPT, Claude, Cursor, GitHub Copilot, Claude Code, Windsurf, Replit Agent, v0, Lovable, and Bolt.",
+    "Browse LinkToPrompt guides: turn any public URL into an AI prompt and optional full-page screenshot—rebuilds, design systems, reverse engineering, Cursor, Copilot, v0, Lovable, and Bolt.",
   alternates: { canonical: absoluteUrl("/blog") },
   openGraph: {
-    title: "Blog: Website to Prompt & Screenshot Guides",
+    title: "Blog: Website to Prompt & Full-Page Screenshot Guides",
     description:
-      "Guides on URL-to-prompt workflows and full-page screenshots for ChatGPT, Claude, Cursor, GitHub Copilot, Claude Code, Windsurf, Replit Agent, v0, Lovable, and Bolt.",
+      "Browse LinkToPrompt guides: turn any public URL into an AI prompt and optional full-page screenshot—rebuilds, design systems, reverse engineering, Cursor, Copilot, v0, Lovable, and Bolt.",
     url: absoluteUrl("/blog"),
     type: "website",
   },
@@ -30,9 +31,33 @@ export default function BlogIndexPage() {
     ],
   };
 
+  const collectionLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "LinkToPrompt Blog",
+    description:
+      "Guides on URL-to-prompt workflows and full-page screenshots for ChatGPT, Claude, Cursor, and AI app builders.",
+    url: absoluteUrl("/blog"),
+    isPartOf: {
+      "@type": "WebSite",
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: posts.map((post, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        url: absoluteUrl(`/blog/${post.slug}`),
+        name: post.title,
+      })),
+    },
+  };
+
   return (
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
       <JsonLd data={breadcrumbs} />
+      <JsonLd data={collectionLd} />
       <nav className="text-sm text-navy/55" aria-label="Breadcrumb">
         <Link href="/" className="hover:text-brand">
           Home
@@ -47,17 +72,24 @@ export default function BlogIndexPage() {
         </h1>
         <p className="mt-4 text-lg text-navy/70">
           Practical articles on AI prompts and full-page screenshots—rebuilds,
-          design systems, page context, and coding tools like Cursor, GitHub
-          Copilot, Lovable, Bolt, and v0. Start from{" "}
+          design systems, reverse engineering, page context, and coding tools
+          like Cursor, GitHub Copilot, Lovable, Bolt, and v0. Start from{" "}
           <Link href="/#tool" className="font-semibold text-brand hover:underline">
             the homepage tool
-          </Link>{" "}
-          or read{" "}
+          </Link>
+          , read{" "}
           <Link
             href="/how-it-works"
             className="font-semibold text-brand hover:underline"
           >
             how it works
+          </Link>
+          , or subscribe via{" "}
+          <Link
+            href="/blog/rss.xml"
+            className="font-semibold text-brand hover:underline"
+          >
+            RSS
           </Link>
           .
         </p>

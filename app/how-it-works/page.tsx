@@ -7,12 +7,12 @@ import { absoluteUrl } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "How Link to Prompt Works: URL → AI Prompt + Screenshot",
   description:
-    "Step-by-step: paste a public URL, extract page signals, choose mode and tool, then get an AI prompt and optional full-page screenshot. Prompt still works if the screenshot fails.",
+    "See how Link to Prompt turns a public URL into an AI-ready prompt and optional full-page screenshot—fetch, extract, generate. The prompt still works if the screenshot fails.",
   alternates: { canonical: absoluteUrl("/how-it-works") },
   openGraph: {
     title: "How Link to Prompt Works: URL → AI Prompt + Screenshot",
     description:
-      "Fetch public HTML, extract structure and design signals, generate a polished prompt for ChatGPT, Claude, Cursor, and more—plus an optional full-page screenshot.",
+      "See how Link to Prompt turns a public URL into an AI-ready prompt and optional full-page screenshot—fetch, extract, generate. The prompt still works if the screenshot fails.",
     url: absoluteUrl("/how-it-works"),
   },
 };
@@ -150,6 +150,14 @@ export default function HowItWorksPage() {
           website-to-prompt playbooks show tool-specific handoffs:
         </p>
         <ul className="mt-5 space-y-2 text-navy/70">
+          <li>
+            <Link
+              href="/blog/reverse-engineer-website-with-ai"
+              className="font-semibold text-brand hover:underline"
+            >
+              Reverse engineer a website with AI
+            </Link>
+          </li>
           <li>
             <Link
               href="/blog/clone-website-with-github-copilot"

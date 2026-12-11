@@ -27,6 +27,7 @@ LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy
 
 ## Blog posts
 
+- /blog/reverse-engineer-website-with-ai — How to reverse engineer a website with AI: URL to prompt + screenshot (structure teardown → rebuild brief)
 - /blog/clone-website-with-github-copilot — How to clone a website with GitHub Copilot (agent mode): URL to prompt + optional screenshot
 - /blog/clone-website-with-windsurf-replit-agent — Clone a website with Windsurf or Replit Agent using a URL-to-prompt (+ optional screenshot)
 - /blog/clone-website-with-claude-code — Clone a website with Claude Code or Windsurf: URL to prompt + screenshot

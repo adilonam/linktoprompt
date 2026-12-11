@@ -4,9 +4,9 @@ export const post: BlogPost = {
   slug: "turn-website-into-ai-prompt",
   title: "Website Cloning Prompt: Free URL to AI Prompt + Screenshot",
   description:
-    "Get a website cloning prompt from any public URL—AI-ready markdown plus an optional full-page screenshot. Free clone prompt for ChatGPT, Claude, Cursor, and more.",
+    "Turn any public URL into a free website cloning prompt—structured AI markdown plus an optional full-page screenshot for ChatGPT, Claude, Cursor, and more.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   keywords: [
     "website cloning prompt",
     "clone prompt",
@@ -81,6 +81,13 @@ export const post: BlogPost = {
         "For iterative design in a coding agent, save the cleaned prompt as a file in your repo (for example `reference-page.md`) and diff edits across iterations. Agents handle file context better than repeated chat pastes.",
         "Prompt quality still matters after extraction. Use the checklist in [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools) to add acceptance criteria, file boundaries, and test steps so the model does not wander.",
         "Turning a website into a prompt is not magic—it is structured copying with intent. LinkToPrompt handles the tedious fetch and parse step honestly; you supply judgment, constraints, and the next action you want the AI to take.",
+      ],
+    },
+    {
+      heading: "More guides",
+      paragraphs: [
+        "Need a reusable skeleton after extraction? See [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Prefer a structure teardown before coding? See [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai).",
+        "Agent handoffs: [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Free captures: [Full-page website screenshot](/blog/full-page-website-screenshot-free). Spec discipline: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Browse the full [Blog](/blog) index.",
       ],
     },
   ],

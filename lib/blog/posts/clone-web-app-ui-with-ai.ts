@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-web-app-ui-with-ai",
-  title: "Web App Clone With AI: URL to Rebuild Prompt",
+  title: "Web App Clone With AI: URL to Rebuild Prompt + Screenshot",
   description:
-    "Web app clone with AI: turn a public URL into a rebuild prompt (+ optional screenshot), then recreate structure in Cursor, Copilot, v0, Lovable, or Bolt.",
+    "Clone a web app UI with AI: turn a public URL into a rebuild prompt and optional full-page screenshot, then recreate structure in Cursor, Copilot, v0, Lovable, or Bolt.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   keywords: [
     "web app clone",
     "clone web app UI with AI",
@@ -91,6 +91,13 @@ export const post: BlogPost = {
         "Watch for invented **business logic**—pricing tiers, fake metrics, or compliance badges. Delete them in code and in copy; the reference page’s public text is your allowed source unless you add fictional disclaimers.",
         "Document what you cloned and why. Teams confuse “inspired by” with licensed copy; keep internal notes on which elements are placeholders.",
         "Sharpen every workflow with [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools): acceptance criteria, test steps, and stop conditions keep clones from creeping into new features.",
+      ],
+    },
+    {
+      heading: "Related workflows",
+      paragraphs: [
+        "Prefer a structure teardown before coding? See [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Need a fill-in skeleton? See [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template).",
+        "Tool-specific paths: [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), [Lovable, Bolt or v0](/blog/website-to-lovable-bolt-v0-prompt). Free captures: [Full-page website screenshot](/blog/full-page-website-screenshot-free). More on the [Blog](/blog).",
       ],
     },
   ],

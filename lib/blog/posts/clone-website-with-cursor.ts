@@ -4,9 +4,9 @@ export const post: BlogPost = {
   slug: "clone-website-with-cursor",
   title: "How to Clone a Website with Cursor: URL to Prompt + Screenshot",
   description:
-    "A Cursor-first workflow: turn a public URL into an AI prompt and optional full-page screenshot, then rebuild the page in your repo with clear acceptance criteria.",
+    "Clone a website in Cursor: turn a public URL into an AI prompt and optional full-page screenshot, save it in your repo, then rebuild with clear acceptance criteria.",
   publishedAt: "2026-12-05",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-11",
   keywords: [
     "clone website with Cursor",
     "Cursor prompt from website",
@@ -80,6 +80,13 @@ export const post: BlogPost = {
         "Delete invented business copy—fake stats, awards, or testimonials. Public HTML is your allowed source for reference strings unless you replace them with your own product voice.",
         "Confirm responsive behavior yourself; agents often ship desktop-first layouts. Add a follow-up only for breakpoints you care about.",
         "Browse more workflows on the [Blog](/blog), or return to [LinkToPrompt](https://www.linktoprompt.com) when the live reference page changes and you need a fresh export.",
+      ],
+    },
+    {
+      heading: "Related workflows",
+      paragraphs: [
+        "Prefer other agents? See [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), or [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Building in Lovable, Bolt, or v0? See [Website to Lovable, Bolt or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt).",
+        "Start with a fill-in skeleton in [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template), or a structure teardown in [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Free captures: [Full-page website screenshot](/blog/full-page-website-screenshot-free).",
       ],
     },
   ],

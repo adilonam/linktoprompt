@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "website-to-lovable-bolt-v0-prompt",
-  title: "Turn a Website Into a Lovable, Bolt or v0 Prompt",
+  title: "Website to Lovable, Bolt or v0 Prompt (+ Screenshot)",
   description:
-    "Turn any public website into a Lovable, Bolt, or v0 prompt. Paste a URL, copy AI-ready markdown and an optional full-page screenshot, then rebuild one screen.",
+    "Paste any public URL to get a Lovable, Bolt, or v0 prompt—AI-ready markdown plus an optional full-page screenshot—then rebuild one screen without guessing labels.",
   publishedAt: "2026-12-04",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-11",
   keywords: [
     "Lovable prompt",
     "Bolt prompt",
@@ -79,6 +79,13 @@ export const post: BlogPost = {
         "Structure first, polish second",
         "Checklist replies beat vague “make it better”",
         "Verify facts from the prompt before shipping copy",
+      ],
+    },
+    {
+      heading: "Related workflows",
+      paragraphs: [
+        "Building in a local agent instead? See [How to clone a website with Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), or [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent).",
+        "Need a reusable skeleton first? See [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Prefer a teardown before paste? See [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Free captures: [Full-page website screenshot](/blog/full-page-website-screenshot-free). Browse the [Blog](/blog).",
       ],
     },
   ],
