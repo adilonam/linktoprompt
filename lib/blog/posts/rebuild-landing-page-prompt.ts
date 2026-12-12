@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "Write a prompt for landing page rebuilds AI tools follow: section map, CTAs, and acceptance checks. Start from a public URL when you need structure extraction.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-10",
+  updatedAt: "2026-12-12",
   keywords: [
     "prompt for landing page",
     "landing page rebuild prompt",
@@ -25,7 +25,7 @@ export const post: BlogPost = {
       paragraphs: [
         "A **prompt for landing page** rebuilds tells an AI coding tool the conversion map—primary CTA, section order, proof blocks, and acceptance checks—so it does not invent a generic hero-plus-three-columns layout. Start from a real reference URL when you need extraction: [LinkToPrompt](https://www.linktoprompt.com/) in **Rebuild** mode (or [the homepage tool](/#tool)) pulls section order, headlines, bullets, and button labels from public HTML; pair that with your own “sacred vs decorative” notes.",
         "A landing page is not a generic homepage. It has a **single primary action**, supporting proof, and a narrative arc: problem, solution, credibility, objection handling, CTA. Spell that arc out, or the model will fill gaps with template patterns.",
-        "If you have not converted a URL before, read [Website cloning prompt: free URL to AI prompt + screenshot](/blog/turn-website-into-ai-prompt). For a reusable multi-section **clone prompt** skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). This article focuses on the landing-page rebuild layer on top of extraction.",
+        "If you have not converted a URL before, read [Website cloning prompt: URL to AI + screenshot](/blog/turn-website-into-ai-prompt). Prefer a structure teardown first? See [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). For a reusable multi-section **clone prompt** skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Converting a Lovable/Bolt/v0 preview into App Router? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). This article focuses on the landing-page rebuild layer on top of extraction.",
       ],
     },
     {
@@ -99,7 +99,7 @@ export const post: BlogPost = {
         "Review in browser against the **conversion map**, not pixel diff against a competitor. Check focus order, heading hierarchy, and whether the primary CTA is reachable without scrolling on common laptop viewports.",
         "Capture a short Loom or screenshots for stakeholders; keep the prompt file in version control with the URL and fetch date in a comment header.",
         "Iteration messages should reference **acceptance criteria IDs** (“AC-3 FAQ accordion”) rather than reopening the whole spec.",
-        "Rebuild prompts are living documents. When the live site changes, regenerate from LinkToPrompt and merge diffs deliberately instead of stacking contradictory instructions.",
+        "Rebuild prompts are living documents. When the live site changes, regenerate from LinkToPrompt and merge diffs deliberately instead of stacking contradictory instructions. Sharpen stop conditions with [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools), or hand off the same brief in [GitHub Copilot agent mode](/blog/clone-website-with-github-copilot).",
       ],
     },
   ],

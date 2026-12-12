@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "Clone a website in Cursor: turn a public URL into an AI prompt and optional full-page screenshot, save it in your repo, then rebuild with clear acceptance criteria.",
   publishedAt: "2026-12-05",
-  updatedAt: "2026-12-11",
+  updatedAt: "2026-12-12",
   keywords: [
     "clone website with Cursor",
     "Cursor prompt from website",
@@ -85,7 +85,7 @@ export const post: BlogPost = {
     {
       heading: "Related workflows",
       paragraphs: [
-        "Prefer other agents? See [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), or [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Building in Lovable, Bolt, or v0? See [Website to Lovable, Bolt or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt).",
+        "Prefer other agents? See [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), or [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Building in Lovable, Bolt, or v0? See [Lovable, Bolt & v0 prompt from any website](/blog/website-to-lovable-bolt-v0-prompt). Moving a Lovable/Bolt/v0 preview into App Router? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt).",
         "Start with a fill-in skeleton in [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template), or a structure teardown in [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Free captures: [Full-page website screenshot](/blog/full-page-website-screenshot-free).",
       ],
     },

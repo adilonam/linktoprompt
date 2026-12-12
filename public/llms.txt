@@ -27,6 +27,7 @@ LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy
 
 ## Blog posts
 
+- /blog/lovable-to-nextjs-prompt — Lovable.dev to Next.js: AI prompt workflow (URL prompt + optional screenshot → App Router scaffold)
 - /blog/reverse-engineer-website-with-ai — How to reverse engineer a website with AI: URL to prompt + screenshot (structure teardown → rebuild brief)
 - /blog/clone-website-with-github-copilot — How to clone a website with GitHub Copilot (agent mode): URL to prompt + optional screenshot
 - /blog/clone-website-with-windsurf-replit-agent — Clone a website with Windsurf or Replit Agent using a URL-to-prompt (+ optional screenshot)
@@ -34,10 +35,10 @@ LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy
 - /blog/web-app-clone-prompt-template — Web app clone prompt: a copy-paste template to clone any site with AI
 - /blog/full-page-website-screenshot-free — Free full-page website screenshot from any URL (browser tools + LinkToPrompt)
 - /blog/clone-website-with-cursor — How to clone a website with Cursor: URL to prompt + screenshot workflow
-- /blog/website-to-lovable-bolt-v0-prompt — Turn a website into a Lovable, Bolt or v0 prompt from a URL
+- /blog/website-to-lovable-bolt-v0-prompt — Lovable, Bolt & v0 prompt from any website
 - /blog/screenshot-to-prompt-website-rebuild — Screenshot to prompt: pair a full-page screenshot with a text prompt
-- /blog/turn-website-into-ai-prompt — Website cloning prompt: free URL to AI prompt + screenshot
-- /blog/clone-web-app-ui-with-ai — Web app clone with AI: URL to rebuild prompt for Cursor, Copilot, v0, Lovable, Bolt
+- /blog/turn-website-into-ai-prompt — Website cloning prompt: URL to AI + screenshot
+- /blog/clone-web-app-ui-with-ai — Web app clone prompt: copy any UI with AI
 - /blog/website-to-prompt-chatgpt-claude — Website to prompt for ChatGPT and Claude analysis
 - /blog/rebuild-landing-page-prompt — Prompt for landing page rebuilds for AI coding tools
 - /blog/copy-website-design-system-ai — Copy colors, fonts, and spacing with AI

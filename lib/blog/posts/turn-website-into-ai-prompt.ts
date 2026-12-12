@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "turn-website-into-ai-prompt",
-  title: "Website Cloning Prompt: Free URL to AI Prompt + Screenshot",
+  title: "Website Cloning Prompt: URL to AI + Screenshot",
   description:
-    "Turn any public URL into a free website cloning prompt—structured AI markdown plus an optional full-page screenshot for ChatGPT, Claude, Cursor, and more.",
+    "Get a free website cloning prompt from any public URL—AI-ready markdown plus an optional full-page screenshot. Works in ChatGPT, Claude, Cursor, and more.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-11",
+  updatedAt: "2026-12-12",
   keywords: [
     "website cloning prompt",
     "clone prompt",
@@ -86,7 +86,7 @@ export const post: BlogPost = {
     {
       heading: "More guides",
       paragraphs: [
-        "Need a reusable skeleton after extraction? See [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Prefer a structure teardown before coding? See [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai).",
+        "Need a reusable skeleton after extraction? See [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Prefer a structure teardown before coding? See [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Converting a Lovable/Bolt/v0 preview into Next.js? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt).",
         "Agent handoffs: [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Free captures: [Full-page website screenshot](/blog/full-page-website-screenshot-free). Spec discipline: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Browse the full [Blog](/blog) index.",
       ],
     },

@@ -14,6 +14,7 @@ import { post as cloneWebsiteWithClaudeCode } from "./posts/clone-website-with-c
 import { post as cloneWebsiteWithWindsurfReplitAgent } from "./posts/clone-website-with-windsurf-replit-agent";
 import { post as cloneWebsiteWithGithubCopilot } from "./posts/clone-website-with-github-copilot";
 import { post as reverseEngineerWebsiteWithAi } from "./posts/reverse-engineer-website-with-ai";
+import { post as lovableToNextjsPrompt } from "./posts/lovable-to-nextjs-prompt";
 
 const posts: BlogPost[] = [
   turnWebsiteIntoAiPrompt,
@@ -31,6 +32,7 @@ const posts: BlogPost[] = [
   cloneWebsiteWithWindsurfReplitAgent,
   cloneWebsiteWithGithubCopilot,
   reverseEngineerWebsiteWithAi,
+  lovableToNextjsPrompt,
 ];
 
 export function getAllPosts(): BlogPost[] {

@@ -152,6 +152,14 @@ export default function HowItWorksPage() {
         <ul className="mt-5 space-y-2 text-navy/70">
           <li>
             <Link
+              href="/blog/lovable-to-nextjs-prompt"
+              className="font-semibold text-brand hover:underline"
+            >
+              Lovable.dev to Next.js: AI prompt workflow
+            </Link>
+          </li>
+          <li>
+            <Link
               href="/blog/reverse-engineer-website-with-ai"
               className="font-semibold text-brand hover:underline"
             >

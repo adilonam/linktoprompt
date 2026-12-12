@@ -15,28 +15,28 @@ const columns = [
     links: [
       { href: "/blog", label: "Blog" },
       {
-        href: "/blog/full-page-website-screenshot-free",
-        label: "Free full-page screenshot",
+        href: "/blog/lovable-to-nextjs-prompt",
+        label: "Lovable to Next.js prompt",
       },
       {
-        href: "/blog/web-app-clone-prompt-template",
-        label: "Web app clone prompt template",
+        href: "/blog/reverse-engineer-website-with-ai",
+        label: "Reverse engineer a website with AI",
       },
       {
         href: "/blog/prompt-engineering-ai-coding-tools",
         label: "Prompt engineering",
       },
       {
-        href: "/blog/clone-website-with-claude-code",
-        label: "Clone a site with Claude Code",
-      },
-      {
-        href: "/blog/clone-website-with-windsurf-replit-agent",
-        label: "Clone with Windsurf or Replit",
-      },
-      {
         href: "/blog/clone-website-with-github-copilot",
         label: "Clone with GitHub Copilot",
+      },
+      {
+        href: "/blog/clone-web-app-ui-with-ai",
+        label: "Web app clone prompt",
+      },
+      {
+        href: "/blog/website-to-lovable-bolt-v0-prompt",
+        label: "Lovable, Bolt & v0 prompt",
       },
       {
         href: "/blog/clone-website-with-cursor",
