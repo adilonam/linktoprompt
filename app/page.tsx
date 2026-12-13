@@ -71,12 +71,14 @@ export default function HomePage() {
               LinkToPrompt
             </p>
             <h1 className="animate-fade-up-delay mt-3 text-4xl font-extrabold tracking-tight text-navy sm:text-5xl lg:text-[3.35rem] lg:leading-[1.08]">
-              Link to Prompt: any URL → AI prompt + full-page screenshot
+              LinkToPrompt: turn any website link into an AI prompt + full-page
+              screenshot
             </h1>
             <p className="animate-fade-up-delay-2 mx-auto mt-4 max-w-2xl text-base leading-relaxed text-navy/70 sm:text-lg">
-              Paste a public website URL, choose rebuild, design, context, or
-              custom — then copy an AI-ready text prompt and an optional full-page
-              screenshot into ChatGPT, Claude, Cursor, v0, Lovable, or Bolt.
+              Paste a public website URL into Link to Prompt, choose rebuild,
+              design, context, or custom — then copy an AI-ready text prompt and
+              an optional full-page screenshot into ChatGPT, Claude, Cursor, v0,
+              Lovable, or Bolt.
             </p>
             <div className="animate-fade-up-delay-2 mt-6 flex flex-wrap justify-center gap-3">
               <Link

@@ -88,7 +88,7 @@ export const post: BlogPost = {
       heading: "Quick checklist before you hit generate in the builder",
       paragraphs: [
         "Confirm the template’s **Goal** names one screen. Confirm **Pages / sections** match the cleaned LinkToPrompt export in order. Confirm **Constraints** ban invented social proof. Confirm tech stack matches the repo you will open.",
-        "If extraction looks thin, switch to a more static public URL or add manual notes—see [Website to prompt: turn any URL into AI context](/blog/turn-website-into-ai-prompt). Then paste the filled clone prompt—not a bare URL—into your AI tool.",
+        "If extraction looks thin, switch to a more static public URL or add manual notes—see [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Then paste the filled clone prompt—not a bare URL—into your AI tool. For Bolt/Lovable storefronts, see [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable). For Copilot agent mode, see [Clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). For stop conditions, see [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
       bullets: [
         "Filled template saved as a file you can reuse and diff",

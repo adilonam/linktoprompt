@@ -99,7 +99,7 @@ export const post: BlogPost = {
     {
       heading: "Try the teardown on a real URL",
       paragraphs: [
-        "Open [the homepage tool](/#tool), paste a public reference URL, run **Page as context** or **Rebuild this web app**, download the optional screenshot when it appears, and fill the analysis template before you ask any model for code. Extraction basics: [Website cloning prompt](/blog/turn-website-into-ai-prompt). Design tokens: [Copy a website’s design system with AI](/blog/copy-website-design-system-ai). Image + text: [Screenshot to prompt](/blog/screenshot-to-prompt-website-rebuild). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
+        "Open [the homepage tool](/#tool), paste a public reference URL, run **Page as context** or **Rebuild this web app**, download the optional screenshot when it appears, and fill the analysis template before you ask any model for code. Extraction basics: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Design tokens: [Copy a website’s design system with AI](/blog/copy-website-design-system-ai). Image + text: [Screenshot to prompt](/blog/screenshot-to-prompt-website-rebuild). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Agent handoffs: [GitHub Copilot](/blog/clone-website-with-github-copilot), [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). Shop screens: [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable).",
       ],
     },
   ],

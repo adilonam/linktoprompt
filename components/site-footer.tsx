@@ -15,12 +15,12 @@ const columns = [
     links: [
       { href: "/blog", label: "Blog" },
       {
-        href: "/blog/lovable-to-nextjs-prompt",
-        label: "Lovable to Next.js prompt",
+        href: "/blog/rebuild-online-store-bolt-lovable",
+        label: "Rebuild a shop with Bolt/Lovable",
       },
       {
-        href: "/blog/reverse-engineer-website-with-ai",
-        label: "Reverse engineer a website with AI",
+        href: "/blog/lovable-to-nextjs-prompt",
+        label: "Lovable to Next.js prompt",
       },
       {
         href: "/blog/prompt-engineering-ai-coding-tools",
@@ -31,8 +31,8 @@ const columns = [
         label: "Clone with GitHub Copilot",
       },
       {
-        href: "/blog/clone-web-app-ui-with-ai",
-        label: "Web app clone prompt",
+        href: "/blog/turn-website-into-ai-prompt",
+        label: "Website to AI prompt",
       },
       {
         href: "/blog/website-to-lovable-bolt-v0-prompt",

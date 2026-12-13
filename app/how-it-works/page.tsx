@@ -5,14 +5,14 @@ import { SITE_NAME, SITE_URL } from "@/lib/config";
 import { absoluteUrl } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "How Link to Prompt Works: URL → AI Prompt + Screenshot",
+  title: "How LinkToPrompt Works: URL to AI Prompt + Full-Page Screenshot",
   description:
-    "See how Link to Prompt turns a public URL into an AI-ready prompt and optional full-page screenshot—fetch, extract, generate. The prompt still works if the screenshot fails.",
+    "How LinkToPrompt turns any public website link into an AI-ready text prompt and optional full-page screenshot—fetch, extract, generate. The prompt still works if the screenshot fails.",
   alternates: { canonical: absoluteUrl("/how-it-works") },
   openGraph: {
-    title: "How Link to Prompt Works: URL → AI Prompt + Screenshot",
+    title: "How LinkToPrompt Works: URL to AI Prompt + Full-Page Screenshot",
     description:
-      "See how Link to Prompt turns a public URL into an AI-ready prompt and optional full-page screenshot—fetch, extract, generate. The prompt still works if the screenshot fails.",
+      "How LinkToPrompt turns any public website link into an AI-ready text prompt and optional full-page screenshot—fetch, extract, generate. The prompt still works if the screenshot fails.",
     url: absoluteUrl("/how-it-works"),
   },
 };
@@ -152,6 +152,14 @@ export default function HowItWorksPage() {
         <ul className="mt-5 space-y-2 text-navy/70">
           <li>
             <Link
+              href="/blog/rebuild-online-store-bolt-lovable"
+              className="font-semibold text-brand hover:underline"
+            >
+              Rebuild an online store with Bolt or Lovable
+            </Link>
+          </li>
+          <li>
+            <Link
               href="/blog/lovable-to-nextjs-prompt"
               className="font-semibold text-brand hover:underline"
             >
@@ -160,18 +168,18 @@ export default function HowItWorksPage() {
           </li>
           <li>
             <Link
-              href="/blog/reverse-engineer-website-with-ai"
-              className="font-semibold text-brand hover:underline"
-            >
-              Reverse engineer a website with AI
-            </Link>
-          </li>
-          <li>
-            <Link
               href="/blog/clone-website-with-github-copilot"
               className="font-semibold text-brand hover:underline"
             >
               Clone a website with GitHub Copilot (agent mode)
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/blog/turn-website-into-ai-prompt"
+              className="font-semibold text-brand hover:underline"
+            >
+              Turn a website into an AI prompt
             </Link>
           </li>
           <li>
