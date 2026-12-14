@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "Turn any public website into an AI prompt: paste a URL, get structured markdown plus an optional full-page screenshot for ChatGPT, Claude, Cursor, and more.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   keywords: [
     "website cloning prompt",
     "clone prompt",
@@ -27,7 +27,7 @@ export const post: BlogPost = {
       paragraphs: [
         "To **turn a website into an AI prompt**, paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)). That **website to prompt** / **URL to prompt** step yields structured, AI-ready markdown—title, sections, CTAs, and layout cues—so you can rebuild or analyze the page without dumping raw HTML. Pick a mode and target tool, then copy the prompt. You also get an **optional full-page screenshot** beside the text; if capture fails, the **text prompt still works**.",
         "When you want an AI model to understand a web page, the instinct is often to paste a screenshot or manually copy visible text. Screenshots lose structure: headings, button labels, and form fields become pixels the model has to guess about. Copy-pasting from the browser gives you fragments with no hierarchy and often includes navigation chrome you do not care about.",
-        "For rebuilds that need visual fidelity, pair that markdown with the optional full-page screenshot—covered in [Screenshot to prompt: why pair a full-page screenshot with a text prompt](/blog/screenshot-to-prompt-website-rebuild) and [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). For a reusable **web app clone prompt** skeleton after extraction, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For agent handoffs, see [How to clone a website with Cursor](/blog/clone-website-with-cursor), [How to clone a website with GitHub Copilot (agent mode)](/blog/clone-website-with-github-copilot), [How to clone a website with Claude Code](/blog/clone-website-with-claude-code), and [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Browse more workflows on the [Blog](/blog), including [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
+        "For rebuilds that need visual fidelity, pair that markdown with the optional full-page screenshot—covered in [Screenshot to prompt: why pair a full-page screenshot with a text prompt](/blog/screenshot-to-prompt-website-rebuild) and [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). For a reusable **web app clone prompt** skeleton after extraction, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For agent handoffs, see [How to clone a website with Cursor](/blog/clone-website-with-cursor), [How to clone a website with GitHub Copilot (agent mode)](/blog/clone-website-with-github-copilot), [How to clone a website with Claude Code](/blog/clone-website-with-claude-code), [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), and [Clone a website with Gemini](/blog/clone-website-with-gemini). Exporting a Lovable/Bolt/v0 preview to App Router? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Browse more workflows on the [Blog](/blog), including [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
     },
     {
@@ -87,7 +87,7 @@ export const post: BlogPost = {
       heading: "More guides",
       paragraphs: [
         "Need a reusable skeleton after extraction? See [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Prefer a structure teardown before coding? See [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Converting a Lovable/Bolt/v0 preview into Next.js? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Rebuilding a shop page? See [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable).",
-        "Agent handoffs: [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Free captures: [Full-page website screenshot](/blog/full-page-website-screenshot-free). Spec discipline: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Browse the full [Blog](/blog) index.",
+        "Agent handoffs: [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), [Gemini / Google AI Studio](/blog/clone-website-with-gemini). Free captures: [Full-page website screenshot](/blog/full-page-website-screenshot-free). Spec discipline: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Browse the full [Blog](/blog) index.",
       ],
     },
   ],

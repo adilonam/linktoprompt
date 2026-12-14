@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "Paste a public URL to get a Lovable, Bolt.new, or v0 prompt plus an optional full-page screenshot—then rebuild one screen without guessing labels or section order.",
   publishedAt: "2026-12-04",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   keywords: [
     "Lovable prompt",
     "Bolt prompt",
@@ -99,8 +99,8 @@ export const post: BlogPost = {
     {
       heading: "Related workflows",
       paragraphs: [
-        "Building a storefront or product grid in Bolt/Lovable? See [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable). Building in a local agent instead? See [How to clone a website with Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), or [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Exporting a Lovable/Bolt/v0 app into Next.js App Router? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt).",
-        "Need a reusable skeleton first? See [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Prefer a teardown before paste? See [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Free captures: [Full-page website screenshot](/blog/full-page-website-screenshot-free). Browse the [Blog](/blog).",
+        "Building a storefront or product grid in Bolt/Lovable? See [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable). Building in a local agent instead? See [How to clone a website with Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), or [Gemini / Google AI Studio](/blog/clone-website-with-gemini). Exporting a Lovable/Bolt/v0 app into Next.js App Router? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt).",
+        "Need a reusable skeleton first? See [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Prefer a teardown before paste? See [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Free captures: [Full-page website screenshot](/blog/full-page-website-screenshot-free). Browse the [Blog](/blog).",
       ],
     },
   ],

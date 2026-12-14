@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "website-to-prompt-chatgpt-claude",
-  title: "Website to Prompt for ChatGPT & Claude Analysis",
+  title: "Website to ChatGPT/Claude Prompt + Screenshot",
   description:
-    "ChatGPT and Claude need page text, not a bare link. Convert any public URL into clean URL-to-prompt context you can paste—no messy HTML dump.",
+    "Paste a public URL for a ChatGPT/Claude-ready context prompt plus optional full-page screenshot. Free, no account—text works even if capture fails.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-09",
+  updatedAt: "2026-12-14",
   keywords: [
     "ChatGPT",
     "Claude",
@@ -16,15 +16,16 @@ export const post: BlogPost = {
     "AI research",
     "LinkToPrompt",
     "prompt engineering",
+    "full-page screenshot",
   ],
   readingTime: "10 min",
   sections: [
     {
-      heading: "Short answer: give chat models the page, not just the link",
+      heading: "Short answer: website to prompt for ChatGPT and Claude",
       paragraphs: [
-        "**Website to prompt** for ChatGPT and Claude means converting a public webpage into readable markdown—headings, body copy, lists, and metadata—then pasting that **URL to prompt** block as context. A bare link is only a string; most chats do not fetch the page for you. Use [LinkToPrompt](https://www.linktoprompt.com/) or [the on-site generator](/#tool) in **Context** mode to produce that document free, with no account. An optional full-page screenshot can sit beside the text when you later hand off to a rebuild tool.",
+        "**Website to prompt** for ChatGPT and Claude means converting a public webpage into readable markdown—headings, body copy, lists, and metadata—then pasting that **URL to prompt** block as context. LinkToPrompt also offers an **optional full-page screenshot** beside the text. A bare link is only a string; most chats do not fetch the page for you. Use [LinkToPrompt](https://www.linktoprompt.com/) or [the on-site generator](/#tool) in **Context** mode to produce that document free, with no account. If the screenshot is unavailable, the **text prompt still works**.",
         "Browsing features, when available, vary by plan and policy—and they still may not return the structure you need for careful analysis. A cleaned Context export is easier to ground: instruct the model to quote section headings and say when information is missing.",
-        "This workflow fits competitive notes, summarizing documentation, drafting FAQs from live help centers, or preparing briefs before a rebuild. For coding-oriented extraction, see [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Pair visuals with [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). Before coding, use [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template), [How to clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot), [How to clone a website with Claude Code](/blog/clone-website-with-claude-code), [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt), or [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
+        "This workflow fits competitive notes, summarizing documentation, drafting FAQs from live help centers, or preparing briefs before a rebuild. For coding-oriented extraction, see [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Pair visuals with [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). Before coding, use [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template), [How to clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot), [How to clone a website with Claude Code](/blog/clone-website-with-claude-code), [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), [Clone a website with Gemini](/blog/clone-website-with-gemini), [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt), or [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
     },
     {
@@ -100,6 +101,11 @@ export const post: BlogPost = {
       question: "Does ChatGPT browse the URL if I only paste the link?",
       answer:
         "A bare URL is not a substitute for page content in most workflows. Paste extracted markdown or enable browsing if your plan supports it, then confirm what was actually retrieved.",
+    },
+    {
+      question: "Does LinkToPrompt give both a prompt and a screenshot?",
+      answer:
+        "Yes. Every run produces an AI-ready text prompt from public HTML. A full-page screenshot is optional and shown beside the prompt when capture succeeds. If the screenshot fails, the text prompt still works for ChatGPT or Claude.",
     },
     {
       question: "Is Context mode different from Rebuild mode?",

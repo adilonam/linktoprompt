@@ -38,6 +38,11 @@ const steps = [
 
 const faqs = [
   {
+    question: "Does LinkToPrompt give both an AI prompt and a screenshot?",
+    answer:
+      "Yes. Every run produces an AI-ready text prompt from public HTML. A full-page screenshot is optional and shown beside the prompt when capture succeeds. If the screenshot fails, the text prompt still works.",
+  },
+  {
     question: "Does Link to Prompt store my URL or prompt?",
     answer:
       "No. There are no accounts and no database. URLs, generated prompts, and optional screenshots are processed for the request and are not stored server-side by LinkToPrompt.",
@@ -121,13 +126,14 @@ export default function HowItWorksPage() {
         Guide
       </p>
       <h1 className="mt-2 text-4xl font-extrabold tracking-tight text-navy">
-        How Link to Prompt works
+        How LinkToPrompt turns a URL into a prompt + screenshot
       </h1>
       <p className="mt-4 text-lg text-navy/70">
-        Link to Prompt reads publicly available HTML from a URL you paste, builds
-        an AI-ready text prompt, and can show an optional full-page screenshot.
-        It does not execute page JavaScript, and it does not store your URLs or
-        results.
+        Paste any public website link: LinkToPrompt fetches the page, builds an
+        AI-ready text prompt with OpenAI, and can show an optional full-page
+        screenshot beside it. The screenshot is optional—if capture fails, the
+        text prompt still works. It does not execute page JavaScript, and it does
+        not store your URLs or results.
       </p>
       <div className="mt-10 space-y-6">
         {steps.map((step, index) => (
@@ -152,10 +158,10 @@ export default function HowItWorksPage() {
         <ul className="mt-5 space-y-2 text-navy/70">
           <li>
             <Link
-              href="/blog/rebuild-online-store-bolt-lovable"
+              href="/blog/clone-website-with-gemini"
               className="font-semibold text-brand hover:underline"
             >
-              Rebuild an online store with Bolt or Lovable
+              Clone a website with Gemini / Google AI Studio
             </Link>
           </li>
           <li>
@@ -172,6 +178,14 @@ export default function HowItWorksPage() {
               className="font-semibold text-brand hover:underline"
             >
               Clone a website with GitHub Copilot (agent mode)
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/blog/clone-website-with-cursor"
+              className="font-semibold text-brand hover:underline"
+            >
+              Clone a website with Cursor
             </Link>
           </li>
           <li>

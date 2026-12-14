@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "Clone a web app UI with AI from a public URL: get a rebuild prompt and optional full-page screenshot, then paste into Cursor, Copilot, v0, Lovable, or Bolt.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-14",
   keywords: [
     "web app clone",
     "copy any ui",
@@ -99,7 +99,7 @@ export const post: BlogPost = {
       heading: "Related workflows",
       paragraphs: [
         "Prefer a structure teardown before coding? See [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Need a fill-in skeleton? See [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template).",
-        "Tool-specific paths: [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), [Lovable, Bolt or v0](/blog/website-to-lovable-bolt-v0-prompt), [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). Free captures: [Full-page website screenshot](/blog/full-page-website-screenshot-free). More on the [Blog](/blog).",
+        "Tool-specific paths: [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), [Gemini / Google AI Studio](/blog/clone-website-with-gemini), [Lovable, Bolt or v0](/blog/website-to-lovable-bolt-v0-prompt), [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Free captures: [Full-page website screenshot](/blog/full-page-website-screenshot-free). More on the [Blog](/blog).",
       ],
     },
   ],
