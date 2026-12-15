@@ -5,14 +5,14 @@ import { SITE_NAME, SITE_URL } from "@/lib/config";
 import { absoluteUrl } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "How LinkToPrompt Works: URL to AI Prompt + Full-Page Screenshot",
+  title: "How It Works: URL to AI Prompt + Screenshot",
   description:
-    "How LinkToPrompt turns any public website link into an AI-ready text prompt and optional full-page screenshot—fetch, extract, generate. The prompt still works if the screenshot fails.",
+    "How LinkToPrompt works: paste a public URL for an AI-ready text prompt and optional full-page screenshot. The prompt still works if the screenshot fails.",
   alternates: { canonical: absoluteUrl("/how-it-works") },
   openGraph: {
-    title: "How LinkToPrompt Works: URL to AI Prompt + Full-Page Screenshot",
+    title: "How It Works: URL to AI Prompt + Screenshot",
     description:
-      "How LinkToPrompt turns any public website link into an AI-ready text prompt and optional full-page screenshot—fetch, extract, generate. The prompt still works if the screenshot fails.",
+      "How LinkToPrompt works: paste a public URL for an AI-ready text prompt and optional full-page screenshot. The prompt still works if the screenshot fails.",
     url: absoluteUrl("/how-it-works"),
   },
 };
@@ -126,7 +126,7 @@ export default function HowItWorksPage() {
         Guide
       </p>
       <h1 className="mt-2 text-4xl font-extrabold tracking-tight text-navy">
-        How LinkToPrompt turns a URL into a prompt + screenshot
+        How it works: URL to AI prompt + screenshot
       </h1>
       <p className="mt-4 text-lg text-navy/70">
         Paste any public website link: LinkToPrompt fetches the page, builds an
@@ -234,6 +234,14 @@ export default function HowItWorksPage() {
               className="font-semibold text-brand hover:underline"
             >
               Prompt engineering for AI coding tools
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/blog/website-to-prd-prompt"
+              className="font-semibold text-brand hover:underline"
+            >
+              Website to PRD: product spec prompt
             </Link>
           </li>
         </ul>

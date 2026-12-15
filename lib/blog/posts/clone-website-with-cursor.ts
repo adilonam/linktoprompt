@@ -2,13 +2,15 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-website-with-cursor",
-  title: "Clone a Website With Cursor (URL Prompt + Screenshot)",
+  title: "How to Clone a Website With Cursor",
   description:
-    "Clone a website in Cursor: turn a public URL into an AI prompt and optional full-page screenshot, save both in your repo, then rebuild with clear acceptance criteria.",
+    "How to clone a website with Cursor: turn a public URL into an AI prompt and optional screenshot, save both in-repo, then rebuild with clear acceptance criteria.",
   publishedAt: "2026-12-05",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   keywords: [
+    "how to clone a website with Cursor",
     "clone website with Cursor",
+    "Cursor copy website",
     "Cursor prompt from website",
     "URL to prompt for Cursor",
     "Cursor rebuild website",
@@ -19,11 +21,11 @@ export const post: BlogPost = {
   readingTime: "11 min",
   sections: [
     {
-      heading: "Why Cursor needs a page-shaped brief—not a bare URL",
+      heading: "How to clone a website with Cursor (not a git repo)",
       paragraphs: [
-        "Asking Cursor to “clone this website” from a URL alone usually fails: the agent cannot reliably fetch and interpret the live page the way you expect, and it fills gaps with generic layouts. A better path is **URL → structured prompt (+ optional screenshot) → Cursor**, so the model gets frozen copy, section order, and visual cues before it touches your files.",
+        "**How to clone a website with Cursor** is different from cloning a git repo: you are rebuilding a public page’s UI and copy, not running `git clone`. Asking Cursor to “clone this website” from a URL alone usually fails—the agent cannot reliably fetch and interpret the live page the way you expect, and it fills gaps with generic layouts. A better path is **URL → structured prompt (+ optional screenshot) → Cursor**, so the model gets frozen copy, section order, and visual cues before it touches your files.",
         "[Link to Prompt](https://www.linktoprompt.com/) (LinkToPrompt) is built for that handoff. Paste a **public http(s) URL** into [the homepage tool](/#tool), choose **Rebuild** (or **Design**), set the target to **Cursor**, and generate. You get an AI-ready text prompt from public HTML via OpenAI, plus an optional full-page screenshot you can download. The screenshot is **not** sent to OpenAI by LinkToPrompt; if the image is unavailable, the **text prompt still works**.",
-        "This guide is Cursor-specific: files to create, how to @-mention the reference, and iteration rules. For GitHub Copilot agent mode in VS Code, see [How to clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). For Claude Code or Windsurf, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Gemini / Google AI Studio, see [Clone a website with Gemini](/blog/clone-website-with-gemini). For a reusable clone-prompt template, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For multi-tool UI cloning, see [Clone a web app UI with AI](/blog/clone-web-app-ui-with-ai). For Lovable/Bolt/v0 paste steps, see [Turn any website into a Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). Moving a builder preview into App Router? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). For stop-condition checklists, see [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). For free URL or browser full-page captures, see [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free).",
+        "This guide is Cursor-specific: files to create, how to @-mention the reference, and iteration rules. Prefer a product-spec brief before coding? See [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). For GitHub Copilot agent mode in VS Code, see [How to clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). For Claude Code or Windsurf, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Gemini / Google AI Studio, see [Clone a website with Gemini](/blog/clone-website-with-gemini). For a reusable clone-prompt template, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For multi-tool UI cloning, see [Clone a web app UI with AI](/blog/clone-web-app-ui-with-ai). For Lovable/Bolt/v0 paste steps, see [Website to Lovable, Bolt & v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). Moving a builder preview into App Router? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). For stop-condition checklists, see [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). For free URL or browser full-page captures, see [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free).",
       ],
     },
     {
@@ -91,6 +93,11 @@ export const post: BlogPost = {
     },
   ],
   faq: [
+    {
+      question: "How do I clone a website with Cursor (vs cloning a git repo)?",
+      answer:
+        "Cloning a website in Cursor means rebuilding a public page from a structured prompt—not running git clone. Generate a URL-to-prompt brief (and optional screenshot) with LinkToPrompt, save it in your repo, @-mention it, and ask Cursor to implement one screen with clear acceptance criteria.",
+    },
     {
       question: "Can Cursor open the live URL instead of using LinkToPrompt?",
       answer:

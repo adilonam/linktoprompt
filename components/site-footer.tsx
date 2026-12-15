@@ -15,8 +15,8 @@ const columns = [
     links: [
       { href: "/blog", label: "Blog" },
       {
-        href: "/blog/clone-website-with-gemini",
-        label: "Clone with Gemini",
+        href: "/blog/website-to-prd-prompt",
+        label: "Website to PRD prompt",
       },
       {
         href: "/blog/lovable-to-nextjs-prompt",

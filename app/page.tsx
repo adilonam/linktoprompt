@@ -10,12 +10,19 @@ import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/config";
 import { absoluteUrl } from "@/lib/utils";
 
 export default function HomePage() {
+  const brandAlternateNames = [
+    "Link to Prompt",
+    "LinkToPrompt",
+    "link to prompt",
+    "linktoprompt",
+  ];
+
   const jsonLd = [
     {
       "@context": "https://schema.org",
-      "@type": "WebApplication",
+      "@type": ["WebApplication", "SoftwareApplication"],
       name: SITE_NAME,
-      alternateName: "Link to Prompt",
+      alternateName: brandAlternateNames,
       url: absoluteUrl("/"),
       description: SITE_DESCRIPTION,
       applicationCategory: "DeveloperApplication",
@@ -36,20 +43,20 @@ export default function HomePage() {
       "@context": "https://schema.org",
       "@type": "WebSite",
       name: SITE_NAME,
-      alternateName: "Link to Prompt",
+      alternateName: brandAlternateNames,
       url: absoluteUrl("/"),
       description: SITE_DESCRIPTION,
       publisher: {
         "@type": "Organization",
         name: SITE_NAME,
-        alternateName: "Link to Prompt",
+        alternateName: brandAlternateNames,
       },
     },
     {
       "@context": "https://schema.org",
       "@type": "Organization",
       name: SITE_NAME,
-      alternateName: "Link to Prompt",
+      alternateName: brandAlternateNames,
       url: absoluteUrl("/"),
       logo: `${SITE_URL}/logo.png`,
       email: "hello@linktoprompt.com",

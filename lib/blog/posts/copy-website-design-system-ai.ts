@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "Extract colors, fonts, and spacing from any public URL into an AI design prompt plus optional full-page screenshot for Tailwind or coding agents.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-15",
   keywords: [
     "design system",
     "design tokens",
@@ -24,7 +24,7 @@ export const post: BlogPost = {
       paragraphs: [
         "To **copy a website’s design system with AI**, paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [/#tool](/#tool)) in **Design** mode. You get an AI-ready prompt that captures **roles**—primary action color, muted text, surface elevation, type scale, and spacing rhythm—plus an **optional full-page screenshot** for visual grounding. Screenshots alone hide those roles behind lighting and compression; the text prompt freezes token candidates you can edit before Tailwind or a coding agent implements them.",
         "LinkToPrompt’s Design mode reads public HTML and associated style hints—inline styles, class names, and linked CSS when present in the initial response—and organizes them into a prompt-friendly summary. If the screenshot is unavailable, the **text prompt still works**.",
-        "Extraction is honest but incomplete: it does not run the full browser, does not see computed styles from complex JS themes, and does not store your URL. Treat output as a **draft token file**, not authoritative brand guidelines from the owner of the site. For structure rebuilds that must match layout, pair this file with [Clone a web app UI with AI](/blog/clone-web-app-ui-with-ai) or [rebuild landing page prompts](/blog/rebuild-landing-page-prompt).",
+        "Extraction is honest but incomplete: it does not run the full browser, does not see computed styles from complex JS themes, and does not store your URL. Treat output as a **draft token file**, not authoritative brand guidelines from the owner of the site. For structure rebuilds that must match layout, pair this file with [Web app clone: copy any UI with AI](/blog/clone-web-app-ui-with-ai) or [landing page prompt for AI coding tools](/blog/rebuild-landing-page-prompt). Moving a builder preview into App Router? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
     },
     {
@@ -91,7 +91,7 @@ export const post: BlogPost = {
       paragraphs: [
         "Websites change CSS often. Record the URL and date in your token file header. Regenerate Design mode output when the reference refreshes and diff hex and font changes.",
         "Keep prompts modular: `tokens.md`, `components.md`, `pages.md` so you are not pasting a megaprompt into every session.",
-        "Use [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools) to add verification steps: “Storybook stories exist for Button, Card, Input using only theme tokens.”",
+        "Use [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools) to add verification steps: “Storybook stories exist for Button, Card, Input using only theme tokens.” Hand tokens to [GitHub Copilot agent mode](/blog/clone-website-with-github-copilot) or [Cursor](/blog/clone-website-with-cursor) the same way you would a rebuild brief.",
         "Copying a design system with AI is iterative measurement: extract hints, name roles, implement tokens, review in UI, adjust. LinkToPrompt shortens the first step; you own the semantic layer that makes the system portable.",
       ],
     },

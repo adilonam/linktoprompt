@@ -37,7 +37,10 @@ export const metadata: Metadata = {
   keywords: [
     "link to prompt",
     "LinkToPrompt",
+    "linktoprompt",
+    "link my prompt",
     "website to prompt",
+    "turn website into AI prompt",
     "website screenshot",
     "AI prompt generator",
     "clone website with AI",

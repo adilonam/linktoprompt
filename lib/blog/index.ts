@@ -17,6 +17,7 @@ import { post as reverseEngineerWebsiteWithAi } from "./posts/reverse-engineer-w
 import { post as lovableToNextjsPrompt } from "./posts/lovable-to-nextjs-prompt";
 import { post as rebuildOnlineStoreBoltLovable } from "./posts/rebuild-online-store-bolt-lovable";
 import { post as cloneWebsiteWithGemini } from "./posts/clone-website-with-gemini";
+import { post as websiteToPrdPrompt } from "./posts/website-to-prd-prompt";
 
 const posts: BlogPost[] = [
   turnWebsiteIntoAiPrompt,
@@ -37,6 +38,7 @@ const posts: BlogPost[] = [
   lovableToNextjsPrompt,
   rebuildOnlineStoreBoltLovable,
   cloneWebsiteWithGemini,
+  websiteToPrdPrompt,
 ];
 
 export function getAllPosts(): BlogPost[] {
