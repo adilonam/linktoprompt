@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "Convert a Lovable, Bolt, or v0 app to Next.js: paste the live URL for an AI prompt plus optional full-page screenshot, then scaffold App Router in Cursor.",
   publishedAt: "2026-12-12",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-16",
   keywords: [
     "lovable to next.js",
     "lovable.dev to next.js conversion prompt",

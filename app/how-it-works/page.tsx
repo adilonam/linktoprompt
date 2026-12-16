@@ -225,7 +225,7 @@ export default function HowItWorksPage() {
               href="/blog/full-page-website-screenshot-free"
               className="font-semibold text-brand hover:underline"
             >
-              Free full-page website screenshot
+              Screenshot my website free (full-page + AI prompt)
             </Link>
           </li>
           <li>
@@ -242,6 +242,14 @@ export default function HowItWorksPage() {
               className="font-semibold text-brand hover:underline"
             >
               Website to PRD: product spec prompt
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/blog/copy-ui-section-from-website-ai"
+              className="font-semibold text-brand hover:underline"
+            >
+              Copy a UI section from any website with AI
             </Link>
           </li>
         </ul>

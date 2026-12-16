@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "Clone a website with GitHub Copilot agent mode in VS Code: paste a URL into LinkToPrompt, copy the prompt (+ optional screenshot), then iterate in Copilot.",
   publishedAt: "2026-12-10",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-16",
   keywords: [
     "clone website with GitHub Copilot",
     "GitHub Copilot agent mode",

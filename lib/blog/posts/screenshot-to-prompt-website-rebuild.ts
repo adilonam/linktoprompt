@@ -3,14 +3,15 @@ import type { BlogPost } from "../types";
 export const post: BlogPost = {
   slug: "screenshot-to-prompt-website-rebuild",
   title:
-    "Screenshot to Prompt: Why Pair a Full-Page Screenshot With a Text Prompt",
+    "Screenshot to Prompt: Pair a Full-Page Capture With AI Text",
   description:
-    "How to use a website screenshot to code prompt workflow—pairing LinkToPrompt’s text export with a full-page image in ChatGPT, Claude, Cursor, v0, Lovable, or Bolt.",
+    "Screenshot to prompt: pair a full-page website capture with LinkToPrompt’s AI text export in ChatGPT, Claude, Cursor, v0, Lovable, or Bolt—prompt still works if the image fails.",
   publishedAt: "2026-12-03",
-  updatedAt: "2026-12-12",
+  updatedAt: "2026-12-16",
   keywords: [
     "screenshot to prompt",
     "website screenshot to code prompt",
+    "screenshot my website",
     "URL to prompt",
     "full-page screenshot",
     "rebuild website with AI",
@@ -24,7 +25,7 @@ export const post: BlogPost = {
       paragraphs: [
         "When you rebuild a website with AI, a **text prompt** tells the model what the page says and how it is structured. A **full-page screenshot** shows how those pieces actually look together: spacing, alignment, contrast, and visual weight that HTML summaries often flatten.",
         "Pairing both is the practical answer to “screenshot to prompt” and “website screenshot to code prompt” workflows. Paste a public URL into [LinkToPrompt](https://www.linktoprompt.com) or use [the homepage tool](/#tool). You get an AI-ready text prompt from the page’s public HTML, plus an optional full-page screenshot you can download and attach in the same chat or builder session.",
-        "For free capture options—including Chrome/Firefox built-ins versus a URL workflow—see [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). This guide explains what each artifact is good for, how LinkToPrompt produces them, and how to hand both to ChatGPT, Claude, Cursor, v0, Lovable, or Bolt without inventing missing details.",
+        "For free capture options—including Chrome/Firefox built-ins versus a URL workflow—see [Screenshot my website free: full-page capture + AI prompt](/blog/full-page-website-screenshot-free). Cloning one navbar, hero, or pricing band? See [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai). This guide explains what each artifact is good for, how LinkToPrompt produces them, and how to hand both to ChatGPT, Claude, Cursor, v0, Lovable, or Bolt without inventing missing details.",
       ],
     },
     {

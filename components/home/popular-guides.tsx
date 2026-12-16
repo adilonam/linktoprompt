@@ -5,7 +5,7 @@ import { formatDate } from "@/lib/utils";
 
 /** Prioritize guides that need crawl discovery, then fill with newest remaining. */
 const FEATURED_SLUGS = [
-  "website-to-prd-prompt",
+  "copy-ui-section-from-website-ai",
   "lovable-to-nextjs-prompt",
   "clone-website-with-github-copilot",
   "prompt-engineering-ai-coding-tools",

@@ -18,6 +18,7 @@ import { post as lovableToNextjsPrompt } from "./posts/lovable-to-nextjs-prompt"
 import { post as rebuildOnlineStoreBoltLovable } from "./posts/rebuild-online-store-bolt-lovable";
 import { post as cloneWebsiteWithGemini } from "./posts/clone-website-with-gemini";
 import { post as websiteToPrdPrompt } from "./posts/website-to-prd-prompt";
+import { post as copyUiSectionFromWebsiteAi } from "./posts/copy-ui-section-from-website-ai";
 
 const posts: BlogPost[] = [
   turnWebsiteIntoAiPrompt,
@@ -39,6 +40,7 @@ const posts: BlogPost[] = [
   rebuildOnlineStoreBoltLovable,
   cloneWebsiteWithGemini,
   websiteToPrdPrompt,
+  copyUiSectionFromWebsiteAi,
 ];
 
 export function getAllPosts(): BlogPost[] {

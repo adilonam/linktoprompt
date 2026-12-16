@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "A practical checklist for specs that Cursor, v0, Lovable, and Bolt can execute—especially when your starting point is a LinkToPrompt export.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-15",
+  updatedAt: "2026-12-16",
   keywords: [
     "prompt engineering",
     "AI coding",
