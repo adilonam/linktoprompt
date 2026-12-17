@@ -5,15 +5,20 @@ import { SITE_NAME, SITE_URL } from "@/lib/config";
 import { absoluteUrl } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "How It Works: URL to AI Prompt + Screenshot",
+  title: "How LinkToPrompt Works: Paste a URL → Prompt + Screenshot",
   description:
-    "How LinkToPrompt works: paste a public URL for an AI-ready text prompt and optional full-page screenshot. The prompt still works if the screenshot fails.",
+    "How LinkToPrompt works step by step: paste any public website URL, get an AI-ready text prompt plus an optional full-page screenshot. Free; the prompt still works if capture fails.",
   alternates: { canonical: absoluteUrl("/how-it-works") },
   openGraph: {
-    title: "How It Works: URL to AI Prompt + Screenshot",
+    title: "How LinkToPrompt Works: Paste a URL → Prompt + Screenshot",
     description:
-      "How LinkToPrompt works: paste a public URL for an AI-ready text prompt and optional full-page screenshot. The prompt still works if the screenshot fails.",
+      "How LinkToPrompt works step by step: paste any public website URL, get an AI-ready text prompt plus an optional full-page screenshot. Free; the prompt still works if capture fails.",
     url: absoluteUrl("/how-it-works"),
+  },
+  twitter: {
+    title: "How LinkToPrompt Works: Paste a URL → Prompt + Screenshot",
+    description:
+      "How LinkToPrompt works step by step: paste any public website URL, get an AI-ready text prompt plus an optional full-page screenshot. Free; the prompt still works if capture fails.",
   },
 };
 
@@ -41,6 +46,11 @@ const faqs = [
     question: "Does LinkToPrompt give both an AI prompt and a screenshot?",
     answer:
       "Yes. Every run produces an AI-ready text prompt from public HTML. A full-page screenshot is optional and shown beside the prompt when capture succeeds. If the screenshot fails, the text prompt still works.",
+  },
+  {
+    question: "How does pasting a URL turn into an AI prompt?",
+    answer:
+      "LinkToPrompt validates the public URL, fetches HTML with SSRF checks, extracts page signals (title, headings, CTAs, text, colors, fonts), then OpenAI shapes a polished prompt for your chosen mode and target tool. An optional full-page screenshot is captured separately for display.",
   },
   {
     question: "Does Link to Prompt store my URL or prompt?",
@@ -126,14 +136,15 @@ export default function HowItWorksPage() {
         Guide
       </p>
       <h1 className="mt-2 text-4xl font-extrabold tracking-tight text-navy">
-        How it works: URL to AI prompt + screenshot
+        How LinkToPrompt works: paste a URL → AI prompt + screenshot
       </h1>
       <p className="mt-4 text-lg text-navy/70">
-        Paste any public website link: LinkToPrompt fetches the page, builds an
+        Paste any public website URL: LinkToPrompt fetches the page, builds an
         AI-ready text prompt with OpenAI, and can show an optional full-page
-        screenshot beside it. The screenshot is optional—if capture fails, the
-        text prompt still works. It does not execute page JavaScript, and it does
-        not store your URLs or results.
+        screenshot beside it—so you leave with both a prompt and a visual
+        reference. The screenshot is optional—if capture fails, the text prompt
+        still works. It does not execute page JavaScript, and it does not store
+        your URLs or results.
       </p>
       <div className="mt-10 space-y-6">
         {steps.map((step, index) => (
@@ -158,10 +169,26 @@ export default function HowItWorksPage() {
         <ul className="mt-5 space-y-2 text-navy/70">
           <li>
             <Link
-              href="/blog/clone-website-with-gemini"
+              href="/blog/turn-website-into-ai-prompt"
               className="font-semibold text-brand hover:underline"
             >
-              Clone a website with Gemini / Google AI Studio
+              Turn a website into an AI prompt (URL to prompt + screenshot)
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/blog/redesign-website-with-ai-prompt"
+              className="font-semibold text-brand hover:underline"
+            >
+              Redesign your website with AI (old URL → modern rebuild prompt)
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/blog/website-to-lovable-bolt-v0-prompt"
+              className="font-semibold text-brand hover:underline"
+            >
+              Bolt.new & Lovable AI builder prompt from any website
             </Link>
           </li>
           <li>
@@ -182,18 +209,26 @@ export default function HowItWorksPage() {
           </li>
           <li>
             <Link
-              href="/blog/clone-website-with-cursor"
+              href="/blog/prompt-engineering-ai-coding-tools"
               className="font-semibold text-brand hover:underline"
             >
-              Clone a website with Cursor
+              Prompt engineering for AI coding tools
             </Link>
           </li>
           <li>
             <Link
-              href="/blog/turn-website-into-ai-prompt"
+              href="/blog/clone-website-with-cursor"
               className="font-semibold text-brand hover:underline"
             >
-              Turn a website into an AI prompt
+              Cursor clone prompt: copy & clone any website
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/blog/clone-website-with-gemini"
+              className="font-semibold text-brand hover:underline"
+            >
+              Clone a website with Gemini / Google AI Studio
             </Link>
           </li>
           <li>
@@ -226,14 +261,6 @@ export default function HowItWorksPage() {
               className="font-semibold text-brand hover:underline"
             >
               Screenshot my website free (full-page + AI prompt)
-            </Link>
-          </li>
-          <li>
-            <Link
-              href="/blog/prompt-engineering-ai-coding-tools"
-              className="font-semibold text-brand hover:underline"
-            >
-              Prompt engineering for AI coding tools
             </Link>
           </li>
           <li>

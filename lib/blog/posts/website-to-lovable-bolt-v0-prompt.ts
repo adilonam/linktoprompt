@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "website-to-lovable-bolt-v0-prompt",
-  title: "Website to Lovable, Bolt & v0 Prompt (+ Screenshot)",
+  title: "Bolt.new & Lovable AI Builder Prompt From Any Website (+ v0)",
   description:
-    "Website to Lovable, Bolt, or v0 prompt: paste a URL for AI-ready markdown plus an optional full-page screenshot—then rebuild one screen without guessing labels.",
+    "Bolt.new / Lovable AI shop-builder prompt from any website URL: paste a public link for AI-ready markdown plus an optional full-page screenshot, then rebuild in Bolt, Lovable, or v0.",
   publishedAt: "2026-12-04",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   keywords: [
     "website to Lovable",
     "website to Bolt",
@@ -15,6 +15,8 @@ export const post: BlogPost = {
     "Bolt prompt",
     "v0 prompt",
     "bolt.new lovable ai",
+    "bolt.new lovable ai shop builder prompt",
+    "lovable.dev to next.js conversion prompt",
     "AI app builder",
     "URL to prompt",
     "website to prompt",
@@ -23,12 +25,12 @@ export const post: BlogPost = {
   readingTime: "11 min",
   sections: [
     {
-      heading: "Short answer: website to Lovable, Bolt, or v0 prompt",
+      heading: "Short answer: Bolt.new / Lovable / v0 prompt from a website URL",
       paragraphs: [
-        "A **website to Lovable**, **Bolt**, or **v0** prompt starts the same way: paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), choose **Rebuild** (or **Design**), set the target tool, and copy the AI-ready markdown. A one-line “clone this SaaS landing page” leaves builders guessing labels and section order; a **website-to-prompt** (**URL to prompt**) brief freezes those details first.",
+        "A **Bolt.new**, **Lovable**, or **v0** AI builder prompt from any website starts the same way: paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), choose **Rebuild** (or **Design**), set the target tool, and copy the AI-ready markdown. A one-line “clone this SaaS landing page” or vague **shop builder** ask leaves Bolt/Lovable guessing labels and section order; a **website-to-prompt** (**URL to prompt**) brief freezes those details first—and includes an **optional full-page screenshot**.",
         "Keep the optional full-page screenshot on and download it to attach beside the text when the builder accepts images—or capture with browser tools as in [screenshot my website free](/blog/full-page-website-screenshot-free). If the image is unavailable, the text prompt still works.",
-        "Before you paste into Lovable, Bolt, or v0, these three guides often sit next to this workflow: [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt) when the end goal is an App Router repo; [How to clone a website with GitHub Copilot (agent mode)](/blog/clone-website-with-github-copilot) when you prefer VS Code’s agent over a hosted builder; and [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools) for stop conditions after the first generation.",
-        "This guide is a paste-and-iterate path for those three builders. Need a **product-spec / PRD** brief before UI generation? See [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). Rebuilding a **shop / storefront** page specifically? See [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable). One component band (navbar, hero, pricing)? See [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai). For a reusable **web app clone prompt** skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For Cursor, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For Claude Code, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Windsurf or Replit Agent, see [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). For a broader multi-tool UI playbook, see [Clone a web app UI with AI](/blog/clone-web-app-ui-with-ai). More guides live on the [Blog](/blog).",
+        "Before you paste into Lovable, Bolt, or v0, these three guides often sit next to this workflow: [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt) when you need a **lovable.dev to Next.js conversion prompt** into App Router; [How to clone a website with GitHub Copilot (agent mode)](/blog/clone-website-with-github-copilot) when you prefer VS Code’s agent over a hosted builder; and [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools) for stop conditions after the first generation.",
+        "This guide is a paste-and-iterate path for those three builders. Need a **product-spec / PRD** brief before UI generation? See [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). Rebuilding a **shop / storefront** page specifically? See [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable). One component band (navbar, hero, pricing)? See [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai). For a reusable **web app clone prompt** skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Modernizing your own site (not cloning a competitor)? See [Redesign your website with AI](/blog/redesign-website-with-ai-prompt). For Cursor, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For Claude Code, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Windsurf or Replit Agent, see [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). For a broader multi-tool UI playbook, see [Clone a web app UI with AI](/blog/clone-web-app-ui-with-ai). More guides live on the [Blog](/blog).",
       ],
     },
     {
@@ -107,14 +109,24 @@ export const post: BlogPost = {
   ],
   faq: [
     {
-      question: "Can LinkToPrompt generate a prompt aimed at Lovable, Bolt, or v0?",
+      question: "Can LinkToPrompt generate a Bolt.new or Lovable AI builder prompt from a website?",
       answer:
-        "Yes. In the tool, set the target tool to Lovable, Bolt, or v0. The export is still editable markdown—you can paste the same cleaned text into any of the three builders.",
+        "Yes. Paste a public URL, set the target tool to Lovable, Bolt, or v0, and copy the AI-ready markdown (plus an optional full-page screenshot). The same cleaned text pastes into any of the three builders.",
+    },
+    {
+      question: "Is this a Bolt.new / Lovable AI shop builder prompt?",
+      answer:
+        "It can be. Use Rebuild mode on a public shop, collection, or product URL, then paste into Bolt or Lovable with mock products and no live checkout. For a shop-focused checklist, see the online-store guide linked in this article.",
     },
     {
       question: "Do I need the screenshot for Lovable, Bolt, or v0?",
       answer:
         "No. The text prompt is generated on its own. The full-page screenshot is optional visual grounding. If the screenshot is unavailable, continue with the text prompt and note any visual unknowns yourself.",
+    },
+    {
+      question: "How do I turn a Lovable.dev app into a Next.js conversion prompt?",
+      answer:
+        "Generate a Rebuild prompt from the public Lovable preview URL, then follow the Lovable.dev to Next.js guide: paste that brief into Cursor or another agent and ask for an App Router scaffold.",
     },
     {
       question: "Should I use Rebuild or Design mode for these tools?",

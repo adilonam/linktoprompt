@@ -17,7 +17,7 @@ LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy
 ## Pages
 
 - / — Homepage tool, how it works, use cases, FAQ, popular guides
-- /how-it-works — Step-by-step explanation of fetch, extract, generate, optional screenshot
+- /how-it-works — How LinkToPrompt works: paste a URL → AI prompt + screenshot
 - /faq — Frequently asked questions
 - /about — About the product and contact (hello@linktoprompt.com)
 - /privacy — Privacy policy
@@ -27,6 +27,7 @@ LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy
 
 ## Blog posts
 
+- /blog/redesign-website-with-ai-prompt — Redesign your website with AI: old URL → modern rebuild prompt (+ optional screenshot) for v0, Lovable, Bolt, or Cursor
 - /blog/copy-ui-section-from-website-ai — Copy a UI section from any website with AI (navbar, hero, pricing, footer) for Cursor, v0, Lovable, or Bolt
 - /blog/website-to-prd-prompt — Website to PRD: turn any web app URL into a product-spec prompt (+ optional screenshot) for AI builders
 - /blog/clone-website-with-gemini — Clone a website with Gemini / Google AI Studio: URL prompt + optional screenshot → Gemini app, AI Studio, or CLI
@@ -37,12 +38,12 @@ LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy
 - /blog/clone-website-with-windsurf-replit-agent — Clone a website with Windsurf or Replit Agent using a URL-to-prompt (+ optional screenshot)
 - /blog/clone-website-with-claude-code — Clone a website with Claude Code or Windsurf: URL to prompt + screenshot
 - /blog/web-app-clone-prompt-template — Web app clone prompt: a copy-paste template to clone any site with AI
-- /blog/full-page-website-screenshot-free — Screenshot my website free: full-page capture + AI prompt (browser tools + LinkToPrompt)
-- /blog/clone-website-with-cursor — How to clone a website with Cursor (URL prompt + optional screenshot)
-- /blog/website-to-lovable-bolt-v0-prompt — Website to Lovable, Bolt & v0 prompt (+ optional screenshot)
+- /blog/full-page-website-screenshot-free — Screenshot my website free (+ website thumbnail capture): full-page image + AI prompt
+- /blog/clone-website-with-cursor — Cursor clone prompt: copy & clone any website with Cursor (URL prompt + optional screenshot)
+- /blog/website-to-lovable-bolt-v0-prompt — Bolt.new & Lovable AI builder prompt from any website (+ v0)
 - /blog/screenshot-to-prompt-website-rebuild — Screenshot to prompt: pair a full-page capture with AI text
-- /blog/turn-website-into-ai-prompt — How to turn a website into an AI prompt (URL to prompt + screenshot)
-- /blog/clone-web-app-ui-with-ai — Web app clone: copy any UI with AI (prompt + screenshot from a URL)
+- /blog/turn-website-into-ai-prompt — Turn a website into an AI prompt (URL to prompt + screenshot)
+- /blog/clone-web-app-ui-with-ai — Copy any UI / web app clone with AI (prompt + screenshot from a URL)
 - /blog/website-to-prompt-chatgpt-claude — Website to ChatGPT/Claude prompt + screenshot (paste-ready context)
 - /blog/rebuild-landing-page-prompt — Landing page prompt for AI coding tools
 - /blog/copy-website-design-system-ai — Copy website colors, fonts, and spacing with AI (+ screenshot)

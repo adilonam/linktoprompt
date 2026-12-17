@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "Clone a website with GitHub Copilot agent mode in VS Code: paste a URL into LinkToPrompt, copy the prompt (+ optional screenshot), then iterate in Copilot.",
   publishedAt: "2026-12-10",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   keywords: [
     "clone website with GitHub Copilot",
     "GitHub Copilot agent mode",
@@ -24,7 +24,7 @@ export const post: BlogPost = {
       paragraphs: [
         "To **clone a website with GitHub Copilot (agent mode)** using a URL-to-prompt workflow: paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), copy the generated AI-ready text prompt and optional full-page screenshot, then give those artifacts to Copilot in **agent mode** in VS Code and iterate. A bare “clone this site” chat leaves the agent guessing labels and layout; a frozen brief keeps it grounded.",
         "LinkToPrompt fetches public HTML, builds the text prompt with OpenAI, and can show a full-page screenshot from its screenshot API. Screenshots are **not** sent to OpenAI by LinkToPrompt. The screenshot is optional—if capture fails, the **text prompt still works**.",
-        "This guide focuses on GitHub Copilot agent mode in VS Code. For Cursor file @-mentions, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For Claude Code, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Windsurf or Replit Agent, see [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). For Gemini / Google AI Studio, see [Clone a website with Gemini](/blog/clone-website-with-gemini). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Lovable/Bolt/v0 → App Router: [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt).",
+        "This guide focuses on GitHub Copilot agent mode in VS Code. For Cursor file @-mentions, see [Cursor clone prompt](/blog/clone-website-with-cursor). For Claude Code, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Windsurf or Replit Agent, see [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). For Gemini / Google AI Studio, see [Clone a website with Gemini](/blog/clone-website-with-gemini). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Lovable/Bolt/v0 → App Router: [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt). Modernizing your own site? See [Redesign your website with AI](/blog/redesign-website-with-ai-prompt). Extraction basics: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt).",
       ],
     },
     {

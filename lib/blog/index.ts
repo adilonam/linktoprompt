@@ -19,6 +19,7 @@ import { post as rebuildOnlineStoreBoltLovable } from "./posts/rebuild-online-st
 import { post as cloneWebsiteWithGemini } from "./posts/clone-website-with-gemini";
 import { post as websiteToPrdPrompt } from "./posts/website-to-prd-prompt";
 import { post as copyUiSectionFromWebsiteAi } from "./posts/copy-ui-section-from-website-ai";
+import { post as redesignWebsiteWithAiPrompt } from "./posts/redesign-website-with-ai-prompt";
 
 const posts: BlogPost[] = [
   turnWebsiteIntoAiPrompt,
@@ -41,6 +42,7 @@ const posts: BlogPost[] = [
   cloneWebsiteWithGemini,
   websiteToPrdPrompt,
   copyUiSectionFromWebsiteAi,
+  redesignWebsiteWithAiPrompt,
 ];
 
 export function getAllPosts(): BlogPost[] {

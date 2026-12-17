@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "turn-website-into-ai-prompt",
-  title: "How to Turn a Website Into an AI Prompt",
+  title: "Turn a Website Into an AI Prompt (URL to Prompt + Screenshot)",
   description:
-    "How to turn a website into an AI prompt: paste a public URL for structured markdown plus an optional full-page screenshot for ChatGPT, Claude, Cursor, and more.",
+    "Turn any website into an AI prompt: paste a public URL for website-to-prompt markdown plus an optional full-page screenshot—for ChatGPT, Claude, Cursor, and more. Free; text works if capture fails.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   keywords: [
     "turn website into AI prompt",
     "website to prompt",
@@ -23,12 +23,12 @@ export const post: BlogPost = {
   readingTime: "11 min",
   sections: [
     {
-      heading: "Short answer: how to turn a website into an AI prompt",
+      heading: "Short answer: turn a website into an AI prompt (URL → prompt)",
       paragraphs: [
         "Here is **how to turn a website into an AI prompt**: paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)). That **website to prompt** / **URL to prompt** step yields structured, AI-ready markdown—title, sections, CTAs, and layout cues—so you can rebuild or analyze the page without dumping raw HTML. Pick a mode and target tool, then copy the prompt. You also get an **optional full-page screenshot** beside the text; if capture fails, the **text prompt still works**.",
         "When you want an AI model to understand a web page, the instinct is often to paste a screenshot or manually copy visible text. Screenshots lose structure: headings, button labels, and form fields become pixels the model has to guess about. Copy-pasting from the browser gives you fragments with no hierarchy and often includes navigation chrome you do not care about.",
         "Three follow-on playbooks reuse the same export: [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt) when you are moving a builder preview into App Router; [How to clone a website with GitHub Copilot (agent mode)](/blog/clone-website-with-github-copilot) for VS Code agent handoffs; and [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools) for acceptance criteria and stop conditions after extraction.",
-        "For rebuilds that need visual fidelity, pair that markdown with the optional full-page screenshot—covered in [Screenshot to prompt](/blog/screenshot-to-prompt-website-rebuild) and [Screenshot my website free](/blog/full-page-website-screenshot-free). One band only (navbar, hero, pricing)? See [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai). For a reusable **web app clone prompt** skeleton after extraction, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Prefer a product-spec brief first? See [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). For other agent handoffs, see [How to clone a website with Cursor](/blog/clone-website-with-cursor), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), and [Gemini](/blog/clone-website-with-gemini). Browse more workflows on the [Blog](/blog).",
+        "For rebuilds that need visual fidelity, pair that markdown with the optional full-page screenshot—covered in [Screenshot to prompt](/blog/screenshot-to-prompt-website-rebuild) and [Screenshot my website free](/blog/full-page-website-screenshot-free). One band only (navbar, hero, pricing)? See [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai). For a reusable **web app clone prompt** skeleton after extraction, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Prefer a product-spec brief first? See [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). Modernizing your own outdated site? See [Redesign your website with AI](/blog/redesign-website-with-ai-prompt). For other agent handoffs, see [How to clone a website with Cursor](/blog/clone-website-with-cursor), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), and [Gemini](/blog/clone-website-with-gemini). Browse more workflows on the [Blog](/blog).",
       ],
     },
     {
@@ -87,7 +87,7 @@ export const post: BlogPost = {
     {
       heading: "More guides",
       paragraphs: [
-        "Need a reusable skeleton after extraction? See [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Prefer a product-spec brief? See [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). Prefer a structure teardown before coding? See [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Converting a Lovable/Bolt/v0 preview into Next.js? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Rebuilding a shop page? See [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable). One UI band only? See [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai).",
+        "Need a reusable skeleton after extraction? See [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Prefer a product-spec brief? See [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). Prefer a structure teardown before coding? See [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Converting a Lovable/Bolt/v0 preview into Next.js? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Modernizing your own site? See [Redesign your website with AI](/blog/redesign-website-with-ai-prompt). Rebuilding a shop page? See [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable). One UI band only? See [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai).",
         "Agent handoffs: [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), [Gemini / Google AI Studio](/blog/clone-website-with-gemini). Free captures: [Screenshot my website](/blog/full-page-website-screenshot-free). Spec discipline: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Browse the full [Blog](/blog) index.",
       ],
     },
@@ -96,7 +96,12 @@ export const post: BlogPost = {
     {
       question: "How do I turn a website into an AI prompt?",
       answer:
-        "Paste a public URL into LinkToPrompt, choose a mode and target tool, then copy the structured markdown. That website-to-prompt step yields headings, CTAs, layout cues, and copy signals—plus an optional full-page screenshot beside the text.",
+        "Paste a public URL into LinkToPrompt, choose a mode and target tool, then copy the structured markdown. That website-to-prompt / URL-to-prompt step yields headings, CTAs, layout cues, and copy signals—plus an optional full-page screenshot beside the text.",
+    },
+    {
+      question: "What is a website-to-prompt or URL-to-prompt workflow?",
+      answer:
+        "You paste a public page URL, LinkToPrompt fetches the HTML and generates AI-ready markdown (and an optional full-page screenshot). You then paste that frozen brief into ChatGPT, Claude, Cursor, or another tool instead of hoping the model can browse the live link.",
     },
     {
       question: "Does LinkToPrompt give a clone prompt and a screenshot?",

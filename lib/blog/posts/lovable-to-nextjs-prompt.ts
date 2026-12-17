@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "Convert a Lovable, Bolt, or v0 app to Next.js: paste the live URL for an AI prompt plus optional full-page screenshot, then scaffold App Router in Cursor.",
   publishedAt: "2026-12-12",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   keywords: [
     "lovable to next.js",
     "lovable.dev to next.js conversion prompt",
@@ -25,7 +25,7 @@ export const post: BlogPost = {
       paragraphs: [
         "To **convert a Lovable app to Next.js**—or the same flow for Bolt and v0—paste the **deployed public URL** into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)). You get an AI-ready **text prompt** that describes the visible page, plus an **optional full-page screenshot**. Then paste that prompt into Cursor, Claude Code, or another coding agent and ask it to scaffold a **Next.js App Router** project with Tailwind.",
         "This is not an exporter of Lovable/Bolt/v0 source. LinkToPrompt reads **public HTML**, builds a structured brief, and leaves code generation to your agent. If the screenshot is unavailable, the **text prompt still works**.",
-        "Going the other direction—feeding a competitor or marketing URL into Lovable/Bolt/v0—is covered in [Lovable, Bolt & v0 prompt from any website](/blog/website-to-lovable-bolt-v0-prompt). For Cursor file habits, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). Prefer Gemini chat or AI Studio instead of an IDE agent? See [Clone a website with Gemini](/blog/clone-website-with-gemini). Spec discipline after the export: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template).",
+        "Going the other direction—feeding a competitor or marketing URL into Lovable/Bolt/v0—is covered in [Bolt.new & Lovable AI builder prompt from any website](/blog/website-to-lovable-bolt-v0-prompt). For Cursor file habits, see [Cursor clone prompt](/blog/clone-website-with-cursor). Prefer Gemini chat or AI Studio instead of an IDE agent? See [Clone a website with Gemini](/blog/clone-website-with-gemini). Spec discipline after the export: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Modernizing your own live site first? See [Redesign your website with AI](/blog/redesign-website-with-ai-prompt). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template).",
       ],
     },
     {

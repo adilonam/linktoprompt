@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-web-app-ui-with-ai",
-  title: "Web App Clone: Copy Any UI With AI (+ Screenshot)",
+  title: "Copy Any UI / Web App Clone With AI (Prompt + Screenshot)",
   description:
-    "Web app clone / copy any UI with AI: turn a public URL into a rebuild prompt plus optional full-page screenshot for Cursor, Copilot, v0, Lovable, or Bolt.",
+    "Web app clone and copy any UI with AI: turn a public URL into a rebuild prompt plus optional full-page screenshot for Cursor, Copilot, v0, Lovable, or Bolt.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-17",
   keywords: [
     "web app clone",
     "copy any ui",
@@ -30,7 +30,7 @@ export const post: BlogPost = {
         "A **web app clone** that lets you **copy any UI with AI** starts by turning a public URL into a rebuild brief, then pasting that frozen spec into Cursor, GitHub Copilot, v0, Lovable, or Bolt. A vague “make it look like this app” fails because models invent generic cards and layouts; a **URL to prompt** plus optional full-page screenshot gives structure, hierarchy, labels, and visual grounding instead.",
         "Use [LinkToPrompt](https://www.linktoprompt.com/) or [the homepage tool](/#tool) in **Rebuild** mode, edit the markdown, and route it to the generator you already use. You are not asking the AI to browse the live site—you hand it a snapshot of text and layout cues. Download the optional full-page screenshot and attach both when the builder accepts images; if capture fails, the text prompt still works.",
         "Need only a navbar, hero, pricing table, or footer—not the whole screen? Use the section-scoped guide [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai) instead of this full-screen playbook.",
-        "See [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild) and [Screenshot my website free](/blog/full-page-website-screenshot-free). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Prefer a product-spec / PRD brief before UI code? See [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). For Cursor, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For GitHub Copilot agent mode, see [How to clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). For Claude Code, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Windsurf or Replit Agent, see [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). For Lovable, Bolt, and v0, see [Website to Lovable, Bolt & v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). For shop pages, see [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable). For extraction basics, see [How to turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Prefer a structure teardown first? See [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Exporting a builder preview to App Router? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Sharpen stop conditions with [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
+        "See [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild) and [Screenshot my website free](/blog/full-page-website-screenshot-free). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Prefer a product-spec / PRD brief before UI code? See [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). For Cursor, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For GitHub Copilot agent mode, see [How to clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). For Claude Code, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Windsurf or Replit Agent, see [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). For Lovable, Bolt, and v0, see [Bolt.new & Lovable AI builder prompt from any website](/blog/website-to-lovable-bolt-v0-prompt). For shop pages, see [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable). For extraction basics, see [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Prefer a structure teardown first? See [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Exporting a builder preview to App Router? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Sharpen stop conditions with [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
     },
     {
@@ -109,6 +109,11 @@ export const post: BlogPost = {
       question: "What does “web app clone” or “copy any UI” with AI mean here?",
       answer:
         "It means turning a public URL into a rebuild prompt plus optional full-page screenshot, then pasting that frozen brief into Cursor, Copilot, v0, Lovable, or Bolt—not asking the model to browse the live site unaided.",
+    },
+    {
+      question: "Can I copy any UI from a public web app with AI?",
+      answer:
+        "You can generate a structured rebuild prompt from a public URL and use it as a specification aid. LinkToPrompt reads public HTML only; distinctive branding, logos, and protected assets still require your own replacements unless you have rights.",
     },
     {
       question: "Is it legal to clone another site’s UI?",
