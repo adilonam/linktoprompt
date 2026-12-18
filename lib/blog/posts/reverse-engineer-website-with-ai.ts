@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "reverse-engineer-website-with-ai",
-  title:
-    "How to Reverse Engineer a Website With AI: URL to Prompt + Screenshot",
+  title: "Reverse Engineer a Website With AI (Prompt + Screenshot)",
   description:
-    "Reverse engineer a public website with AI—deconstruct layout, components, and CTAs into a written breakdown, then turn it into a rebuild prompt plus optional screenshot.",
+    "Reverse engineer any public site with AI: deconstruct layout, components, and CTAs into a brief, then get a rebuild prompt + optional full-page screenshot for Cursor, v0, or Claude.",
   publishedAt: "2026-12-11",
+  updatedAt: "2026-12-18",
   keywords: [
     "reverse engineer a website with AI",
     "reverse engineer website design",
@@ -72,7 +72,7 @@ export const post: BlogPost = {
         "**Visual reference notes** — Two or three observations from the optional screenshot (alignment, contrast, visual weight). If no screenshot, leave this short.",
         "**Rebuild brief** — One paragraph telling the coding tool what to build next (stack, own branding, mock data, non-goals).",
         "**Constraints** — Match section order and CTA labels from this brief; do not invent pricing, testimonials, ratings, or metrics; replace third-party logos and trademarks with placeholders; end with three to five acceptance checkboxes.",
-        "After you fill the template, paste it into your AI tool. For stop conditions and acceptance criteria, use [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
+        "After you fill the template, paste it into your AI tool. For stop conditions and acceptance criteria, use [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). If your next step is a React / Next.js + Tailwind implementation, pair this teardown with [Website URL to React & Tailwind Code](/blog/url-to-tailwind-react-prompt).",
       ],
       bullets: [
         "Fill from edited LinkToPrompt markdown, not from memory alone",
@@ -85,7 +85,7 @@ export const post: BlogPost = {
       heading: "From written breakdown to rebuild prompt",
       paragraphs: [
         "Once the template is filled, merge the **written teardown** with the **LinkToPrompt export**: keep the export’s section order when it matches the live page, and keep your component names when they are clearer for your stack.",
-        "In Cursor or another coding agent, ask for a short plan that mirrors **Information architecture** and **Component hierarchy**, then implement one band at a time. Attach the optional screenshot in the same turn when the tool accepts images; treat markdown as source of truth for labels and the image for spacing and weight. In v0, Lovable, or Bolt, paste a trimmed brief (hero + one band first). In ChatGPT or Claude, run Context-mode analysis before any code ask. UI rebuild tactics: [Web app clone with AI](/blog/clone-web-app-ui-with-ai).",
+        "In Cursor or another coding agent, ask for a short plan that mirrors **Information architecture** and **Component hierarchy**, then implement one band at a time. Attach the optional screenshot in the same turn when the tool accepts images; treat markdown as source of truth for labels and the image for spacing and weight. In v0, Lovable, or Bolt, paste a trimmed brief (hero + one band first). In ChatGPT or Claude, run Context-mode analysis before any code ask. UI rebuild tactics: [Web app clone with AI](/blog/clone-web-app-ui-with-ai). For a Tailwind-focused stack brief, see [URL to React & Tailwind prompt](/blog/url-to-tailwind-react-prompt).",
       ],
     },
     {
@@ -99,7 +99,7 @@ export const post: BlogPost = {
     {
       heading: "Try the teardown on a real URL",
       paragraphs: [
-        "Open [the homepage tool](/#tool), paste a public reference URL, run **Page as context** or **Rebuild this web app**, download the optional screenshot when it appears, and fill the analysis template before you ask any model for code. Extraction basics: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Design tokens: [Copy a website’s design system with AI](/blog/copy-website-design-system-ai). Image + text: [Screenshot to prompt](/blog/screenshot-to-prompt-website-rebuild). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Agent handoffs: [GitHub Copilot](/blog/clone-website-with-github-copilot), [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). Shop screens: [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable).",
+        "Open [the homepage tool](/#tool), paste a public reference URL, run **Page as context** or **Rebuild this web app**, download the optional screenshot when it appears, and fill the analysis template before you ask any model for code. Extraction basics: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Design tokens: [Copy a website’s design system with AI](/blog/copy-website-design-system-ai). Image + text: [Screenshot to prompt](/blog/screenshot-to-prompt-website-rebuild). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). React + Tailwind handoff: [Website URL to React & Tailwind Code](/blog/url-to-tailwind-react-prompt). Agent handoffs: [GitHub Copilot](/blog/clone-website-with-github-copilot), [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). Shop screens: [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable).",
       ],
     },
   ],

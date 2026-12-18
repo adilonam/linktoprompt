@@ -20,6 +20,7 @@ import { post as cloneWebsiteWithGemini } from "./posts/clone-website-with-gemin
 import { post as websiteToPrdPrompt } from "./posts/website-to-prd-prompt";
 import { post as copyUiSectionFromWebsiteAi } from "./posts/copy-ui-section-from-website-ai";
 import { post as redesignWebsiteWithAiPrompt } from "./posts/redesign-website-with-ai-prompt";
+import { post as urlToTailwindReactPrompt } from "./posts/url-to-tailwind-react-prompt";
 
 const posts: BlogPost[] = [
   turnWebsiteIntoAiPrompt,
@@ -43,6 +44,7 @@ const posts: BlogPost[] = [
   websiteToPrdPrompt,
   copyUiSectionFromWebsiteAi,
   redesignWebsiteWithAiPrompt,
+  urlToTailwindReactPrompt,
 ];
 
 export function getAllPosts(): BlogPost[] {
