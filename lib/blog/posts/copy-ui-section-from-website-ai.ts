@@ -2,10 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "copy-ui-section-from-website-ai",
-  title: "Copy a UI Section From Any Website With AI",
+  title: "Copy Any UI Section From a Website With AI (Prompt + Screenshot)",
   description:
-    "Copy UI from a website with AI—one navbar, hero, pricing table, or footer at a time. Paste a URL for a section prompt plus optional full-page screenshot for Cursor, v0, Lovable, or Bolt.",
+    "Copy any UI / copy a UI section from a website with AI: paste a public URL for a navbar, hero, pricing, or footer prompt plus optional full-page screenshot—for Cursor, v0, Lovable, or Bolt.",
   publishedAt: "2026-12-16",
+  updatedAt: "2026-12-19",
   keywords: [
     "copy any ui",
     "copy ui from website with ai",
@@ -29,7 +30,7 @@ export const post: BlogPost = {
       paragraphs: [
         "To **copy UI from a website with AI** without rebuilding the entire page, scope the job to **one section**—navbar, hero, pricing table, footer, feature grid, or FAQ accordion. Paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), generate an AI-ready **text prompt** plus an **optional full-page screenshot**, then tell Cursor, v0, Lovable, or Bolt which band to implement and what to ignore. If capture fails, the **text prompt still works**.",
         "This is different from a full-screen **web app clone** or a whole **landing page rebuild**. Those guides freeze many regions at once. Here you freeze **one component boundary**, so the model ships a reusable piece instead of a sprawling page draft.",
-        "Full-page clones: [Web app clone: copy any UI with AI](/blog/clone-web-app-ui-with-ai). Conversion landings: [Landing page prompt for AI coding tools](/blog/rebuild-landing-page-prompt). Design tokens only: [Copy website colors and fonts with AI](/blog/copy-website-design-system-ai). Extraction basics: [How to turn a website into an AI prompt](/blog/turn-website-into-ai-prompt).",
+        "Full-page clones: [Web app clone: copy any UI with AI](/blog/clone-web-app-ui-with-ai). Dedicated v0 rebuilds: [Clone a website with v0](/blog/clone-website-with-v0). Conversion landings: [Landing page prompt for AI coding tools](/blog/rebuild-landing-page-prompt). Design tokens only: [Copy website colors and fonts with AI](/blog/copy-website-design-system-ai). Extraction basics: [How to turn a website into an AI prompt](/blog/turn-website-into-ai-prompt).",
       ],
     },
     {
@@ -97,7 +98,7 @@ export const post: BlogPost = {
       heading: "Related workflows",
       paragraphs: [
         "Need the whole screen instead of one band? See [Web app clone: copy any UI with AI](/blog/clone-web-app-ui-with-ai) or the fill-in [web app clone prompt template](/blog/web-app-clone-prompt-template). Prefer a product-spec before UI? See [Website to PRD](/blog/website-to-prd-prompt).",
-        "Agent handoffs: [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code). Free captures: [Screenshot my website / full-page capture](/blog/full-page-website-screenshot-free). Browse the [Blog](/blog), or open [LinkToPrompt](https://www.linktoprompt.com/) to generate a section prompt now.",
+        "Agent handoffs: [v0](/blog/clone-website-with-v0), [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code). Free captures: [Screenshot my website / full-page capture](/blog/full-page-website-screenshot-free). Browse the [Blog](/blog), or open [LinkToPrompt](https://www.linktoprompt.com/) to generate a section prompt now.",
       ],
     },
   ],
