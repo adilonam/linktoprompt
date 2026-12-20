@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
+import { LogoMark } from "@/components/logo-mark";
 
 const columns = [
   {
@@ -60,7 +60,7 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
         <div>
           <Link href="/" className="inline-flex items-center gap-2.5">
-            <Image src="/logo.png" alt="" width={32} height={32} className="h-8 w-8" />
+            <LogoMark size={32} className="h-8 w-8" />
             <span className="text-lg font-bold">LinkToPrompt</span>
           </Link>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-blue-100/80">

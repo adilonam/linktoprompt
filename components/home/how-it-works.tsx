@@ -1,7 +1,15 @@
 import Link from "next/link";
-import { ArrowRight, ClipboardPaste, Sparkles, Wand2 } from "lucide-react";
+import { ArrowRight, ClipboardPaste, Wand2, type LucideIcon } from "lucide-react";
+import { LogoMark } from "@/components/logo-mark";
 
-const steps = [
+type Step = {
+  title: string;
+  body: string;
+  icon?: LucideIcon;
+  brand?: boolean;
+};
+
+const steps: Step[] = [
   {
     icon: ClipboardPaste,
     title: "Paste any public URL",
@@ -13,7 +21,7 @@ const steps = [
     body: "Rebuild, copy the design, use the page as context, or describe a custom goal. Tune the prompt for ChatGPT, Claude, Cursor, v0, and more.",
   },
   {
-    icon: Sparkles,
+    brand: true,
     title: "Copy a polished prompt",
     body: "Get a ready-to-paste prompt with counts, download, and optional Open in ChatGPT / Claude links when the prompt is short enough.",
   },
@@ -48,7 +56,11 @@ export function HowItWorksSection() {
           >
             <div className="flex items-center gap-3">
               <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-soft-blue text-brand">
-                <step.icon className="h-5 w-5" aria-hidden />
+                {step.brand ? (
+                  <LogoMark size={22} className="h-[22px] w-[22px]" />
+                ) : step.icon ? (
+                  <step.icon className="h-5 w-5" aria-hidden />
+                ) : null}
               </span>
               <span className="text-sm font-semibold text-navy/45">Step {index + 1}</span>
             </div>

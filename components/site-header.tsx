@@ -1,6 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
-import { Sparkles } from "lucide-react";
+import { LogoMark } from "@/components/logo-mark";
 
 const nav = [
   { href: "/how-it-works", label: "How it works" },
@@ -14,12 +13,10 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-blue-100/80 bg-white/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Link href="/" className="flex items-center gap-2.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand">
-          <Image
-            src="/logo.png"
-            alt="LinkToPrompt"
-            width={36}
-            height={36}
+          <LogoMark
+            size={36}
             className="h-9 w-9"
+            alt="LinkToPrompt"
             priority
           />
           <span className="text-lg font-bold tracking-tight text-navy">
@@ -43,7 +40,7 @@ export function SiteHeader() {
           href="/#tool"
           className="inline-flex h-10 items-center gap-1.5 rounded-xl bg-[linear-gradient(135deg,#1D1A49_0%,#3880F4_100%)] px-3.5 text-sm font-semibold text-white shadow-md shadow-blue-500/20 transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
         >
-          <Sparkles className="h-4 w-4" aria-hidden />
+          <LogoMark size={16} padded />
           Try it free
         </Link>
       </div>

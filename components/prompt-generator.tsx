@@ -10,7 +10,6 @@ import {
   ImageIcon,
   Loader2,
   Maximize2,
-  Sparkles,
   X,
 } from "lucide-react";
 import {
@@ -25,6 +24,7 @@ import {
   type OutputLanguage,
   type TargetTool,
 } from "@/lib/config";
+import { LogoMark } from "@/components/logo-mark";
 import { Button } from "@/components/ui/button";
 import { cn, countWords, parseHttpUrl } from "@/lib/utils";
 
@@ -270,8 +270,8 @@ export function PromptGenerator() {
 
       <div className="relative">
         <div className="mb-6 flex items-start gap-3">
-          <div className="mt-0.5 flex h-10 w-10 items-center justify-center rounded-2xl bg-[linear-gradient(135deg,#1D1A49,#3880F4)] text-white shadow-lg shadow-blue-500/25">
-            <Sparkles className="h-5 w-5" aria-hidden />
+          <div className="mt-0.5 flex h-10 w-10 items-center justify-center rounded-2xl bg-white shadow-lg shadow-blue-500/20 ring-1 ring-blue-100">
+            <LogoMark size={28} className="h-7 w-7" />
           </div>
           <div>
             <h2 id="tool-heading" className="text-xl font-bold text-navy sm:text-2xl">
@@ -424,7 +424,7 @@ export function PromptGenerator() {
               </>
             ) : (
               <>
-                <Sparkles className="h-4 w-4" aria-hidden />
+                <LogoMark size={16} padded />
                 Generate prompt
               </>
             )}
