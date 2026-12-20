@@ -66,9 +66,9 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={jsonLd} />
-      <section className="relative overflow-hidden border-b border-blue-100 bg-[radial-gradient(ellipse_at_top,_#EEF4FE_0%,_#ffffff_55%)]">
+      <section className="relative overflow-hidden bg-[radial-gradient(ellipse_140%_90%_at_50%_-10%,_#EEF4FE_0%,_#f7f9fd_42%,_#ffffff_78%)]">
         <div
-          className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-[linear-gradient(135deg,rgba(29,26,73,0.08),rgba(56,128,244,0.12))] animate-soft-pulse"
+          className="pointer-events-none absolute inset-x-0 top-0 h-[32rem] bg-[linear-gradient(180deg,rgba(56,128,244,0.12)_0%,rgba(29,26,73,0.05)_45%,transparent_100%)] animate-soft-pulse"
           aria-hidden
         />
         <div className="relative mx-auto max-w-6xl px-4 pb-16 pt-12 sm:px-6 lg:pb-20 lg:pt-16">
@@ -78,10 +78,9 @@ export default function HomePage() {
               LinkToPrompt
             </p>
             <h1 className="animate-fade-up-delay mt-3 text-4xl font-extrabold tracking-tight text-navy sm:text-5xl lg:text-[3.35rem] lg:leading-[1.08]">
-              LinkToPrompt: turn any website link into an AI prompt + full-page
-              screenshot
+              Turn any website link into an AI prompt
             </h1>
-            <p className="animate-fade-up-delay-2 mx-auto mt-4 max-w-2xl text-base leading-relaxed text-navy/70 sm:text-lg">
+            <p className="animate-fade-up-delay-2 mx-auto mt-8 max-w-2xl text-base leading-relaxed text-navy/70 sm:mt-10 sm:text-lg">
               Paste a public website URL into Link to Prompt, choose rebuild,
               design, context, or custom — then copy an AI-ready text prompt and
               an optional full-page screenshot into ChatGPT, Claude, Cursor, v0,

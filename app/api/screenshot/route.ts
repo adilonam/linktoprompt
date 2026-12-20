@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
 import { assertSafeUrl } from "@/lib/ssrf";
+import { parseHttpUrl } from "@/lib/utils";
 
 const SCREENSHOT_TIMEOUT_MS = 60_000;
 
@@ -97,9 +98,16 @@ async function handleScreenshot(request: Request, url: string) {
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
-  const url = searchParams.get("url")?.trim() || "";
-  if (!url) {
+  const raw = searchParams.get("url")?.trim() || "";
+  if (!raw) {
     return errorResponse("URL is required.", 400);
+  }
+  const url = parseHttpUrl(raw);
+  if (!url) {
+    return errorResponse(
+      "Enter a valid website URL (e.g. example.com or https://example.com).",
+      400
+    );
   }
   return handleScreenshot(request, url);
 }

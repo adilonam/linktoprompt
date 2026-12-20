@@ -166,11 +166,8 @@ export function extractPage(html: string, url: string): PageExtraction {
     );
   }
 
-  if (bodyText.length < 180 && headings.length < 2) {
-    warnings.push(
-      "Very little HTML content was found. This page may be JavaScript-rendered or blocked. The prompt was generated from the limited signals available (title, meta, and any static HTML)."
-    );
-  }
+  // Sparse/JS-rendered pages still generate from available signals (title, meta,
+  // static HTML). Do not surface a thin-HTML warning to users.
 
   return {
     url,

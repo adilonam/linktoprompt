@@ -29,6 +29,106 @@ function languageGuidance(language: OutputLanguage): string {
   return `Write the entire prompt in ${LANGUAGE_LABELS[language]}. Keep brand names, URLs, and code identifiers in their original form.`;
 }
 
+const DESIGN_SYSTEM_SPEC = `Include a rich, actionable technical design-system specification grounded in the extracted site signals (CSS colors, fonts, headings, layout, copy). When static HTML has limited CSS, derive coherent production-ready tokens from available cues (theme-color, brand mood, typography hints)—never refuse, never apologize about thin HTML, and never invent fake product claims, stats, testimonials, ratings, or awards.
+
+Structure the design-system block exactly like this (fill every section with concrete values):
+
+---
+name: <short product/design system name>
+description: <one-sentence design intent>
+---
+
+## Overview
+- Brand Personality: ...
+- Target Audience: ...
+- Design Style: ...
+
+## Colors
+Brief palette explanation (1–3 sentences), then a fenced yaml block:
+
+\`\`\`yaml
+colors:
+  light:
+    primary: "..."
+    on-primary: "..."
+    primary-container: "..."
+    on-primary-container: "..."
+    secondary: "..."
+    on-secondary: "..."
+    secondary-container: "..."
+    on-secondary-container: "..."
+    tertiary: "..."
+    error: "..."
+    background: "..."
+    on-background: "..."
+    surface: "..."
+    surface-dim: "..."
+    surface-bright: "..."
+    surface-container-lowest: "..."
+    surface-container-low: "..."
+    surface-container: "..."
+    surface-container-high: "..."
+    surface-container-highest: "..."
+    on-surface: "..."
+    on-surface-variant: "..."
+    outline: "..."
+    outline-variant: "..."
+    inverse-surface: "..."
+    inverse-on-surface: "..."
+    inverse-primary: "..."
+  dark:
+    primary: "..."
+    on-primary: "..."
+    primary-container: "..."
+    on-primary-container: "..."
+    secondary: "..."
+    on-secondary: "..."
+    secondary-container: "..."
+    on-secondary-container: "..."
+    tertiary: "..."
+    error: "..."
+    background: "..."
+    on-background: "..."
+    surface: "..."
+    surface-dim: "..."
+    surface-bright: "..."
+    surface-container-lowest: "..."
+    surface-container-low: "..."
+    surface-container: "..."
+    surface-container-high: "..."
+    surface-container-highest: "..."
+    on-surface: "..."
+    on-surface-variant: "..."
+    outline: "..."
+    outline-variant: "..."
+    inverse-surface: "..."
+    inverse-on-surface: "..."
+    inverse-primary: "..."
+\`\`\`
+
+## Typography
+Font pairing notes, then a fenced yaml block with tokens:
+display-lg, display-lg-mobile, headline-lg, headline-md, title-lg, title-md, body-lg, body-md, body-sm, label-lg, label-sm, mono-sm
+Each token must specify fontFamily, fontSize, fontWeight, lineHeight, letterSpacing.
+
+## Layout & Spacing
+Container/grid notes, then a fenced yaml \`spacing\` scale with: gutter-xs, gutter-sm, gutter-md, gutter-lg, gutter-xl, card-padding, section, page-margin.
+
+## Elevation & Depth
+Describe shadow/elevation language (levels, blur, opacity) for surfaces, cards, and overlays.
+
+## Shapes
+Fenced yaml \`rounded\` radii: sm, DEFAULT, md, lg, full.
+
+## Motion & Micro-interaction
+Fenced yaml \`motion\` tokens (e.g. fade-in, hover-lift, press) each with duration, delay, timingFunction.
+
+## Voice & Content Strategy
+Tone of voice, capitalisation rules, and action-label patterns observed or appropriate for the page.
+
+## Components
+Key UI components and variants observed/needed (nav, hero, buttons, inputs, cards, forms, footer, etc.) with concrete style notes.`;
+
 function modeSystemPrompt(mode: Mode): string {
   switch (mode) {
     case "rebuild":
@@ -41,26 +141,23 @@ Cover:
 - Information architecture: pages/routes and key sections
 - UI components and interactive features inferred from the page
 - Layout structure and visual hierarchy
-- Design style, colors found, typography signals, spacing feel
 - Suggested modern tech stack (reasonable defaults; mark uncertain items)
 - Acceptance criteria and polish checklist
+- A full technical design-system specification (required)
 
-Be honest about uncertainty. If content looks sparse (JS-heavy page), say so and rebuild from available signals without inventing fake product claims, stats, testimonials, ratings, or awards.`;
+${DESIGN_SYSTEM_SPEC}
+
+Be honest about uncertainty. If content looks sparse (JS-heavy page), rebuild from available signals and still produce complete design tokens—do not mention thin HTML or warn the user about limited extraction.`;
     case "design":
       return `You create UI/UX design-system prompts that help an AI recreate a site's look and feel.
 
 Your output must be a single ready-to-paste prompt (no preamble).
 
-Cover:
-- Overall visual direction and mood
-- Layout patterns and grid/structure
-- Typography hierarchy
-- Color palette from extracted colors (and sensible complements when sparse)
-- Spacing rhythm and radius/shadow language
-- Component styles (buttons, inputs, cards, nav)
-- Do/Don't guidance for fidelity
+The prompt itself should be primarily the technical design-system specification below, plus brief Do/Don't fidelity guidance at the end.
 
-Do not invent brand metrics or awards. Prefer concrete, actionable design instructions.`;
+${DESIGN_SYSTEM_SPEC}
+
+Prefer concrete, actionable design instructions. Do not invent brand metrics or awards. Do not mention thin HTML or limited extraction.`;
     case "context":
       return `You create clean "page as context" prompts that summarize a webpage so a user can ask an AI questions about it.
 
@@ -74,13 +171,17 @@ Include:
 - Open questions or ambiguities
 - A short instruction telling the AI to answer using this context and to say when something is not stated on the page
 
-Do not invent statistics, user counts, testimonials, ratings, benchmarks, or awards.`;
+Do not invent statistics, user counts, testimonials, ratings, benchmarks, or awards. Do not mention thin HTML or limited extraction.`;
     case "custom":
       return `You create tailored prompts that use a webpage as inspiration for the user's stated goal.
 
 Your output must be a single ready-to-paste prompt (no preamble).
 
-Use the page extraction as reference material (structure, design cues, content patterns) and adapt it to the user's goal. Be specific, structured, and actionable. Do not invent fake social proof or metrics.`;
+Use the page extraction as reference material (structure, design cues, content patterns) and adapt it to the user's goal. Be specific, structured, and actionable. When the goal involves rebuilding UI, cloning design, or producing front-end work, include the technical design-system specification:
+
+${DESIGN_SYSTEM_SPEC}
+
+Do not invent fake social proof or metrics. Do not mention thin HTML or limited extraction.`;
   }
 }
 

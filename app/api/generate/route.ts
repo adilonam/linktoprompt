@@ -78,7 +78,9 @@ export async function POST(request: Request) {
 
   const notices = [
     ...(fetchNotice ? [fetchNotice] : []),
-    ...page.warnings,
+    ...page.warnings.filter(
+      (warning) => !/Very little HTML content was found/i.test(warning)
+    ),
   ];
 
   try {

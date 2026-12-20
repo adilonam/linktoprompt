@@ -1,5 +1,9 @@
 import { z } from "zod";
 import { LANGUAGES, MODES, TARGET_TOOLS } from "@/lib/config";
+import { normalizeUserUrl } from "@/lib/utils";
+
+const INVALID_URL_MESSAGE =
+  "Enter a valid website URL (e.g. example.com or https://example.com)";
 
 export const generateRequestSchema = z.object({
   url: z
@@ -7,17 +11,20 @@ export const generateRequestSchema = z.object({
     .trim()
     .min(1, "URL is required")
     .max(2048, "URL is too long")
-    .url("Enter a valid URL")
+    .transform((value) => normalizeUserUrl(value))
     .refine(
       (value) => {
         try {
           const parsed = new URL(value);
-          return parsed.protocol === "http:" || parsed.protocol === "https:";
+          return (
+            (parsed.protocol === "http:" || parsed.protocol === "https:") &&
+            Boolean(parsed.hostname)
+          );
         } catch {
           return false;
         }
       },
-      { message: "Only http and https URLs are allowed" }
+      { message: INVALID_URL_MESSAGE }
     ),
   mode: z.enum(MODES),
   targetTool: z.enum(TARGET_TOOLS),

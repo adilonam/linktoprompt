@@ -13,6 +13,34 @@ export function absoluteUrl(path = "/"): string {
   return `${base}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
+/**
+ * Trim whitespace and prepend https:// when the user pasted a bare domain
+ * or path (e.g. example.com, www.example.com/pricing) without a scheme.
+ * Leaves http(s) and other explicit schemes untouched.
+ */
+export function normalizeUserUrl(raw: string): string {
+  const trimmed = raw.trim();
+  if (!trimmed) return trimmed;
+  if (/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(trimmed)) return trimmed;
+  return `https://${trimmed}`;
+}
+
+/** Returns a normalized http(s) URL, or null when the input is not usable. */
+export function parseHttpUrl(raw: string): string | null {
+  const normalized = normalizeUserUrl(raw);
+  if (!normalized) return null;
+  try {
+    const parsed = new URL(normalized);
+    if (parsed.protocol !== "http:" && parsed.protocol !== "https:") {
+      return null;
+    }
+    if (!parsed.hostname) return null;
+    return parsed.toString();
+  } catch {
+    return null;
+  }
+}
+
 export function countWords(text: string): number {
   const trimmed = text.trim();
   if (!trimmed) return 0;

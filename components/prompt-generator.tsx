@@ -26,12 +26,18 @@ import {
   type TargetTool,
 } from "@/lib/config";
 import { Button } from "@/components/ui/button";
-import { cn, countWords } from "@/lib/utils";
+import { cn, countWords, parseHttpUrl } from "@/lib/utils";
 
 type GenerateMeta = {
   notices: string[];
   page?: { title: string; url: string; stats: Record<string, number> };
 };
+
+const HIDDEN_NOTICE_RE = /Very little HTML content was found/i;
+
+function visibleNotices(notices: string[] | undefined): string[] {
+  return (notices || []).filter((notice) => !HIDDEN_NOTICE_RE.test(notice));
+}
 
 function buildScreenshotSrc(targetUrl: string) {
   const params = new URLSearchParams({
@@ -122,12 +128,21 @@ export function PromptGenerator() {
     setError(null);
     setNotices([]);
     setPrompt("");
-    setLoading(true);
     setLightboxOpen(false);
+
+    const normalizedUrl = parseHttpUrl(url);
+    if (!normalizedUrl) {
+      setError(
+        "Enter a valid website URL (e.g. example.com or https://example.com)."
+      );
+      return;
+    }
+
+    setLoading(true);
 
     // Kick off screenshot in parallel — never block prompt generation
     if (includeScreenshot) {
-      startScreenshot(url);
+      startScreenshot(normalizedUrl);
     } else {
       setScreenshotUrl(null);
       setActiveScreenshotSrc((previous) => {
@@ -143,7 +158,7 @@ export function PromptGenerator() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          url,
+          url: normalizedUrl,
           mode,
           targetTool,
           language,
@@ -186,7 +201,7 @@ export function PromptGenerator() {
               | { type: "error"; error: string };
 
             if (payload.type === "meta") {
-              setNotices(payload.notices || []);
+              setNotices(visibleNotices(payload.notices));
             } else if (payload.type === "token") {
               assembled += payload.text;
               setPrompt(assembled);
@@ -201,7 +216,7 @@ export function PromptGenerator() {
           notices?: string[];
         } & GenerateMeta;
         setPrompt(data.prompt || "");
-        setNotices(data.notices || []);
+        setNotices(visibleNotices(data.notices));
       }
     } catch (err) {
       setError(err instanceof Error ? err.message : "Something went wrong.");
@@ -277,10 +292,12 @@ export function PromptGenerator() {
             <input
               id="url"
               name="url"
-              type="url"
+              type="text"
               required
               inputMode="url"
-              placeholder="https://example.com"
+              autoComplete="url"
+              spellCheck={false}
+              placeholder="example.com or https://example.com"
               value={url}
               onChange={(e) => setUrl(e.target.value)}
               className="h-12 w-full rounded-xl border border-blue-100 bg-soft-blue/40 px-4 text-navy shadow-inner outline-none transition placeholder:text-navy/35 focus:border-brand focus:ring-2 focus:ring-brand/30"
