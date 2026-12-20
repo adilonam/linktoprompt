@@ -11,7 +11,7 @@ export const HOME_FAQS = [
   {
     question: "Does it run JavaScript on the page?",
     answer:
-      "No. It reads publicly available HTML. JavaScript-heavy apps may return limited content. When that happens, LinkToPrompt still generates the best prompt it can from title, meta tags, and any static HTML it found, and shows a notice.",
+      "No. It reads publicly available HTML. JavaScript-heavy apps may return limited content. When that happens, LinkToPrompt still generates the best prompt it can from title, meta tags, and any static HTML it found.",
   },
   {
     question: "Do you store my URLs or prompts?",

@@ -20,7 +20,7 @@ const EXTRA_FAQS = [
   {
     question: "What if a site blocks scraping?",
     answer:
-      "Some sites block automated fetches or ship almost empty HTML shells. LinkToPrompt shows a notice and still generates the best prompt possible from whatever was available.",
+      "Some sites block automated fetches or ship almost empty HTML shells. LinkToPrompt still generates the best prompt possible from whatever was available.",
   },
   {
     question: "Who processes the page content?",
