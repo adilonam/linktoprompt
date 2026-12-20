@@ -22,6 +22,7 @@ import { post as copyUiSectionFromWebsiteAi } from "./posts/copy-ui-section-from
 import { post as redesignWebsiteWithAiPrompt } from "./posts/redesign-website-with-ai-prompt";
 import { post as urlToTailwindReactPrompt } from "./posts/url-to-tailwind-react-prompt";
 import { post as cloneWebsiteWithV0 } from "./posts/clone-website-with-v0";
+import { post as cloneWebsiteWithLovable } from "./posts/clone-website-with-lovable";
 
 const posts: BlogPost[] = [
   turnWebsiteIntoAiPrompt,
@@ -47,6 +48,7 @@ const posts: BlogPost[] = [
   redesignWebsiteWithAiPrompt,
   urlToTailwindReactPrompt,
   cloneWebsiteWithV0,
+  cloneWebsiteWithLovable,
 ];
 
 export function getAllPosts(): BlogPost[] {

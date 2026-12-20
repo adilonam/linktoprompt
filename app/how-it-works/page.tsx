@@ -169,10 +169,26 @@ export default function HowItWorksPage() {
         <ul className="mt-5 space-y-2 text-navy/70">
           <li>
             <Link
+              href="/blog"
+              className="font-semibold text-brand hover:underline"
+            >
+              All website-to-prompt guides (Blog)
+            </Link>
+          </li>
+          <li>
+            <Link
               href="/blog/turn-website-into-ai-prompt"
               className="font-semibold text-brand hover:underline"
             >
               Turn a website into an AI prompt (URL to prompt + screenshot)
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/blog/clone-website-with-lovable"
+              className="font-semibold text-brand hover:underline"
+            >
+              Clone a website with Lovable (URL → Lovable prompt + screenshot)
             </Link>
           </li>
           <li>
@@ -188,7 +204,7 @@ export default function HowItWorksPage() {
               href="/blog/website-to-lovable-bolt-v0-prompt"
               className="font-semibold text-brand hover:underline"
             >
-              Bolt.new & Lovable AI builder prompt from any website
+              Website to Lovable, Bolt.new, or v0 prompt (+ screenshot)
             </Link>
           </li>
           <li>
@@ -220,7 +236,7 @@ export default function HowItWorksPage() {
               href="/blog/clone-website-with-cursor"
               className="font-semibold text-brand hover:underline"
             >
-              Cursor clone prompt: copy & clone any website
+              Clone a website with Cursor (free URL → prompt + screenshot)
             </Link>
           </li>
           <li>
