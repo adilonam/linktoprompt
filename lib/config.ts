@@ -35,10 +35,17 @@ export const TARGET_TOOLS = [
 
 export const LANGUAGES = [
   "en",
-  "fr",
   "es",
-  "ar",
   "de",
+  "ja",
+  "fr",
+  "pt",
+  "ru",
+  "it",
+  "zh",
+  "nl",
+  "ar",
+  "hi",
 ] as const;
 
 export type Mode = (typeof MODES)[number];
@@ -64,10 +71,17 @@ export const TOOL_LABELS: Record<TargetTool, string> = {
 
 export const LANGUAGE_LABELS: Record<OutputLanguage, string> = {
   en: "English",
-  fr: "French",
   es: "Spanish",
-  ar: "Arabic",
   de: "German",
+  ja: "Japanese",
+  fr: "French",
+  pt: "Portuguese",
+  ru: "Russian",
+  it: "Italian",
+  zh: "Chinese",
+  nl: "Dutch",
+  ar: "Arabic",
+  hi: "Hindi",
 };
 
 /** Approx URL length limit for ChatGPT/Claude query params */

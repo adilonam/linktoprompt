@@ -1,0 +1,84 @@
+import type { ReactNode } from "react";
+import { CONTACT_EMAIL } from "@/lib/config";
+import { getDictionary } from "@/lib/i18n/get-dictionary";
+import { isLocale, type Locale } from "@/lib/i18n/locales";
+import { buildPageMetadata } from "@/lib/i18n/metadata";
+import { notFound } from "next/navigation";
+
+function fill(text: string): ReactNode {
+  if (text.includes("{email}")) {
+    const [before, after = ""] = text.split("{email}");
+    return (
+      <>
+        {before}
+        <a
+          href={`mailto:${CONTACT_EMAIL}`}
+          className="font-semibold text-brand hover:underline"
+        >
+          {CONTACT_EMAIL}
+        </a>
+        {after}
+      </>
+    );
+  }
+  return text;
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale: raw } = await params;
+  if (!isLocale(raw)) return {};
+  const dict = await getDictionary(raw);
+  return buildPageMetadata({
+    locale: raw,
+    path: "/terms",
+    title: dict.terms.metaTitle,
+    description: dict.terms.metaDescription,
+  });
+}
+
+export default async function TermsPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale: raw } = await params;
+  if (!isLocale(raw)) notFound();
+  const locale = raw as Locale;
+  const dict = await getDictionary(locale);
+
+  return (
+    <div className="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20">
+      <p className="text-sm font-semibold uppercase tracking-wider text-brand">
+        {dict.terms.eyebrow}
+      </p>
+      <h1 className="mt-2 text-4xl font-extrabold tracking-tight text-navy">
+        {dict.terms.title}
+      </h1>
+      <p className="mt-3 text-sm text-navy/55">{dict.terms.lastUpdated}</p>
+      <div className="mt-8 space-y-5 leading-relaxed text-navy/75">
+        <p>{dict.terms.intro}</p>
+        {dict.terms.sections.map((section) => (
+          <div key={section.heading}>
+            <h2 className="text-xl font-bold text-navy">{section.heading}</h2>
+            {section.paragraphs?.map((p) => (
+              <p key={p.slice(0, 40)} className="mt-2">
+                {fill(p)}
+              </p>
+            ))}
+            {section.bullets && (
+              <ul className="mt-2 list-disc space-y-2 ps-5">
+                {section.bullets.map((b) => (
+                  <li key={b.slice(0, 40)}>{fill(b)}</li>
+                ))}
+              </ul>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}

@@ -47,8 +47,24 @@ export function countWords(text: string): number {
   return trimmed.split(/\s+/).length;
 }
 
-export function formatDate(iso: string): string {
-  return new Intl.DateTimeFormat("en-US", {
+const DATE_LOCALES: Record<string, string> = {
+  en: "en-US",
+  es: "es-ES",
+  de: "de-DE",
+  ja: "ja-JP",
+  fr: "fr-FR",
+  pt: "pt-BR",
+  ru: "ru-RU",
+  it: "it-IT",
+  zh: "zh-CN",
+  nl: "nl-NL",
+  ar: "ar",
+  hi: "hi-IN",
+};
+
+export function formatDate(iso: string, locale = "en"): string {
+  const tag = DATE_LOCALES[locale] || locale || "en-US";
+  return new Intl.DateTimeFormat(tag, {
     year: "numeric",
     month: "long",
     day: "numeric",

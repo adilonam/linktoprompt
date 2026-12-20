@@ -14,7 +14,7 @@ export async function GET() {
   const posts = getAllPosts();
   const items = posts
     .map((post) => {
-      const link = `${SITE_URL}/blog/${post.slug}`;
+      const link = `${SITE_URL}/en/blog/${post.slug}`;
       return `<item>
   <title>${escapeXml(post.title)}</title>
   <link>${link}</link>
@@ -29,7 +29,7 @@ export async function GET() {
 <rss version="2.0">
   <channel>
     <title>${escapeXml(SITE_NAME)} Blog</title>
-    <link>${SITE_URL}/blog</link>
+    <link>${SITE_URL}/en/blog</link>
     <description>${escapeXml(SITE_DESCRIPTION)}</description>
     ${items}
   </channel>

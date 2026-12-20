@@ -13,10 +13,8 @@ import {
   X,
 } from "lucide-react";
 import {
-  LANGUAGE_LABELS,
   LANGUAGES,
   MAX_OPEN_IN_URL_CHARS,
-  MODE_LABELS,
   MODES,
   TOOL_LABELS,
   TARGET_TOOLS,
@@ -26,6 +24,8 @@ import {
 } from "@/lib/config";
 import { LogoMark } from "@/components/logo-mark";
 import { Button } from "@/components/ui/button";
+import type { Locale } from "@/lib/i18n/locales";
+import type { Dictionary } from "@/lib/i18n/types";
 import { cn, countWords, parseHttpUrl } from "@/lib/utils";
 
 type GenerateMeta = {
@@ -47,11 +47,21 @@ function buildScreenshotSrc(targetUrl: string) {
   return `/api/screenshot?${params.toString()}`;
 }
 
-export function PromptGenerator() {
+type Props = {
+  dict: Dictionary;
+  locale: Locale;
+};
+
+export function PromptGenerator({ dict, locale }: Props) {
+  const t = dict.tool;
   const [url, setUrl] = useState("");
   const [mode, setMode] = useState<Mode>("rebuild");
   const [targetTool, setTargetTool] = useState<TargetTool>("cursor");
-  const [language, setLanguage] = useState<OutputLanguage>("en");
+  const [language, setLanguage] = useState<OutputLanguage>(
+    (LANGUAGES as readonly string[]).includes(locale)
+      ? (locale as OutputLanguage)
+      : "en",
+  );
   const [customGoal, setCustomGoal] = useState("");
   const [prompt, setPrompt] = useState("");
   const [notices, setNotices] = useState<string[]>([]);
@@ -61,7 +71,7 @@ export function PromptGenerator() {
   const [includeScreenshot, setIncludeScreenshot] = useState(true);
   const [screenshotUrl, setScreenshotUrl] = useState<string | null>(null);
   const [activeScreenshotSrc, setActiveScreenshotSrc] = useState<string | null>(
-    null
+    null,
   );
   const [screenshotLoading, setScreenshotLoading] = useState(false);
   const [screenshotError, setScreenshotError] = useState<string | null>(null);
@@ -69,8 +79,11 @@ export function PromptGenerator() {
 
   const chars = prompt.length;
   const words = useMemo(() => countWords(prompt), [prompt]);
-  const canOpenInChat = prompt.length > 0 && prompt.length <= MAX_OPEN_IN_URL_CHARS;
-  const showOutput = Boolean(prompt || loading || screenshotUrl || screenshotLoading || screenshotError);
+  const canOpenInChat =
+    prompt.length > 0 && prompt.length <= MAX_OPEN_IN_URL_CHARS;
+  const showOutput = Boolean(
+    prompt || loading || screenshotUrl || screenshotLoading || screenshotError,
+  );
   const showChatAttachHint =
     includeScreenshot &&
     (targetTool === "chatgpt" || targetTool === "claude") &&
@@ -92,7 +105,6 @@ export function PromptGenerator() {
     setScreenshotError(null);
     setScreenshotLoading(true);
 
-    // Prefetch via fetch so we can surface JSON errors instead of a broken <img>
     void (async () => {
       try {
         const response = await fetch(src);
@@ -103,8 +115,8 @@ export function PromptGenerator() {
           throw new Error(
             data?.error ||
               (response.status === 503
-                ? "Screenshots are not configured"
-                : "Screenshot unavailable")
+                ? t.screenshotsNotConfigured
+                : t.screenshotUnavailable),
           );
         }
         const blob = await response.blob();
@@ -114,9 +126,8 @@ export function PromptGenerator() {
           return objectUrl;
         });
       } catch {
-        // Never surface screenshot failures as a blocking error — prompt still stands alone.
         setActiveScreenshotSrc(null);
-        setScreenshotError("Preview unavailable");
+        setScreenshotError(t.previewUnavailable);
       } finally {
         setScreenshotLoading(false);
       }
@@ -132,15 +143,12 @@ export function PromptGenerator() {
 
     const normalizedUrl = parseHttpUrl(url);
     if (!normalizedUrl) {
-      setError(
-        "Enter a valid website URL (e.g. example.com or https://example.com)."
-      );
+      setError(t.invalidUrl);
       return;
     }
 
     setLoading(true);
 
-    // Kick off screenshot in parallel — never block prompt generation
     if (includeScreenshot) {
       startScreenshot(normalizedUrl);
     } else {
@@ -173,7 +181,7 @@ export function PromptGenerator() {
         const data = (await response.json().catch(() => null)) as {
           error?: string;
         } | null;
-        throw new Error(data?.error || "Generation failed.");
+        throw new Error(data?.error || t.generationFailed);
       }
 
       if (contentType.includes("text/event-stream") && response.body) {
@@ -190,9 +198,7 @@ export function PromptGenerator() {
           buffer = parts.pop() || "";
 
           for (const part of parts) {
-            const line = part
-              .split("\n")
-              .find((l) => l.startsWith("data: "));
+            const line = part.split("\n").find((l) => l.startsWith("data: "));
             if (!line) continue;
             const payload = JSON.parse(line.slice(6)) as
               | { type: "meta"; notices?: string[] }
@@ -219,7 +225,7 @@ export function PromptGenerator() {
         setNotices(visibleNotices(data.notices));
       }
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Something went wrong.");
+      setError(err instanceof Error ? err.message : t.somethingWrong);
     } finally {
       setLoading(false);
     }
@@ -253,6 +259,10 @@ export function PromptGenerator() {
     a.click();
   }
 
+  const modeLabels = t.modes;
+  const toolName =
+    targetTool === "chatgpt" ? "ChatGPT" : targetTool === "claude" ? "Claude" : "";
+
   return (
     <section
       id="tool"
@@ -260,11 +270,11 @@ export function PromptGenerator() {
       aria-labelledby="tool-heading"
     >
       <div
-        className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-brand/10 blur-3xl"
+        className="pointer-events-none absolute -end-16 -top-16 h-48 w-48 rounded-full bg-brand/10 blur-3xl"
         aria-hidden
       />
       <div
-        className="pointer-events-none absolute -bottom-20 -left-10 h-56 w-56 rounded-full bg-navy/10 blur-3xl"
+        className="pointer-events-none absolute -bottom-20 -start-10 h-56 w-56 rounded-full bg-navy/10 blur-3xl"
         aria-hidden
       />
 
@@ -274,20 +284,25 @@ export function PromptGenerator() {
             <LogoMark size={28} className="h-7 w-7" />
           </div>
           <div>
-            <h2 id="tool-heading" className="text-xl font-bold text-navy sm:text-2xl">
-              Paste a link. Get an AI prompt.
+            <h2
+              id="tool-heading"
+              className="text-xl font-bold text-navy sm:text-2xl"
+            >
+              {t.heading}
             </h2>
             <p className="mt-1 text-sm text-navy/65 sm:text-base">
-              Choose a mode, target tool, and language — then copy the result into
-              your favorite AI.
+              {t.subheading}
             </p>
           </div>
         </div>
 
         <form onSubmit={onGenerate} className="space-y-5">
           <div>
-            <label htmlFor="url" className="mb-1.5 block text-sm font-semibold text-navy">
-              Website or web app URL
+            <label
+              htmlFor="url"
+              className="mb-1.5 block text-sm font-semibold text-navy"
+            >
+              {t.urlLabel}
             </label>
             <input
               id="url"
@@ -297,7 +312,7 @@ export function PromptGenerator() {
               inputMode="url"
               autoComplete="url"
               spellCheck={false}
-              placeholder="example.com or https://example.com"
+              placeholder={t.urlPlaceholder}
               value={url}
               onChange={(e) => setUrl(e.target.value)}
               className="h-12 w-full rounded-xl border border-blue-100 bg-soft-blue/40 px-4 text-navy shadow-inner outline-none transition placeholder:text-navy/35 focus:border-brand focus:ring-2 focus:ring-brand/30"
@@ -305,10 +320,12 @@ export function PromptGenerator() {
           </div>
 
           <fieldset>
-            <legend className="mb-1.5 text-sm font-semibold text-navy">Mode</legend>
+            <legend className="mb-1.5 text-sm font-semibold text-navy">
+              {t.modeLabel}
+            </legend>
             <div
               role="tablist"
-              aria-label="Prompt mode"
+              aria-label={t.modeAria}
               className="grid grid-cols-2 gap-2 rounded-2xl bg-soft-blue/70 p-1.5 sm:grid-cols-4"
             >
               {MODES.map((item) => (
@@ -322,10 +339,10 @@ export function PromptGenerator() {
                     "rounded-xl px-2.5 py-2.5 text-left text-xs font-semibold transition sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand",
                     mode === item
                       ? "bg-white text-navy shadow-sm"
-                      : "text-navy/65 hover:text-navy"
+                      : "text-navy/65 hover:text-navy",
                   )}
                 >
-                  {MODE_LABELS[item]}
+                  {modeLabels[item]}
                 </button>
               ))}
             </div>
@@ -337,7 +354,7 @@ export function PromptGenerator() {
                 htmlFor="customGoal"
                 className="mb-1.5 block text-sm font-semibold text-navy"
               >
-                Your goal
+                {t.customGoalLabel}
               </label>
               <textarea
                 id="customGoal"
@@ -346,7 +363,7 @@ export function PromptGenerator() {
                 rows={3}
                 value={customGoal}
                 onChange={(e) => setCustomGoal(e.target.value)}
-                placeholder='e.g. "Write a landing page like this for my bakery"'
+                placeholder={t.customGoalPlaceholder}
                 className="w-full rounded-xl border border-blue-100 bg-soft-blue/40 px-4 py-3 text-navy outline-none transition placeholder:text-navy/35 focus:border-brand focus:ring-2 focus:ring-brand/30"
               />
             </div>
@@ -354,8 +371,11 @@ export function PromptGenerator() {
 
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
-              <label htmlFor="targetTool" className="mb-1.5 block text-sm font-semibold text-navy">
-                Target tool
+              <label
+                htmlFor="targetTool"
+                className="mb-1.5 block text-sm font-semibold text-navy"
+              >
+                {t.targetToolLabel}
               </label>
               <select
                 id="targetTool"
@@ -371,18 +391,23 @@ export function PromptGenerator() {
               </select>
             </div>
             <div>
-              <label htmlFor="language" className="mb-1.5 block text-sm font-semibold text-navy">
-                Output language
+              <label
+                htmlFor="language"
+                className="mb-1.5 block text-sm font-semibold text-navy"
+              >
+                {t.outputLanguageLabel}
               </label>
               <select
                 id="language"
                 value={language}
-                onChange={(e) => setLanguage(e.target.value as OutputLanguage)}
+                onChange={(e) =>
+                  setLanguage(e.target.value as OutputLanguage)
+                }
                 className="h-11 w-full rounded-xl border border-blue-100 bg-white px-3 text-navy outline-none focus:border-brand focus:ring-2 focus:ring-brand/30"
               >
                 {LANGUAGES.map((lang) => (
                   <option key={lang} value={lang}>
-                    {LANGUAGE_LABELS[lang]}
+                    {t.languages[lang] || lang}
                   </option>
                 ))}
               </select>
@@ -398,34 +423,35 @@ export function PromptGenerator() {
                 className="mt-0.5 h-4 w-4 rounded border-navy/30 text-brand focus:ring-brand"
               />
               <span>
-                <span className="font-semibold">Include optional screenshot</span>
+                <span className="font-semibold">{t.includeScreenshotTitle}</span>
                 <span className="mt-0.5 block text-navy/65">
-                  Show a preview of the public page beside your prompt. Generation
-                  never waits on this, and the image is not sent to OpenAI. If the
-                  preview fails, you still get the text prompt.
+                  {t.includeScreenshotBody}
                 </span>
               </span>
             </label>
             {includeScreenshot &&
               (targetTool === "chatgpt" || targetTool === "claude") && (
                 <p className="rounded-xl bg-blue-50 px-3 py-2 text-xs text-navy/70">
-                  Tip: after generating, download the screenshot and paste or attach it
-                  in {targetTool === "chatgpt" ? "ChatGPT" : "Claude"} with the prompt
-                  for better visual results.
+                  {t.chatAttachTip.replace("{tool}", toolName)}
                 </p>
               )}
           </div>
 
-          <Button type="submit" size="lg" className="w-full sm:w-auto" disabled={loading}>
+          <Button
+            type="submit"
+            size="lg"
+            className="w-full sm:w-auto"
+            disabled={loading}
+          >
             {loading ? (
               <>
                 <Loader2 className="h-4 w-4 animate-spin" aria-hidden />
-                Generating…
+                {t.generating}
               </>
             ) : (
               <>
                 <LogoMark size={16} padded />
-                Generate prompt
+                {t.generate}
               </>
             )}
           </Button>
@@ -459,9 +485,13 @@ export function PromptGenerator() {
           <div className="mt-6 grid gap-5 lg:grid-cols-[1.15fr_0.85fr]">
             <div className="space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <p className="text-sm font-semibold text-navy">Generated prompt</p>
+                <p className="text-sm font-semibold text-navy">
+                  {t.generatedPrompt}
+                </p>
                 <p className="text-xs text-navy/55" aria-live="polite">
-                  {chars.toLocaleString()} characters · {words.toLocaleString()} words
+                  {t.charsWords
+                    .replace("{chars}", chars.toLocaleString(locale))
+                    .replace("{words}", words.toLocaleString(locale))}
                 </p>
               </div>
 
@@ -470,21 +500,26 @@ export function PromptGenerator() {
                   className="max-h-[28rem] overflow-auto rounded-2xl border border-blue-100 bg-navy/[0.03] p-4 font-mono text-[13px] leading-relaxed text-navy whitespace-pre-wrap"
                   tabIndex={0}
                 >
-                  {prompt || (loading ? "Streaming prompt…" : "Prompt will appear here.")}
+                  {prompt || (loading ? t.streaming : t.promptPlaceholder)}
                 </pre>
               </div>
 
               <div className="flex flex-wrap gap-2">
-                <Button type="button" onClick={copyPrompt} disabled={!prompt} variant="secondary">
+                <Button
+                  type="button"
+                  onClick={copyPrompt}
+                  disabled={!prompt}
+                  variant="secondary"
+                >
                   {copied ? (
                     <>
                       <Check className="h-4 w-4" aria-hidden />
-                      Copied
+                      {t.copied}
                     </>
                   ) : (
                     <>
                       <Copy className="h-4 w-4" aria-hidden />
-                      Copy
+                      {t.copy}
                     </>
                   )}
                 </Button>
@@ -495,7 +530,7 @@ export function PromptGenerator() {
                   variant="outline"
                 >
                   <Download className="h-4 w-4" aria-hidden />
-                  Download .md
+                  {t.downloadMd}
                 </Button>
                 {canOpenInChat && (
                   <>
@@ -505,7 +540,7 @@ export function PromptGenerator() {
                       rel="noopener noreferrer"
                       className="inline-flex h-11 items-center gap-2 rounded-xl border border-navy/15 px-4 text-sm font-semibold text-navy transition hover:bg-blue-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
                     >
-                      Open in ChatGPT
+                      {t.openChatgpt}
                       <ExternalLink className="h-3.5 w-3.5" aria-hidden />
                     </a>
                     <a
@@ -514,7 +549,7 @@ export function PromptGenerator() {
                       rel="noopener noreferrer"
                       className="inline-flex h-11 items-center gap-2 rounded-xl border border-navy/15 px-4 text-sm font-semibold text-navy transition hover:bg-blue-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
                     >
-                      Open in Claude
+                      {t.openClaude}
                       <ExternalLink className="h-3.5 w-3.5" aria-hidden />
                     </a>
                   </>
@@ -522,18 +557,15 @@ export function PromptGenerator() {
               </div>
 
               {showChatAttachHint && (
-                <p className="text-xs text-navy/60">
-                  Attach the downloaded screenshot in your chat alongside the copied
-                  prompt for stronger visual context.
-                </p>
+                <p className="text-xs text-navy/60">{t.attachHint}</p>
               )}
             </div>
 
-            <aside className="space-y-3" aria-label="Website screenshot">
+            <aside className="space-y-3" aria-label={t.screenshot}>
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <p className="inline-flex items-center gap-1.5 text-sm font-semibold text-navy">
                   <ImageIcon className="h-4 w-4 text-brand" aria-hidden />
-                  Screenshot
+                  {t.screenshot}
                 </p>
               </div>
 
@@ -542,10 +574,13 @@ export function PromptGenerator() {
                   <div
                     className="flex aspect-[16/10] animate-pulse flex-col items-center justify-center gap-2 bg-gradient-to-br from-soft-blue to-blue-100/80 text-sm text-navy/50"
                     aria-busy="true"
-                    aria-label="Loading screenshot"
+                    aria-label={t.capturing}
                   >
-                    <Loader2 className="h-5 w-5 animate-spin text-brand" aria-hidden />
-                    Capturing page…
+                    <Loader2
+                      className="h-5 w-5 animate-spin text-brand"
+                      aria-hidden
+                    />
+                    {t.capturing}
                   </div>
                 )}
 
@@ -558,12 +593,12 @@ export function PromptGenerator() {
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={activeScreenshotSrc}
-                      alt="Screenshot of the analyzed website"
+                      alt={t.screenshotAlt}
                       className="max-h-[28rem] w-full object-cover object-top"
                     />
                     <span className="absolute inset-x-0 bottom-0 flex items-center justify-center gap-1 bg-navy/70 py-2 text-xs font-semibold text-white opacity-0 transition group-hover:opacity-100">
                       <Maximize2 className="h-3.5 w-3.5" aria-hidden />
-                      Open larger view
+                      {t.openLarger}
                     </span>
                   </button>
                 )}
@@ -571,7 +606,7 @@ export function PromptGenerator() {
                 {!screenshotLoading && screenshotError && (
                   <div className="flex aspect-[16/10] flex-col items-center justify-center gap-1 px-4 text-center text-sm text-navy/45">
                     <ImageIcon className="h-5 w-5 text-navy/30" aria-hidden />
-                    <p>Preview unavailable</p>
+                    <p>{t.previewUnavailable}</p>
                   </div>
                 )}
 
@@ -580,15 +615,17 @@ export function PromptGenerator() {
                   !screenshotError &&
                   includeScreenshot && (
                     <div className="flex aspect-[16/10] items-center justify-center text-sm text-navy/45">
-                      Screenshot will appear after you generate.
+                      {t.screenshotAfterGenerate}
                     </div>
                   )}
 
-                {!includeScreenshot && !screenshotLoading && !activeScreenshotSrc && (
-                  <div className="flex aspect-[16/10] items-center justify-center px-4 text-center text-sm text-navy/45">
-                    Enable “Include screenshot with prompt” to capture a preview.
-                  </div>
-                )}
+                {!includeScreenshot &&
+                  !screenshotLoading &&
+                  !activeScreenshotSrc && (
+                    <div className="flex aspect-[16/10] items-center justify-center px-4 text-center text-sm text-navy/45">
+                      {t.enableScreenshot}
+                    </div>
+                  )}
               </div>
 
               <div className="flex flex-wrap gap-2">
@@ -600,7 +637,7 @@ export function PromptGenerator() {
                   size="sm"
                 >
                   <Download className="h-4 w-4" aria-hidden />
-                  Download
+                  {t.download}
                 </Button>
                 {activeScreenshotSrc && (
                   <a
@@ -609,7 +646,7 @@ export function PromptGenerator() {
                     rel="noopener noreferrer"
                     className="inline-flex h-9 items-center gap-2 rounded-xl border border-navy/15 px-3 text-sm font-semibold text-navy transition hover:bg-blue-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
                   >
-                    Open tab
+                    {t.openTab}
                     <ExternalLink className="h-3.5 w-3.5" aria-hidden />
                   </a>
                 )}
@@ -624,7 +661,7 @@ export function PromptGenerator() {
           className="fixed inset-0 z-50 flex items-center justify-center bg-navy/70 p-4 backdrop-blur-sm"
           role="dialog"
           aria-modal="true"
-          aria-label="Screenshot lightbox"
+          aria-label={t.lightboxAria}
           onClick={() => setLightboxOpen(false)}
         >
           <div
@@ -634,15 +671,15 @@ export function PromptGenerator() {
             <button
               type="button"
               onClick={() => setLightboxOpen(false)}
-              className="absolute right-3 top-3 z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-navy/80 text-white transition hover:bg-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
-              aria-label="Close screenshot"
+              className="absolute end-3 top-3 z-10 inline-flex h-9 w-9 items-center justify-center rounded-full bg-navy/80 text-white transition hover:bg-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+              aria-label={t.closeScreenshot}
             >
               <X className="h-4 w-4" />
             </button>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={activeScreenshotSrc}
-              alt="Enlarged website screenshot"
+              alt={t.enlargedAlt}
               className="max-h-[85vh] w-full rounded-xl object-contain"
             />
           </div>

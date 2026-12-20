@@ -1,12 +1,16 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
+import { LocaleLink } from "@/components/i18n/locale-link";
 import { JsonLd } from "@/components/json-ld";
 import type { BlogPost } from "@/lib/blog";
 import { getRelatedPosts } from "@/lib/blog";
+import { getLocalizedPost } from "@/lib/blog/localize";
 import { SITE_NAME, SITE_URL } from "@/lib/config";
+import type { Locale } from "@/lib/i18n/locales";
+import { localePath } from "@/lib/i18n/locales";
+import type { Dictionary } from "@/lib/i18n/types";
 import { absoluteUrl, formatDate } from "@/lib/utils";
 
-function renderInline(text: string): ReactNode[] {
+function renderInline(text: string, locale: Locale): ReactNode[] {
   const nodes: ReactNode[] = [];
   const pattern =
     /(\*\*[^*]+\*\*|\[([^\]]+)\]\((\/#tool|https:\/\/(?:www\.)?linktoprompt\.com(?:\/[^\s)]*)?|\/(?:blog(?:\/[a-z0-9-]+)?|how-it-works|faq|about))\))/g;
@@ -24,19 +28,30 @@ function renderInline(text: string): ReactNode[] {
       nodes.push(
         <strong key={`b-${key++}`} className="font-semibold text-navy">
           {token.slice(2, -2)}
-        </strong>
+        </strong>,
       );
     } else {
       const label = match[2];
-      const href = match[3];
+      const rawHref = match[3];
+      const internalHref = rawHref.startsWith("http")
+        ? (() => {
+            try {
+              const u = new URL(rawHref);
+              return `${u.pathname || "/"}${u.hash || ""}` || "/";
+            } catch {
+              return "/";
+            }
+          })()
+        : rawHref;
       nodes.push(
-        <Link
+        <LocaleLink
           key={`a-${key++}`}
-          href={href}
+          locale={locale}
+          href={internalHref}
           className="font-semibold text-brand hover:underline"
         >
           {label}
-        </Link>
+        </LocaleLink>,
       );
     }
     last = match.index + token.length;
@@ -46,9 +61,18 @@ function renderInline(text: string): ReactNode[] {
   return nodes;
 }
 
-export function BlogArticle({ post }: { post: BlogPost }) {
-  const related = getRelatedPosts(post.slug, 3);
-  const pageUrl = `${SITE_URL}/blog/${post.slug}`;
+type Props = {
+  post: BlogPost;
+  locale: Locale;
+  dict: Dictionary;
+};
+
+export function BlogArticle({ post: rawPost, locale, dict }: Props) {
+  const post = getLocalizedPost(rawPost.slug, locale) ?? rawPost;
+  const related = getRelatedPosts(post.slug, 3).map(
+    (p) => getLocalizedPost(p.slug, locale) ?? p,
+  );
+  const pageUrl = absoluteUrl(localePath(locale, `/blog/${post.slug}`));
 
   const blogPosting = {
     "@context": "https://schema.org",
@@ -57,6 +81,7 @@ export function BlogArticle({ post }: { post: BlogPost }) {
     description: post.description,
     datePublished: post.publishedAt,
     dateModified: post.updatedAt || post.publishedAt,
+    inLanguage: locale,
     author: { "@type": "Organization", name: SITE_NAME },
     publisher: {
       "@type": "Organization",
@@ -71,8 +96,18 @@ export function BlogArticle({ post }: { post: BlogPost }) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
-      { "@type": "ListItem", position: 2, name: "Blog", item: absoluteUrl("/blog") },
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: dict.blog.home,
+        item: absoluteUrl(localePath(locale, "/")),
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: dict.nav.blog,
+        item: absoluteUrl(localePath(locale, "/blog")),
+      },
       { "@type": "ListItem", position: 3, name: post.title, item: pageUrl },
     ],
   };
@@ -96,23 +131,25 @@ export function BlogArticle({ post }: { post: BlogPost }) {
       <JsonLd data={breadcrumbs} />
       {faqLd && <JsonLd data={faqLd} />}
 
-      <nav className="text-sm text-navy/55" aria-label="Breadcrumb">
-        <Link href="/" className="hover:text-brand">
-          Home
-        </Link>
+      <nav className="text-sm text-navy/55" aria-label={dict.blog.breadcrumbAria}>
+        <LocaleLink locale={locale} href="/" className="hover:text-brand">
+          {dict.blog.home}
+        </LocaleLink>
         <span className="mx-2">/</span>
-        <Link href="/blog" className="hover:text-brand">
-          Blog
-        </Link>
+        <LocaleLink locale={locale} href="/blog" className="hover:text-brand">
+          {dict.nav.blog}
+        </LocaleLink>
         <span className="mx-2">/</span>
         <span className="text-navy/80">{post.title}</span>
       </nav>
 
       <header className="mt-6">
         <p className="text-sm text-navy/55">
-          {formatDate(post.publishedAt)}
-          {post.updatedAt ? ` · Updated ${formatDate(post.updatedAt)}` : ""} ·{" "}
-          {post.readingTime} read
+          {formatDate(post.publishedAt, locale)}
+          {post.updatedAt
+            ? ` · ${dict.blog.updated} ${formatDate(post.updatedAt, locale)}`
+            : ""}{" "}
+          · {post.readingTime} {dict.blog.read}
         </p>
         <h1 className="mt-3 text-4xl font-extrabold tracking-tight text-navy sm:text-[2.6rem]">
           {post.title}
@@ -129,13 +166,15 @@ export function BlogArticle({ post }: { post: BlogPost }) {
                 key={paragraph.slice(0, 64)}
                 className="mt-3 leading-relaxed text-navy/75"
               >
-                {renderInline(paragraph)}
+                {renderInline(paragraph, locale)}
               </p>
             ))}
             {section.bullets && section.bullets.length > 0 && (
-              <ul className="mt-3 list-disc space-y-2 pl-5 text-navy/75">
+              <ul className="mt-3 list-disc space-y-2 ps-5 text-navy/75">
                 {section.bullets.map((bullet) => (
-                  <li key={bullet.slice(0, 64)}>{renderInline(bullet)}</li>
+                  <li key={bullet.slice(0, 64)}>
+                    {renderInline(bullet, locale)}
+                  </li>
                 ))}
               </ul>
             )}
@@ -145,7 +184,7 @@ export function BlogArticle({ post }: { post: BlogPost }) {
 
       {post.faq.length > 0 && (
         <section className="mt-14">
-          <h2 className="text-2xl font-bold text-navy">FAQ</h2>
+          <h2 className="text-2xl font-bold text-navy">{dict.blog.faqHeading}</h2>
           <div className="mt-5 space-y-4">
             {post.faq.map((item) => (
               <div
@@ -163,32 +202,31 @@ export function BlogArticle({ post }: { post: BlogPost }) {
       )}
 
       <section className="mt-14 rounded-2xl bg-[linear-gradient(135deg,#1D1A49,#3880F4)] p-7 text-white shadow-lg">
-        <h2 className="text-2xl font-bold">Try LinkToPrompt</h2>
-        <p className="mt-2 text-blue-50/90">
-          Paste a URL and generate a rebuild, design, context, or custom prompt
-          in seconds.
-        </p>
-        <Link
+        <h2 className="text-2xl font-bold">{dict.blog.tryTitle}</h2>
+        <p className="mt-2 text-blue-50/90">{dict.blog.tryBody}</p>
+        <LocaleLink
+          locale={locale}
           href="/#tool"
           className="mt-5 inline-flex h-11 items-center rounded-xl bg-white px-4 text-sm font-semibold text-navy transition hover:bg-blue-50"
         >
-          Open the tool
-        </Link>
+          {dict.blog.openTool}
+        </LocaleLink>
       </section>
 
       {related.length > 0 && (
         <section className="mt-14">
-          <h2 className="text-2xl font-bold text-navy">Related guides</h2>
+          <h2 className="text-2xl font-bold text-navy">{dict.blog.related}</h2>
           <ul className="mt-5 grid gap-4 sm:grid-cols-3">
             {related.map((item) => (
               <li key={item.slug}>
-                <Link
+                <LocaleLink
+                  locale={locale}
                   href={`/blog/${item.slug}`}
                   className="block h-full rounded-2xl border border-blue-100 p-4 transition hover:border-brand/30 hover:shadow-sm"
                 >
                   <p className="font-semibold text-navy">{item.title}</p>
                   <p className="mt-2 text-xs text-navy/55">{item.readingTime}</p>
-                </Link>
+                </LocaleLink>
               </li>
             ))}
           </ul>

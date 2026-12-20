@@ -14,16 +14,22 @@ Canonical site: https://www.linktoprompt.com
 
 LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy pages fully. It does not store URLs, generated prompts, or screenshots server-side. OpenAI processes extracted HTML content to generate the prompt; screenshots are not sent to OpenAI by LinkToPrompt. The text prompt still works if the screenshot is unavailable.
 
+## Locales
+
+Site UI is available in 12 languages under `/{locale}/...` where locale is one of:
+`en`, `es`, `de`, `ja`, `fr`, `pt`, `ru`, `it`, `zh`, `nl`, `ar`, `hi`.
+Default and `x-default` is `en`. Bare paths like `/` and `/blog` permanently redirect to `/en` and `/en/blog`.
+
 ## Pages
 
-- / — Homepage tool, how it works, use cases, FAQ, popular guides
-- /how-it-works — How LinkToPrompt works: paste a URL → AI prompt + screenshot
-- /faq — Frequently asked questions
-- /about — About the product and contact (hello@linktoprompt.com)
-- /privacy — Privacy policy
-- /terms — Terms of service
-- /blog — Guide index (website-to-prompt and screenshot workflows)
-- /blog/rss.xml — RSS feed
+- /en — Homepage tool, how it works, use cases, FAQ, popular guides (also /es, /ar, …)
+- /en/how-it-works — How LinkToPrompt works: paste a URL → AI prompt + screenshot
+- /en/faq — Frequently asked questions
+- /en/about — About the product and contact (hello@linktoprompt.com)
+- /en/privacy — Privacy policy
+- /en/terms — Terms of service
+- /en/blog — Guide index (website-to-prompt and screenshot workflows)
+- /blog/rss.xml — RSS feed (unprefixed)
 
 ## Blog posts
 

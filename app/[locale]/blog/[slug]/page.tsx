@@ -1,0 +1,50 @@
+import { BlogArticle } from "@/components/blog/blog-article";
+import { getAllPosts, getPostBySlug } from "@/lib/blog";
+import { getLocalizedPost } from "@/lib/blog/localize";
+import { getDictionary } from "@/lib/i18n/get-dictionary";
+import { isLocale, LOCALES, type Locale } from "@/lib/i18n/locales";
+import { buildPageMetadata } from "@/lib/i18n/metadata";
+import { notFound } from "next/navigation";
+
+export function generateStaticParams() {
+  const posts = getAllPosts();
+  return LOCALES.flatMap((locale) =>
+    posts.map((post) => ({ locale, slug: post.slug })),
+  );
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; slug: string }>;
+}) {
+  const { locale: raw, slug } = await params;
+  if (!isLocale(raw)) return {};
+  const post = getLocalizedPost(slug, raw);
+  if (!post) return {};
+
+  return buildPageMetadata({
+    locale: raw,
+    path: `/blog/${post.slug}`,
+    title: post.title,
+    description: post.description,
+    keywords: post.keywords,
+    openGraphType: "article",
+    publishedTime: post.publishedAt,
+    modifiedTime: post.updatedAt || post.publishedAt,
+  });
+}
+
+export default async function BlogPostPage({
+  params,
+}: {
+  params: Promise<{ locale: string; slug: string }>;
+}) {
+  const { locale: raw, slug } = await params;
+  if (!isLocale(raw)) notFound();
+  const locale = raw as Locale;
+  const post = getPostBySlug(slug);
+  if (!post) notFound();
+  const dict = await getDictionary(locale);
+  return <BlogArticle post={post} locale={locale} dict={dict} />;
+}

@@ -16,12 +16,14 @@ LinkToPrompt (https://www.linktoprompt.com) turns a public URL into a ready-to-u
 
 Modes: rebuild | design | context | custom  
 Target tools: chatgpt | claude | cursor | v0 | lovable | bolt | generic  
-Languages: en | fr | es | ar | de
+UI locales (12): en | es | de | ja | fr | pt | ru | it | zh | nl | ar | hi — routes under `/{locale}/...`
+Prompt output languages: same 12 codes (see `lib/config.ts` `LANGUAGES`)
 
 ## Architecture
 
 - **Framework**: Next.js App Router, TypeScript, Tailwind CSS v4, pnpm
-- **UI**: `components/` (header, footer, prompt generator, home sections, blog article)
+- **i18n**: `app/[locale]/...` routes; `proxy.ts` redirects bare paths → `/en/...`; dictionaries in `lib/i18n/dictionaries/`; blog overlays in `lib/blog/translations/` with English fallback via `lib/blog/localize.ts`
+- **UI**: `components/` (header, footer, language switcher, prompt generator, home sections, blog article)
 - **API**: `app/api/generate/route.ts`
   - Zod validation (`lib/schema.ts`)
   - SSRF-safe fetch (`lib/ssrf.ts`)
