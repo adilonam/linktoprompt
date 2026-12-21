@@ -11,6 +11,7 @@ Canonical site: https://www.linktoprompt.com
 - Choose a target tool and output language
 - Receive a polished prompt to copy, download as Markdown, or open in ChatGPT/Claude when short enough
 - Capture a full-page screenshot of the public page shown beside the prompt
+- Generated prompts commonly include structured design-system details grounded in extracted site signals: overview (brand personality, audience, design style), color tokens, typography, layout/spacing, elevation, and shapes
 
 LinkToPrompt reads publicly available HTML. It does not execute JavaScript-heavy pages fully. It does not store URLs, generated prompts, or screenshots server-side. OpenAI processes extracted HTML content to generate the prompt; screenshots are not sent to OpenAI by LinkToPrompt. The text prompt still works if the screenshot is unavailable.
 
@@ -33,30 +34,31 @@ Default and `x-default` is `en`. Bare paths like `/` and `/blog` permanently red
 
 ## Blog posts
 
-- /blog/clone-website-with-lovable — Clone a website with Lovable: URL → Lovable Markdown prompt + optional full-page screenshot → section rebuild in lovable.dev
-- /blog/clone-website-with-v0 — Clone a website with v0: URL → v0 Markdown prompt + optional full-page screenshot → Tailwind/shadcn → Next.js
-- /blog/url-to-tailwind-react-prompt — Website URL to React & Tailwind code: AI prompt + optional full-page screenshot for Cursor, v0, Lovable, Bolt, ChatGPT, or Claude
-- /blog/redesign-website-with-ai-prompt — Redesign your website with AI: old URL → modern rebuild prompt (+ optional screenshot) for v0, Lovable, Bolt, or Cursor
-- /blog/copy-ui-section-from-website-ai — Copy any UI section from a website with AI (prompt + screenshot): navbar, hero, pricing, footer for Cursor, v0, Lovable, or Bolt
-- /blog/website-to-prd-prompt — Website to PRD: turn any web app URL into a product-spec prompt (+ optional screenshot) for AI builders
-- /blog/clone-website-with-gemini — Clone a website with Gemini / Google AI Studio: URL prompt + optional screenshot → Gemini app, AI Studio, or CLI
-- /blog/rebuild-online-store-bolt-lovable — Rebuild an online store with Bolt or Lovable: URL prompt + optional screenshot for shop/collection/product pages
-- /blog/lovable-to-nextjs-prompt — Lovable.dev to Next.js: AI prompt workflow (URL prompt + optional screenshot → App Router scaffold)
-- /blog/reverse-engineer-website-with-ai — Reverse engineer a website with AI (prompt + screenshot): structure teardown → rebuild brief
-- /blog/clone-website-with-github-copilot — How to clone a website with GitHub Copilot (agent mode): URL to prompt + optional screenshot
-- /blog/clone-website-with-windsurf-replit-agent — Clone a website with Windsurf or Replit Agent using a URL-to-prompt (+ optional screenshot)
-- /blog/clone-website-with-claude-code — Clone a website with Claude Code: URL prompt + optional full-page screenshot
-- /blog/web-app-clone-prompt-template — Web app clone prompt: a copy-paste template to clone any site with AI
-- /blog/full-page-website-screenshot-free — Full-page website screenshot & thumbnail capture (free): full-page image + AI prompt
-- /blog/clone-website-with-cursor — Clone a website with Cursor (free URL → prompt + optional full-page screenshot)
-- /blog/website-to-lovable-bolt-v0-prompt — Website to Lovable, Bolt.new, or v0 prompt (+ optional full-page screenshot)
-- /blog/screenshot-to-prompt-website-rebuild — Screenshot to prompt: pair a full-page capture with AI text
-- /blog/turn-website-into-ai-prompt — Website to prompt: turn any site into an AI prompt + optional full-page screenshot
-- /blog/clone-web-app-ui-with-ai — Web app clone: copy any UI with AI (rebuild prompt + optional full-page screenshot)
-- /blog/website-to-prompt-chatgpt-claude — Website to ChatGPT/Claude prompt + screenshot (paste-ready context)
-- /blog/rebuild-landing-page-prompt — Landing page prompt for AI coding tools
-- /blog/copy-website-design-system-ai — Copy website colors, fonts, and spacing with AI (+ screenshot)
-- /blog/prompt-engineering-ai-coding-tools — Practical prompt checklist for AI coding tools
+- /en/blog/clone-website-with-bolt — Clone a website with Bolt.new: free URL → Bolt Markdown prompt + optional full-page screenshot → section rebuild in bolt.new
+- /en/blog/clone-website-with-lovable — Clone a website with Lovable: URL → Lovable Markdown prompt + optional full-page screenshot → section rebuild in lovable.dev
+- /en/blog/clone-website-with-v0 — Clone a website with v0: URL → v0 Markdown prompt + optional full-page screenshot → Tailwind/shadcn → Next.js
+- /en/blog/url-to-tailwind-react-prompt — Website URL to React & Tailwind code: AI prompt + optional full-page screenshot for Cursor, v0, Lovable, Bolt, ChatGPT, or Claude
+- /en/blog/redesign-website-with-ai-prompt — Redesign your website with AI: old URL → modern rebuild prompt (+ optional screenshot) for v0, Lovable, Bolt, or Cursor
+- /en/blog/copy-ui-section-from-website-ai — Copy any UI section from a website with AI (prompt + screenshot): navbar, hero, pricing, footer for Cursor, v0, Lovable, or Bolt
+- /en/blog/website-to-prd-prompt — Website to PRD: turn any web app URL into a product-spec prompt (+ optional screenshot) for AI builders
+- /en/blog/clone-website-with-gemini — Clone a website with Gemini / Google AI Studio: URL prompt + optional screenshot → Gemini app, AI Studio, or CLI
+- /en/blog/rebuild-online-store-bolt-lovable — Rebuild an online store with Bolt or Lovable: URL prompt + optional screenshot for shop/collection/product pages
+- /en/blog/lovable-to-nextjs-prompt — Lovable.dev to Next.js: AI prompt workflow (URL prompt + optional screenshot → App Router scaffold)
+- /en/blog/reverse-engineer-website-with-ai — Reverse engineer a website with AI (prompt + screenshot): structure teardown → rebuild brief
+- /en/blog/clone-website-with-github-copilot — How to clone a website with GitHub Copilot (agent mode): URL to prompt + optional screenshot
+- /en/blog/clone-website-with-windsurf-replit-agent — Clone a website with Windsurf or Replit Agent using a URL-to-prompt (+ optional screenshot)
+- /en/blog/clone-website-with-claude-code — Clone a website with Claude Code: URL prompt + optional full-page screenshot
+- /en/blog/web-app-clone-prompt-template — Web app clone prompt: a copy-paste template to clone any site with AI
+- /en/blog/full-page-website-screenshot-free — Full-page website screenshot & thumbnail capture (free): full-page image + AI prompt
+- /en/blog/clone-website-with-cursor — Clone a website with Cursor (free URL → prompt + optional full-page screenshot)
+- /en/blog/website-to-lovable-bolt-v0-prompt — Website to Lovable, Bolt.new, or v0 prompt (+ optional full-page screenshot)
+- /en/blog/screenshot-to-prompt-website-rebuild — Screenshot to prompt: pair a full-page capture with AI text
+- /en/blog/turn-website-into-ai-prompt — Website to prompt: turn any site into an AI prompt + optional full-page screenshot
+- /en/blog/clone-web-app-ui-with-ai — Web app clone: copy any UI with AI (rebuild prompt + optional full-page screenshot)
+- /en/blog/website-to-prompt-chatgpt-claude — Website to ChatGPT/Claude prompt + screenshot (paste-ready context)
+- /en/blog/rebuild-landing-page-prompt — Landing page prompt for AI coding tools
+- /en/blog/copy-website-design-system-ai — Copy website colors, fonts, and spacing with AI (+ screenshot)
+- /en/blog/prompt-engineering-ai-coding-tools — Practical prompt checklist for AI coding tools
 
 ## Accuracy notes
 

@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "reverse-engineer-website-with-ai",
-  title: "Reverse Engineer a Website With AI (Prompt + Screenshot)",
+  title: "Reverse Engineer a Website With AI: Prompt + Full-Page Screenshot",
   description:
-    "Reverse engineer any public site with AI: deconstruct layout, components, and CTAs into a brief, then get a rebuild prompt + optional full-page screenshot for Cursor, v0, or Claude.",
+    "Reverse engineer any public site with AI: deconstruct layout, components, and CTAs into a brief, then get a rebuild prompt plus optional full-page screenshot for Cursor, Bolt, v0, Lovable, or Claude.",
   publishedAt: "2026-12-11",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-21",
   keywords: [
     "reverse engineer a website with AI",
     "reverse engineer website design",
@@ -99,7 +99,7 @@ export const post: BlogPost = {
     {
       heading: "Try the teardown on a real URL",
       paragraphs: [
-        "Open [the homepage tool](/#tool), paste a public reference URL, run **Page as context** or **Rebuild this web app**, download the optional screenshot when it appears, and fill the analysis template before you ask any model for code. Extraction basics: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Design tokens: [Copy a website’s design system with AI](/blog/copy-website-design-system-ai). Image + text: [Screenshot to prompt](/blog/screenshot-to-prompt-website-rebuild). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). React + Tailwind handoff: [Website URL to React & Tailwind Code](/blog/url-to-tailwind-react-prompt). Agent handoffs: [GitHub Copilot](/blog/clone-website-with-github-copilot), [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). Shop screens: [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable).",
+        "Open [the homepage tool](/#tool), paste a public reference URL, run **Page as context** or **Rebuild this web app**, download the optional screenshot when it appears, and fill the analysis template before you ask any model for code. Extraction basics: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Design tokens: [Copy a website’s design system with AI](/blog/copy-website-design-system-ai). Image + text: [Screenshot to prompt](/blog/screenshot-to-prompt-website-rebuild). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). React + Tailwind handoff: [Website URL to React & Tailwind Code](/blog/url-to-tailwind-react-prompt). Builder handoffs: [Bolt.new](/blog/clone-website-with-bolt), [Lovable](/blog/clone-website-with-lovable), [v0](/blog/clone-website-with-v0), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). Shop screens: [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable).",
       ],
     },
   ],

@@ -318,9 +318,10 @@ const en: Dictionary = {
     tryTool: "try the tool",
   },
   howPage: {
-    metaTitle: "How LinkToPrompt Works: Paste a URL → Prompt + Screenshot",
+    metaTitle:
+      "How LinkToPrompt Works: Turn Any URL into an AI Prompt + Screenshot",
     metaDescription:
-      "How LinkToPrompt works step by step: paste any public website URL, get an AI-ready text prompt plus an optional full-page screenshot. Free; the prompt still works if capture fails.",
+      "Turn any public website URL into an AI-ready Markdown prompt plus an optional full-page screenshot—for ChatGPT, Claude, Cursor, Bolt, Lovable, v0, and more. Free; the text prompt still works if capture fails.",
     eyebrow: "Guide",
     title: "How LinkToPrompt works: paste a URL → AI prompt + screenshot",
     intro:
