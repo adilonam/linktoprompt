@@ -234,7 +234,6 @@ const ar: Dictionary = {
     screenshotAfterGenerate: "ستظهر لقطة الشاشة بعد التوليد.",
     enableScreenshot: "فعّل «تضمين لقطة الشاشة مع المطالبة» لالتقاط معاينة.",
     download: "تنزيل",
-    openTab: "فتح في تبويب",
     lightboxAria: "عارض لقطات الشاشة",
     closeScreenshot: "إغلاق لقطة الشاشة",
     enlargedAlt: "لقطة شاشة مكبّرة للموقع",

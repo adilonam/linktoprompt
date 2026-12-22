@@ -233,7 +233,6 @@ const ja: Dictionary = {
     screenshotAfterGenerate: "生成後にスクリーンショットが表示されます。",
     enableScreenshot: "「プロンプトとスクリーンショットを含める」を有効にしてプレビューを取得。",
     download: "ダウンロード",
-    openTab: "タブで開く",
     lightboxAria: "スクリーンショットライトボックス",
     closeScreenshot: "スクリーンショットを閉じる",
     enlargedAlt: "拡大されたウェブサイトのスクリーンショット",

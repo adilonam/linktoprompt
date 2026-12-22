@@ -233,7 +233,6 @@ const zh: Dictionary = {
     screenshotAfterGenerate: "生成后将显示截图。",
     enableScreenshot: "启用「在提示词中包含截图」以捕获预览。",
     download: "下载",
-    openTab: "打开标签页",
     lightboxAria: "截图灯箱",
     closeScreenshot: "关闭截图",
     enlargedAlt: "放大的网站截图",

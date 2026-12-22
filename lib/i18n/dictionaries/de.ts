@@ -237,7 +237,6 @@ const de: Dictionary = {
     enableScreenshot:
       "„Screenshot mit Prompt einbeziehen“ aktivieren, um eine Vorschau zu erfassen.",
     download: "Herunterladen",
-    openTab: "Tab öffnen",
     lightboxAria: "Screenshot-Lightbox",
     closeScreenshot: "Screenshot schließen",
     enlargedAlt: "Vergrößerter Website-Screenshot",

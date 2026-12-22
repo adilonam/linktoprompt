@@ -234,7 +234,6 @@ const en: Dictionary = {
     screenshotAfterGenerate: "Screenshot will appear after you generate.",
     enableScreenshot: "Enable “Include screenshot with prompt” to capture a preview.",
     download: "Download",
-    openTab: "Open tab",
     lightboxAria: "Screenshot lightbox",
     closeScreenshot: "Close screenshot",
     enlargedAlt: "Enlarged website screenshot",

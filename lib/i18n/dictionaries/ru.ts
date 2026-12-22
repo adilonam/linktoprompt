@@ -237,7 +237,6 @@ const ru: Dictionary = {
     enableScreenshot:
       "Включите «Включить скриншот с промптом», чтобы получить превью.",
     download: "Скачать",
-    openTab: "Открыть вкладку",
     lightboxAria: "Просмотр скриншота",
     closeScreenshot: "Закрыть скриншот",
     enlargedAlt: "Увеличенный скриншот сайта",

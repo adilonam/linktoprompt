@@ -237,7 +237,6 @@ const nl: Dictionary = {
     enableScreenshot:
       "Schakel «Screenshot bij prompt opnemen» in om een voorbeeld vast te leggen.",
     download: "Downloaden",
-    openTab: "Tab openen",
     lightboxAria: "Screenshot lightbox",
     closeScreenshot: "Screenshot sluiten",
     enlargedAlt: "Vergrote websitescreenshot",

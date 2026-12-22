@@ -237,7 +237,6 @@ const hi: Dictionary = {
     enableScreenshot:
       "प्रीव्यू के लिए «प्रॉम्प्ट के साथ स्क्रीनशॉट शामिल करें» सक्षम करें।",
     download: "डाउनलोड",
-    openTab: "टैब खोलें",
     lightboxAria: "स्क्रीनशॉट लाइटबॉक्स",
     closeScreenshot: "स्क्रीनशॉट बंद करें",
     enlargedAlt: "बड़ा किया वेबसाइट स्क्रीनशॉट",

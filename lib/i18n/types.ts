@@ -127,7 +127,6 @@ export type Dictionary = {
     screenshotAfterGenerate: string;
     enableScreenshot: string;
     download: string;
-    openTab: string;
     lightboxAria: string;
     closeScreenshot: string;
     enlargedAlt: string;

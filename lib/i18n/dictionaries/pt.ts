@@ -237,7 +237,6 @@ const pt: Dictionary = {
     enableScreenshot:
       "Ative «Incluir captura com o prompt» para obter uma prévia.",
     download: "Baixar",
-    openTab: "Abrir aba",
     lightboxAria: "Visualizador de captura",
     closeScreenshot: "Fechar captura",
     enlargedAlt: "Captura de tela ampliada do site",

@@ -47,6 +47,39 @@ function buildScreenshotSrc(targetUrl: string) {
   return `/api/screenshot?${params.toString()}`;
 }
 
+/** Load an image src (blob/data/http) and return an image/png Blob for clipboard APIs. */
+async function imageSrcToPngBlob(src: string): Promise<Blob> {
+  const response = await fetch(src);
+  if (!response.ok) {
+    throw new Error("Failed to load screenshot for clipboard.");
+  }
+  const blob = await response.blob();
+  if (blob.type === "image/png") return blob;
+
+  const bitmap = await createImageBitmap(blob);
+  try {
+    const canvas = document.createElement("canvas");
+    canvas.width = bitmap.width;
+    canvas.height = bitmap.height;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) throw new Error("Canvas unavailable.");
+    ctx.drawImage(bitmap, 0, 0);
+
+    const pngBlob = await new Promise<Blob>((resolve, reject) => {
+      canvas.toBlob(
+        (result) =>
+          result
+            ? resolve(result)
+            : reject(new Error("PNG conversion failed.")),
+        "image/png",
+      );
+    });
+    return pngBlob;
+  } finally {
+    bitmap.close();
+  }
+}
+
 type Props = {
   dict: Dictionary;
   locale: Locale;
@@ -68,6 +101,7 @@ export function PromptGenerator({ dict, locale }: Props) {
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [screenshotCopied, setScreenshotCopied] = useState(false);
   const [includeScreenshot, setIncludeScreenshot] = useState(true);
   const [screenshotUrl, setScreenshotUrl] = useState<string | null>(null);
   const [activeScreenshotSrc, setActiveScreenshotSrc] = useState<string | null>(
@@ -257,6 +291,26 @@ export function PromptGenerator({ dict, locale }: Props) {
     a.href = activeScreenshotSrc;
     a.download = "linktoprompt-screenshot.jpg";
     a.click();
+  }
+
+  async function copyScreenshot() {
+    if (!activeScreenshotSrc) return;
+    try {
+      if (
+        typeof ClipboardItem === "undefined" ||
+        !navigator.clipboard?.write
+      ) {
+        return;
+      }
+      const pngBlob = await imageSrcToPngBlob(activeScreenshotSrc);
+      await navigator.clipboard.write([
+        new ClipboardItem({ "image/png": pngBlob }),
+      ]);
+      setScreenshotCopied(true);
+      window.setTimeout(() => setScreenshotCopied(false), 2000);
+    } catch {
+      // Unsupported browsers / permission errors — fail quietly.
+    }
   }
 
   const modeLabels = t.modes;
@@ -631,6 +685,25 @@ export function PromptGenerator({ dict, locale }: Props) {
               <div className="flex flex-wrap gap-2">
                 <Button
                   type="button"
+                  onClick={copyScreenshot}
+                  disabled={!activeScreenshotSrc}
+                  variant="outline"
+                  size="sm"
+                >
+                  {screenshotCopied ? (
+                    <>
+                      <Check className="h-4 w-4" aria-hidden />
+                      {t.copied}
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="h-4 w-4" aria-hidden />
+                      {t.copy}
+                    </>
+                  )}
+                </Button>
+                <Button
+                  type="button"
                   onClick={downloadScreenshot}
                   disabled={!activeScreenshotSrc}
                   variant="outline"
@@ -639,17 +712,6 @@ export function PromptGenerator({ dict, locale }: Props) {
                   <Download className="h-4 w-4" aria-hidden />
                   {t.download}
                 </Button>
-                {activeScreenshotSrc && (
-                  <a
-                    href={activeScreenshotSrc}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex h-9 items-center gap-2 rounded-xl border border-navy/15 px-3 text-sm font-semibold text-navy transition hover:bg-blue-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
-                  >
-                    {t.openTab}
-                    <ExternalLink className="h-3.5 w-3.5" aria-hidden />
-                  </a>
-                )}
               </div>
             </aside>
           </div>
