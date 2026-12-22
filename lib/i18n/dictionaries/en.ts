@@ -319,29 +319,26 @@ const en: Dictionary = {
   },
   howPage: {
     metaTitle:
-      "How LinkToPrompt Works: Turn Any URL into an AI Prompt + Screenshot",
+      "How It Works: Free Website-to-Prompt Generator + Full-Page Screenshot",
     metaDescription:
-      "Turn any public website URL into an AI-ready Markdown prompt plus an optional full-page screenshot—for ChatGPT, Claude, Cursor, Bolt, Lovable, v0, and more. Free; the text prompt still works if capture fails.",
+      "Free website-to-prompt generator in 3 steps: paste a public URL → get an AI-ready Markdown prompt + optional full-page screenshot for ChatGPT, Claude, Cursor, v0, Lovable, or Bolt. No account—text prompt still works if capture fails.",
     eyebrow: "Guide",
-    title: "How LinkToPrompt works: paste a URL → AI prompt + screenshot",
+    title:
+      "How LinkToPrompt works: free URL → AI prompt + full-page screenshot",
     intro:
-      "Paste any public website URL: LinkToPrompt fetches the page, builds an AI-ready text prompt with OpenAI, and can show an optional full-page screenshot beside it—so you leave with both a prompt and a visual reference. The screenshot is optional—if capture fails, the text prompt still works. It does not execute page JavaScript, and it does not store your URLs or results.",
+      "LinkToPrompt is a free website-to-prompt generator: paste any public URL, get an AI-ready text prompt plus an optional full-page screenshot beside it. Three steps—paste the link, choose mode/tool/language, generate. The screenshot is optional; if capture fails, the text prompt still works. It does not execute page JavaScript, and it does not store your URLs or results.",
     steps: [
       {
         title: "Paste a public URL",
-        body: "Enter any http(s) website or web app link. LinkToPrompt validates the URL, protects against SSRF, and fetches public HTML with redirects checked at each hop.",
-      },
-      {
-        title: "Extract page signals",
-        body: "Cheerio parses title, meta and OG tags, headings, nav links, buttons, forms, visible text (within a token budget), image alts, colors, and linked fonts.",
+        body: "Enter any http(s) website or web app link. LinkToPrompt validates the URL, protects against SSRF, fetches public HTML with redirects checked at each hop, and extracts page signals (title, headings, CTAs, text, colors, fonts).",
       },
       {
         title: "Choose mode, tool, and language",
-        body: "Pick Rebuild, Copy the design, Page as context, or Custom. Target ChatGPT, Claude, Cursor, v0, Lovable, Bolt, or Generic — and choose an output language.",
+        body: "Pick Rebuild this web app, Copy the design, Page as context, or Custom. Target ChatGPT, Claude, Cursor, v0, Lovable, Bolt, or Generic—and choose an output language.",
       },
       {
-        title: "Generate prompt and optional screenshot",
-        body: "OpenAI turns the extraction into a polished prompt. Copy it, download Markdown, or open it in ChatGPT/Claude when it is short enough for a URL. Optionally capture a full-page screenshot for display and download; the image is not sent to OpenAI, and the text prompt still works if the screenshot is unavailable.",
+        title: "Generate the AI prompt + optional screenshot",
+        body: "OpenAI turns the extraction into a polished Markdown prompt you can copy, download, or open in ChatGPT/Claude when short enough. Optionally capture a full-page screenshot for display and download; the image is not sent to OpenAI, and the text prompt still works if the screenshot is unavailable.",
       },
     ],
     faqs: [
@@ -351,9 +348,9 @@ const en: Dictionary = {
           "Yes. Every run produces an AI-ready text prompt from public HTML. A full-page screenshot is optional and shown beside the prompt when capture succeeds. If the screenshot fails, the text prompt still works.",
       },
       {
-        question: "How does pasting a URL turn into an AI prompt?",
+        question: "How does the free website-to-prompt generator work?",
         answer:
-          "LinkToPrompt validates the public URL, fetches HTML with SSRF checks, extracts page signals (title, headings, CTAs, text, colors, fonts), then OpenAI shapes a polished prompt for your chosen mode and target tool. An optional full-page screenshot is captured separately for display.",
+          "In three steps: paste a public URL, choose mode/tool/language, then generate. LinkToPrompt validates the URL, fetches HTML with SSRF checks, extracts page signals, and OpenAI shapes a polished prompt. An optional full-page screenshot is captured separately for display.",
       },
       {
         question: "Does Link to Prompt store my URL or prompt?",
@@ -376,9 +373,10 @@ const en: Dictionary = {
           "OpenAI processes extracted HTML content to generate the prompt. Optional screenshots are captured through a screenshot service for display only and are not sent to OpenAI by LinkToPrompt.",
       },
     ],
-    howToName: "How to turn a website into an AI prompt with Link to Prompt",
+    howToName:
+      "How to use LinkToPrompt’s free website-to-prompt generator (+ screenshot)",
     howToDescription:
-      "Paste a public URL into LinkToPrompt to extract page signals, generate an AI-ready prompt, and optionally capture a full-page screenshot.",
+      "Three steps: paste a public URL, choose mode and target tool, then generate an AI-ready prompt with an optional full-page screenshot.",
   },
   privacy: {
     metaTitle: "Privacy Policy",

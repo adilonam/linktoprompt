@@ -21,6 +21,7 @@ import { post as websiteToPrdPrompt } from "./posts/website-to-prd-prompt";
 import { post as copyUiSectionFromWebsiteAi } from "./posts/copy-ui-section-from-website-ai";
 import { post as redesignWebsiteWithAiPrompt } from "./posts/redesign-website-with-ai-prompt";
 import { post as urlToTailwindReactPrompt } from "./posts/url-to-tailwind-react-prompt";
+import { post as urlToHtmlCssPrompt } from "./posts/url-to-html-css-prompt";
 import { post as cloneWebsiteWithV0 } from "./posts/clone-website-with-v0";
 import { post as cloneWebsiteWithLovable } from "./posts/clone-website-with-lovable";
 import { post as cloneWebsiteWithBolt } from "./posts/clone-website-with-bolt";
@@ -48,6 +49,7 @@ const posts: BlogPost[] = [
   copyUiSectionFromWebsiteAi,
   redesignWebsiteWithAiPrompt,
   urlToTailwindReactPrompt,
+  urlToHtmlCssPrompt,
   cloneWebsiteWithV0,
   cloneWebsiteWithLovable,
   cloneWebsiteWithBolt,
