@@ -317,15 +317,14 @@ const en: Dictionary = {
     tryTool: "try the tool",
   },
   howPage: {
-    metaTitle:
-      "How It Works: Free Website-to-Prompt Generator + Full-Page Screenshot",
+    metaTitle: "How LinkToPrompt Works: URL to AI Prompt + Screenshot",
     metaDescription:
-      "Free website-to-prompt generator in 3 steps: paste a public URL → get an AI-ready Markdown prompt + optional full-page screenshot for ChatGPT, Claude, Cursor, v0, Lovable, or Bolt. No account—text prompt still works if capture fails.",
+      "How LinkToPrompt works: paste a public URL for an AI-ready prompt and optional full-page screenshot—free, no login; text still works if capture fails.",
     eyebrow: "Guide",
     title:
       "How LinkToPrompt works: free URL → AI prompt + full-page screenshot",
     intro:
-      "LinkToPrompt is a free website-to-prompt generator: paste any public URL, get an AI-ready text prompt plus an optional full-page screenshot beside it. Three steps—paste the link, choose mode/tool/language, generate. The screenshot is optional; if capture fails, the text prompt still works. It does not execute page JavaScript, and it does not store your URLs or results.",
+      "TL;DR — LinkToPrompt is a free website-to-prompt generator: paste any public URL, choose a mode and target tool, and get an AI-ready text prompt plus an optional full-page screenshot. No login. The screenshot is optional; if capture fails, the text prompt still works. It reads public HTML only (not full JS execution) and does not store your URLs, prompts, or screenshots server-side.",
     steps: [
       {
         title: "Paste a public URL",

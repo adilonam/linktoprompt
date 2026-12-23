@@ -25,8 +25,10 @@ import { post as urlToHtmlCssPrompt } from "./posts/url-to-html-css-prompt";
 import { post as cloneWebsiteWithV0 } from "./posts/clone-website-with-v0";
 import { post as cloneWebsiteWithLovable } from "./posts/clone-website-with-lovable";
 import { post as cloneWebsiteWithBolt } from "./posts/clone-website-with-bolt";
+import { post as websiteToFigmaPrompt } from "./posts/website-to-figma-prompt";
 
 const posts: BlogPost[] = [
+  websiteToFigmaPrompt,
   turnWebsiteIntoAiPrompt,
   cloneWebAppUiWithAi,
   websiteToPromptChatgptClaude,
@@ -98,4 +100,4 @@ export function getRelatedPosts(
   return scored.slice(0, limit).map((s) => s.post);
 }
 
-export type { BlogPost, BlogSection, BlogFaq } from "./types";
+export type { BlogPost, BlogSection, BlogFaq, BlogTable } from "./types";

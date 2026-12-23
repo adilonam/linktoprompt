@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-website-with-cursor",
-  title: "Clone a Website With Cursor (Free URL → Prompt + Screenshot)",
+  title: "Clone a Website With Cursor (URL → Prompt + Screenshot)",
   description:
-    "Free URL-to-prompt for Cursor: paste a public website, get AI-ready markdown plus an optional full-page screenshot, save both in-repo, then rebuild one screen with clear acceptance criteria.",
+    "Clone a website in Cursor: free URL-to-prompt plus optional full-page screenshot—save both in-repo, then rebuild one screen with clear acceptance checks.",
   publishedAt: "2026-12-05",
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-23",
   keywords: [
     "how to clone a website with Cursor",
     "clone website with Cursor",
@@ -24,12 +24,12 @@ export const post: BlogPost = {
   readingTime: "11 min",
   sections: [
     {
-      heading: "Short answer: free URL → Cursor prompt (+ full-page screenshot)",
+      heading: "TL;DR: free URL → Cursor prompt (+ full-page screenshot)",
       paragraphs: [
-        "To **clone a website with Cursor** (UI rebuild—not `git clone`), paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) / [the homepage tool](/#tool), choose **Rebuild** (or **Design**), set the target to **Cursor**, and generate a **free URL-to-prompt** brief plus an **optional full-page screenshot**. Save both in-repo, @-mention them, and rebuild one screen with clear acceptance criteria. Asking Cursor to “clone this website” from a bare URL usually fails—the agent fills gaps with generic layouts.",
-        "You get an AI-ready text prompt from public HTML via OpenAI, plus an optional full-page screenshot you can download. The screenshot is **not** sent to OpenAI by LinkToPrompt; if the image is unavailable, the **text prompt still works**.",
-        "Pair this Cursor path with related briefs that share the same LinkToPrompt export: [How to clone a website with GitHub Copilot (agent mode)](/blog/clone-website-with-github-copilot) when teammates use VS Code; [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools) for acceptance criteria and stop conditions; and [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt) when a hosted preview must become App Router.",
-        "This guide is Cursor-specific: files to create, how to @-mention the reference, and iteration rules. Prefer a product-spec brief before coding? See [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). For Claude Code or Windsurf, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Gemini / Google AI Studio, see [Clone a website with Gemini](/blog/clone-website-with-gemini). One section only? See [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai). For a reusable clone-prompt template, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For multi-tool UI cloning, see [Copy any UI / web app clone with AI](/blog/clone-web-app-ui-with-ai). For Lovable/Bolt/v0 paste steps, see [Website to Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). For free URL or browser full-page captures, see [Screenshot my website free](/blog/full-page-website-screenshot-free). More on the [Blog](/blog).",
+        "**TL;DR —** To **clone a website with Cursor** (UI rebuild—not `git clone`), paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) / [the homepage tool](/#tool), choose **Rebuild** (or **Design**), set the target to **Cursor**, and generate a **free URL-to-prompt** brief plus an **optional full-page screenshot**. Save both in-repo, @-mention them, and rebuild one screen with clear acceptance criteria. Asking Cursor to “clone this website” from a bare URL usually fails—the agent fills gaps with generic layouts. If the image is unavailable, the **text prompt still works**.",
+        "You get an AI-ready text prompt from public HTML via OpenAI, plus an optional full-page screenshot you can download. The screenshot is **not** sent to OpenAI by LinkToPrompt.",
+        "Prefer Figma Make / wireframes instead of code? See [Website URL to Figma prompt](/blog/website-to-figma-prompt). Multi-tool UI playbook: [Copy any UI / web app clone with AI](/blog/clone-web-app-ui-with-ai). Lovable/Bolt/v0 paste steps: [Website to Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt).",
+        "Related agent paths: [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Gemini](/blog/clone-website-with-gemini). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Product-spec first: [Website to PRD](/blog/website-to-prd-prompt). One section: [Copy a UI section](/blog/copy-ui-section-from-website-ai). More on the [Blog](/blog).",
       ],
     },
     {
@@ -91,8 +91,8 @@ export const post: BlogPost = {
     {
       heading: "Related workflows",
       paragraphs: [
-        "Prefer other agents? See [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), or [Gemini / Google AI Studio](/blog/clone-website-with-gemini). Building in Lovable, Bolt, or v0? See [Website to Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). Moving a Lovable/Bolt/v0 preview into App Router? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Modernizing your own site? See [Redesign your website with AI](/blog/redesign-website-with-ai-prompt).",
-        "Start with a fill-in skeleton in [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template), or a structure teardown in [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Spec checklist (stop conditions, non-goals, acceptance criteria): [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Free captures: [Screenshot my website free](/blog/full-page-website-screenshot-free). Browse the [Blog](/blog).",
+        "Prefer other agents? See [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), or [Gemini / Google AI Studio](/blog/clone-website-with-gemini). Building in Lovable, Bolt, or v0? See [Website to Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). Figma / wireframe path: [Website URL to Figma prompt](/blog/website-to-figma-prompt). Multi-tool UI clone: [Copy any UI with AI](/blog/clone-web-app-ui-with-ai). Moving a Lovable/Bolt/v0 preview into App Router? See [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt).",
+        "Start with a fill-in skeleton in [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template), or a structure teardown in [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Free captures: [Screenshot my website free](/blog/full-page-website-screenshot-free). Browse the [Blog](/blog).",
       ],
     },
   ],

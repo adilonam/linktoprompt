@@ -178,6 +178,41 @@ export function BlogArticle({ post: rawPost, locale, dict }: Props) {
                 ))}
               </ul>
             )}
+            {section.table && (
+              <div className="mt-4 overflow-x-auto">
+                <table className="w-full min-w-[36rem] border-collapse text-sm text-navy/80">
+                  <thead>
+                    <tr className="border-b border-blue-100 bg-soft-blue/50 text-left">
+                      {section.table.headers.map((header) => (
+                        <th
+                          key={header}
+                          className="px-3 py-2 font-semibold text-navy"
+                        >
+                          {header}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {section.table.rows.map((row) => (
+                      <tr
+                        key={row.join("|").slice(0, 80)}
+                        className="border-b border-blue-50 align-top"
+                      >
+                        {row.map((cell, cellIndex) => (
+                          <td
+                            key={`${cell.slice(0, 32)}-${cellIndex}`}
+                            className="px-3 py-2 leading-relaxed"
+                          >
+                            {renderInline(cell, locale)}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
           </section>
         ))}
       </div>

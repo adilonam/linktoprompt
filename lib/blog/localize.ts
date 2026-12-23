@@ -33,6 +33,7 @@ function mergeSections(
       heading: patch.heading ?? section.heading,
       paragraphs,
       bullets,
+      table: section.table,
     };
   });
 }

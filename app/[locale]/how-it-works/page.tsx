@@ -10,6 +10,8 @@ import { notFound } from "next/navigation";
 
 const GUIDE_SLUGS = [
   "turn-website-into-ai-prompt",
+  "clone-web-app-ui-with-ai",
+  "website-to-figma-prompt",
   "url-to-html-css-prompt",
   "url-to-tailwind-react-prompt",
   "clone-website-with-bolt",

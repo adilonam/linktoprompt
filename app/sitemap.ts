@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
   const latestPost =
     posts[0]?.updatedAt || posts[0]?.publishedAt || "2026-12-04";
-  const sitePagesUpdated = "2026-12-20";
+  const sitePagesUpdated = "2026-12-23";
 
   const staticBare = [
     "/",
