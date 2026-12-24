@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "reverse-engineer-website-with-ai",
-  title: "Reverse Engineer a Website With AI: Prompt + Full-Page Screenshot",
+  title: "Reverse Engineer a Website With AI (Prompt + Screenshot)",
   description:
-    "Reverse engineer any public site with AI: deconstruct layout, components, and CTAs into a brief, then get a rebuild prompt plus optional full-page screenshot for Cursor, Bolt, v0, Lovable, or Claude.",
+    "Reverse engineer any public site with AI: teardown/rebuild prompt plus optional full-page screenshot—free, no login—for Cursor, Bolt, v0, Lovable, or Claude.",
   publishedAt: "2026-12-11",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-24",
   keywords: [
     "reverse engineer a website with AI",
     "reverse engineer website design",
@@ -16,15 +16,16 @@ export const post: BlogPost = {
     "website to AI prompt",
     "rebuild prompt",
     "LinkToPrompt",
+    "full-page screenshot",
   ],
   readingTime: "12 min",
   sections: [
     {
-      heading: "Short answer: reverse engineer structure, then prompt a rebuild",
+      heading:
+        "TL;DR: public URL → teardown brief + rebuild prompt + optional screenshot",
       paragraphs: [
-        "To **reverse engineer a website with AI**, treat the live page as a reference to **analyze**—not a file to steal. Break the public page into layout sections, component hierarchy, navigation, typography/spacing cues, and CTAs; write that breakdown down; then convert it into a rebuild or design prompt for ChatGPT, Claude, Cursor, v0, Lovable, Bolt, or a generic coding agent.",
-        "Paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) or [the homepage tool](/#tool). You get an AI-ready text prompt from public HTML, plus an **optional full-page screenshot** as visual reference. If capture fails, the **text prompt still works**. Pair this path with [Website cloning prompt: free URL to AI prompt + screenshot](/blog/turn-website-into-ai-prompt) and [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild).",
-        "This guide covers **deconstructing a website into components with AI**: what to notice, which LinkToPrompt mode to pick, a copy-paste analysis template, and copyright/trademark boundaries.",
+        "**LinkToPrompt** is a free web tool (no login) that turns any public website URL into an AI-ready text prompt—often including structured design-system details—plus an optional full-page screenshot. To **reverse engineer a website with AI**, treat the live page as a reference to **analyze**, not steal: paste the URL at [LinkToPrompt](https://www.linktoprompt.com/en) or [/#tool](/#tool), deconstruct layout, components, and CTAs, then rebuild in Cursor, Bolt, v0, Lovable, or Claude. If capture fails, the **text prompt still works**.",
+        "Pair this path with [Website cloning prompt: free URL to AI prompt + screenshot](/blog/turn-website-into-ai-prompt), [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild), [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt), and [Web app clone: copy any UI with AI](/blog/clone-web-app-ui-with-ai).",
       ],
     },
     {
@@ -99,7 +100,7 @@ export const post: BlogPost = {
     {
       heading: "Try the teardown on a real URL",
       paragraphs: [
-        "Open [the homepage tool](/#tool), paste a public reference URL, run **Page as context** or **Rebuild this web app**, download the optional screenshot when it appears, and fill the analysis template before you ask any model for code. Extraction basics: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Design tokens: [Copy a website’s design system with AI](/blog/copy-website-design-system-ai). Image + text: [Screenshot to prompt](/blog/screenshot-to-prompt-website-rebuild). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). React + Tailwind handoff: [Website URL to React & Tailwind Code](/blog/url-to-tailwind-react-prompt). Builder handoffs: [Bolt.new](/blog/clone-website-with-bolt), [Lovable](/blog/clone-website-with-lovable), [v0](/blog/clone-website-with-v0), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). Shop screens: [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable).",
+        "Open [the homepage tool](/#tool), paste a public reference URL, run **Page as context** or **Rebuild this web app**, download the optional screenshot when it appears, and fill the analysis template before you ask any model for code. Extraction basics: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Design tokens: [Copy a website’s design system with AI](/blog/copy-website-design-system-ai). Image + text: [Screenshot to prompt](/blog/screenshot-to-prompt-website-rebuild). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). React + Tailwind handoff: [Website URL to React & Tailwind Code](/blog/url-to-tailwind-react-prompt). Full UI rebuilds: [Web app clone / copy any UI](/blog/clone-web-app-ui-with-ai). Builder handoffs: [Bolt.new](/blog/clone-website-with-bolt), [Lovable](/blog/clone-website-with-lovable), [v0](/blog/clone-website-with-v0), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). Shop screens: [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable).",
       ],
     },
   ],
@@ -107,7 +108,12 @@ export const post: BlogPost = {
     {
       question: "How do I reverse engineer a website with AI without copying the brand?",
       answer:
-        "Deconstruct layout, components, navigation, and CTAs into a written brief, then rebuild with your own name, logo, colors, and copy. Use the reference for structure and hierarchy—not for shipping third-party trademarks or lookalike branding.",
+        "Deconstruct layout, components, navigation, and CTAs into a written brief (or a LinkToPrompt Rebuild/Context export), then rebuild with your own name, logo, colors, and copy. Use the reference for structure and hierarchy—not for shipping third-party trademarks or lookalike branding.",
+    },
+    {
+      question: "What is LinkToPrompt?",
+      answer:
+        "LinkToPrompt is a free web tool that turns any public website URL into an AI-ready text prompt (often including structured design-system details) plus an optional full-page screenshot. No login is required, and it does not store URLs, prompts, or screenshots server-side.",
     },
     {
       question: "Which LinkToPrompt mode is best for reverse engineering?",

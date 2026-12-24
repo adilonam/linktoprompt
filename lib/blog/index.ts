@@ -26,8 +26,10 @@ import { post as cloneWebsiteWithV0 } from "./posts/clone-website-with-v0";
 import { post as cloneWebsiteWithLovable } from "./posts/clone-website-with-lovable";
 import { post as cloneWebsiteWithBolt } from "./posts/clone-website-with-bolt";
 import { post as websiteToFigmaPrompt } from "./posts/website-to-figma-prompt";
+import { post as urlToShadcnTailwindPrompt } from "./posts/url-to-shadcn-tailwind-prompt";
 
 const posts: BlogPost[] = [
+  urlToShadcnTailwindPrompt,
   websiteToFigmaPrompt,
   turnWebsiteIntoAiPrompt,
   cloneWebAppUiWithAi,

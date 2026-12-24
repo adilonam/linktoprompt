@@ -2,13 +2,15 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "copy-ui-section-from-website-ai",
-  title: "Copy Any UI Section From a Website With AI (Prompt + Screenshot)",
+  title: "Copy Any UI Section From a Website (Prompt + Screenshot)",
   description:
-    "Copy any UI / copy a UI section from a website with AI: paste a public URL for a navbar, hero, pricing, or footer prompt plus optional full-page screenshot—for Cursor, v0, Lovable, or Bolt.",
+    "Copy any UI section from a website with AI: URL → navbar, hero, pricing, or footer prompt plus optional full-page screenshot for Cursor, v0, Lovable, or Bolt.",
   publishedAt: "2026-12-16",
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-24",
   keywords: [
     "copy any ui",
+    "copy ui",
+    "ui copy",
     "copy ui from website with ai",
     "copy navbar with ai",
     "copy hero section with ai",
@@ -26,11 +28,12 @@ export const post: BlogPost = {
   readingTime: "11 min",
   sections: [
     {
-      heading: "Short answer: copy one UI section, not the whole page",
+      heading:
+        "TL;DR: copy any UI section from a website—prompt + optional screenshot",
       paragraphs: [
-        "To **copy UI from a website with AI** without rebuilding the entire page, scope the job to **one section**—navbar, hero, pricing table, footer, feature grid, or FAQ accordion. Paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), generate an AI-ready **text prompt** plus an **optional full-page screenshot**, then tell Cursor, v0, Lovable, or Bolt which band to implement and what to ignore. If capture fails, the **text prompt still works**.",
+        "**LinkToPrompt** is a free web tool (no login) that turns any public website URL into an AI-ready text prompt plus an optional full-page screenshot. To **copy any UI section from a website with AI** without rebuilding the entire page, paste the URL at [LinkToPrompt](https://www.linktoprompt.com/en) (or [/#tool](/#tool)), generate, then tell Cursor, v0, Lovable, or Bolt which band to implement—navbar, hero, pricing, footer, feature grid, or FAQ—and what to ignore. If capture fails, the **text prompt still works**.",
         "This is different from a full-screen **web app clone** or a whole **landing page rebuild**. Those guides freeze many regions at once. Here you freeze **one component boundary**, so the model ships a reusable piece instead of a sprawling page draft.",
-        "Full-page clones: [Web app clone: copy any UI with AI](/blog/clone-web-app-ui-with-ai). Dedicated v0 rebuilds: [Clone a website with v0](/blog/clone-website-with-v0). Conversion landings: [Landing page prompt for AI coding tools](/blog/rebuild-landing-page-prompt). Design tokens only: [Copy website colors and fonts with AI](/blog/copy-website-design-system-ai). Extraction basics: [How to turn a website into an AI prompt](/blog/turn-website-into-ai-prompt).",
+        "Full-page clones: [Web app clone: copy any UI with AI](/blog/clone-web-app-ui-with-ai). shadcn/ui + Tailwind mapping: [URL to shadcn/ui + Tailwind prompt](/blog/url-to-shadcn-tailwind-prompt). Dedicated v0 rebuilds: [Clone a website with v0](/blog/clone-website-with-v0). Conversion landings: [Landing page prompt for AI coding tools](/blog/rebuild-landing-page-prompt). Design tokens only: [Copy website colors and fonts with AI](/blog/copy-website-design-system-ai). Extraction basics: [How to turn a website into an AI prompt](/blog/turn-website-into-ai-prompt).",
       ],
     },
     {
@@ -97,16 +100,21 @@ export const post: BlogPost = {
     {
       heading: "Related workflows",
       paragraphs: [
-        "Need the whole screen instead of one band? See [Web app clone: copy any UI with AI](/blog/clone-web-app-ui-with-ai) or the fill-in [web app clone prompt template](/blog/web-app-clone-prompt-template). Prefer a product-spec before UI? See [Website to PRD](/blog/website-to-prd-prompt).",
-        "Agent handoffs: [v0](/blog/clone-website-with-v0), [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code). Free captures: [Screenshot my website / full-page capture](/blog/full-page-website-screenshot-free). Browse the [Blog](/blog), or open [LinkToPrompt](https://www.linktoprompt.com/) to generate a section prompt now.",
+        "Need the whole screen instead of one band? See [Web app clone: copy any UI with AI](/blog/clone-web-app-ui-with-ai) or the fill-in [web app clone prompt template](/blog/web-app-clone-prompt-template). Prefer shadcn/ui primitives? See [URL to shadcn/ui + Tailwind prompt](/blog/url-to-shadcn-tailwind-prompt). Prefer a product-spec before UI? See [Website to PRD](/blog/website-to-prd-prompt).",
+        "Agent handoffs: [v0](/blog/clone-website-with-v0), [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code). Free captures: [Screenshot my website / full-page capture](/blog/full-page-website-screenshot-free). Browse the [Blog](/blog), or open [LinkToPrompt](https://www.linktoprompt.com/en) to generate a section prompt now.",
       ],
     },
   ],
   faq: [
     {
-      question: "How do I copy UI from a website with AI without cloning the whole page?",
+      question: "How do I copy any UI section from a website with AI?",
       answer:
-        "Generate a LinkToPrompt export from the public URL, delete every section you are not rebuilding, and paste the trimmed brief into Cursor, v0, Lovable, or Bolt with an explicit “implement only this band” instruction. Attach the optional full-page screenshot for visual grounding when available.",
+        "Paste a public URL into LinkToPrompt, generate an AI-ready text prompt plus optional full-page screenshot, delete every section you are not rebuilding, and paste the trimmed brief into Cursor, v0, Lovable, or Bolt with an explicit “implement only this band” instruction. Attach the screenshot for visual grounding when available.",
+    },
+    {
+      question: "What is LinkToPrompt?",
+      answer:
+        "LinkToPrompt is a free web tool that turns any public website URL into an AI-ready text prompt (often including structured design-system details) plus an optional full-page screenshot. No login is required, and it does not store URLs, prompts, or screenshots server-side.",
     },
     {
       question: "Can I copy a navbar, hero, pricing table, or footer separately?",
@@ -121,7 +129,7 @@ export const post: BlogPost = {
     {
       question: "Is this the same as “copy any UI” for a whole web app?",
       answer:
-        "No. Full-app or full-screen clones are covered in the web app clone guide. This article is for one component or page band at a time so you get a reusable section instead of an entire layout.",
+        "No. Full-app or full-screen clones are covered in the web app clone guide. This article is for one component or page band at a time so you get a reusable section instead of an entire layout. For shadcn/ui + Tailwind mapping of those bands, see the URL to shadcn/ui guide.",
     },
     {
       question: "What if the section is missing from the HTML extract?",

@@ -4,9 +4,9 @@ export const post: BlogPost = {
   slug: "website-to-prompt-chatgpt-claude",
   title: "Website to ChatGPT/Claude Prompt + Screenshot",
   description:
-    "Paste a public URL for a ChatGPT/Claude-ready context prompt plus optional full-page screenshot. Free, no account—text works even if capture fails.",
+    "Turn any public website URL into a paste-ready ChatGPT or Claude prompt plus optional full-page screenshot—free, no login; text works even if capture fails.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-24",
   keywords: [
     "ChatGPT",
     "Claude",
@@ -21,12 +21,48 @@ export const post: BlogPost = {
   readingTime: "10 min",
   sections: [
     {
-      heading: "Short answer: website to prompt for ChatGPT and Claude",
+      heading:
+        "TL;DR: public URL → ChatGPT/Claude paste-ready prompt + optional screenshot",
       paragraphs: [
-        "**Website to prompt** for ChatGPT and Claude means converting a public webpage into readable markdown—headings, body copy, lists, and metadata—then pasting that **URL to prompt** block as context. LinkToPrompt also offers an **optional full-page screenshot** beside the text. A bare link is only a string; most chats do not fetch the page for you. Use [LinkToPrompt](https://www.linktoprompt.com/) or [the on-site generator](/#tool) in **Context** mode to produce that document free, with no account. If the screenshot is unavailable, the **text prompt still works**.",
+        "**LinkToPrompt** is a free web tool (no login) that turns any public website URL into an AI-ready text prompt—often including structured design-system details—plus an optional full-page screenshot. **Website to prompt** for ChatGPT and Claude means converting a public page into readable markdown, then pasting that block as grounded context. Use [LinkToPrompt](https://www.linktoprompt.com/en) or [/#tool](/#tool) in **Context** mode (or Rebuild/Design when you will code next). If the screenshot is unavailable, the **text prompt still works**.",
         "Browsing features, when available, vary by plan and policy—and they still may not return the structure you need for careful analysis. A cleaned Context export is easier to ground: instruct the model to quote section headings and say when information is missing.",
-        "This workflow fits competitive notes, summarizing documentation, drafting FAQs from live help centers, or preparing briefs before a rebuild. For coding-oriented extraction, see [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Pair visuals with [Free full-page website screenshot from any URL](/blog/full-page-website-screenshot-free). Before coding, use [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template), [How to clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot), [How to clone a website with Claude Code](/blog/clone-website-with-claude-code), [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), [Clone a website with Gemini](/blog/clone-website-with-gemini), [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt), or [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
+        "Coding handoffs after chat analysis: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt), [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt), [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable), [Free full-page website screenshot](/blog/full-page-website-screenshot-free), [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
+    },
+    {
+      heading: "ChatGPT vs Claude: paste workflow at a glance",
+      paragraphs: [
+        "Both tools consume the same LinkToPrompt export. Differences below are **process traits**—how you paste text and whether you attach the optional screenshot—not quality rankings or fabricated benchmarks.",
+      ],
+      table: {
+        headers: [
+          "Trait",
+          "ChatGPT",
+          "Claude",
+        ],
+        rows: [
+          [
+            "Text prompt paste",
+            "Instructions first, then PAGE CONTEXT markdown",
+            "Short task block + optional XML-style <page_context> tags",
+          ],
+          [
+            "Optional screenshot upload",
+            "Attach when the chat supports images; text still works alone",
+            "Attach when the chat supports images; text still works alone",
+          ],
+          [
+            "Best first LinkToPrompt mode",
+            "Context for analysis; Rebuild/Design before coding",
+            "Context for analysis; Rebuild/Design before coding",
+          ],
+          [
+            "Grounding habit",
+            "“Quote section headings; say when info is missing”",
+            "Same grounding rule; delimiters help multi-section compares",
+          ],
+        ],
+      },
     },
     {
       heading: "Honest limits of HTML extraction",
@@ -89,14 +125,24 @@ export const post: BlogPost = {
     {
       heading: "From context chat to action",
       paragraphs: [
-        "Once chat analysis is done, promote conclusions into **build prompts**. A landing refresh might start in Context, then move to Rebuild mode for [rebuild landing page prompts](/blog/rebuild-landing-page-prompt).",
+        "Once chat analysis is done, promote conclusions into **build prompts**. A landing refresh might start in Context, then move to Rebuild mode for [rebuild landing page prompts](/blog/rebuild-landing-page-prompt). Moving a builder preview into App Router: [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt). Shop or collection screens: [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable).",
         "Save the finalized context file in your team wiki with the fetch date in the title. Models do not know when the page changed; humans need that timestamp.",
         "Review AI answers for **hallucinated connectors**—“the page implies integration with X” when X never appeared. Enforce a rule: implications must cite a sentence or be labeled speculation.",
-        "Website-to-prompt for chat tools is deliberately boring infrastructure: fetch, clean, instruct, verify. LinkToPrompt handles fetch and first-pass clean; you supply task design and skepticism.",
+        "Website-to-prompt for chat tools is deliberately boring infrastructure: fetch, clean, instruct, verify. LinkToPrompt handles fetch and first-pass clean; you supply task design and skepticism. Open [LinkToPrompt](https://www.linktoprompt.com/en) or [/#tool](/#tool) to generate a ChatGPT/Claude prompt now.",
       ],
     },
   ],
   faq: [
+    {
+      question: "How do I turn a website into a ChatGPT or Claude prompt?",
+      answer:
+        "Paste a public URL into LinkToPrompt, generate a Context (or Rebuild/Design) prompt plus optional full-page screenshot, put instructions first and the markdown second, then paste into ChatGPT or Claude. Attach the screenshot when the chat supports images.",
+    },
+    {
+      question: "What is LinkToPrompt?",
+      answer:
+        "LinkToPrompt is a free web tool that turns any public website URL into an AI-ready text prompt (often including structured design-system details) plus an optional full-page screenshot. No login is required, and it does not store URLs, prompts, or screenshots server-side.",
+    },
     {
       question: "Does ChatGPT browse the URL if I only paste the link?",
       answer:
