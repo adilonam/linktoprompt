@@ -4,9 +4,9 @@ export const post: BlogPost = {
   slug: "website-to-lovable-bolt-v0-prompt",
   title: "Website to Lovable, Bolt, or v0 Prompt (+ Screenshot)",
   description:
-    "Website to Lovable, Bolt.new, or v0: paste a URL for an AI rebuild prompt plus optional full-page screenshot—ready to paste into any of the three builders.",
+    "Paste a public URL for a Lovable, Bolt.new, or v0 rebuild prompt plus optional full-page screenshot—ready to paste into any of the three builders.",
   publishedAt: "2026-12-04",
-  updatedAt: "2026-12-23",
+  updatedAt: "2026-12-25",
   keywords: [
     "website to Lovable",
     "website to Bolt",
@@ -16,7 +16,6 @@ export const post: BlogPost = {
     "v0 prompt",
     "bolt.new lovable ai",
     "bolt.new lovable ai shop builder prompt",
-    "lovable.dev to next.js conversion prompt",
     "AI app builder",
     "URL to prompt",
     "website to prompt",
@@ -30,7 +29,8 @@ export const post: BlogPost = {
         "**TL;DR —** A **website to Lovable**, **Bolt.new**, or **v0** prompt starts the same way: paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), choose **Rebuild** (or **Design**), set the target tool, and copy the AI-ready markdown plus an **optional full-page screenshot**. Use it for landings, app shells, dashboards, or shop pages. A one-line “clone this SaaS landing page” ask leaves builders guessing; a frozen **website-to-prompt** brief locks what the public HTML actually shows. If the image is unavailable, the **text prompt still works**.",
         "Keep the optional full-page screenshot on and download it to attach beside the text when the builder accepts images—or capture with browser tools as in [screenshot my website free](/blog/full-page-website-screenshot-free).",
         "Prefer a design/wireframe handoff in Figma instead of a code builder? See [Website URL to Figma prompt](/blog/website-to-figma-prompt). Broader multi-tool UI playbook: [Clone a web app UI with AI](/blog/clone-web-app-ui-with-ai).",
-        "Tool-specific deep dives: [Clone a website with Bolt.new](/blog/clone-website-with-bolt); [Clone a website with Lovable](/blog/clone-website-with-lovable); [Clone a website with v0](/blog/clone-website-with-v0); [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt). Product-spec first: [Website to PRD](/blog/website-to-prd-prompt). Shop pages: [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable). One band: [Copy a UI section](/blog/copy-ui-section-from-website-ai). Cursor path: [Clone a website with Cursor](/blog/clone-website-with-cursor). More on the [Blog](/blog).",
+        "Converting an existing Lovable, Bolt, or v0 preview into a Next.js App Router repo? Use the dedicated [Lovable.dev to Next.js conversion prompt](/blog/lovable-to-nextjs-prompt) guide—not this builder-paste article.",
+        "Tool-specific deep dives: [Clone a website with Bolt.new](/blog/clone-website-with-bolt); [Clone a website with Lovable](/blog/clone-website-with-lovable); [Clone a website with v0](/blog/clone-website-with-v0). Product-spec first: [Website to PRD](/blog/website-to-prd-prompt). Shop pages: [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable). One band: [Copy a UI section](/blog/copy-ui-section-from-website-ai). Cursor path: [Clone a website with Cursor](/blog/clone-website-with-cursor). More on the [Blog](/blog).",
       ],
     },
     {
@@ -126,7 +126,7 @@ export const post: BlogPost = {
     {
       question: "How do I turn a Lovable.dev app into a Next.js conversion prompt?",
       answer:
-        "Generate a Rebuild prompt from the public Lovable preview URL, then follow the Lovable.dev to Next.js guide: paste that brief into Cursor or another agent and ask for an App Router scaffold.",
+        "That flow lives in the Lovable.dev to Next.js conversion prompt guide: generate a Rebuild brief from the public preview URL, then paste it into Cursor (or another agent) and ask for an App Router scaffold. This article covers pasting into Lovable, Bolt, or v0—not the Next.js export path.",
     },
     {
       question: "Should I use Rebuild or Design mode for these tools?",

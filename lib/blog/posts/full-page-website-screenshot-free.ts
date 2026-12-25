@@ -4,11 +4,12 @@ export const post: BlogPost = {
   slug: "full-page-website-screenshot-free",
   title: "Full-Page Website Screenshot & Thumbnail Capture (Free)",
   description:
-    "Free full-page website screenshot or website thumbnail capture from any public URL—browser tools, or LinkToPrompt for the image plus an AI-ready text prompt (no extension or account).",
+    "Free homepage or full-page website screenshot from any public URL—browser tools, or LinkToPrompt for the image plus an AI-ready text prompt. No account.",
   publishedAt: "2026-12-06",
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-25",
   keywords: [
     "screenshot my website",
+    "homepage screenshot",
     "website thumbnail capture",
     "website thumbnail",
     "full page screenshot of website",
@@ -23,7 +24,7 @@ export const post: BlogPost = {
     {
       heading: "Short answer: full-page website screenshot / website thumbnail capture free",
       paragraphs: [
-        "Need a **full-page website screenshot**, a free way to **screenshot my website**, or a **website thumbnail capture**? Use your browser’s built-in tools (Chrome DevTools “Capture full size screenshot,” or Firefox “Take Screenshot → Save full page”), or paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) / [the homepage tool](/#tool) for an optional full-page image **plus** an AI-ready text prompt—no browser extension and no sign-up. LinkToPrompt’s capture is a full-page reference (useful as a large thumbnail for rebuild chats), not a tiny OG-image crop.",
+        "Need a **full-page website screenshot**, a **homepage screenshot**, a free way to **screenshot my website**, or a **website thumbnail capture**? Use your browser’s built-in tools (Chrome DevTools “Capture full size screenshot,” or Firefox “Take Screenshot → Save full page”), or paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) / [the homepage tool](/#tool) for an optional full-page image **plus** an AI-ready text prompt—no browser extension and no sign-up. LinkToPrompt’s capture is a full-page reference (useful as a large thumbnail for rebuild chats), not a tiny OG-image crop.",
         "The text prompt is the core product: LinkToPrompt fetches public HTML and generates a polished prompt with OpenAI. The screenshot is optional. If the screenshot is unavailable, you still get the prompt. Pair captures with [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild), a [web app clone prompt template](/blog/web-app-clone-prompt-template), [copy a UI section (navbar/hero/pricing)](/blog/copy-ui-section-from-website-ai), or agent workflows for [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code / Windsurf](/blog/clone-website-with-claude-code), and [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Exporting a builder preview to App Router? See [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt). More guides live on the [Blog](/blog), including [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
     },
@@ -107,6 +108,11 @@ export const post: BlogPost = {
       question: "How do I screenshot my website for free?",
       answer:
         "Open the page and use browser full-page capture, or paste the public URL into LinkToPrompt for an optional full-page image plus an AI-ready text prompt. Login-only pages need a capture in your own signed-in browser.",
+    },
+    {
+      question: "How do I take a homepage screenshot for free?",
+      answer:
+        "Open your homepage and use Chrome DevTools “Capture full size screenshot” or Firefox “Save full page,” or paste the public homepage URL into LinkToPrompt for an optional full-page capture plus an AI-ready text prompt—no extension or account for the LinkToPrompt path.",
     },
     {
       question: "Can I capture a website thumbnail of any public site for free?",

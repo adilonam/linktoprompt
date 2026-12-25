@@ -34,6 +34,7 @@ Default and `x-default` is `en`. Bare paths like `/` and `/blog` permanently red
 
 ## Blog posts
 
+- /en/blog/url-to-markdown-ai-context-prompt — URL to Markdown & AI context prompt: Page as context + Download as Markdown (+ optional full-page screenshot) for ChatGPT, Claude, or Cursor
 - /en/blog/url-to-shadcn-tailwind-prompt — URL to shadcn/ui + Tailwind prompt: reusable component brief + optional full-page screenshot for Cursor, v0, Lovable, Bolt, or Claude Code
 - /en/blog/website-to-figma-prompt — Website URL to Figma prompt: structured UI/design-system spec + full-page screenshot for Figma Make / Figma AI / wireframes
 - /en/blog/url-to-html-css-prompt — URL to HTML & CSS prompt: turn any website into clean static HTML/CSS (+ optional full-page screenshot)

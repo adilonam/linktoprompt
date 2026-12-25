@@ -4,9 +4,9 @@ export const post: BlogPost = {
   slug: "prompt-engineering-ai-coding-tools",
   title: "Prompt Engineering for AI Coding Tools",
   description:
-    "A practical checklist for specs that Cursor, v0, Lovable, and Bolt can execute—especially when your starting point is a LinkToPrompt export.",
+    "Short answer: specs beat vibes—scope, stack, non-goals, and binary acceptance for Cursor, v0, Lovable, Bolt—especially after a LinkToPrompt export.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-25",
   keywords: [
     "prompt engineering",
     "AI coding",
@@ -20,10 +20,24 @@ export const post: BlogPost = {
   readingTime: "13 min",
   sections: [
     {
-      heading: "Specs beat vibes for coding agents",
+      heading: "Short answer: specs beat vibes for coding agents",
       paragraphs: [
-        "Coding agents optimize for **plausible code**, not your product intent. A vague prompt yields a working demo that wrong-foots auth, data modeling, and naming. Prompt engineering for coding tools is mostly **specification discipline**: scope, constraints, acceptance tests, and explicit non-goals.",
-        "When your spec includes a reference page, generate structure with [LinkToPrompt](https://www.linktoprompt.com/) at [/#tool](/#tool) before you add engineering requirements. The export is input, not the whole prompt. Prefer a product-spec layer first? See [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). Articles on [turn a website into an AI prompt](/blog/turn-website-into-ai-prompt), [Cursor clone prompt](/blog/clone-website-with-cursor), [cloning with GitHub Copilot](/blog/clone-website-with-github-copilot), [cloning with Claude Code or Windsurf](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), [cloning with Gemini](/blog/clone-website-with-gemini), [copy any UI / web app clone](/blog/clone-web-app-ui-with-ai), and [redesign your website with AI](/blog/redesign-website-with-ai-prompt) cover that upstream step. For a reusable clone skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For free full-page captures, see [Screenshot my website free](/blog/full-page-website-screenshot-free). Exporting a Lovable/Bolt/v0 preview into App Router? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt).",
+        "**Short answer:** Prompt engineering for AI coding tools is **specification discipline**—not clever wording. Freeze one screen (or one route), name the stack, list non-goals, and write binary acceptance checks. Vague prompts yield demos that invent auth, databases, and copy. Start from a frozen page brief at [LinkToPrompt](https://www.linktoprompt.com/en) when you have a reference URL, then add engineering constraints on top.",
+        "Quick checklist before you paste into Cursor, v0, Lovable, Bolt, Claude Code, or Copilot:",
+      ],
+      bullets: [
+        "One primary user-facing outcome (one screen or one API route)",
+        "Frozen stack line: framework, language, styling, package manager",
+        "Non-goals listed as prominently as goals (no auth, no payments, mock data)",
+        "Binary acceptance criteria (“H1 matches string S,” “CTA scrolls to #pricing”)",
+        "Normative vs informational reference text labeled clearly",
+        "Stop condition: do not add routes or features beyond the AC list",
+      ],
+    },
+    {
+      heading: "Where LinkToPrompt fits in the prompt",
+      paragraphs: [
+        "When your spec includes a reference page, generate structure with [LinkToPrompt](https://www.linktoprompt.com/en) at [/#tool](/#tool) before you add engineering requirements. The export is input, not the whole prompt. Prefer a product-spec layer first? See [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). Articles on [turn a website into an AI prompt](/blog/turn-website-into-ai-prompt), [Cursor clone prompt](/blog/clone-website-with-cursor), [cloning with GitHub Copilot](/blog/clone-website-with-github-copilot), [cloning with Claude Code or Windsurf](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), [cloning with Gemini](/blog/clone-website-with-gemini), [copy any UI / web app clone](/blog/clone-web-app-ui-with-ai), and [redesign your website with AI](/blog/redesign-website-with-ai-prompt) cover that upstream step. For a reusable clone skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). For free full-page captures, see [Screenshot my website free](/blog/full-page-website-screenshot-free). Exporting a Lovable/Bolt/v0 preview into App Router? See [Lovable.dev to Next.js conversion prompt](/blog/lovable-to-nextjs-prompt).",
         "This checklist applies across tools. Adapt tone for Cursor’s file-oriented chat, Claude Code, Windsurf Cascade, Gemini / Google AI Studio, or v0’s component loops, but keep the same skeleton. More guides are listed on the [Blog](/blog).",
       ],
     },

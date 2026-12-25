@@ -12,6 +12,7 @@ const GUIDE_SLUGS = [
   "turn-website-into-ai-prompt",
   "clone-web-app-ui-with-ai",
   "website-to-figma-prompt",
+  "url-to-markdown-ai-context-prompt",
   "url-to-shadcn-tailwind-prompt",
   "url-to-html-css-prompt",
   "url-to-tailwind-react-prompt",
