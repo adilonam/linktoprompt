@@ -317,9 +317,9 @@ const en: Dictionary = {
     tryTool: "try the tool",
   },
   howPage: {
-    metaTitle: "How LinkToPrompt Works: URL to AI Prompt + Screenshot",
+    metaTitle: "URL to AI Prompt + Full-Page Screenshot | How It Works",
     metaDescription:
-      "How LinkToPrompt works: paste a public URL for an AI-ready prompt and optional full-page screenshot—free, no login; text still works if capture fails.",
+      "Paste any public URL into LinkToPrompt for a structured AI prompt plus optional full-page screenshot—free, no login. Text works if capture fails.",
     eyebrow: "Guide",
     title:
       "How LinkToPrompt works: free URL → AI prompt + full-page screenshot",

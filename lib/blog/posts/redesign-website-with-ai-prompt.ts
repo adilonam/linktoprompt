@@ -2,12 +2,13 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "redesign-website-with-ai-prompt",
-  title:
-    "Redesign Your Website With AI: Old URL → Modern Rebuild Prompt",
+  title: "AI Website Redesign From URL (+ Screenshot)",
   description:
-    "Redesign your website with AI: paste your old site’s public URL into LinkToPrompt for an AI-ready rebuild/design prompt plus optional full-page screenshot—then modernize in v0, Lovable, Bolt, or Cursor.",
+    "AI website redesign from URL: get a structured rebuild prompt plus optional full-page screenshot—free, no login. Text still works if capture fails.",
   publishedAt: "2026-12-17",
+  updatedAt: "2026-12-26",
   keywords: [
+    "AI website redesign from URL",
     "redesign website with AI",
     "modernize website with AI",
     "website redesign prompt",
@@ -24,11 +25,11 @@ export const post: BlogPost = {
   readingTime: "11 min",
   sections: [
     {
-      heading: "Short answer: redesign your website with AI from your own URL",
+      heading: "TL;DR: AI website redesign from URL (+ optional screenshot)",
       paragraphs: [
-        "To **redesign your website with AI**, paste your **own public URL** into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)). You get an AI-ready **text prompt** that captures today’s structure, copy, and layout cues, plus an **optional full-page screenshot**. Then paste both into v0, Lovable, Bolt, Cursor, or another coding tool and ask for a **modern rebuild**—same information architecture, refreshed UI—not a vague “make it look modern.”",
-        "This is different from cloning a competitor. You are modernizing **your** site: keep product names, CTAs, and section jobs; replace outdated chrome, typography, and spacing. If the screenshot is unavailable, the **text prompt still works**.",
-        "Extraction basics live in [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Landing-page conversion structure (hero → proof → CTA) is covered in [Landing page prompt for AI coding tools](/blog/rebuild-landing-page-prompt)—use that when the redesign is a marketing landing. For builder paste steps, see [Bolt.new & Lovable AI builder prompt from any website](/blog/website-to-lovable-bolt-v0-prompt). For Cursor file habits, see [Cursor clone prompt](/blog/clone-website-with-cursor). Spec discipline: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
+        "**Short answer:** For an **AI website redesign from URL**, paste your **own public page URL** into [LinkToPrompt](https://www.linktoprompt.com/en) (or [/#tool](/#tool)). You get a structured **rebuild/design prompt** that freezes today’s structure, copy, and layout cues, plus an **optional full-page screenshot**. Paste both into v0, Lovable, Bolt, Cursor, or another coding tool and ask for a **modern rebuild**—same information architecture, refreshed UI. Free, no login. If the screenshot is unavailable, the **text prompt still works**.",
+        "**LinkToPrompt** is a free web tool that turns a public URL into an AI-ready text prompt from extracted public HTML (via OpenAI), often including structured design-system details, with an optional full-page screenshot. It does not store URLs, prompts, or screenshots server-side.",
+        "This is different from cloning a competitor. You are modernizing **your** site: keep product names, CTAs, and section jobs; replace outdated chrome, typography, and spacing. Targeting Next.js App Router files next? See [Website URL to Next.js App Router prompt](/blog/url-to-nextjs-prompt). Landing-page conversion structure: [Landing page prompt](/blog/rebuild-landing-page-prompt). Builder paste: [Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt).",
       ],
     },
     {
@@ -50,7 +51,7 @@ export const post: BlogPost = {
       paragraphs: [
         "**1. Pick the page to modernize.** Start with the homepage or the highest-traffic landing URL where important copy appears in the initial HTML.",
         "**2. Generate in LinkToPrompt.** Open [/#tool](/#tool). Mode: **Rebuild this web app** for regions and CTAs, then optionally **Copy the design** for colors/type you want to *replace* (so you know the baseline). Target: **v0**, **Lovable**, **Bolt**, **Cursor**, or **generic**. Keep the optional screenshot enabled.",
-        "**3. Edit into a redesign brief.** Prepend goals: “Modernize UI; keep IA and CTA verbs; stack Next.js + Tailwind” (or your stack). List **keep** vs **replace** explicitly. Add non-goals (no new auth, no new pricing tiers). Download the screenshot when it appears.",
+        "**3. Edit into a redesign brief.** Prepend goals: “Modernize UI; keep IA and CTA verbs; stack Next.js App Router + Tailwind” (or your stack). List **keep** vs **replace** explicitly. Add non-goals (no new auth, no new pricing tiers). Download the screenshot when it appears.",
         "**4. Paste into your AI tool.** Attach the screenshot when the tool accepts images. Ask for a short plan first (components, tokens, mobile nav), then implementation. Iterate with checklists (“H1 string matches prompt,” “primary CTA verb unchanged”) rather than “make it prettier.”",
       ],
     },
@@ -58,7 +59,7 @@ export const post: BlogPost = {
       heading: "Rebuild vs Design mode for a redesign",
       paragraphs: [
         "Use **Rebuild** to lock section order and labels before any visual change. Use **Design** when you want a token inventory of the *old* site so you can instruct the model which tokens to retire (e.g., “replace primary #… with our new brand blue; keep heading hierarchy”). Many teams merge both exports into one `redesign-spec.md`.",
-        "If you mainly need a product-spec layer before UI, start with [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). If you only need one band (navbar or hero), use [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai).",
+        "If you mainly need a product-spec layer before UI, start with [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). If you only need one band (navbar or hero), use [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai). When the redesign lands in App Router files, use [URL to Next.js App Router prompt](/blog/url-to-nextjs-prompt) for the stack header.",
       ],
     },
     {
@@ -81,9 +82,14 @@ export const post: BlogPost = {
   ],
   faq: [
     {
-      question: "How do I redesign my website with AI using LinkToPrompt?",
+      question: "How do I do an AI website redesign from a URL?",
       answer:
-        "Paste your public page URL into LinkToPrompt, generate a Rebuild (and optional Design) prompt plus optional full-page screenshot, edit a keep-vs-replace brief, then paste into v0, Lovable, Bolt, or Cursor and iterate against acceptance checks.",
+        "Paste your public page URL into LinkToPrompt, generate a Rebuild (and optional Design) prompt plus optional full-page screenshot, edit a keep-vs-replace brief, then paste into v0, Lovable, Bolt, or Cursor and iterate against acceptance checks. Free, no login.",
+    },
+    {
+      question: "What is LinkToPrompt?",
+      answer:
+        "LinkToPrompt is a free web tool that turns any public website URL into an AI-ready text prompt (often including structured design-system details) plus an optional full-page screenshot. It does not store URLs, prompts, or screenshots server-side.",
     },
     {
       question: "Is this the same as cloning someone else’s site?",

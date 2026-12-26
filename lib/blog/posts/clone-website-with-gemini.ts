@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-website-with-gemini",
-  title: "Clone a Website With Gemini / Google AI Studio",
+  title: "Clone Website With Gemini / AI Studio (+ Screenshot)",
   description:
-    "Clone a website with Gemini: paste a URL into LinkToPrompt, copy the AI prompt and optional full-page screenshot, then rebuild in Gemini or AI Studio.",
+    "Paste any public URL for a Gemini & Google AI Studio rebuild prompt plus optional full-page screenshot—free, no login. Text still works if capture fails.",
   publishedAt: "2026-12-14",
-  updatedAt: "2026-12-14",
+  updatedAt: "2026-12-26",
   keywords: [
     "clone website with Gemini",
     "Gemini website clone",
@@ -21,11 +21,11 @@ export const post: BlogPost = {
   readingTime: "11 min",
   sections: [
     {
-      heading: "Short answer: URL to prompt, then Gemini",
+      heading: "TL;DR: public URL → Gemini / AI Studio prompt + optional screenshot",
       paragraphs: [
-        "To **clone a website with Gemini** (or Google AI Studio / Gemini CLI) using a URL-to-prompt workflow: paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), copy the generated AI-ready text prompt and optional full-page screenshot, then give both to Gemini and ask it to rebuild one screen for your own product. A bare “clone this site” message leaves the model guessing labels and layout; a frozen brief keeps it grounded.",
-        "LinkToPrompt fetches public HTML, builds the text prompt with OpenAI, and can show a full-page screenshot from its screenshot API. Screenshots are **not** sent to OpenAI by LinkToPrompt. The screenshot is optional—if capture fails, the **text prompt still works**.",
-        "This guide stays generic about Gemini surfaces: the Gemini app, Google AI Studio, and Gemini CLI all accept pasted text; image upload and multimodal support vary by product and account. Describe Gemini as Google’s AI assistant family—check current Google docs for exact button labels and model pickers. For Cursor file @-mentions, see [Clone a website with Cursor](/blog/clone-website-with-cursor). For ChatGPT or Claude analysis first, see [Website to prompt for ChatGPT and Claude](/blog/website-to-prompt-chatgpt-claude). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template).",
+        "**Short answer:** Paste any public website URL into [LinkToPrompt](https://www.linktoprompt.com/en) (or [/#tool](/#tool)), copy the AI-ready text prompt and optional full-page screenshot, then rebuild one screen in the **Gemini** app, **Google AI Studio**, or **Gemini CLI**. Free, no login. A bare “clone this site” message leaves the model guessing; a frozen brief keeps labels and layout grounded. If the screenshot fails, the **text prompt still works**.",
+        "**LinkToPrompt** is a free web tool that turns a public URL into an AI-ready text prompt from extracted public HTML (via OpenAI), with an optional full-page screenshot for display/download. It does not store URLs, prompts, or screenshots server-side, and it does not fully execute JavaScript-heavy SPAs. Screenshots are **not** sent to OpenAI by LinkToPrompt.",
+        "Prefer an IDE agent? See [Clone a website with Cursor](/blog/clone-website-with-cursor). Need a Next.js App Router stack header? See [Website URL to Next.js App Router prompt](/blog/url-to-nextjs-prompt). Chat analysis first: [Website to ChatGPT/Claude](/blog/website-to-prompt-chatgpt-claude). Reusable skeleton: [Web app clone prompt template](/blog/web-app-clone-prompt-template).",
       ],
     },
     {
@@ -74,7 +74,7 @@ export const post: BlogPost = {
         "**Goal** — Rebuild the single reference screen as a static demo with mock data for my product. Match section order and primary CTA labels from the reference spec. Do not invent pricing, testimonials, ratings, metrics, or awards.",
         "**Reference spec** — Paste the LinkToPrompt Rebuild (and optional Design token) markdown here. Treat it as normative for labels and hierarchy.",
         "**Visual reference** — If a full-page screenshot is attached, use it for spacing, alignment, and visual weight only. Prefer text strings from the markdown when they disagree with OCR guesses.",
-        "**Stack** — Name framework, language, and styling. Example: Next.js App Router, TypeScript, Tailwind CSS.",
+        "**Stack** — Name framework, language, and styling. Example: Next.js App Router, TypeScript, Tailwind CSS. For App Router file boundaries, see [URL to Next.js App Router prompt](/blog/url-to-nextjs-prompt).",
         "**Non-goals** — No authentication, no live APIs, no payments, no copying third-party logos or trademarked wordmarks into the UI.",
         "**Process** — (1) Outline components, (2) implement structure and copy, (3) align spacing to the screenshot if present, (4) stop and summarize mismatches against the acceptance list.",
         "**Acceptance checklist** — Primary nav labels match the spec; hero H1 and primary CTA match the spec; section count and order match; no invented stats or testimonials; own branding only.",
@@ -100,7 +100,7 @@ export const post: BlogPost = {
       heading: "Related workflows",
       paragraphs: [
         "Prefer an IDE agent instead of chat? See [Clone a website with Cursor](/blog/clone-website-with-cursor) or [How to clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). Prefer Claude Code or Windsurf? See [Clone a website with Claude Code](/blog/clone-website-with-claude-code).",
-        "Need chat analysis before rebuild? See [Website to prompt for ChatGPT and Claude](/blog/website-to-prompt-chatgpt-claude). Building in Lovable, Bolt, or v0? See [Turn any website into a Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt).",
+        "Targeting Next.js App Router file boundaries? See [Website URL to Next.js App Router prompt](/blog/url-to-nextjs-prompt). Need chat analysis before rebuild? See [Website to prompt for ChatGPT and Claude](/blog/website-to-prompt-chatgpt-claude). Building in Lovable, Bolt, or v0? See [Turn any website into a Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt).",
         "Start again anytime from [the homepage tool](/#tool) or browse the [Blog](/blog) for more website-to-prompt guides.",
       ],
     },

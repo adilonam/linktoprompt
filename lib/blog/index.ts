@@ -28,8 +28,10 @@ import { post as cloneWebsiteWithBolt } from "./posts/clone-website-with-bolt";
 import { post as websiteToFigmaPrompt } from "./posts/website-to-figma-prompt";
 import { post as urlToShadcnTailwindPrompt } from "./posts/url-to-shadcn-tailwind-prompt";
 import { post as urlToMarkdownAiContextPrompt } from "./posts/url-to-markdown-ai-context-prompt";
+import { post as urlToNextjsPrompt } from "./posts/url-to-nextjs-prompt";
 
 const posts: BlogPost[] = [
+  urlToNextjsPrompt,
   urlToMarkdownAiContextPrompt,
   urlToShadcnTailwindPrompt,
   websiteToFigmaPrompt,

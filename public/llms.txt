@@ -34,6 +34,7 @@ Default and `x-default` is `en`. Bare paths like `/` and `/blog` permanently red
 
 ## Blog posts
 
+- /en/blog/url-to-nextjs-prompt — Website URL to Next.js App Router prompt: layout.tsx / page.tsx / Server vs Client / Metadata + optional full-page screenshot for Cursor, v0, Claude Code, Lovable, or Bolt
 - /en/blog/url-to-markdown-ai-context-prompt — URL to Markdown & AI context prompt: Page as context + Download as Markdown (+ optional full-page screenshot) for ChatGPT, Claude, or Cursor
 - /en/blog/url-to-shadcn-tailwind-prompt — URL to shadcn/ui + Tailwind prompt: reusable component brief + optional full-page screenshot for Cursor, v0, Lovable, Bolt, or Claude Code
 - /en/blog/website-to-figma-prompt — Website URL to Figma prompt: structured UI/design-system spec + full-page screenshot for Figma Make / Figma AI / wireframes
@@ -42,10 +43,10 @@ Default and `x-default` is `en`. Bare paths like `/` and `/blog` permanently red
 - /en/blog/clone-website-with-lovable — Clone a website with Lovable: URL → Lovable Markdown prompt + optional full-page screenshot → section rebuild in lovable.dev
 - /en/blog/clone-website-with-v0 — Clone a website with v0: URL → v0 Markdown prompt + optional full-page screenshot → Tailwind/shadcn → Next.js
 - /en/blog/url-to-tailwind-react-prompt — Website URL to React & Tailwind code: AI prompt + optional full-page screenshot for Cursor, v0, Lovable, Bolt, ChatGPT, or Claude
-- /en/blog/redesign-website-with-ai-prompt — Redesign your website with AI: old URL → modern rebuild prompt (+ optional screenshot) for v0, Lovable, Bolt, or Cursor
+- /en/blog/redesign-website-with-ai-prompt — AI website redesign from URL: structured rebuild prompt (+ optional full-page screenshot) for v0, Lovable, Bolt, or Cursor
 - /en/blog/copy-ui-section-from-website-ai — Copy any UI section from a website with AI (prompt + screenshot): navbar, hero, pricing, footer for Cursor, v0, Lovable, or Bolt
 - /en/blog/website-to-prd-prompt — Website to PRD: turn any web app URL into a product-spec prompt (+ optional screenshot) for AI builders
-- /en/blog/clone-website-with-gemini — Clone a website with Gemini / Google AI Studio: URL prompt + optional screenshot → Gemini app, AI Studio, or CLI
+- /en/blog/clone-website-with-gemini — Clone website with Gemini / AI Studio (+ screenshot): URL prompt → Gemini app, Google AI Studio, or CLI
 - /en/blog/rebuild-online-store-bolt-lovable — Rebuild an online store with Bolt or Lovable: URL prompt + optional screenshot for shop/collection/product pages
 - /en/blog/lovable-to-nextjs-prompt — Lovable.dev to Next.js: AI prompt workflow (URL prompt + optional screenshot → App Router scaffold)
 - /en/blog/reverse-engineer-website-with-ai — Reverse engineer a website with AI (prompt + screenshot): structure teardown → rebuild brief
