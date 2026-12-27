@@ -2,12 +2,12 @@ import type { BlogLocaleTranslations } from "./types";
 
 const translations: BlogLocaleTranslations = {
   "clone-web-app-ui-with-ai": {
-    title: "Web 应用程序克隆：使用 AI 复制任何 UI（提示 + 屏幕截图）",
-    description: "使用 AI 克隆 Web 应用程序 UI：将公共 URL 转换为重建提示以及可选的全页屏幕截图，然后粘贴到 Cursor、Copilot、v0、Lovable 或 Bolt。如果捕获失败，文本可以工作。",
+    title: "复制任意 UI：用 AI 克隆 Web 应用（+截图）",
+    description: "用 AI 复制任意 UI 或克隆 Web 应用：公开 URL → 重建提示词和可选整页截图，用于 Cursor、v0、Lovable 或 Bolt。截图失败时文本仍可用。",
     readingTime: "12 分钟",
     sections: [
       {
-        heading: "简短回答：Web 应用程序克隆/从 URL 复制任何 UI",
+        heading: "TL;DR：从公开 URL 复制任意 UI / 克隆 Web 应用",
         paragraphs: ["一个让您**copy any UI with AI**的**web app clone**首先将公共URL转换为重建摘要，然后将冻结的规范粘贴到Cursor，GitHubCopilot，v0，Lovable或Bolt。模糊的“让它看起来像这个应用程序”失败了，因为模型发明了通用卡片和布局； **URL to prompt** 加上可选的全页屏幕截图提供了结构、层次结构、标签和视觉基础。"],
       },
       {
@@ -75,12 +75,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-claude-code": {
-    title: "使用Claude代码克隆网站（URL提示+屏幕截图）",
-    description: "使用 Claude 代码克隆网站：将公共 URL 转换为 AI 提示 + 可选的全页屏幕截图，然后在存储库中为您自己的项目重建布局。",
+    title: "如何用 Claude Code 克隆网站（+截图）",
+    description: "用 Claude Code 克隆网站：粘贴公开 URL，获得 AI 提示词和可选整页截图，两者存入仓库后重建一屏。",
     readingTime: "12 分钟",
     sections: [
       {
-        heading: "为什么Claude代码需要冻结页面简介",
+        heading: "TL;DR：用 Claude Code 克隆网站（URL → 提示词 + 截图）",
         paragraphs: ["要求 Claude 代码从裸 URL 中“克隆此网站”通常会停滞不前：代理可能无法按照您期望的方式获取实时页面，或者它发明了布局和副本。更清晰的路径是 **URL → structured prompt (+ optional full-page screenshot) → ⟦B1⟧ Code**，因此模型在编辑存储库之前会获得冻结标签、部分顺序和视觉提示。"],
       },
       {
@@ -128,12 +128,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-cursor": {
-    title: "使用 Cursor 克隆网站（免费 URL → 提示 + 屏幕截图）",
-    description: "Cursor 的免费 URL 提示：粘贴公共网站，获取 AI 就绪的 Markdown 以及可选的全页屏幕截图，保存两个 in-repo，然后以明确的验收标准重建一个屏幕。",
+    title: "如何用 Cursor 克隆网站（+截图）",
+    description: "用 Cursor 克隆网站：粘贴公开 URL，获得免费重建提示词和可选整页截图，两者存入仓库。",
     readingTime: "11 分钟",
     sections: [
       {
-        heading: "简答：免费网址→Cursor提示（+全页截图）",
+        heading: "TL;DR：用 Cursor 克隆网站（URL → 提示词 + 截图）",
         paragraphs: ["对于 **clone a website with ⟦B1⟧**（UI 重建 - 不是 `git clone`），将公共 URL 粘贴到 [/](https://www.linktoprompt.com/)[，选择](/#tool)**Rebuild**（或 **Design**），将目标设置为 **⟦B2⟧**，并生成 **free URL-to-prompt** 摘要和 **optional full-page screenshot**。保存两个 in-repo，@-提及它们，并使用明确的验收标准重建一个屏幕。要求 Cursor 从裸露 URL“克隆此网站”通常会失败 - 代理会使用通用布局来填补空白。"],
       },
       {
@@ -1116,12 +1116,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "turn-website-into-ai-prompt": {
-    title: "网站提示：将任何网站变成 AI 提示 + 屏幕截图",
-    description: "用于提示的网站/将网站转变为 AI 提示：粘贴结构化 Markdown 的公共 URL 以及可选的全页屏幕截图 - 适用于 ChatGPT、Claude、Cursor、v0 等。如果捕获失败，文本仍然有效。",
+    title: "把任意网站变成 AI 提示词（+截图）",
+    description: "免费 website-to-prompt 工具：粘贴公开 URL，即可得到 AI 可用文本提示词和可选整页截图。无需登录；截图失败时文本仍可用。",
     readingTime: "11 分钟",
     sections: [
       {
-        heading: "简短回答：将网站变成 AI 提示（URL → 提示）",
+        heading: "TL;DR：把任意网站变成 AI 提示词（+整页截图）",
         paragraphs: ["这是**how to turn a website into an AI prompt**：将公共 URL 粘贴到[（或](https://www.linktoprompt.com/)[）。](/#tool)**website to prompt** / **URL to prompt** 步骤会生成结构化的、人工智能就绪的降价（标题、部分、CTA 和布局提示），因此您可以重建或分析页面，而无需转储原始 HTML。选择模式和目标工具，然后复制提示。您还会在文本旁边看到一个**optional full-page screenshot**；如果捕获失败，则**text prompt still works**。"],
       },
       {
@@ -1437,12 +1437,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "website-to-prompt-chatgpt-claude": {
-    title: "网站到ChatGPT/Claude提示+截图",
-    description: "粘贴 ChatGPT/Claude 就绪上下文提示的公共 URL 以及可选的全页屏幕截图。免费，无需帐户——即使捕获失败，文本也能正常工作。",
+    title: "网站到 ChatGPT 或 Claude 提示词（+截图）",
+    description: "把任意公开网站变成可粘贴到 ChatGPT 或 Claude 的提示词，并附可选整页截图——免费、无需登录。截图失败时文本仍可用。",
     readingTime: "10 分钟",
     sections: [
       {
-        heading: "简短回答：网站提示ChatGPT和Claude",
+        heading: "TL;DR：公开 URL → 可粘贴到 ChatGPT 或 Claude 的提示词 + 可选截图",
         paragraphs: ["ChatGPT 和 Claude 的 **Website to prompt** 意味着将公共网页转换为可读的 Markdown（标题、正文、列表和元数据），然后将 **URL to prompt** 块粘贴为上下文。 LinkToPrompt 在文本旁边还提供了 **optional full-page screenshot**。裸链接只是一个字符串；大多数聊天不会为您获取页面。在**Context**模式下使用[或](https://www.linktoprompt.com/)[即可免费生成该文档，无需帐户。如果屏幕截图不可用，则](/#tool)**text prompt still works**。"],
       },
       {

@@ -9,6 +9,7 @@ import { absoluteUrl } from "@/lib/utils";
 import { notFound } from "next/navigation";
 
 const GUIDE_SLUGS = [
+  "what-is-linktoprompt",
   "turn-website-into-ai-prompt",
   "clone-web-app-ui-with-ai",
   "website-to-figma-prompt",

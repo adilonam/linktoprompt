@@ -2,14 +2,16 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-web-app-ui-with-ai",
-  title: "Web App Clone: Copy Any UI With AI (+ Full-Page Screenshot)",
+  title: "Copy Any UI: Web App Clone With AI (+ Screenshot)",
   description:
-    "Web app clone / copy any UI with AI: turn a public URL into a rebuild prompt plus optional full-page screenshot—then paste into Cursor, Copilot, v0, Lovable, or Bolt. Text still works if capture fails.",
+    "Copy any UI with AI: turn a public URL into a rebuild prompt plus optional full-page screenshot for Cursor, v0, Lovable, or Bolt. Text works if capture fails.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-27",
   keywords: [
     "web app clone",
     "copy any ui",
+    "copy ui",
+    "ui copy",
     "clone prompt",
     "clone web app UI with AI",
     "clone web app with AI",
@@ -27,10 +29,10 @@ export const post: BlogPost = {
   readingTime: "12 min",
   sections: [
     {
-      heading: "Short answer: web app clone / copy any UI from a URL",
+      heading: "TL;DR: copy any UI / web app clone from a public URL",
       paragraphs: [
-        "A **web app clone** that lets you **copy any UI with AI** starts by turning a public URL into a rebuild brief, then pasting that frozen spec—plus an optional **full-page screenshot**—into Cursor, GitHub Copilot, v0, Lovable, or Bolt. A vague “make it look like this app” fails because models invent generic cards; a **URL to prompt** freezes structure, hierarchy, and labels instead.",
-        "Use [LinkToPrompt](https://www.linktoprompt.com/) or [/#tool](/#tool) in **Rebuild** mode, edit the markdown, and route it to the generator you already use. Download the optional screenshot and attach both when the builder accepts images; if capture fails, the **text prompt still works**.",
+        "**TL;DR —** To **copy any UI** or run a **web app clone** with AI, paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) or [/#tool](/#tool) in **Rebuild** mode, then paste the frozen rebuild brief—plus an optional **full-page screenshot**—into Cursor, GitHub Copilot, v0, Lovable, or Bolt. A vague “make it look like this app” fails because models invent generic cards; a **URL to prompt** freezes structure, hierarchy, and labels instead. If capture fails, the **text prompt still works**.",
+        "Edit stack, non-goals, and labels before you paste. Download the optional screenshot and attach both when the builder accepts images. Brand overview: [What is LinkToPrompt?](/blog/what-is-linktoprompt).",
         "Prefer static HTML & CSS? See [URL to HTML & CSS prompt](/blog/url-to-html-css-prompt). Need tokens only? See [Copy website colors & design tokens with AI](/blog/copy-website-design-system-ai). Section-scoped carve-outs: [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai).",
       ],
       bullets: [

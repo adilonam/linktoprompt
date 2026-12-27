@@ -2,12 +2,12 @@ import type { BlogLocaleTranslations } from "./types";
 
 const translations: BlogLocaleTranslations = {
   "clone-web-app-ui-with-ai": {
-    title: "Clone app Web: copia qualsiasi interfaccia utente con AI (prompt + screenshot)",
-    description: "Clona l'interfaccia utente di un'app Web con l'intelligenza artificiale: trasforma un URL pubblico in un prompt di ricostruzione più uno screenshot opzionale a pagina intera, quindi incollalo in Cursor, Copilot, v0, Lovable o Bolt. Il testo funziona se l'acquisizione fallisce.",
+    title: "Copia qualsiasi UI: clone di web app con IA (+ screenshot)",
+    description: "Copia qualsiasi UI o clona una web app con IA: URL pubblico → prompt di rebuild più screenshot a pagina intera opzionale per Cursor, v0, Lovable o Bolt. Il testo funziona se lo screenshot fallisce.",
     readingTime: "12 min",
     sections: [
       {
-        heading: "Risposta breve: clona/copia l'app Web qualsiasi interfaccia utente da un URL",
+        heading: "TL;DR: copia qualsiasi UI / clone di web app da un URL pubblico",
         paragraphs: ["Un **web app clone** che ti consente di **copy any UI with AI** inizia trasformando un URL pubblico in un brief di ricostruzione, quindi incollando le specifiche congelate in Cursor, GitHub Copilot, v0, Lovable o Bolt. Un vago “fai sembrare questa app” fallisce perché i modelli inventano carte e layout generici; un **URL to prompt** più uno screenshot opzionale a tutta pagina fornisce invece struttura, gerarchia, etichette e base visiva."],
       },
       {
@@ -75,12 +75,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-claude-code": {
-    title: "Clonare un sito web con il codice Claude (prompt URL + screenshot)",
-    description: "Clona un sito web con il codice Claude: trasforma un URL pubblico in un prompt AI + screenshot opzionale a pagina intera, quindi ricostruisci il layout per il tuo progetto nel repository.",
+    title: "Come clonare un sito con Claude Code (+ screenshot)",
+    description: "Come clonare un sito con Claude Code: incolla un URL pubblico per un prompt IA + screenshot a pagina intera opzionale; salva entrambi nel repo e ricostruisci una schermata.",
     readingTime: "12 min",
     sections: [
       {
-        heading: "Perché Claude Il codice necessita di un brief di pagina congelato",
+        heading: "TL;DR: come clonare un sito con Claude Code (URL → prompt + screenshot)",
         paragraphs: ["Chiedere al codice Claude di \"clonare questo sito Web\" da un semplice URL spesso si blocca: l'agente potrebbe non recuperare la pagina live nel modo previsto o inventare layout e copia. Un percorso più chiaro è **URL → structured prompt (+ optional full-page screenshot) → ⟦B10⟧ Code**, quindi il modello ottiene etichette, ordine delle sezioni e segnali visivi congelati prima di modificare il repository."],
       },
       {
@@ -128,12 +128,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-cursor": {
-    title: "Clonare un sito web con Cursor (URL gratuito → Prompt + Screenshot)",
-    description: "URL gratuito per la richiesta di Cursor: incolla un sito Web pubblico, ottieni un markdown pronto per l'intelligenza artificiale più uno screenshot opzionale a pagina intera, salva entrambi nel repository, quindi ricostruisci una schermata con criteri di accettazione chiari.",
+    title: "Come clonare un sito con Cursor (+ screenshot)",
+    description: "Come clonare un sito con Cursor: incolla un URL pubblico per un prompt di rebuild gratuito più screenshot a pagina intera opzionale; salva entrambi nel repo.",
     readingTime: "11 min",
     sections: [
       {
-        heading: "Risposta breve: URL gratuito → prompt Cursor (+ screenshot a pagina intera)",
+        heading: "TL;DR: come clonare un sito con Cursor (URL → prompt + screenshot)",
         paragraphs: ["Per **clone a website with ⟦B1⟧** (ricostruzione dell'interfaccia utente, non `git clone`), incolla un URL pubblico in [/](https://www.linktoprompt.com/)[, scegli](/#tool)**Rebuild** (o **Design**), imposta il target su **⟦B2⟧** e genera un brief **free URL-to-prompt** più un **optional full-page screenshot**. Salvali entrambi nel repository, menzionali con @ e ricostruisci una schermata con criteri di accettazione chiari. Chiedere a Cursor di \"clonare questo sito web\" da un semplice URL di solito fallisce: l'agente colma le lacune con layout generici."],
       },
       {
@@ -1116,12 +1116,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "turn-website-into-ai-prompt": {
-    title: "Sito Web da sollecitare: trasforma qualsiasi sito in un prompt AI + Screenshot",
-    description: "Sito Web per richiedere/trasformare un sito Web in un prompt AI: incolla un URL pubblico per il markdown strutturato più uno screenshot opzionale a pagina intera: per ChatGPT, Claude, Cursor, v0 e altro. Il testo funziona ancora se l'acquisizione fallisce.",
+    title: "Trasforma qualsiasi sito in un prompt IA (+ screenshot)",
+    description: "Strumento gratuito website-to-prompt: incolla un URL pubblico per un prompt di testo pronto per l’IA più uno screenshot a pagina intera opzionale. Niente login: il testo funziona se lo screenshot fallisce.",
     readingTime: "11 min",
     sections: [
       {
-        heading: "Risposta breve: trasforma un sito web in un prompt AI (URL → prompt)",
+        heading: "TL;DR: trasforma qualsiasi sito in un prompt IA (+ screenshot a pagina intera)",
         paragraphs: ["Ecco **how to turn a website into an AI prompt**: incolla un URL pubblico in [(o](https://www.linktoprompt.com/)[). Questo passaggio](/#tool)**website to prompt** / **URL to prompt** produce un markdown strutturato e pronto per l'intelligenza artificiale (titolo, sezioni, CTA e suggerimenti di layout) in modo da poter ricostruire o analizzare la pagina senza scaricare HTML grezzo. Scegli una modalità e uno strumento di destinazione, quindi copia il prompt. Ottieni anche un **optional full-page screenshot** accanto al testo; se la cattura fallisce, il **text prompt still works**."],
       },
       {
@@ -1437,12 +1437,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "website-to-prompt-chatgpt-claude": {
-    title: "Sito Web al prompt ChatGPT/Claude + Screenshot",
-    description: "Incolla un URL pubblico per un prompt di contesto pronto per ChatGPT/Claude più uno screenshot facoltativo a pagina intera. Gratuito, senza account: il testo funziona anche se l'acquisizione fallisce.",
+    title: "Sito web a prompt ChatGPT o Claude (+ screenshot)",
+    description: "Trasforma qualsiasi sito pubblico in un prompt pronto da incollare per ChatGPT o Claude più screenshot a pagina intera opzionale—gratis, senza login. Il testo funziona se lo screenshot fallisce.",
     readingTime: "10 min",
     sections: [
       {
-        heading: "Risposta breve: sito web per richiedere ChatGPT e Claude",
+        heading: "TL;DR: URL pubblico → prompt pronto per ChatGPT o Claude + screenshot opzionale",
         paragraphs: ["**Website to prompt** per ChatGPT e Claude significa convertire una pagina web pubblica in markdown leggibile (intestazioni, testo del corpo, elenchi e metadati), quindi incollare quel blocco **URL to prompt** come contesto. LinkToPrompt offre anche un **optional full-page screenshot** accanto al testo. Un semplice collegamento è solo una stringa; la maggior parte delle chat non recupera la pagina per te. Usa [o](https://www.linktoprompt.com/)[in modalità](/#tool)**Context** per produrre quel documento gratuitamente, senza account. Se lo screenshot non è disponibile, **text prompt still works**."],
       },
       {

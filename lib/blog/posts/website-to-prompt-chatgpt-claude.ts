@@ -2,17 +2,19 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "website-to-prompt-chatgpt-claude",
-  title: "Website to ChatGPT/Claude Prompt + Screenshot",
+  title: "Website to ChatGPT or Claude Prompt (+ Screenshot)",
   description:
-    "Turn any public website URL into a paste-ready ChatGPT or Claude prompt plus optional full-page screenshot—free, no login; text works even if capture fails.",
+    "Turn any public website into a paste-ready ChatGPT or Claude prompt plus optional full-page screenshot—free, no login. Text works if capture fails.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-24",
+  updatedAt: "2026-12-27",
   keywords: [
     "ChatGPT",
     "Claude",
     "page context",
     "URL to prompt",
     "website to prompt",
+    "website to ChatGPT prompt",
+    "website to Claude prompt",
     "AI research",
     "LinkToPrompt",
     "prompt engineering",
@@ -22,9 +24,9 @@ export const post: BlogPost = {
   sections: [
     {
       heading:
-        "TL;DR: public URL → ChatGPT/Claude paste-ready prompt + optional screenshot",
+        "TL;DR: public URL → ChatGPT or Claude paste-ready prompt + optional screenshot",
       paragraphs: [
-        "**LinkToPrompt** is a free web tool (no login) that turns any public website URL into an AI-ready text prompt—often including structured design-system details—plus an optional full-page screenshot. **Website to prompt** for ChatGPT and Claude means converting a public page into readable markdown, then pasting that block as grounded context. Use [LinkToPrompt](https://www.linktoprompt.com/en) or [/#tool](/#tool) in **Context** mode (or Rebuild/Design when you will code next). If the screenshot is unavailable, the **text prompt still works**.",
+        "**TL;DR —** **Website to ChatGPT or Claude prompt** means converting a public page into readable markdown, then pasting that block as grounded context—plus an optional full-page screenshot. Use [LinkToPrompt](https://www.linktoprompt.com/en) or [/#tool](/#tool) in **Context** mode (or Rebuild/Design when you will code next). Free, no login. If the screenshot is unavailable, the **text prompt still works**. Brand overview: [What is LinkToPrompt?](/blog/what-is-linktoprompt).",
         "Browsing features, when available, vary by plan and policy—and they still may not return the structure you need for careful analysis. A cleaned Context export is easier to ground: instruct the model to quote section headings and say when information is missing.",
         "Coding handoffs after chat analysis: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt), [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt), [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable), [Free full-page website screenshot](/blog/full-page-website-screenshot-free), [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],

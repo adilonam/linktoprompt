@@ -2,12 +2,12 @@ import type { BlogLocaleTranslations } from "./types";
 
 const translations: BlogLocaleTranslations = {
   "clone-web-app-ui-with-ai": {
-    title: "Web アプリ クローン: AI を使用して任意の UI をコピー (プロンプト + スクリーンショット)",
-    description: "AI を使用して Web アプリ UI を複製します。パブリック URL を再構築プロンプトとオプションのフルページ スクリーンショットに変換し、Cursor、Copilot、v0、Lovable、または Bolt に貼り付けます。キャプチャが失敗してもテキストは機能します。",
+    title: "任意のUIをコピー：AIでWebアプリクローン（+スクショ）",
+    description: "任意のUIをコピー／WebアプリをAIでクローン：公開URL→再構築プロンプトと任意のフルページスクショ（Cursor、v0、Lovable、Bolt向け）。キャプチャ失敗時もテキストは使えます。",
     readingTime: "12分",
     sections: [
       {
-        heading: "簡単な答え: Web アプリのクローン/URL からの UI のコピー",
+        heading: "TL;DR：公開URLから任意のUI／Webアプリをクローン",
         paragraphs: ["**copy any UI with AI** を可能にする **web app clone** は、パブリック URL を再構築ブリーフに変換することから始まり、次にその凍結された仕様を Cursor、GitHub Copilot、v0、Lovable、または Bolt に貼り付けます。漠然とした「このアプリのように見せよう」という考えは失敗します。なぜなら、モデルは汎用的なカードやレイアウトを発明するからです。 **URL to prompt** とオプションの全ページ スクリーンショットは、代わりに構造、階層、ラベル、視覚的な基礎を提供します。"],
       },
       {
@@ -75,12 +75,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-claude-code": {
-    title: "Claude コードを使用して Web サイトのクローンを作成する (URL プロンプト + スクリーンショット)",
-    description: "Claude コードを使用して Web サイトのクローンを作成します。パブリック URL を AI プロンプトとオプションのフルページ スクリーンショットに変換し、リポジトリで独自のプロジェクトのレイアウトを再構築します。",
+    title: "Claude Codeでサイトをクローンする方法（+スクショ）",
+    description: "Claude Codeでサイトをクローン：公開URLからAIプロンプトと任意のフルページスクショを取得し、両方をリポジトリに保存して1画面を再構築。",
     readingTime: "12分",
     sections: [
       {
-        heading: "Claude コードに凍結されたページ概要が必要な理由",
+        heading: "TL;DR：Claude Codeでサイトをクローン（URL→プロンプト+スクショ）",
         paragraphs: ["Claude コードを裸の URL から「この Web サイトのクローンを作成する」ように要求すると、多くの場合、停止します。エージェントが期待どおりにライブ ページを取得しなかったり、レイアウトやコピーが作成されたりする可能性があります。より明確なパスは **URL → structured prompt (+ optional full-page screenshot) → ⟦B1⟧ Code** であるため、モデルはリポジトリを編集する前にラベル、セクション順序、および視覚的なキューを固定されます。"],
       },
       {
@@ -128,12 +128,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-cursor": {
-    title: "Cursor で Web サイトのクローンを作成します (無料 URL → プロンプト + スクリーンショット)",
-    description: "Cursor のプロンプトへの無料 URL: 公開 Web サイトを貼り付け、AI 対応マークダウンとオプションのフルページ スクリーンショットを取得し、両方をリポジトリ内に保存し、明確な受け入れ基準を使用して 1 つの画面を再構築します。",
+    title: "Cursorでウェブサイトをクローンする方法（+スクショ）",
+    description: "Cursorでサイトをクローン：公開URLから無料の再構築プロンプトと任意のフルページスクショを取得し、両方をリポジトリに保存。",
     readingTime: "11分",
     sections: [
       {
-        heading: "簡単な答え: 無料の URL → Cursor プロンプト (+ 全ページのスクリーンショット)",
+        heading: "TL;DR：Cursorでサイトをクローン（URL→プロンプト+スクショ）",
         paragraphs: ["**clone a website with ⟦B1⟧** (`git clone` ではなく UI を再構築) するには、公開 URL を [/](https://www.linktoprompt.com/)[に貼り付け、](/#tool)**Rebuild** (または **Design**) を選択し、ターゲットを **⟦B2⟧** に設定し、**free URL-to-prompt** 概要と **optional full-page screenshot** を生成します。両方をリポジトリ内に保存し、@ メンションして、明確な受け入れ基準を使用して 1 つの画面を再構築します。 Cursor に、裸の URL から「この Web サイトのクローンを作成する」ように依頼すると、通常は失敗します。エージェントは一般的なレイアウトでギャップを埋めます。"],
       },
       {
@@ -1116,12 +1116,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "turn-website-into-ai-prompt": {
-    title: "プロンプトを表示する Web サイト: あらゆるサイトを AI プロンプト + スクリーンショットに変える",
-    description: "プロンプトを表示する Web サイト、または Web サイトを AI プロンプトに変換する: 構造化マークダウンのパブリック URL と、オプションで ChatGPT、Claude、Cursor、v0 などのフルページ スクリーンショットを貼り付けます。キャプチャが失敗してもテキストは引き続き機能します。",
+    title: "任意のウェブサイトをAIプロンプトに（+スクリーンショット）",
+    description: "無料のwebsite-to-promptツール：公開URLを貼るとAI向けテキストプロンプトと任意のフルページスクリーンショットが得られます。ログイン不要。キャプチャ失敗時もテキストは使えます。",
     readingTime: "11分",
     sections: [
       {
-        heading: "簡単な答え: Web サイトを AI プロンプトに変える (URL → プロンプト)",
+        heading: "TL;DR：任意のサイトをAIプロンプトに（+フルページスクショ）",
         paragraphs: ["これは **how to turn a website into an AI prompt**: 公開 URL を [(または](https://www.linktoprompt.com/)[) に貼り付けます。](/#tool)**website to prompt** / **URL to prompt** ステップにより、構造化された AI 対応のマークダウン (タイトル、セクション、CTA、レイアウト キュー) が生成されるため、生の HTML をダンプせずにページを再構築または分析できます。モードとターゲット ツールを選択し、プロンプトをコピーします。テキストの横に **optional full-page screenshot** も表示されます。キャプチャに失敗した場合は、**text prompt still works**。"],
       },
       {
@@ -1437,12 +1437,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "website-to-prompt-chatgpt-claude": {
-    title: "ウェブサイトからChatGPT/Claude プロンプト + スクリーンショット",
-    description: "ChatGPT/Claude 対応のコンテキスト プロンプトとオプションのフルページ スクリーンショットのパブリック URL を貼り付けます。無料、アカウントなし - キャプチャが失敗してもテキストは機能します。",
+    title: "ウェブサイト→ChatGPT/Claudeプロンプト（+スクショ）",
+    description: "公開サイトをChatGPTまたはClaudeに貼れるプロンプトと任意のフルページスクショに変換。無料・ログイン不要。キャプチャ失敗時もテキストは使えます。",
     readingTime: "10分",
     sections: [
       {
-        heading: "簡単な答え: ChatGPT と Claude を求める Web サイト",
+        heading: "TL;DR：公開URL→ChatGPT/Claude向けプロンプト＋任意スクショ",
         paragraphs: ["ChatGPT および Claude の **Website to prompt** は、公開 Web ページを読み取り可能なマークダウン (見出し、本文コピー、リスト、メタデータ) に変換し、その **URL to prompt** ブロックをコンテキストとして貼り付けることを意味します。 LinkToPrompt では、テキストの横に **optional full-page screenshot** も表示されます。裸のリンクは単なる文字列です。ほとんどのチャットではページを取得しません。 **Context** モードで [または](https://www.linktoprompt.com/)[を使用すると、アカウントなしでそのドキュメントを無料で作成できます。スクリーンショットが利用できない場合は、](/#tool)**text prompt still works**。"],
       },
       {

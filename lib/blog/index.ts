@@ -29,8 +29,10 @@ import { post as websiteToFigmaPrompt } from "./posts/website-to-figma-prompt";
 import { post as urlToShadcnTailwindPrompt } from "./posts/url-to-shadcn-tailwind-prompt";
 import { post as urlToMarkdownAiContextPrompt } from "./posts/url-to-markdown-ai-context-prompt";
 import { post as urlToNextjsPrompt } from "./posts/url-to-nextjs-prompt";
+import { post as whatIsLinktoprompt } from "./posts/what-is-linktoprompt";
 
 const posts: BlogPost[] = [
+  whatIsLinktoprompt,
   urlToNextjsPrompt,
   urlToMarkdownAiContextPrompt,
   urlToShadcnTailwindPrompt,

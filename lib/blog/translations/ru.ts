@@ -2,12 +2,12 @@ import type { BlogLocaleTranslations } from "./types";
 
 const translations: BlogLocaleTranslations = {
   "clone-web-app-ui-with-ai": {
-    title: "Клон веб-приложения: копирование любого пользовательского интерфейса с помощью ИИ (подсказка + снимок экрана)",
-    description: "Клонируйте пользовательский интерфейс веб-приложения с помощью искусственного интеллекта: превратите общедоступный URL-адрес в приглашение на перестройку и дополнительный скриншот всей страницы, а затем вставьте его в Cursor, Copilot, v0, Lovable или Bolt. Текст работает, если захват не удался.",
+    title: "Скопируйте любой UI: клон веб-приложения с ИИ (+ скриншот)",
+    description: "Скопируйте любой UI или клонируйте веб-приложение с ИИ: публичный URL → rebuild-промпт плюс опциональный полностраничный скриншот для Cursor, v0, Lovable или Bolt. Текст работает, если захват не удался.",
     readingTime: "12 мин",
     sections: [
       {
-        heading: "Краткий ответ: клон веб-приложения/копирование любого пользовательского интерфейса из URL-адреса.",
+        heading: "TL;DR: скопируйте любой UI / клон веб-приложения с публичного URL",
         paragraphs: ["**web app clone**, который позволяет вам **copy any UI with AI**, начинается с превращения общедоступного URL-адреса в краткое описание восстановления, а затем вставки этой замороженной спецификации в Cursor, GitHub Copilot, v0, Lovable или Bolt. Расплывчатое «сделайте так, как это приложение» терпит неудачу, потому что модели изобретают общие карточки и макеты; **URL to prompt** плюс дополнительный скриншот всей страницы вместо этого дает структуру, иерархию, метки и визуальное обоснование."],
       },
       {
@@ -75,12 +75,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-claude-code": {
-    title: "Клонируйте веб-сайт с помощью кода Claude (подсказка URL + снимок экрана)",
-    description: "Клонируйте веб-сайт с помощью кода Claude: превратите общедоступный URL-адрес в подсказку AI + дополнительный полностраничный снимок экрана, а затем перестройте макет для своего собственного проекта в репозитории.",
+    title: "Как клонировать сайт с Claude Code (+ скриншот)",
+    description: "Как клонировать сайт с Claude Code: вставьте публичный URL для AI-промпта + опционального полностраничного скриншота; сохраните оба в репозитории и пересоберите один экран.",
     readingTime: "12 мин",
     sections: [
       {
-        heading: "Почему для кода Claude требуется краткое описание замороженной страницы",
+        heading: "TL;DR: как клонировать сайт с Claude Code (URL → промпт + скриншот)",
         paragraphs: ["Запрос кода Claude на «клонирование этого веб-сайта» по простому URL-адресу часто застревает: агент может не получить активную страницу так, как вы ожидаете, или он изобретает макет и текст. Более понятный путь — **URL → structured prompt (+ optional full-page screenshot) → ⟦B1⟧ Code**, поэтому модель получает замороженные метки, порядок разделов и визуальные подсказки, прежде чем она отредактирует ваш репозиторий."],
       },
       {
@@ -128,12 +128,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-cursor": {
-    title: "Клонируйте веб-сайт с помощью Cursor (бесплатный URL → Подсказка + снимок экрана)",
-    description: "Бесплатный запрос URL-адреса для Cursor: вставьте общедоступный веб-сайт, получите уценку, готовую к использованию AI, плюс дополнительный полностраничный снимок экрана, сохраните оба в репозитории, а затем перестройте один экран с четкими критериями приемки.",
+    title: "Как клонировать сайт с Cursor (+ скриншот)",
+    description: "Как клонировать сайт в Cursor: вставьте публичный URL для бесплатного rebuild-промпта и опционального полностраничного скриншота; сохраните оба в репозитории.",
     readingTime: "11 мин",
     sections: [
       {
-        heading: "Краткий ответ: бесплатный URL → подсказка Cursor (+ скриншот всей страницы)",
+        heading: "TL;DR: как клонировать сайт с Cursor (URL → промпт + скриншот)",
         paragraphs: ["Для **clone a website with ⟦B1⟧** (перестройка пользовательского интерфейса, а не `git clone`) вставьте общедоступный URL-адрес в [/](https://www.linktoprompt.com/)[, выберите](/#tool)**Rebuild** (или **Design**), установите цель на **⟦B2⟧** и создайте бриф **free URL-to-prompt** плюс **optional full-page screenshot**. Сохраните оба в репозитории, @-упомяните их и перестройте один экран с четкими критериями приемки. Просить Cursor «клонировать этот веб-сайт» по простому URL-адресу обычно не удается — агент заполняет пробелы общими макетами."],
       },
       {
@@ -1116,12 +1116,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "turn-website-into-ai-prompt": {
-    title: "Веб-сайт с подсказками: превратите любой сайт в подсказку AI + снимок экрана",
-    description: "Веб-сайт для подсказки / превращения веб-сайта в подсказку AI: вставьте общедоступный URL-адрес для структурированной уценки плюс дополнительный скриншот всей страницы — для ChatGPT, Claude, Cursor, v0 и других. Текст по-прежнему работает, если захват не удался.",
+    title: "Превратите любой сайт в AI-промпт (+ скриншот)",
+    description: "Бесплатный website-to-prompt: вставьте публичный URL и получите текстовый промпт для ИИ плюс опциональный полностраничный скриншот. Без входа—текст работает, если захват не удался.",
     readingTime: "11 мин",
     sections: [
       {
-        heading: "Краткий ответ: превратить веб-сайт в подсказку AI (URL → подсказка)",
+        heading: "TL;DR: превратите любой сайт в AI-промпт (+ полностраничный скриншот)",
         paragraphs: ["Вот **how to turn a website into an AI prompt**: вставьте общедоступный URL-адрес в [(или](https://www.linktoprompt.com/)[). Этот шаг](/#tool)**website to prompt**/**URL to prompt** дает структурированную, готовую к использованию AI разметку — заголовок, разделы, призывы к действию и подсказки макета — так что вы можете перестроить или проанализировать страницу, не выгружая необработанный HTML. Выберите режим и целевой инструмент, затем скопируйте подсказку. Вы также получите **optional full-page screenshot** рядом с текстом; если захват не удался, **text prompt still works**."],
       },
       {
@@ -1437,12 +1437,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "website-to-prompt-chatgpt-claude": {
-    title: "Website to ChatGPT/Claude Prompt + Screenshot",
-    description: "Paste a public URL for a ChatGPT/Claude-ready context prompt plus optional full-page screenshot. Free, no account—text works even if capture fails.",
+    title: "Сайт в промпт для ChatGPT или Claude (+ скриншот)",
+    description: "Превратите любой публичный сайт в готовый к вставке промпт для ChatGPT или Claude плюс опциональный полностраничный скриншот—бесплатно, без входа. Текст работает, если захват не удался.",
     readingTime: "10 мин",
     sections: [
       {
-        heading: "Short answer: website to prompt for ChatGPT and Claude",
+        heading: "TL;DR: публичный URL → готовый промпт для ChatGPT или Claude + опциональный скриншот",
         paragraphs: ["**Website to prompt** for ChatGPT and Claude means converting a public webpage into readable markdown—headings, body copy, lists, and metadata—then pasting that **URL to prompt** block as context. LinkToPrompt also offers an **optional full-page screenshot** beside the text. A bare link is only a string; most chats do not fetch the page for you. Use [LinkToPrompt](https://www.linktoprompt.com/) or [the on-site generator](/#tool) in **Context** mode to produce that document free, with no account. If the screenshot is unavailable, the **text prompt still works**."],
       },
       {

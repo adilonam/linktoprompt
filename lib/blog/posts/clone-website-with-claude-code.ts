@@ -2,12 +2,13 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-website-with-claude-code",
-  title: "Clone a Website With Claude Code (URL Prompt + Screenshot)",
+  title: "How to Clone a Website With Claude Code (+ Screenshot)",
   description:
-    "Clone a website with Claude Code: turn a public URL into an AI prompt + optional full-page screenshot, then rebuild layout for your own project in the repo.",
+    "How to clone a website with Claude Code: paste a public URL for an AI prompt + optional full-page screenshot, save both in-repo, rebuild one screen.",
   publishedAt: "2026-12-08",
-  updatedAt: "2026-12-18",
+  updatedAt: "2026-12-27",
   keywords: [
+    "how to clone a website with Claude Code",
     "clone website with Claude Code",
     "Claude Code prompt",
     "Claude Code website clone",
@@ -20,10 +21,11 @@ export const post: BlogPost = {
   readingTime: "12 min",
   sections: [
     {
-      heading: "Why Claude Code needs a frozen page brief",
+      heading:
+        "TL;DR: how to clone a website with Claude Code (URL → prompt + screenshot)",
       paragraphs: [
-        "Asking Claude Code to “clone this website” from a bare URL often stalls: the agent may not fetch the live page the way you expect, or it invents layout and copy. A clearer path is **URL → structured prompt (+ optional full-page screenshot) → Claude Code**, so the model gets frozen labels, section order, and visual cues before it edits your repo.",
-        "[LinkToPrompt](https://www.linktoprompt.com/) is built for that handoff. Paste a **public http(s) URL** into [the homepage tool](/#tool), choose **Rebuild** (or **Design**), set a coding-oriented target (Claude or Generic work well), and generate. You get an AI-ready text prompt from public HTML via OpenAI, plus an optional full-page screenshot you can download. Screenshots are **not** sent to OpenAI by LinkToPrompt. If the image is unavailable, the **text prompt still works**.",
+        "**TL;DR —** To **clone a website with Claude Code**, paste a **public http(s) URL** into [LinkToPrompt](https://www.linktoprompt.com/) / [the homepage tool](/#tool), choose **Rebuild** (or **Design**), set target **Claude** or **Generic**, and generate an AI-ready text prompt plus an **optional full-page screenshot**. Save both in-repo, brief Claude Code with file paths and non-goals, then rebuild one screen for your own product. Asking Claude Code to “clone this website” from a bare URL often stalls: the agent may not fetch the live page the way you expect, or it invents layout and copy. If the image is unavailable, the **text prompt still works**. Screenshots are **not** sent to OpenAI by LinkToPrompt.",
+        "A clearer path is **URL → structured prompt (+ optional full-page screenshot) → Claude Code**, so the model gets frozen labels, section order, and visual cues before it edits your repo. Brand overview: [What is LinkToPrompt?](/blog/what-is-linktoprompt).",
         "This guide is for **Claude Code**. For Cursor file @-mentions, see [How to clone a website with Cursor](/blog/clone-website-with-cursor). For GitHub Copilot agent mode, see [How to clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). For Windsurf Cascade or Replit Agent, see [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). For a React + Tailwind stack brief, see [Website URL to React & Tailwind Code](/blog/url-to-tailwind-react-prompt). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template).",
       ],
     },
@@ -117,6 +119,11 @@ export const post: BlogPost = {
       question: "Is it okay to copy another site’s branding?",
       answer:
         "No. Use the workflow to rebuild layout and structure for your own project or for learning. Replace logos, trademarks, and distinctive brand assets with your own unless you have permission.",
+    },
+    {
+      question: "How do I clone a website with Claude Code?",
+      answer:
+        "Paste a public URL into LinkToPrompt, generate a Rebuild (or Design) prompt plus optional full-page screenshot, save both in your repo, then brief Claude Code with stack, file paths, non-goals, and acceptance checks. Rebuild layout for your own product—do not ship third-party branding.",
     },
   ],
 };

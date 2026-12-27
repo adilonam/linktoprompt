@@ -2,12 +2,12 @@ import type { BlogLocaleTranslations } from "./types";
 
 const translations: BlogLocaleTranslations = {
   "clone-web-app-ui-with-ai": {
-    title: "Web-App-Klon: Kopieren Sie jede Benutzeroberfläche mit KI (Eingabeaufforderung + Screenshot)",
-    description: "Klonen Sie eine Web-App-Benutzeroberfläche mit KI: Verwandeln Sie eine öffentliche URL in eine Neuerstellungsaufforderung und optional einen ganzseitigen Screenshot – und fügen Sie ihn dann in Cursor, Copilot, v0, Lovable oder Bolt ein. Text funktioniert, wenn die Erfassung fehlschlägt.",
+    title: "Beliebige UI kopieren: Web-App-Klon mit KI (+ Screenshot)",
+    description: "Beliebige UI oder Web-App mit KI klonen: Öffentliche URL → Rebuild-Prompt plus optionaler Ganzseiten-Screenshot für Cursor, v0, Lovable oder Bolt. Text funktioniert bei fehlgeschlagenem Capture.",
     readingTime: "12 Min.",
     sections: [
       {
-        heading: "Kurze Antwort: Web-App klonen/kopieren Sie jede Benutzeroberfläche von einer URL",
+        heading: "TL;DR: Beliebige UI / Web-App-Klon von einer öffentlichen URL",
         paragraphs: ["Ein **web app clone**, mit dem Sie **copy any UI with AI** beginnen können, indem Sie eine öffentliche URL in eine Neuaufbauanweisung umwandeln und diese eingefrorene Spezifikation dann in Cursor, GitHub Copilot, v0, Lovable oder Bolt einfügen. Ein vages „Lass es wie diese App aussehen“ scheitert, weil Models generische Karten und Layouts erfinden; Ein **URL to prompt** plus optionaler ganzseitiger Screenshot sorgt stattdessen für Struktur, Hierarchie, Beschriftungen und visuelle Grundlage."],
       },
       {
@@ -75,12 +75,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-claude-code": {
-    title: "Klonen Sie eine Website mit Claude-Code (URL-Eingabeaufforderung + Screenshot)",
-    description: "Klonen Sie eine Website mit Claude-Code: Verwandeln Sie eine öffentliche URL in eine KI-Eingabeaufforderung + optional einen ganzseitigen Screenshot und erstellen Sie dann das Layout für Ihr eigenes Projekt im Repo neu.",
+    title: "Website mit Claude Code klonen (+ Screenshot)",
+    description: "Website mit Claude Code klonen: Öffentliche URL für KI-Prompt + optionalen Ganzseiten-Screenshot; beides im Repo speichern und einen Screen neu bauen.",
     readingTime: "12 Min.",
     sections: [
       {
-        heading: "Warum Claude Code eine eingefrorene Seite benötigt",
+        heading: "TL;DR: Website mit Claude Code klonen (URL → Prompt + Screenshot)",
         paragraphs: ["Die Aufforderung an den Claude-Code zum „Klonen dieser Website“ von einer bloßen URL scheitert oft: Der Agent ruft die Live-Seite möglicherweise nicht wie erwartet ab oder er erfindet Layout und Kopie. Ein klarerer Pfad ist **URL → structured prompt (+ optional full-page screenshot) → ⟦B10⟧ Code**, sodass das Modell eingefrorene Beschriftungen, Abschnittsreihenfolge und visuelle Hinweise erhält, bevor es Ihr Repo bearbeitet."],
       },
       {
@@ -128,12 +128,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-cursor": {
-    title: "Klonen Sie eine Website mit Cursor (Kostenlose URL → Eingabeaufforderung + Screenshot)",
-    description: "Kostenlose URL-zu-Eingabeaufforderung für Cursor: Fügen Sie eine öffentliche Website ein, erhalten Sie einen KI-fähigen Markdown sowie einen optionalen ganzseitigen Screenshot, speichern Sie beides im Repository und erstellen Sie dann einen Bildschirm mit klaren Akzeptanzkriterien neu.",
+    title: "Website mit Cursor klonen (+ Screenshot)",
+    description: "Website mit Cursor klonen: Öffentliche URL für kostenlosen Rebuild-Prompt plus optionalen Ganzseiten-Screenshot; beides im Repo speichern.",
     readingTime: "11 Min.",
     sections: [
       {
-        heading: "Kurze Antwort: kostenlose URL → Eingabeaufforderung Cursor (+ ganzseitiger Screenshot)",
+        heading: "TL;DR: Website mit Cursor klonen (URL → Prompt + Screenshot)",
         paragraphs: ["Für **clone a website with ⟦B1⟧** (UI-Neuerstellung – nicht `git clone`) fügen Sie eine öffentliche URL in [/](https://www.linktoprompt.com/)[ein, wählen Sie](/#tool)**Rebuild** (oder **Design**), setzen Sie das Ziel auf **⟦B2⟧** und generieren Sie ein **free URL-to-prompt**-Briefing sowie ein **optional full-page screenshot**. Speichern Sie beide im Repo, @-erwähnen Sie sie und erstellen Sie einen Bildschirm mit klaren Akzeptanzkriterien neu. Die Aufforderung an Cursor, von einer bloßen URL aus „diese Website zu klonen“, schlägt normalerweise fehl – ​​der Agent füllt Lücken mit generischen Layouts."],
       },
       {
@@ -1116,12 +1116,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "turn-website-into-ai-prompt": {
-    title: "Website zur Eingabeaufforderung: Verwandeln Sie jede Website in eine KI-Eingabeaufforderung + Screenshot",
-    description: "Website zur Eingabeaufforderung / Umwandlung einer Website in eine KI-Eingabeaufforderung: Fügen Sie eine öffentliche URL für strukturiertes Markdown sowie einen optionalen ganzseitigen Screenshot ein – für ChatGPT, Claude, Cursor, v0 und mehr. Der Text funktioniert weiterhin, wenn die Erfassung fehlschlägt.",
+    title: "Jede Website in einen KI-Prompt verwandeln (+ Screenshot)",
+    description: "Kostenloses Website-to-Prompt-Tool: Öffentliche URL einfügen für einen KI-fertigen Textprompt plus optionalen Ganzseiten-Screenshot. Kein Login—Text funktioniert auch bei fehlgeschlagenem Capture.",
     readingTime: "11 Min.",
     sections: [
       {
-        heading: "Kurze Antwort: Verwandeln Sie eine Website in eine KI-Eingabeaufforderung (URL → Eingabeaufforderung)",
+        heading: "TL;DR: Jede Website in einen KI-Prompt verwandeln (+ Ganzseiten-Screenshot)",
         paragraphs: ["Hier ist **how to turn a website into an AI prompt**: Fügen Sie eine öffentliche URL in [(oder](https://www.linktoprompt.com/)[) ein. Dieser Schritt](/#tool)**website to prompt** / **URL to prompt** führt zu einem strukturierten, KI-fähigen Markdown – Titel, Abschnitte, CTAs und Layout-Hinweise –, sodass Sie die Seite neu erstellen oder analysieren können, ohne rohes HTML zu speichern. Wählen Sie einen Modus und ein Zielwerkzeug aus und kopieren Sie dann die Eingabeaufforderung. Neben dem Text erhalten Sie auch ein **optional full-page screenshot**; Wenn die Erfassung fehlschlägt, wird der **text prompt still works**."],
       },
       {
@@ -1437,12 +1437,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "website-to-prompt-chatgpt-claude": {
-    title: "Website zu ChatGPT/Claude Eingabeaufforderung + Screenshot",
-    description: "Fügen Sie eine öffentliche URL für eine ChatGPT/Claude-fähige Kontextaufforderung sowie einen optionalen ganzseitigen Screenshot ein. Kostenlos, kein Konto – Text funktioniert auch dann, wenn die Erfassung fehlschlägt.",
+    title: "Website zu ChatGPT- oder Claude-Prompt (+ Screenshot)",
+    description: "Verwandeln Sie jede öffentliche Website in einen paste-fertigen ChatGPT- oder Claude-Prompt plus optionalen Ganzseiten-Screenshot—kostenlos, kein Login. Text funktioniert bei fehlgeschlagenem Capture.",
     readingTime: "10 Min.",
     sections: [
       {
-        heading: "Kurze Antwort: Website zur Eingabe von ChatGPT und Claude",
+        heading: "TL;DR: öffentliche URL → paste-fertiger ChatGPT- oder Claude-Prompt + optionaler Screenshot",
         paragraphs: ["**Website to prompt** für ChatGPT und Claude bedeutet, dass eine öffentliche Webseite in lesbare Markdowns umgewandelt wird – Überschriften, Fließtext, Listen und Metadaten – und dann dieser **URL to prompt**-Block als Kontext eingefügt wird. LinkToPrompt bietet neben dem Text auch ein **optional full-page screenshot** an. Ein bloßer Link ist nur eine Zeichenfolge; Die meisten Chats rufen die Seite nicht für Sie ab. Verwenden Sie [oder](https://www.linktoprompt.com/)[im](/#tool)**Context**-Modus, um dieses Dokument kostenlos und ohne Konto zu erstellen. Wenn der Screenshot nicht verfügbar ist, wird der **text prompt still works**."],
       },
       {

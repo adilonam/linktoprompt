@@ -2,15 +2,16 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "turn-website-into-ai-prompt",
-  title: "Website to Prompt Generator: AI Prompt + Screenshot",
+  title: "Turn Any Website Into an AI Prompt (+ Screenshot)",
   description:
-    "Free website-to-prompt / link-to-prompt generator: paste any URL for an AI prompt plus optional full-page screenshot. No login; text works if capture fails.",
+    "Free website-to-prompt tool: paste any public URL for an AI-ready text prompt plus optional full-page screenshot. No login—text still works if capture fails.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-23",
+  updatedAt: "2026-12-27",
   keywords: [
     "turn website into AI prompt",
     "website to prompt",
     "link to prompt generator",
+    "link my prompt",
     "URL to prompt",
     "website cloning prompt",
     "clone prompt",
@@ -25,9 +26,9 @@ export const post: BlogPost = {
   readingTime: "11 min",
   sections: [
     {
-      heading: "TL;DR: website to prompt / link-to-prompt generator (URL → AI prompt + screenshot)",
+      heading: "TL;DR: turn any website into an AI prompt (+ optional full-page screenshot)",
       paragraphs: [
-        "**TL;DR —** LinkToPrompt is a free **website-to-prompt** / **link-to-prompt generator**: paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), choose a mode and target tool, and get structured AI-ready markdown plus an **optional full-page screenshot**. No login. If capture fails, the **text prompt still works**. Use the export in ChatGPT, Claude, Cursor, Bolt, Lovable, v0, and similar tools.",
+        "**TL;DR —** To **turn any website into an AI prompt**, paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), choose a mode and target tool, and get structured AI-ready markdown plus an **optional full-page screenshot**. Free, no login. If capture fails, the **text prompt still works**. Use the export in ChatGPT, Claude, Cursor, Bolt, Lovable, v0, and similar tools. New to the brand? See [What is LinkToPrompt?](/blog/what-is-linktoprompt).",
         "When you want an AI model to understand a web page, the instinct is often to paste a screenshot or manually copy visible text. Screenshots lose structure: headings, button labels, and form fields become pixels the model has to guess about. Copy-pasting from the browser gives you fragments with no hierarchy and often includes navigation chrome you do not care about.",
         "Builder paste paths: [Website to Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). Local agent path: [Clone a website with Cursor](/blog/clone-website-with-cursor). Multi-tool UI rebuild: [Web app clone: copy any UI with AI](/blog/clone-web-app-ui-with-ai). Figma / wireframe handoff: [Website URL to Figma prompt](/blog/website-to-figma-prompt).",
         "Three more playbooks reuse the same export: [Clone a website with Bolt.new](/blog/clone-website-with-bolt); [Clone a website with v0](/blog/clone-website-with-v0); [GitHub Copilot agent mode](/blog/clone-website-with-github-copilot). Moving a builder preview into App Router? See [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Visual pairing: [Screenshot to prompt](/blog/screenshot-to-prompt-website-rebuild). Browse more on the [Blog](/blog).",
@@ -98,7 +99,7 @@ export const post: BlogPost = {
     {
       question: "How do I turn a website into an AI prompt?",
       answer:
-        "Paste a public URL into LinkToPrompt, choose a mode and target tool, then copy the structured markdown. That website-to-prompt / link-to-prompt generator step yields headings, CTAs, layout cues, and copy signals—plus an optional full-page screenshot beside the text.",
+        "Paste a public URL into LinkToPrompt, choose a mode and target tool, then copy the structured markdown. That website-to-prompt / link-to-prompt step yields headings, CTAs, layout cues, and copy signals—plus an optional full-page screenshot beside the text. Free, no login.",
     },
     {
       question: "What is a website-to-prompt or link-to-prompt generator?",
@@ -134,6 +135,11 @@ export const post: BlogPost = {
       question: "Can I use the prompt commercially?",
       answer:
         "The prompt describes a third-party site’s public content. Respect trademarks, copyrights, and terms of use of the site you reference; LinkToPrompt does not grant rights to copy that site.",
+    },
+    {
+      question: "What is LinkToPrompt?",
+      answer:
+        "LinkToPrompt is a free web tool that turns any public website URL into an AI-ready text prompt plus an optional full-page screenshot. No login is required, and it does not store URLs, prompts, or screenshots server-side.",
     },
   ],
 };

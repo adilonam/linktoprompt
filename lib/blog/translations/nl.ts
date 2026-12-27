@@ -2,12 +2,12 @@ import type { BlogLocaleTranslations } from "./types";
 
 const translations: BlogLocaleTranslations = {
   "clone-web-app-ui-with-ai": {
-    title: "Webapp-kloon: kopieer elke gebruikersinterface met AI (prompt + screenshot)",
-    description: "Kloon de gebruikersinterface van een webapp met AI: verander een openbare URL in een herbouwprompt plus een optionele schermafbeelding van een volledige pagina en plak deze vervolgens in Cursor, Copilot, v0, Lovable of Bolt. Tekst werkt als het vastleggen mislukt.",
+    title: "Kopieer elke UI: webapp-kloon met AI (+ screenshot)",
+    description: "Kopieer elke UI of kloon een webapp met AI: openbare URL → rebuild-prompt plus optionele full-page screenshot voor Cursor, v0, Lovable of Bolt. Tekst werkt als de capture mislukt.",
     readingTime: "12 min",
     sections: [
       {
-        heading: "Kort antwoord: webapp kloon / kopieer elke gebruikersinterface van een URL",
+        heading: "TL;DR: kopieer elke UI / webapp-kloon vanaf een openbare URL",
         paragraphs: ["Een **web app clone** waarmee je **copy any UI with AI** kunt beginnen door een openbare URL om te zetten in een herbouwopdracht en vervolgens die bevroren specificatie in Cursor, GitHub Copilot, v0, Lovable of Bolt te plakken. Een vaag ‘laat het op deze app lijken’ mislukt omdat modellen generieke kaarten en lay-outs bedenken; een **URL to prompt** plus een optionele schermvullende schermafbeelding geeft in plaats daarvan structuur, hiërarchie, labels en visuele basis."],
       },
       {
@@ -75,12 +75,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-claude-code": {
-    title: "Kloon een website met Claude-code (URL-prompt + screenshot)",
-    description: "Kloon een website met Claude Code: verander een openbare URL in een AI-prompt + optioneel screenshot van een volledige pagina, en bouw vervolgens de lay-out opnieuw op voor uw eigen project in de repository.",
+    title: "Een website klonen met Claude Code (+ screenshot)",
+    description: "Website klonen met Claude Code: plak een openbare URL voor een AI-prompt + optionele full-page screenshot; bewaar beide in de repo en bouw één scherm opnieuw.",
     readingTime: "12 min",
     sections: [
       {
-        heading: "Waarom Claude Code een bevroren paginaoverzicht nodig heeft",
+        heading: "TL;DR: een website klonen met Claude Code (URL → prompt + screenshot)",
         paragraphs: ["Het vragen van Claude-code om deze website te klonen vanaf een kale URL loopt vaak vast: de agent haalt de livepagina mogelijk niet op zoals u verwacht, of hij bedenkt de lay-out en de kopie. Een duidelijker pad is **URL → structured prompt (+ optional full-page screenshot) → ⟦B10⟧ Code**, zodat het model bevroren labels, sectievolgorde en visuele aanwijzingen krijgt voordat het uw opslagplaats bewerkt."],
       },
       {
@@ -128,12 +128,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-cursor": {
-    title: "Kloon een website met Cursor (Gratis URL → Prompt + Screenshot)",
-    description: "Gratis URL-naar-prompt voor Cursor: plak een openbare website, ontvang een AI-ready prijsverlaging plus een optionele schermgrootte van de volledige pagina, sla beide op in de repository en bouw vervolgens één scherm opnieuw op met duidelijke acceptatiecriteria.",
+    title: "Een website klonen met Cursor (+ screenshot)",
+    description: "Website klonen met Cursor: plak een openbare URL voor een gratis rebuild-prompt plus optionele full-page screenshot; bewaar beide in de repo.",
     readingTime: "11 min",
     sections: [
       {
-        heading: "Kort antwoord: gratis URL → Cursor prompt (+ screenshot van volledige pagina)",
+        heading: "TL;DR: een website klonen met Cursor (URL → prompt + screenshot)",
         paragraphs: ["Om **clone a website with ⟦B1⟧** (UI opnieuw op te bouwen – niet `git clone`), plakt u een openbare URL in [/](https://www.linktoprompt.com/)[, kiest u](/#tool)**Rebuild** (of **Design**), stelt u het doel in op **⟦B2⟧** en genereert u een **free URL-to-prompt** brief plus een **optional full-page screenshot**. Bewaar beide in de repository, @-vermeld ze en bouw één scherm opnieuw op met duidelijke acceptatiecriteria. Het vragen van Cursor om “deze website te klonen” vanaf een kale URL mislukt meestal: de agent vult gaten op met generieke lay-outs."],
       },
       {
@@ -1116,12 +1116,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "turn-website-into-ai-prompt": {
-    title: "Website om te vragen: verander elke site in een AI-prompt + screenshot",
-    description: "Website om een ​​website te prompten/om te zetten in een AI-prompt: plak een openbare URL voor gestructureerde prijsverlaging plus een optionele schermvullende schermafbeelding voor ChatGPT, Claude, Cursor, v0 en meer. Tekst werkt nog steeds als het vastleggen mislukt.",
+    title: "Zet elke website om in een AI-prompt (+ screenshot)",
+    description: "Gratis website-to-prompt tool: plak een openbare URL voor een AI-klare tekstprompt plus optionele full-page screenshot. Geen login—tekst werkt als de capture mislukt.",
     readingTime: "11 min",
     sections: [
       {
-        heading: "Kort antwoord: maak van een website een AI-prompt (URL → prompt)",
+        heading: "TL;DR: zet elke website om in een AI-prompt (+ full-page screenshot)",
         paragraphs: ["Hier is **how to turn a website into an AI prompt**: plak een openbare URL in [(of](https://www.linktoprompt.com/)[). Die](/#tool)**website to prompt** / **URL to prompt** stap levert gestructureerde, AI-ready prijsverlagingen op (titel, secties, CTA's en lay-outaanwijzingen), zodat u de pagina opnieuw kunt opbouwen of analyseren zonder onbewerkte HTML te dumpen. Kies een modus en doeltool en kopieer vervolgens de prompt. Je krijgt ook een **optional full-page screenshot** naast de tekst; als het vastleggen mislukt, wordt de **text prompt still works**."],
       },
       {
@@ -1437,12 +1437,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "website-to-prompt-chatgpt-claude": {
-    title: "Website naar ChatGPT/Claude Prompt + screenshot",
-    description: "Plak een openbare URL voor een contextprompt die klaar is voor ChatGPT/Claude, plus een optionele schermgrootte van een volledige pagina. Gratis, geen account: tekst werkt zelfs als het vastleggen mislukt.",
+    title: "Website naar ChatGPT- of Claude-prompt (+ screenshot)",
+    description: "Zet elke openbare website om in een plakklare ChatGPT- of Claude-prompt plus optionele full-page screenshot—gratis, geen login. Tekst werkt als de capture mislukt.",
     readingTime: "10 min",
     sections: [
       {
-        heading: "Kort antwoord: website om te vragen naar ChatGPT en Claude",
+        heading: "TL;DR: openbare URL → plakklare ChatGPT- of Claude-prompt + optionele screenshot",
         paragraphs: ["**Website to prompt** voor ChatGPT en Claude betekent het converteren van een openbare webpagina naar leesbare markdown (koppen, hoofdtekst, lijsten en metagegevens) en vervolgens het **URL to prompt**-blok als context plakken. LinkToPrompt biedt ook een **optional full-page screenshot** naast de tekst. Een kale link is slechts een string; de meeste chats halen de pagina niet voor je op. Gebruik [of](https://www.linktoprompt.com/)[in de](/#tool)**Context**-modus om dat document gratis en zonder account te produceren. Als de schermafbeelding niet beschikbaar is, wordt het bestand **text prompt still works**."],
       },
       {

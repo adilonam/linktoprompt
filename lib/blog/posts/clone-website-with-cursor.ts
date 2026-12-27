@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-website-with-cursor",
-  title: "Clone a Website With Cursor (URL → Prompt + Screenshot)",
+  title: "How to Clone a Website With Cursor (+ Screenshot)",
   description:
-    "Clone a website in Cursor: free URL-to-prompt plus optional full-page screenshot—save both in-repo, then rebuild one screen with clear acceptance checks.",
+    "How to clone a website with Cursor: paste a public URL for a free rebuild prompt plus optional full-page screenshot, save both in-repo, rebuild one screen.",
   publishedAt: "2026-12-05",
-  updatedAt: "2026-12-23",
+  updatedAt: "2026-12-27",
   keywords: [
     "how to clone a website with Cursor",
     "clone website with Cursor",
@@ -24,10 +24,10 @@ export const post: BlogPost = {
   readingTime: "11 min",
   sections: [
     {
-      heading: "TL;DR: free URL → Cursor prompt (+ full-page screenshot)",
+      heading: "TL;DR: how to clone a website with Cursor (URL → prompt + screenshot)",
       paragraphs: [
         "**TL;DR —** To **clone a website with Cursor** (UI rebuild—not `git clone`), paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) / [the homepage tool](/#tool), choose **Rebuild** (or **Design**), set the target to **Cursor**, and generate a **free URL-to-prompt** brief plus an **optional full-page screenshot**. Save both in-repo, @-mention them, and rebuild one screen with clear acceptance criteria. Asking Cursor to “clone this website” from a bare URL usually fails—the agent fills gaps with generic layouts. If the image is unavailable, the **text prompt still works**.",
-        "You get an AI-ready text prompt from public HTML via OpenAI, plus an optional full-page screenshot you can download. The screenshot is **not** sent to OpenAI by LinkToPrompt.",
+        "You get an AI-ready text prompt from public HTML via OpenAI, plus an optional full-page screenshot you can download. The screenshot is **not** sent to OpenAI by LinkToPrompt. Brand overview: [What is LinkToPrompt?](/blog/what-is-linktoprompt).",
         "Prefer Figma Make / wireframes instead of code? See [Website URL to Figma prompt](/blog/website-to-figma-prompt). Multi-tool UI playbook: [Copy any UI / web app clone with AI](/blog/clone-web-app-ui-with-ai). Lovable/Bolt/v0 paste steps: [Website to Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt).",
         "Related agent paths: [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Gemini](/blog/clone-website-with-gemini). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Product-spec first: [Website to PRD](/blog/website-to-prd-prompt). One section: [Copy a UI section](/blog/copy-ui-section-from-website-ai). More on the [Blog](/blog).",
       ],
