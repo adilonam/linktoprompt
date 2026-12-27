@@ -6,6 +6,15 @@ import { isLocale, LOCALES, type Locale } from "@/lib/i18n/locales";
 import { buildPageMetadata } from "@/lib/i18n/metadata";
 import { notFound } from "next/navigation";
 
+const SHORT_TITLE_SLUGS = new Set([
+  "what-is-linktoprompt",
+  "turn-website-into-ai-prompt",
+  "clone-website-with-cursor",
+  "clone-web-app-ui-with-ai",
+  "website-to-prompt-chatgpt-claude",
+  "clone-website-with-claude-code",
+]);
+
 export function generateStaticParams() {
   const posts = getAllPosts();
   return LOCALES.flatMap((locale) =>
@@ -23,7 +32,7 @@ export async function generateMetadata({
   const post = getLocalizedPost(slug, raw);
   if (!post) return {};
 
-  return buildPageMetadata({
+  const metadata = buildPageMetadata({
     locale: raw,
     path: `/blog/${post.slug}`,
     title: post.title,
@@ -33,6 +42,12 @@ export async function generateMetadata({
     publishedTime: post.publishedAt,
     modifiedTime: post.updatedAt || post.publishedAt,
   });
+
+  // Keep these document titles within 60 characters by omitting the long site suffix.
+  if (SHORT_TITLE_SLUGS.has(post.slug)) {
+    return { ...metadata, title: { absolute: post.title } };
+  }
+  return metadata;
 }
 
 export default async function BlogPostPage({
