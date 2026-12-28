@@ -30,8 +30,10 @@ import { post as urlToShadcnTailwindPrompt } from "./posts/url-to-shadcn-tailwin
 import { post as urlToMarkdownAiContextPrompt } from "./posts/url-to-markdown-ai-context-prompt";
 import { post as urlToNextjsPrompt } from "./posts/url-to-nextjs-prompt";
 import { post as whatIsLinktoprompt } from "./posts/what-is-linktoprompt";
+import { post as screenshotToCodeVsUrlToPrompt } from "./posts/screenshot-to-code-vs-url-to-prompt";
 
 const posts: BlogPost[] = [
+  screenshotToCodeVsUrlToPrompt,
   whatIsLinktoprompt,
   urlToNextjsPrompt,
   urlToMarkdownAiContextPrompt,

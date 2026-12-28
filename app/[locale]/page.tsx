@@ -6,11 +6,18 @@ import { LocaleLink } from "@/components/i18n/locale-link";
 import { JsonLd } from "@/components/json-ld";
 import { LogoMark } from "@/components/logo-mark";
 import { PromptGenerator } from "@/components/prompt-generator";
+import { getLocalizedPost } from "@/lib/blog/localize";
 import { SITE_NAME, SITE_URL } from "@/lib/config";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
 import { isLocale, localePath, type Locale } from "@/lib/i18n/locales";
 import { absoluteUrl } from "@/lib/utils";
 import { notFound } from "next/navigation";
+
+const BELOW_TOOL_GUIDE_SLUGS = [
+  "turn-website-into-ai-prompt",
+  "copy-ui-section-from-website-ai",
+  "what-is-linktoprompt",
+] as const;
 
 export default async function HomePage({
   params,
@@ -24,10 +31,13 @@ export default async function HomePage({
 
   const brandAlternateNames = [
     "Link to Prompt",
-    "LinkToPrompt",
     "link to prompt",
     "linktoprompt",
   ];
+
+  const belowToolGuides = BELOW_TOOL_GUIDE_SLUGS.map((slug) =>
+    getLocalizedPost(slug, locale),
+  ).filter((post): post is NonNullable<typeof post> => Boolean(post));
 
   const homeUrl = absoluteUrl(localePath(locale, "/"));
 
@@ -120,6 +130,41 @@ export default async function HomePage({
           <div className="animate-fade-up-delay-2 mx-auto mt-10 max-w-5xl">
             <PromptGenerator dict={dict} locale={locale} />
           </div>
+          <nav
+            aria-label={dict.home.belowToolLabel}
+            className="mx-auto mt-8 flex max-w-5xl flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm text-navy/70"
+          >
+            <LocaleLink
+              locale={locale}
+              href="/how-it-works"
+              className="font-semibold text-brand hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+            >
+              {dict.home.ctaHow}
+            </LocaleLink>
+            <span aria-hidden className="text-navy/25">
+              ·
+            </span>
+            <a
+              href="#faq"
+              className="font-semibold text-brand hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+            >
+              {dict.home.ctaFaq}
+            </a>
+            {belowToolGuides.map((post) => (
+              <span key={post.slug} className="contents">
+                <span aria-hidden className="text-navy/25">
+                  ·
+                </span>
+                <LocaleLink
+                  locale={locale}
+                  href={`/blog/${post.slug}`}
+                  className="hover:text-brand hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+                >
+                  {post.title}
+                </LocaleLink>
+              </span>
+            ))}
+          </nav>
         </div>
       </section>
 

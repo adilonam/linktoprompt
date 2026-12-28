@@ -3,10 +3,10 @@ import type { Dictionary } from "../types";
 const zh: Dictionary = {
   meta: {
     title:
-      "LinkToPrompt – 将任意网站链接转为 AI 提示词 + 整页截图",
+      "LinkToPrompt：链接转 AI 提示词 + 截图",
     titleTemplate: "%s | LinkToPrompt — 提示词 + 截图",
     description:
-      "LinkToPrompt（Link to Prompt）将任意网站链接转为可供 AI 使用的文本提示词和整页截图—适用于 ChatGPT、Claude、Cursor、v0、Lovable 或 Bolt。",
+      "LinkToPrompt 将公开 URL 转为可用的 AI 文本提示词，并可生成可选整页截图。免费、无需登录。适用于 ChatGPT、Claude、Cursor、v0、Lovable、Bolt。",
     keywords: [
       "link to prompt",
       "LinkToPrompt",
@@ -66,9 +66,11 @@ const zh: Dictionary = {
     brand: "LinkToPrompt",
     headline: "将任意网站链接转为 AI 提示词",
     subhead:
-      "在 Link to Prompt 中粘贴公开网站 URL，选择重建、设计、上下文或自定义—然后将可供 AI 使用的文本提示词和可选整页截图复制到 ChatGPT、Claude、Cursor、v0、Lovable 或 Bolt。",
-    ctaTry: "免费试用",
+      "粘贴公开 URL，即可免费获得可用的 AI 文本提示词和可选整页截图。无需登录——即使截图失败，提示词仍可用。",
+    ctaTry: "粘贴 URL — 免费",
     ctaHow: "工作原理",
+    ctaFaq: "常见问题",
+    belowToolLabel: "快捷链接",
     ctaBlog: "博客指南",
     featureList: [
       "将任意公开 URL 转为可供 AI 使用的提示词",

@@ -1,6 +1,6 @@
 # LinkToPrompt
 
-> LinkToPrompt (Link to Prompt) turns any public website into a ready-to-use AI prompt and full-page screenshot for ChatGPT, Claude, Cursor, Gemini, GitHub Copilot, Claude Code, Windsurf, Replit Agent, v0, Lovable, Bolt, and similar tools.
+> LinkToPrompt (Link to Prompt) turns any public website URL into a ready-to-use AI text prompt plus an optional full-page screenshot for ChatGPT, Claude, Cursor, Gemini, GitHub Copilot, Claude Code, Windsurf, Replit Agent, v0, Lovable, Bolt, and similar tools. Free, no login—the text prompt still works if the screenshot is unavailable.
 
 Canonical site: https://www.linktoprompt.com
 
@@ -34,6 +34,7 @@ Default and `x-default` is `en`. Bare paths like `/` and `/blog` permanently red
 
 ## Blog posts
 
+- /en/blog/screenshot-to-code-vs-url-to-prompt — Screenshot-only vs URL-to-prompt for AI rebuilds: honest comparison of image-only screenshot-to-code vs LinkToPrompt’s HTML text export (+ optional screenshot)
 - /en/blog/what-is-linktoprompt — What is LinkToPrompt? Free link-to-prompt tool (often searched as “link my prompt” / LinkMyPrompt): public URL → AI prompt + optional full-page screenshot
 - /en/blog/url-to-nextjs-prompt — Website URL to Next.js App Router prompt: layout.tsx / page.tsx / Server vs Client / Metadata + optional full-page screenshot for Cursor, v0, Claude Code, Lovable, or Bolt
 - /en/blog/url-to-markdown-ai-context-prompt — URL to Markdown & AI context prompt: Page as context + Download as Markdown (+ optional full-page screenshot) for ChatGPT, Claude, or Cursor
@@ -45,7 +46,7 @@ Default and `x-default` is `en`. Bare paths like `/` and `/blog` permanently red
 - /en/blog/clone-website-with-v0 — Clone a website with v0: URL → v0 Markdown prompt + optional full-page screenshot → Tailwind/shadcn → Next.js
 - /en/blog/url-to-tailwind-react-prompt — Website URL to React & Tailwind code: AI prompt + optional full-page screenshot for Cursor, v0, Lovable, Bolt, ChatGPT, or Claude
 - /en/blog/redesign-website-with-ai-prompt — AI website redesign from URL: structured rebuild prompt (+ optional full-page screenshot) for v0, Lovable, Bolt, or Cursor
-- /en/blog/copy-ui-section-from-website-ai — Copy any UI section from a website with AI (prompt + screenshot): navbar, hero, pricing, footer for Cursor, v0, Lovable, or Bolt
+- /en/blog/copy-ui-section-from-website-ai — Copy any UI from a website with AI (prompt + screenshot): navbar, hero, pricing, footer for Cursor, v0, Lovable, or Bolt
 - /en/blog/website-to-prd-prompt — Website to PRD: turn any web app URL into a product-spec prompt (+ optional screenshot) for AI builders
 - /en/blog/clone-website-with-gemini — Clone website with Gemini / AI Studio (+ screenshot): URL prompt → Gemini app, Google AI Studio, or CLI
 - /en/blog/rebuild-online-store-bolt-lovable — Rebuild an online store with Bolt or Lovable: URL prompt + optional screenshot for shop/collection/product pages

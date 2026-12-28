@@ -3,10 +3,10 @@ import type { Dictionary } from "../types";
 const nl: Dictionary = {
   meta: {
     title:
-      "LinkToPrompt – Zet elke websitelink om in een AI-prompt en volledige paginascreenshot",
+      "LinkToPrompt: websitelink naar AI-prompt + screenshot",
     titleTemplate: "%s | LinkToPrompt — Prompt + screenshot",
     description:
-      "LinkToPrompt (Link to Prompt) zet elke websitelink om in een AI-klare tekstprompt en een volledige paginascreenshot—voor ChatGPT, Claude, Cursor, v0, Lovable of Bolt.",
+      "LinkToPrompt maakt van een openbare URL een AI-klare tekstprompt plus optionele volledige paginascreenshot. Gratis, zonder login. Voor ChatGPT, Claude, Cursor, v0, Lovable, Bolt.",
     keywords: [
       "link to prompt",
       "LinkToPrompt",
@@ -67,9 +67,11 @@ const nl: Dictionary = {
     brand: "LinkToPrompt",
     headline: "Zet elke websitelink om in een AI-prompt",
     subhead:
-      "Plak een openbare website-URL in Link to Prompt, kies rebuild, design, context of custom — en kopieer een AI-klare tekstprompt en optioneel een volledige paginascreenshot naar ChatGPT, Claude, Cursor, v0, Lovable of Bolt.",
-    ctaTry: "Gratis proberen",
+      "Plak een openbare URL voor een gratis AI-klare tekstprompt en optionele volledige paginascreenshot. Geen login—de prompt werkt als de capture mislukt.",
+    ctaTry: "Plak een URL — gratis",
     ctaHow: "Hoe het werkt",
+    ctaFaq: "FAQ",
+    belowToolLabel: "Snelle links",
     ctaBlog: "Bloggidsen",
     featureList: [
       "Zet elke openbare URL om in een AI-klare prompt",

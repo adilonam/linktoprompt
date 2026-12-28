@@ -486,12 +486,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "copy-ui-section-from-website-ai": {
-    title: "Kopieer elke UI-sectie van een website met AI (prompt + screenshot)",
-    description: "Kopieer elke UI / kopieer een UI-sectie van een website met AI: plak een openbare URL voor een navigatiebalk, hero, prijsstelling of voettekstprompt plus een optionele schermvullende schermafbeelding - voor Cursor, v0, Lovable of Bolt.",
+    title: "Kopieer elke UI van een website (prompt + screenshot)",
+    description: "Kopieer UI van elke website: plak een openbare URL in LinkToPrompt voor een sectieprompt plus optionele volledige paginascreenshot. Gratis; tekst werkt als capture mislukt.",
     readingTime: "11 min",
     sections: [
       {
-        heading: "Kort antwoord: kopieer één UI-sectie, niet de hele pagina",
+        heading: "TL;DR: kopieer elke UI / sectie online—prompt + optionele screenshot",
         paragraphs: ["Als u **copy UI from a website with AI** wilt gebruiken zonder de hele pagina opnieuw op te bouwen, beperkt u de taak tot **one section**: navigatiebalk, held, prijstabel, voettekst, functieraster of accordeon met veelgestelde vragen. Plak een openbare URL in [(of](https://www.linktoprompt.com/)[), genereer een AI-ready](/#tool)**text prompt** plus een **optional full-page screenshot** en vertel vervolgens Cursor, v0, Lovable of Bolt welke band moet worden geïmplementeerd en wat moet worden genegeerd. Als het vastleggen mislukt, wordt de **text prompt still works**."],
       },
       {
@@ -1117,11 +1117,11 @@ const translations: BlogLocaleTranslations = {
   },
   "turn-website-into-ai-prompt": {
     title: "Zet elke website om in een AI-prompt (+ screenshot)",
-    description: "Gratis website-to-prompt tool: plak een openbare URL voor een AI-klare tekstprompt plus optionele full-page screenshot. Geen login—tekst werkt als de capture mislukt.",
+    description: "Gratis website-to-prompt: plak een openbare URL voor een AI-klare tekstprompt plus optionele volledige paginascreenshot. Geen login—tekst werkt als capture mislukt.",
     readingTime: "11 min",
     sections: [
       {
-        heading: "TL;DR: zet elke website om in een AI-prompt (+ full-page screenshot)",
+        heading: "TL;DR: zet elke website om in een AI-prompt (+ optionele volledige paginascreenshot)",
         paragraphs: ["Hier is **how to turn a website into an AI prompt**: plak een openbare URL in [(of](https://www.linktoprompt.com/)[). Die](/#tool)**website to prompt** / **URL to prompt** stap levert gestructureerde, AI-ready prijsverlagingen op (titel, secties, CTA's en lay-outaanwijzingen), zodat u de pagina opnieuw kunt opbouwen of analyseren zonder onbewerkte HTML te dumpen. Kies een modus en doeltool en kopieer vervolgens de prompt. Je krijgt ook een **optional full-page screenshot** naast de tekst; als het vastleggen mislukt, wordt de **text prompt still works**."],
       },
       {

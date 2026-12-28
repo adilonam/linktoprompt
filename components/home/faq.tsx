@@ -26,6 +26,7 @@ export function FaqSection({ locale, dict }: Props) {
 
   return (
     <section
+      id="faq"
       className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20"
       aria-labelledby="faq-heading"
     >

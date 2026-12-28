@@ -486,12 +486,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "copy-ui-section-from-website-ai": {
-    title: "Copia qualsiasi sezione dell'interfaccia utente da un sito Web con AI (prompt + screenshot)",
-    description: "Copia qualsiasi interfaccia utente/copia una sezione dell'interfaccia utente da un sito Web con AI: incolla un URL pubblico per una barra di navigazione, un eroe, un prompt dei prezzi o un piè di pagina più uno screenshot opzionale a pagina intera: per Cursor, v0, Lovable o Bolt.",
+    title: "Copia qualsiasi UI da un sito (prompt + screenshot)",
+    description: "Copia UI da qualsiasi sito: incolla un URL pubblico in LinkToPrompt per un prompt di sezione più screenshot opzionale. Gratis; il testo funziona se lo screenshot fallisce.",
     readingTime: "11 min",
     sections: [
       {
-        heading: "Risposta breve: copia una sezione dell'interfaccia utente, non l'intera pagina",
+        heading: "TL;DR: copia qualsiasi UI / sezione online—prompt + screenshot opzionale",
         paragraphs: ["Per **copy UI from a website with AI** senza ricostruire l'intera pagina, adatta il lavoro a **one section**: barra di navigazione, eroe, tabella dei prezzi, piè di pagina, griglia delle funzionalità o accordion delle domande frequenti. Incolla un URL pubblico in [(o](https://www.linktoprompt.com/)[), genera un](/#tool)**text prompt** pronto per l'intelligenza artificiale più un **optional full-page screenshot**, quindi indica a Cursor, v0, Lovable o Bolt quale banda implementare e cosa ignorare. Se la cattura fallisce, il **text prompt still works**."],
       },
       {
@@ -1117,7 +1117,7 @@ const translations: BlogLocaleTranslations = {
   },
   "turn-website-into-ai-prompt": {
     title: "Trasforma qualsiasi sito in un prompt IA (+ screenshot)",
-    description: "Strumento gratuito website-to-prompt: incolla un URL pubblico per un prompt di testo pronto per l’IA più uno screenshot a pagina intera opzionale. Niente login: il testo funziona se lo screenshot fallisce.",
+    description: "Strumento gratuito website-to-prompt: incolla un URL pubblico per un prompt di testo pronto per l’IA più screenshot opzionale a pagina intera. Senza login—il testo funziona se lo screenshot fallisce.",
     readingTime: "11 min",
     sections: [
       {

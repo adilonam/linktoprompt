@@ -3,10 +3,10 @@ import type { Dictionary } from "../types";
 const hi: Dictionary = {
   meta: {
     title:
-      "LinkToPrompt – किसी भी वेबसाइट लिंक को AI प्रॉम्प्ट और पूर्ण-पृष्ठ स्क्रीनशॉट में बदलें",
+      "LinkToPrompt: लिंक → AI प्रॉम्प्ट + स्क्रीनशॉट",
     titleTemplate: "%s | LinkToPrompt — प्रॉम्प्ट + स्क्रीनशॉट",
     description:
-      "LinkToPrompt (Link to Prompt) किसी भी वेबसाइट लिंक को AI-तैयार टेक्स्ट प्रॉम्प्ट और पूर्ण-पृष्ठ स्क्रीनशॉट में बदलता है—ChatGPT, Claude, Cursor, v0, Lovable या Bolt के लिए।",
+      "LinkToPrompt किसी भी सार्वजनिक URL को AI-तैयार टेक्स्ट प्रॉम्प्ट और वैकल्पिक पूर्ण-पृष्ठ स्क्रीनशॉट में बदलता है। मुफ़्त, बिना लॉगिन। ChatGPT, Claude, Cursor, v0, Lovable, Bolt के लिए।",
     keywords: [
       "link to prompt",
       "LinkToPrompt",
@@ -67,9 +67,11 @@ const hi: Dictionary = {
     brand: "LinkToPrompt",
     headline: "किसी भी वेबसाइट लिंक को AI प्रॉम्प्ट में बदलें",
     subhead:
-      "Link to Prompt में सार्वजनिक URL पेस्ट करें, rebuild, design, context या custom चुनें — फिर AI-तैयार टेक्स्ट प्रॉम्प्ट और वैकल्पिक पूर्ण-पृष्ठ स्क्रीनशॉट ChatGPT, Claude, Cursor, v0, Lovable या Bolt में कॉपी करें।",
-    ctaTry: "मुफ़्त आज़माएँ",
+      "सार्वजनिक URL पेस्ट करें और मुफ़्त AI-तैयार टेक्स्ट प्रॉम्प्ट तथा वैकल्पिक पूर्ण-पृष्ठ स्क्रीनशॉट पाएँ। लॉगिन नहीं—कैप्चर विफल होने पर भी प्रॉम्प्ट काम करता है।",
+    ctaTry: "URL पेस्ट करें — मुफ़्त",
     ctaHow: "यह कैसे काम करता है",
+    ctaFaq: "FAQ",
+    belowToolLabel: "त्वरित लिंक",
     ctaBlog: "ब्लॉग गाइड",
     featureList: [
       "किसी भी सार्वजनिक URL को AI-तैयार प्रॉम्प्ट में बदलें",

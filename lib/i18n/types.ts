@@ -48,7 +48,9 @@ export type Dictionary = {
     subhead: string;
     ctaTry: string;
     ctaHow: string;
+    ctaFaq: string;
     ctaBlog: string;
+    belowToolLabel: string;
     featureList: string[];
   };
   howSection: {

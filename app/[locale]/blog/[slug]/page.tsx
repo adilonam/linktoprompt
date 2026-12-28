@@ -9,6 +9,8 @@ import { notFound } from "next/navigation";
 const SHORT_TITLE_SLUGS = new Set([
   "what-is-linktoprompt",
   "turn-website-into-ai-prompt",
+  "copy-ui-section-from-website-ai",
+  "screenshot-to-code-vs-url-to-prompt",
   "clone-website-with-cursor",
   "clone-web-app-ui-with-ai",
   "website-to-prompt-chatgpt-claude",

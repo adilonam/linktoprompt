@@ -3,10 +3,10 @@ import type { Dictionary } from "../types";
 const de: Dictionary = {
   meta: {
     title:
-      "LinkToPrompt – Jeden Website-Link in einen KI-Prompt und Vollbild-Screenshot verwandeln",
+      "LinkToPrompt: Website-Link zu KI-Prompt + Screenshot",
     titleTemplate: "%s | LinkToPrompt — Prompt + Screenshot",
     description:
-      "LinkToPrompt (Link to Prompt) verwandelt jeden Website-Link in einen KI-fertigen Text-Prompt und einen Vollbild-Screenshot—für ChatGPT, Claude, Cursor, v0, Lovable oder Bolt.",
+      "LinkToPrompt macht aus einer öffentlichen URL einen KI-fertigen Text-Prompt plus optionalen Vollbild-Screenshot. Kostenlos, ohne Login. Für ChatGPT, Claude, Cursor, v0, Lovable, Bolt.",
     keywords: [
       "link to prompt",
       "LinkToPrompt",
@@ -67,9 +67,11 @@ const de: Dictionary = {
     brand: "LinkToPrompt",
     headline: "Jeden Website-Link in einen KI-Prompt verwandeln",
     subhead:
-      "Füge eine öffentliche Website-URL in Link to Prompt ein, wähle Neuaufbau, Design, Kontext oder Benutzerdefiniert — kopiere dann einen KI-fertigen Text-Prompt und optional einen Vollbild-Screenshot nach ChatGPT, Claude, Cursor, v0, Lovable oder Bolt.",
-    ctaTry: "Kostenlos testen",
+      "Öffentliche URL einfügen: kostenloser KI-fertiger Text-Prompt und optionaler Vollbild-Screenshot. Kein Login—der Prompt funktioniert auch bei fehlender Erfassung.",
+    ctaTry: "URL einfügen — kostenlos",
     ctaHow: "So funktioniert’s",
+    ctaFaq: "FAQ",
+    belowToolLabel: "Schnelllinks",
     ctaBlog: "Blog-Anleitungen",
     featureList: [
       "Jede öffentliche URL in einen KI-fertigen Prompt umwandeln",

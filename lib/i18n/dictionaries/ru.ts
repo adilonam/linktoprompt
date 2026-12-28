@@ -3,10 +3,10 @@ import type { Dictionary } from "../types";
 const ru: Dictionary = {
   meta: {
     title:
-      "LinkToPrompt – Превратите любую ссылку на сайт в ИИ-промпт и скриншот всей страницы",
+      "LinkToPrompt: ссылка → ИИ-промпт + скриншот",
     titleTemplate: "%s | LinkToPrompt — Промпт + скриншот",
     description:
-      "LinkToPrompt (Link to Prompt) превращает любую ссылку на сайт в готовый к ИИ текстовый промпт и скриншот всей страницы — для ChatGPT, Claude, Cursor, v0, Lovable или Bolt.",
+      "LinkToPrompt превращает публичный URL в готовый текстовый ИИ-промпт плюс опциональный полностраничный скриншот. Бесплатно, без входа. Для ChatGPT, Claude, Cursor, v0, Lovable, Bolt.",
     keywords: [
       "link to prompt",
       "LinkToPrompt",
@@ -67,9 +67,11 @@ const ru: Dictionary = {
     brand: "LinkToPrompt",
     headline: "Превратите любую ссылку на сайт в ИИ-промпт",
     subhead:
-      "Вставьте публичный URL в Link to Prompt, выберите rebuild, design, context или custom — и скопируйте готовый к ИИ текстовый промпт и, при желании, скриншот всей страницы в ChatGPT, Claude, Cursor, v0, Lovable или Bolt.",
-    ctaTry: "Попробовать бесплатно",
+      "Вставьте публичный URL и получите бесплатный текстовый ИИ-промпт и опциональный полностраничный скриншот. Без входа—промпт работает, если захват не удался.",
+    ctaTry: "Вставить URL — бесплатно",
     ctaHow: "Как это работает",
+    ctaFaq: "FAQ",
+    belowToolLabel: "Быстрые ссылки",
     ctaBlog: "Гайды в блоге",
     featureList: [
       "Преобразуйте любой публичный URL в промпт, готовый к ИИ",

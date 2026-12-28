@@ -486,12 +486,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "copy-ui-section-from-website-ai": {
-    title: "Copie qualquer seção da interface do usuário de um site com IA (prompt + captura de tela)",
-    description: "Copie qualquer UI / copie uma seção de UI de um site com IA: cole um URL público para uma barra de navegação, herói, preço ou prompt de rodapé, além de captura de tela de página inteira opcional - para Cursor, v0, Lovable ou Bolt.",
+    title: "Copie qualquer UI de um site (prompt + captura)",
+    description: "Copie UI de qualquer site: cole uma URL pública no LinkToPrompt para um prompt de seção mais captura opcional. Grátis; o texto funciona se a captura falhar.",
     readingTime: "11 min",
     sections: [
       {
-        heading: "Resposta curta: copie uma seção da IU, não a página inteira",
+        heading: "TL;DR: copie qualquer UI / seção online—prompt + captura opcional",
         paragraphs: ["Para **copy UI from a website with AI** sem reconstruir a página inteira, defina o escopo do trabalho para **one section** - barra de navegação, herói, tabela de preços, rodapé, grade de recursos ou acordeão de perguntas frequentes. Cole um URL público em [(ou](https://www.linktoprompt.com/)[), gere um](/#tool)**text prompt** pronto para IA mais um **optional full-page screenshot** e diga a Cursor, v0, Lovable ou Bolt qual banda implementar e o que ignorar. Se a captura falhar, o **text prompt still works**."],
       },
       {

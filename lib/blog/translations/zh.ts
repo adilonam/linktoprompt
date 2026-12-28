@@ -486,12 +486,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "copy-ui-section-from-website-ai": {
-    title: "使用 AI 从网站复制任何 UI 部分（提示 + 屏幕截图）",
-    description: "使用 AI 从网站复制任何 UI/复制 UI 部分：粘贴导航栏、英雄、定价或页脚提示的公共 URL，以及可选的全页屏幕截图 - 对于 Cursor、v0、Lovable 或 Bolt。",
+    title: "从网站复制任意 UI（提示词 + 截图）",
+    description: "从任意网站复制 UI：将公开 URL 粘贴到 LinkToPrompt，获取区块提示词和可选整页截图。免费；截图失败时文本仍可用。",
     readingTime: "11 分钟",
     sections: [
       {
-        heading: "简短回答：复制一个 UI 部分，而不是整个页面",
+        heading: "TL;DR：在线复制任意 UI / 区块—提示词 + 可选截图",
         paragraphs: ["要在不重建整个页面的情况下实现 **copy UI from a website with AI**，请将作业范围限定为 **one section** — 导航栏、英雄、定价表、页脚、功能网格或常见问题解答手风琴。将公共 URL 粘贴到 [（或](https://www.linktoprompt.com/)[）中，生成 AI 就绪的](/#tool)**text prompt** 和 **optional full-page screenshot**，然后告诉 Cursor、v0、Lovable 或 Bolt 要实现哪个频段以及要忽略什么。如果捕获失败，**text prompt still works**。"],
       },
       {
@@ -1116,12 +1116,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "turn-website-into-ai-prompt": {
-    title: "把任意网站变成 AI 提示词（+截图）",
-    description: "免费 website-to-prompt 工具：粘贴公开 URL，即可得到 AI 可用文本提示词和可选整页截图。无需登录；截图失败时文本仍可用。",
+    title: "将任意网站转为 AI 提示词（+ 截图）",
+    description: "免费 website-to-prompt：粘贴公开 URL，获得可用的 AI 文本提示词和可选整页截图。无需登录——截图失败时文本仍可用。",
     readingTime: "11 分钟",
     sections: [
       {
-        heading: "TL;DR：把任意网站变成 AI 提示词（+整页截图）",
+        heading: "TL;DR：将任意网站转为 AI 提示词（+ 可选整页截图）",
         paragraphs: ["这是**how to turn a website into an AI prompt**：将公共 URL 粘贴到[（或](https://www.linktoprompt.com/)[）。](/#tool)**website to prompt** / **URL to prompt** 步骤会生成结构化的、人工智能就绪的降价（标题、部分、CTA 和布局提示），因此您可以重建或分析页面，而无需转储原始 HTML。选择模式和目标工具，然后复制提示。您还会在文本旁边看到一个**optional full-page screenshot**；如果捕获失败，则**text prompt still works**。"],
       },
       {

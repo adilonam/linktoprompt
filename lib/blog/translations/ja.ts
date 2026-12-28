@@ -486,12 +486,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "copy-ui-section-from-website-ai": {
-    title: "AI を使用して Web サイトから UI セクションをコピー (プロンプト + スクリーンショット)",
-    description: "AI を使用して Web サイトから任意の UI をコピー / UI セクションをコピーします。ナビゲーション バー、ヒーロー、価格設定、またはフッター プロンプトのパブリック URL と、オプションのフルページ スクリーンショット (Cursor、v0、Lovable、または Bolt) を貼り付けます。",
+    title: "ウェブサイトから任意のUIをコピー（プロンプト＋スクショ）",
+    description: "任意のサイトからUIをコピー：公開URLをLinkToPromptに貼り、セクション用プロンプトと任意のフルページスクショを取得。無料。キャプチャ失敗でもテキストは使えます。",
     readingTime: "11分",
     sections: [
       {
-        heading: "短い答え: ページ全体ではなく、1 つの UI セクションをコピーします。",
+        heading: "TL;DR：任意のUI／セクションをオンラインでコピー—プロンプト＋任意スクショ",
         paragraphs: ["ページ全体を再構築せずに **copy UI from a website with AI** にするには、ジョブの範囲を **one section** — ナビゲーションバー、ヒーロー、価格表、フッター、機能グリッド、または FAQ アコーディオンに設定します。パブリック URL を [(または](https://www.linktoprompt.com/)[) に貼り付け、AI 対応の](/#tool)**text prompt** と **optional full-page screenshot** を生成し、Cursor、v0、Lovable、または Bolt にどの帯域を実装し、何を無視するかを指示します。キャプチャに失敗した場合は、**text prompt still works**。"],
       },
       {
@@ -1116,12 +1116,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "turn-website-into-ai-prompt": {
-    title: "任意のウェブサイトをAIプロンプトに（+スクリーンショット）",
-    description: "無料のwebsite-to-promptツール：公開URLを貼るとAI向けテキストプロンプトと任意のフルページスクリーンショットが得られます。ログイン不要。キャプチャ失敗時もテキストは使えます。",
+    title: "あらゆるサイトをAIプロンプトに（＋スクショ）",
+    description: "無料のwebsite-to-prompt：公開URLを貼るとAI向けテキストプロンプトと任意のフルページスクショ。ログイン不要—キャプチャ失敗でもテキストは使えます。",
     readingTime: "11分",
     sections: [
       {
-        heading: "TL;DR：任意のサイトをAIプロンプトに（+フルページスクショ）",
+        heading: "TL;DR：あらゆるサイトをAIプロンプトに（＋任意のフルページスクショ）",
         paragraphs: ["これは **how to turn a website into an AI prompt**: 公開 URL を [(または](https://www.linktoprompt.com/)[) に貼り付けます。](/#tool)**website to prompt** / **URL to prompt** ステップにより、構造化された AI 対応のマークダウン (タイトル、セクション、CTA、レイアウト キュー) が生成されるため、生の HTML をダンプせずにページを再構築または分析できます。モードとターゲット ツールを選択し、プロンプトをコピーします。テキストの横に **optional full-page screenshot** も表示されます。キャプチャに失敗した場合は、**text prompt still works**。"],
       },
       {

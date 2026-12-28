@@ -3,10 +3,10 @@ import type { Dictionary } from "../types";
 const fr: Dictionary = {
   meta: {
     title:
-      "LinkToPrompt – Transformez tout lien web en prompt IA + capture d’écran pleine page",
+      "LinkToPrompt: lien web → prompt IA + capture",
     titleTemplate: "%s | LinkToPrompt — Prompt + capture",
     description:
-      "LinkToPrompt (Link to Prompt) transforme tout lien web en prompt texte prêt pour l’IA et une capture d’écran pleine page—pour ChatGPT, Claude, Cursor, v0, Lovable ou Bolt.",
+      "LinkToPrompt transforme une URL publique en prompt texte prêt pour l’IA plus capture optionnelle pleine page. Gratuit, sans compte. Pour ChatGPT, Claude, Cursor, v0, Lovable, Bolt.",
     keywords: [
       "link to prompt",
       "LinkToPrompt",
@@ -67,9 +67,11 @@ const fr: Dictionary = {
     brand: "LinkToPrompt",
     headline: "Transformez tout lien web en prompt IA",
     subhead:
-      "Collez une URL publique dans Link to Prompt, choisissez reconstruire, design, contexte ou personnalisé — puis copiez un prompt texte prêt pour l’IA et, en option, une capture pleine page dans ChatGPT, Claude, Cursor, v0, Lovable ou Bolt.",
-    ctaTry: "Essayer gratuitement",
+      "Collez une URL publique pour un prompt texte IA gratuit et une capture pleine page optionnelle. Sans compte—le prompt fonctionne si la capture échoue.",
+    ctaTry: "Coller une URL — gratuit",
     ctaHow: "Comment ça marche",
+    ctaFaq: "FAQ",
+    belowToolLabel: "Liens rapides",
     ctaBlog: "Guides du blog",
     featureList: [
       "Convertir toute URL publique en prompt prêt pour l’IA",

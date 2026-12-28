@@ -10,7 +10,9 @@ import { notFound } from "next/navigation";
 
 const GUIDE_SLUGS = [
   "what-is-linktoprompt",
+  "screenshot-to-code-vs-url-to-prompt",
   "turn-website-into-ai-prompt",
+  "copy-ui-section-from-website-ai",
   "clone-web-app-ui-with-ai",
   "website-to-figma-prompt",
   "url-to-nextjs-prompt",

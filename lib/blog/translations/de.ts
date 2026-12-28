@@ -486,12 +486,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "copy-ui-section-from-website-ai": {
-    title: "Kopieren Sie einen beliebigen UI-Abschnitt von einer Website mit KI (Eingabeaufforderung + Screenshot)",
-    description: "Kopieren Sie eine beliebige Benutzeroberfläche bzw. kopieren Sie einen Benutzeroberflächenabschnitt von einer Website mit KI: Fügen Sie eine öffentliche URL für eine Navigationsleiste, einen Helden, einen Preis oder eine Fußzeile sowie optional einen ganzseitigen Screenshot ein – für Cursor, v0, Lovable oder Bolt.",
+    title: "Beliebige UI von Website kopieren (Prompt + Screenshot)",
+    description: "UI von jeder Website kopieren: öffentliche URL in LinkToPrompt einfügen für Abschnitts-Prompt plus optionalen Vollbild-Screenshot. Kostenlos; Text funktioniert bei fehlender Erfassung.",
     readingTime: "11 Min.",
     sections: [
       {
-        heading: "Kurze Antwort: Kopieren Sie einen UI-Abschnitt, nicht die ganze Seite",
+        heading: "TL;DR: beliebige UI / Abschnitt online kopieren—Prompt + optionaler Screenshot",
         paragraphs: ["Um **copy UI from a website with AI** zu erreichen, ohne die gesamte Seite neu zu erstellen, richten Sie den Job auf **one section** ein – Navigationsleiste, Held, Preistabelle, Fußzeile, Funktionsraster oder FAQ-Akkordeon. Fügen Sie eine öffentliche URL in [(oder](https://www.linktoprompt.com/)[) ein, generieren Sie ein KI-fähiges](/#tool)**text prompt** plus ein **optional full-page screenshot** und teilen Sie dann Cursor, v0, Lovable oder Bolt mit, welches Band implementiert und was ignoriert werden soll. Wenn die Erfassung fehlschlägt, wird der **text prompt still works**."],
       },
       {
@@ -1117,11 +1117,11 @@ const translations: BlogLocaleTranslations = {
   },
   "turn-website-into-ai-prompt": {
     title: "Jede Website in einen KI-Prompt verwandeln (+ Screenshot)",
-    description: "Kostenloses Website-to-Prompt-Tool: Öffentliche URL einfügen für einen KI-fertigen Textprompt plus optionalen Ganzseiten-Screenshot. Kein Login—Text funktioniert auch bei fehlgeschlagenem Capture.",
+    description: "Kostenloses Website-to-Prompt: öffentliche URL einfügen für KI-fertigen Text-Prompt plus optionalen Vollbild-Screenshot. Kein Login—Text funktioniert bei fehlender Erfassung.",
     readingTime: "11 Min.",
     sections: [
       {
-        heading: "TL;DR: Jede Website in einen KI-Prompt verwandeln (+ Ganzseiten-Screenshot)",
+        heading: "TL;DR: jede Website in einen KI-Prompt verwandeln (+ optionaler Vollbild-Screenshot)",
         paragraphs: ["Hier ist **how to turn a website into an AI prompt**: Fügen Sie eine öffentliche URL in [(oder](https://www.linktoprompt.com/)[) ein. Dieser Schritt](/#tool)**website to prompt** / **URL to prompt** führt zu einem strukturierten, KI-fähigen Markdown – Titel, Abschnitte, CTAs und Layout-Hinweise –, sodass Sie die Seite neu erstellen oder analysieren können, ohne rohes HTML zu speichern. Wählen Sie einen Modus und ein Zielwerkzeug aus und kopieren Sie dann die Eingabeaufforderung. Neben dem Text erhalten Sie auch ein **optional full-page screenshot**; Wenn die Erfassung fehlschlägt, wird der **text prompt still works**."],
       },
       {

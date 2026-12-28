@@ -3,10 +3,10 @@ import type { Dictionary } from "../types";
 const ja: Dictionary = {
   meta: {
     title:
-      "LinkToPrompt – あらゆるウェブサイトのリンクをAIプロンプト＋フルページスクリーンショットに変換",
+      "LinkToPrompt: リンク→AIプロンプト＋スクショ",
     titleTemplate: "%s | LinkToPrompt — プロンプト + スクリーンショット",
     description:
-      "LinkToPrompt（Link to Prompt）は、あらゆるウェブサイトのリンクをAI向けテキストプロンプトとフルページスクリーンショットに変換します—ChatGPT、Claude、Cursor、v0、Lovable、Bolt向け。",
+      "LinkToPromptは公開URLをAI向けテキストプロンプトと任意のフルページスクリーンショットに変換。無料・ログイン不要。ChatGPT、Claude、Cursor、v0、Lovable、Bolt向け。",
     keywords: [
       "link to prompt",
       "LinkToPrompt",
@@ -66,9 +66,11 @@ const ja: Dictionary = {
     brand: "LinkToPrompt",
     headline: "あらゆるウェブサイトのリンクをAIプロンプトに",
     subhead:
-      "Link to Promptに公開URLを貼り付け、再構築・デザイン・コンテキスト・カスタムから選択—AI向けテキストプロンプトと任意のフルページスクリーンショットをChatGPT、Claude、Cursor、v0、Lovable、Boltにコピー。",
-    ctaTry: "無料で試す",
+      "公開URLを貼るだけで、無料のAI向けテキストプロンプトと任意のフルページスクリーンショットを取得。ログイン不要—キャプチャ失敗でもプロンプトは使えます。",
+    ctaTry: "URLを貼る — 無料",
     ctaHow: "使い方",
+    ctaFaq: "FAQ",
+    belowToolLabel: "クイックリンク",
     ctaBlog: "ブログガイド",
     featureList: [
       "公開URLをAI向けプロンプトに変換",

@@ -7,10 +7,10 @@ export const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-W6NC9DBX";
 export const SITE_NAME = "LinkToPrompt";
 
 export const SITE_DESCRIPTION =
-  "LinkToPrompt (Link to Prompt) turns any website link into an AI-ready text prompt and a full-page screenshot—for ChatGPT, Claude, Cursor, v0, Lovable, or Bolt.";
+  "LinkToPrompt turns a public URL into an AI-ready text prompt plus optional full-page screenshot. Free, no login. For ChatGPT, Claude, Cursor, v0, Lovable, Bolt.";
 
 export const SITE_TITLE =
-  "LinkToPrompt – Turn Any Website Link Into an AI Prompt + Full-Page Screenshot";
+  "LinkToPrompt: Website Link to AI Prompt + Screenshot";
 
 export const CONTACT_EMAIL = "hello@linktoprompt.com";
 

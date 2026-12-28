@@ -486,12 +486,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "copy-ui-section-from-website-ai": {
-    title: "Copiez n'importe quelle section d'interface utilisateur à partir d'un site Web avec IA (invite + capture d'écran)",
-    description: "Copiez n'importe quelle interface utilisateur/copiez une section d'interface utilisateur à partir d'un site Web doté de l'IA : collez une URL publique pour une barre de navigation, un héros, une tarification ou une invite de pied de page, ainsi qu'une capture d'écran facultative d'une page entière – pour Cursor, v0, Lovable ou Bolt.",
+    title: "Copiez n’importe quelle UI d’un site (prompt + capture)",
+    description: "Copiez une UI depuis n’importe quel site : collez une URL publique dans LinkToPrompt pour un prompt de section plus capture optionnelle. Gratuit ; le texte fonctionne si la capture échoue.",
     readingTime: "11 min",
     sections: [
       {
-        heading: "Réponse courte : copiez une section de l'interface utilisateur, pas la page entière",
+        heading: "TL;DR : copiez n’importe quelle UI / section en ligne—prompt + capture optionnelle",
         paragraphs: ["Pour **copy UI from a website with AI** sans reconstruire la page entière, étendez le travail à **one section** : barre de navigation, héros, tableau de prix, pied de page, grille de fonctionnalités ou accordéon FAQ. Collez une URL publique dans [(ou](https://www.linktoprompt.com/)[), générez un](/#tool)**text prompt** prêt pour l'IA plus un **optional full-page screenshot**, puis indiquez à Cursor, v0, Lovable ou Bolt quelle bande implémenter et quoi ignorer. Si la capture échoue, le **text prompt still works**."],
       },
       {
@@ -1116,12 +1116,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "turn-website-into-ai-prompt": {
-    title: "Transformez n’importe quel site en prompt IA (+ capture)",
-    description: "Outil gratuit website-to-prompt : collez une URL publique pour un prompt texte prêt pour l’IA plus une capture pleine page optionnelle. Sans compte—le texte fonctionne si la capture échoue.",
+    title: "Transformez tout site en prompt IA (+ capture)",
+    description: "Outil gratuit website-to-prompt : collez une URL publique pour un prompt texte prêt pour l’IA plus capture optionnelle pleine page. Sans compte—le texte fonctionne si la capture échoue.",
     readingTime: "11 min",
     sections: [
       {
-        heading: "TL;DR : transformez n’importe quel site en prompt IA (+ capture pleine page)",
+        heading: "TL;DR : transformez tout site en prompt IA (+ capture pleine page optionnelle)",
         paragraphs: ["Voici **how to turn a website into an AI prompt** : collez une URL publique dans [(ou](https://www.linktoprompt.com/)[). Cette étape](/#tool)**website to prompt** / **URL to prompt** produit une démarque structurée et prête pour l'IA (titre, sections, CTA et indices de mise en page) afin que vous puissiez reconstruire ou analyser la page sans vider le HTML brut. Choisissez un mode et un outil cible, puis copiez l'invite. Vous obtenez également un **optional full-page screenshot** à côté du texte ; si la capture échoue, le **text prompt still works**."],
       },
       {

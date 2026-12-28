@@ -7,10 +7,10 @@ import { formatDate } from "@/lib/utils";
 
 const FEATURED_SLUGS = [
   "what-is-linktoprompt",
-  "clone-website-with-lovable",
+  "screenshot-to-code-vs-url-to-prompt",
+  "turn-website-into-ai-prompt",
+  "copy-ui-section-from-website-ai",
   "lovable-to-nextjs-prompt",
-  "clone-website-with-github-copilot",
-  "prompt-engineering-ai-coding-tools",
   "clone-website-with-v0",
 ] as const;
 

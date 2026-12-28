@@ -3,10 +3,10 @@ import type { Dictionary } from "../types";
 const ar: Dictionary = {
   meta: {
     title:
-      "LinkToPrompt – حوّل أي رابط موقع إلى مطالبة ذكاء اصطناعي + لقطة شاشة كاملة",
+      "LinkToPrompt: رابط → مطالبة ذكاء اصطناعي + لقطة",
     titleTemplate: "%s | LinkToPrompt — مطالبة + لقطة",
     description:
-      "LinkToPrompt (Link to Prompt) يحوّل أي رابط موقع إلى نص مطالبة جاهز للذكاء الاصطناعي ولقطة شاشة كاملة—لـ ChatGPT وClaude وCursor وv0 وLovable أو Bolt.",
+      "LinkToPrompt يحوّل أي URL عام إلى مطالبة نصية جاهزة للذكاء الاصطناعي مع لقطة شاشة اختيارية كاملة. مجاني بلا تسجيل. لـ ChatGPT وClaude وCursor وv0 وLovable وBolt.",
     keywords: [
       "link to prompt",
       "LinkToPrompt",
@@ -66,9 +66,11 @@ const ar: Dictionary = {
     brand: "LinkToPrompt",
     headline: "حوّل أي رابط موقع إلى مطالبة ذكاء اصطناعي",
     subhead:
-      "الصق عنوان URL عامًا في Link to Prompt، اختر إعادة البناء أو التصميم أو السياق أو مخصص — ثم انسخ نص مطالبة جاهزًا للذكاء الاصطناعي ولقطة شاشة كاملة اختيارية إلى ChatGPT أو Claude أو Cursor أو v0 أو Lovable أو Bolt.",
-    ctaTry: "جرّبه مجانًا",
+      "الصق URL عامًا واحصل مجانًا على مطالبة نصية جاهزة للذكاء الاصطناعي ولقطة شاشة اختيارية كاملة. بلا تسجيل—المطالبة تعمل حتى لو فشلت اللقطة.",
+    ctaTry: "الصق URL — مجانًا",
     ctaHow: "كيف يعمل",
+    ctaFaq: "الأسئلة الشائعة",
+    belowToolLabel: "روابط سريعة",
     ctaBlog: "أدلة المدونة",
     featureList: [
       "تحويل أي URL عام إلى مطالبة جاهزة للذكاء الاصطناعي",
