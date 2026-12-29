@@ -1,143 +1,152 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "موجه تحويل HTML إلى Next.js من عنوان URL",
-  "description": "موجه تحويل HTML إلى Next.js من عنوان URL عام: موجز إعادة بناء App Router (layout.tsx، page.tsx) بالإضافة إلى لقطة شاشة كاملة اختيارية. مجاني.",
-  "readingTime": "11 دقيقة",
-  "sections": [
+  title: "موجّه تحويل HTML إلى Next.js من رابط URL",
+  description:
+    "موجّه تحويل HTML إلى Next.js من رابط عام: ملخص إعادة بناء App Router (layout.tsx وpage.tsx) مع لقطة شاشة كاملة اختيارية. مجانًا.",
+  readingTime: "11 دقيقة",
+  sections: [
     {
-      "heading": "ملخص: ما هو موجه تحويل HTML إلى Next.js من عنوان URL؟",
-      "paragraphs": [
-        "**ملخص —** يقوم **موجه تحويل HTML إلى Next.js** بتحويل إشارات HTML المستخرجة من صفحة عامة إلى موجز إعادة بناء App Router في Next.js — `app/layout.tsx`، `app/page.tsx`، مكونات الخادم مقابل العميل، Metadata API، رموز Tailwind — بالإضافة إلى لقطة شاشة كاملة اختيارية. الصق عنوان URL في [LinkToPrompt](https://www.linktoprompt.com/en) (أو [/#tool](/#tool))، اختر **إعادة بناء هذا التطبيق الويب** و/أو **نسخ التصميم**، ثم أنشئ، واطلب من Cursor أو v0 أو Claude Code أو Lovable أو Bolt أو GitHub Copilot إنشاء هيكل App Router. مجاني، بدون تسجيل دخول. إذا لم تتوفر لقطة الشاشة، فإن **موجه النص لا يزال يعمل**.",
-        "ترحيل معاينة **Lovable/Bolt/v0** إلى App Router هو دليل مختلف: [Lovable.dev إلى Next.js](/blog/lovable-to-nextjs-prompt). React + Tailwind عامة بدون قواعد App Router: [موجه URL إلى React & Tailwind](/blog/url-to-tailwind-react-prompt). تعيين shadcn-first: [موجه URL إلى shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt)."
-      ]
+      heading: "ملخص سريع: ما هو موجّه تحويل HTML إلى Next.js من رابط؟",
+      paragraphs: [
+        "**ملخص سريع —** **موجّه تحويل HTML إلى Next.js** يحوّل إشارات HTML المستخرجة من صفحة عامة إلى ملخص إعادة بناء لـ Next.js App Router—`app/layout.tsx` و`app/page.tsx` وServer مقابل Client Components وMetadata API ورموز Tailwind—مع لقطة شاشة كاملة اختيارية. الصق الرابط في [LinkToPrompt](https://www.linktoprompt.com/en) (أو [/#tool](/#tool))، اختر **إعادة بناء تطبيق الويب هذا** و/أو **نسخ التصميم**، أنشئ الموجّه، ثم اطلب من Cursor أو v0 أو Claude Code أو Lovable أو Bolt أو GitHub Copilot هيكل App Router. مجانًا، دون تسجيل دخول. إذا تعذّرت اللقطة، **يبقى الموجّه النصي يعمل**.",
+        "نقل **معاينة Lovable/Bolt/v0** إلى App Router دليل مختلف: [Lovable.dev إلى Next.js](/blog/lovable-to-nextjs-prompt). React + Tailwind عام دون اصطلاحات App Router: [رابط URL إلى موجّه React & Tailwind](/blog/url-to-tailwind-react-prompt). تعيين shadcn أولًا: [رابط URL إلى shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt).",
+      ],
     },
     {
-      "heading": "كيف تكتب موجه تحويل HTML إلى Next.js من عنوان URL لموقع ويب؟",
-      "paragraphs": [
-        "تفشل معظم محادثات \"إعادة البناء في Next.js\" عندما تلصق عنوان URL فقط. يقوم النموذج باختراع مسارات، ونسخ، ويتجاهل حدود App Router. تصدير LinkToPrompt يجمد **ما يعرضه HTML العام فعليًا** — تسميات التنقل، ترتيب العناوين، أفعال CTA، وإشارات التصميم — حتى تتمكن من تعيين كل جزء إلى `layout.tsx` / `page.tsx` / مكونات مركزة بدلاً من التخمين.",
-        "افتح [LinkToPrompt](https://www.linktoprompt.com/en). الصق **عنوان URL عام http(s)** حيث يظهر الهيكل في HTML الأولي (عادة ما تعمل صفحات التسويق والوثائق بشكل أفضل من الأصداف التي تعتمد على عرض العميل بشكل كبير). يفضل اختيار **إعادة بناء هذا التطبيق الويب** لترتيب الأقسام وأفعال CTA؛ أضف **نسخ التصميم** عندما تحتاج إلى أدوار اللون/النوع/التباعد للتعبير عنها كرموز موضوع Tailwind أو متغيرات CSS.",
-        "أنشئ، تصفح العلامات، صحح أسماء المنتجات، وحمّل لقطة الشاشة الكاملة الاختيارية. أضف سطر تكديس: “Next.js App Router، TypeScript، Tailwind CSS. يفضل مكونات الخادم بشكل افتراضي؛ أضف `'use client'` فقط للتفاعلية. استخدم Metadata API للعنوان/الوصف.” تدفق المنتج: [كيف يعمل](/how-it-works)."
+      heading: "كيف تكتب موجّه تحويل HTML إلى Next.js من رابط موقع؟",
+      paragraphs: [
+        "تفشل معظم محادثات «أعد بناء هذا في Next.js» عند لصق رابط عاري فقط. النموذج يختلق المسارات والنصوص ويتجاهل حدود App Router. تصدير LinkToPrompt يجمّد **ما يعرضه HTML العام فعليًا**—تسميات التنقل وترتيب العناوين وأفعال CTA وإشارات التصميم—حتى تربط كل مقطع بـ `layout.tsx` / `page.tsx` / مكوّنات مركّزة بدل التخمين.",
+        "افتح [LinkToPrompt](https://www.linktoprompt.com/en). الصق **رابط http(s) عام** تظهر فيه البنية في HTML الأولي (صفحات التسويق والوثائق غالبًا أفضل من أغلفة ثقيلة تُعرَض بالعميل). فضّل **إعادة بناء تطبيق الويب هذا** لترتيب الأقسام وCTA؛ أضف **نسخ التصميم** عند حاجتك لأدوار اللون/الخط/التباعد كرموز ثيم Tailwind أو متغيرات CSS.",
+        "أنشئ، راجع Markdown، صحّح أسماء المنتجات، وحمّل لقطة الشاشة الكاملة الاختيارية. ابدأ بسطر المكدس: «Next.js App Router وTypeScript وTailwind CSS. Server Components افتراضيًا؛ أضف `'use client'` للتفاعل فقط. Metadata API للعنوان/الوصف.» مسار المنتج: [كيف يعمل](/how-it-works).",
       ],
-      "bullets": [
-        "عنوان URL عام واحد / شاشة واحدة لكل تمريرة أولى لـ App Router",
-        "إعادة البناء للمناطق؛ التصميم للرموز التي تعينها إلى Tailwind/`@theme`",
-        "سمّ ملفات `app/layout.tsx`، `app/page.tsx`، والمكونات في رأس التكديس",
-        "أرفق لقطة الشاشة الكاملة عندما يقبل الأداة الصور"
-      ]
+      bullets: [
+        "رابط عام واحد / شاشة واحدة لكل مرور App Router أول",
+        "Rebuild للمناطق؛ Design للرموز التي تربطها بـ Tailwind/`@theme`",
+        "سمِّ `app/layout.tsx` و`app/page.tsx` وملفات المكوّنات في رأس المكدس",
+        "أرفق لقطة الشاشة الكاملة عندما يقبل الأداة الصور",
+      ],
     },
     {
-      "heading": "ماذا يجب أن يطلب موجه تحويل HTML إلى Next.js من وكيل الترميز؟",
-      "paragraphs": [
-        "بعد حصولك على موجز LinkToPrompt، أخبر وكيل الترميز بأجزاء App Router التي تريد إنتاجها. اجعل الطلب **مشكلاً هندسيًا** — حدود الملفات وقواعد العرض — وليس ادعاءات منتج مخترعة.",
-        "رأس عملي يبدو هكذا: الجذر `app/layout.tsx` (الخطوط، CSS العالمي، الكروم المشترك)، `app/page.tsx` للشاشة، مكونات الخادم بشكل افتراضي، مكونات العميل فقط للقوائم/النماذج/الحوارات، و`export const metadata` (أو `generateMetadata`) متوافقة مع عنوان/وصف الصفحة في الموجز. قم بتحويل أدوار اللون/النوع/التباعد في وضع التصميم إلى أدوات Tailwind أو رموز الموضوع قبل التلميع.",
-        "لعادات ملفات Cursor: [استنساخ موقع ويب باستخدام Cursor](/blog/clone-website-with-cursor). لتصدير v0 → Next.js: [استنساخ موقع ويب باستخدام v0](/blog/clone-website-with-v0). شروط توقف المواصفات: [هندسة الموجه لأدوات الترميز بالذكاء الاصطناعي](/blog/prompt-engineering-ai-coding-tools)."
+      heading: "ماذا يجب أن يطلب موجّه التحويل من وكيل البرمجة؟",
+      paragraphs: [
+        "بعد ملخص LinkToPrompt، أخبر وكيل البرمجة بأجزاء App Router المطلوبة. اجعل الطلب **بشكل معماري**—حدود الملفات وقواعد العرض—لا ادعاءات منتج مختلقة.",
+        "رأس عملي: جذر `app/layout.tsx` (خطوط، CSS عام، chrome مشترك)، `app/page.tsx` للشاشة، Server Components افتراضيًا، Client Components للقوائم/النماذج/الحوارات فقط، و`export const metadata` (أو `generateMetadata`) متوافقًا مع العنوان/الوصف في الملخص. اربط أدوار اللون/الخط/التباعد في وضع Design بأدوات Tailwind أو رموز الثيم قبل الصقل.",
+        "عادات ملفات Cursor: [استنساخ موقع مع Cursor](/blog/clone-website-with-cursor). تصدير v0 → Next.js: [استنساخ موقع مع v0](/blog/clone-website-with-v0). شروط إيقاف المواصفات: [هندسة الموجّهات لأدوات البرمجة بالذكاء الاصطناعي](/blog/prompt-engineering-ai-coding-tools).",
       ],
-      "bullets": [
-        "`layout.tsx` = الهيكل المشترك؛ `page.tsx` = تكوين هذه الشاشة",
-        "مكونات الخادم بشكل افتراضي؛ مكونات العميل للتفاعلية فقط",
-        "Metadata API للعنوان/الوصف من الموجز المجمد",
-        "بيانات وهمية فقط؛ لا مصادقة أو واجهات برمجة تطبيقات مباشرة في التمريرة الأولى"
-      ]
+      bullets: [
+        "`layout.tsx` = غلاف مشترك؛ `page.tsx` = تركيب هذه الشاشة",
+        "Server Components افتراضيًا؛ Client Components للتفاعل فقط",
+        "Metadata API للعنوان/الوصف من الملخص المجمّد",
+        "بيانات وهمية فقط؛ بلا مصادقة أو APIs حية في المرور الأول",
+      ],
     },
     {
-      "heading": "كيف يغير HTML/CSS مقابل React + Tailwind مقابل Next.js App Router الموجه؟",
-      "paragraphs": [
-        "تصدير LinkToPrompt هو نفس الموجز المجمد. الفرق هو **رأس التكديس وخريطة الملفات** الخاصة بك. الجدول أدناه يسرد **حقائق هندسية فقط** — لا تصنيفات، أو معايير، أو ادعاءات أداء مخترعة."
+      heading: "كيف يتغيّر الموجّه بين HTML/CSS وReact + Tailwind وNext.js App Router؟",
+      paragraphs: [
+        "تصدير LinkToPrompt هو نفس الملخص المجمّد. الفرق في **رأس المكدس وخريطة الملفات**. الجدول أدناه **حقائق معمارية فقط**—بلا ترتيب أو معايير أو ادعاءات أداء مختلقة.",
       ],
-      "table": {
-        "headers": [
-          "التكديس المستهدف",
-          "تركيز الملف / الإخراج النموذجي",
-          "ما يجب أن يؤكد عليه الموجه",
-          "دليل LinkToPrompt ذي الصلة"
+      table: {
+        headers: [
+          "المكدس المستهدف",
+          "تركيز الملف / المخرجات المعتاد",
+          "ما يجب أن يؤكّد عليه الموجّه",
+          "دليل LinkToPrompt ذو الصلة",
         ],
-        "rows": [
+        rows: [
           [
-            "HTML & CSS ثابت",
+            "HTML وCSS ثابت",
             "ترميز صفحة واحدة + ورقة أنماط",
-            "المعالم، تسمية الفئات، بدون وقت تشغيل إطار عمل",
-            "موجه URL إلى HTML & CSS"
+            "معالم، تسمية الفئات، بلا وقت تشغيل إطار عمل",
+            "رابط URL إلى موجّه HTML & CSS",
           ],
           [
             "React + Tailwind (عام)",
-            "مكونات + فئات الأدوات",
-            "شجرة المكونات، الخصائص، البيانات الوهمية؛ مستقل عن الإطار",
-            "موجه URL إلى React & Tailwind"
+            "مكوّنات + فئات مساعدة",
+            "شجرة مكوّنات وprops وبيانات وهمية؛ محايد للإطار",
+            "رابط URL إلى موجّه React & Tailwind",
           ],
           [
             "Next.js App Router",
-            "`app/layout.tsx`، `app/page.tsx`، تقسيم الخادم/العميل، Metadata",
-            "مقطع المسار، افتراضات RSC، البيانات الوصفية، رموز Tailwind",
-            "هذا الدليل (موجه تحويل HTML إلى Next.js)"
+            "`app/layout.tsx` و`app/page.tsx` وفصل Server/Client وMetadata",
+            "قطعة المسار وافتراضيات RSC وmetadata ورموز Tailwind",
+            "هذا الدليل (موجّه تحويل HTML إلى Next.js)",
           ],
           [
             "معاينة Lovable/Bolt/v0 → Next.js",
-            "ترحيل عنوان معاينة منشئ إلى App Router",
-            "عنوان معاينة عام كمصدر؛ ثم هيكل App Router",
-            "Lovable.dev إلى Next.js"
-          ]
-        ]
-      }
+            "نقل رابط معاينة باني إلى App Router",
+            "رابط معاينة عام كمصدر؛ ثم هيكل App Router",
+            "Lovable.dev إلى Next.js",
+          ],
+        ],
+      },
     },
     {
-      "heading": "متى يجب إرفاق لقطة الشاشة الكاملة الاختيارية؟",
-      "paragraphs": [
-        "النص يقفل **التسميات، التسلسل الهرمي، وأدوار الرموز**. لقطة الشاشة الكاملة تقفل **الوزن البصري** — خفيف مقابل كثيف، عرض ثابت مقابل سائل، قص البطل، كثافة البطاقات. أرفق الصورة عندما يقبل أداة الترميز إدخال متعدد الوسائط.",
-        "**Cursor / Claude Code / GitHub Copilot:** احفظ `references/page-spec.md` و `references/page.png`، اذكرهما بـ @، واطلب مسارات ملفات App Router وأدوات Tailwind، وفحوصات القبول مقابل تسميات الموجه.",
-        "**v0 / Lovable / Bolt:** الصق سطر تكديس قصير + كتلة إعادة البناء/التصميم المقتصرة؛ أرفق الصورة؛ اطلب شاشة واحدة. إذا فشل الالتقاط، استمر مع موجه النص — LinkToPrompt لا يمنع التوليد على نجاح لقطة الشاشة.",
-        "يتم التقاط لقطات الشاشة عبر وكيل خادم للعرض والتنزيل؛ **لا تُرسل** إلى OpenAI بواسطة LinkToPrompt. ملاحظات الاقتران: [لقطة شاشة إلى موجه لإعادة بناء المواقع](/blog/screenshot-to-prompt-website-rebuild). خيارات الالتقاط المجانية: [صورة مصغرة للموقع الإلكتروني ولقطة شاشة للصفحة الرئيسية](/blog/full-page-website-screenshot-free)."
-      ]
+      heading: "متى ترفق لقطة الشاشة الكاملة الاختيارية؟",
+      paragraphs: [
+        "النص يثبّت **التسميات والتسلسل وأدوار الرموز**. لقطة الشاشة الكاملة تثبّت **الوزن البصري**—فسيح مقابل كثيف، عرض ثابت مقابل مرن، قص البطل، كثافة البطاقات. أرفق الصورة عندما يقبل أداة البرمجة إدخالًا متعدد الوسائط.",
+        "**Cursor / Claude Code / GitHub Copilot:** احفظ `references/page-spec.md` و`references/page.png`، أشر إليهما بـ @، واطلب مسارات App Router وأدوات Tailwind وفحوص قبول مقابل تسميات الموجّه.",
+        "**v0 / Lovable / Bolt:** الصق سطر مكدس قصيرًا + كتلة Rebuild/Design مختصرة؛ أرفق الصورة؛ اطلب شاشة واحدة. إن فشل الالتقاط، تابع بالموجّه النصي—LinkToPrompt لا يوقف التوليد بسبب نجاح اللقطة.",
+        "تُلتقط لقطات الشاشة عبر وكيل خادم للعرض والتنزيل؛ LinkToPrompt **لا** يرسلها إلى OpenAI. مواد مرتبطة: [لقطة شاشة إلى موجّه لإعادة بناء المواقع](/blog/screenshot-to-prompt-website-rebuild). خيارات مجانية: [صورة مصغّرة للموقع ولقطة الصفحة الرئيسية](/blog/full-page-website-screenshot-free).",
+      ],
     },
     {
-      "heading": "ما هي حدود استخراج URL المعتمد على HTML؟",
-      "paragraphs": [
-        "يقرأ LinkToPrompt **HTML العام** فقط ولا ينفذ صفحات JavaScript الثقيلة بالكامل. قد يستخرج SPAs، التطبيقات المحجوبة، ولوحات التحكم التي تتطلب تسجيل دخول بشكل ضعيف — يفضل عنوان URL تسويقي ثابت أو أضف المناطق المفقودة يدويًا قبل طلب ملفات App Router.",
-        "تعالج OpenAI محتوى HTML المستخرج لإنشاء موجه النص. لقطات الشاشة الاختيارية للعرض/التنزيل فقط ولا تُرسل إلى OpenAI بواسطة LinkToPrompt. المنتج لا يخزن عناوين URL أو الموجهات أو لقطات الشاشة على الخادم. التوليد محدود بمعدل لكل IP.",
-        "هل تحتاج إلى بدائيات shadcn فوق App Router؟ انظر [موجه URL إلى shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt). تفضل شجرة React عامة بدون تسمية مسارات Next.js؟ انظر [موجه URL إلى React & Tailwind](/blog/url-to-tailwind-react-prompt)."
-      ]
+      heading: "ما حدود استخراج الرابط المبني على HTML؟",
+      paragraphs: [
+        "LinkToPrompt يقرأ **HTML عامًا** فقط ولا ينفّذ صفحات ثقيلة بـ JavaScript بالكامل. قد تستخرج SPA وتطبيقات مدفوعة ولوحات تسجيل دخول فقط بشكل ضعيف—فضّل رابط تسويق ثابت أو أضف المناطق الناقصة يدويًا قبل طلب ملفات App Router.",
+        "OpenAI يعالج HTML المستخرج لتوليد الموجّه النصي. اللقطات الاختيارية للعرض/التنزيل فقط ولا يرسلها LinkToPrompt إلى OpenAI. المنتج لا يخزّن الروابط أو الموجّهات أو اللقطات على الخادم. التوليد محدود المعدل لكل IP.",
+        "تحتاج بدائيات shadcn فوق App Router؟ انظر [رابط URL إلى shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt). تفضّل شجرة React عامة دون تسمية مسارات Next.js؟ انظر [رابط URL إلى React & Tailwind](/blog/url-to-tailwind-react-prompt).",
+      ],
     },
     {
-      "heading": "ما هي سير العمل ذات الصلة التي تتوافق مع هذا الموجه التحويلي؟",
-      "paragraphs": [
-        "ابدأ في [LinkToPrompt](https://www.linktoprompt.com/en) أو [/#tool](/#tool). جولة المنتج: [كيف يعمل](/how-it-works). معاينة Lovable → App Router: [Lovable إلى Next.js](/blog/lovable-to-nextjs-prompt). منشئو صفحات الهبوط: [موجه صفحة هبوط من عنوان URL](/blog/landing-page-prompt-from-url). Cursor: [استنساخ باستخدام Cursor](/blog/clone-website-with-cursor). المزيد على [المدونة](/blog)."
-      ]
-    }
+      heading: "أي مسارات عمل مرتبطة تناسب موجّه التحويل هذا؟",
+      paragraphs: [
+        "ابدأ من [LinkToPrompt](https://www.linktoprompt.com/en) أو [/#tool](/#tool). جولة المنتج: [كيف يعمل](/how-it-works). معاينة Lovable → App Router: [Lovable إلى Next.js](/blog/lovable-to-nextjs-prompt). بناة صفحات هبوط: [موجّه صفحة هبوط من رابط](/blog/landing-page-prompt-from-url). Cursor: [استنساخ مع Cursor](/blog/clone-website-with-cursor). المزيد في [المدونة](/blog).",
+      ],
+    },
   ],
-  "faq": [
+  faq: [
     {
-      "question": "ما هو موجه تحويل HTML إلى Next.js؟",
-      "answer": "هو موجز إعادة بناء منظم — عادة يبدأ من عنوان URL عام عبر LinkToPrompt — يطلب من أداة ترميز الذكاء الاصطناعي إنشاء هيكل Next.js App Router (layout.tsx، page.tsx، مكونات الخادم مقابل العميل، Metadata API، Tailwind) بناءً على HTML العام المستخرج، بالإضافة إلى لقطة شاشة كاملة اختيارية."
+      question: "ما هو موجّه تحويل HTML إلى Next.js؟",
+      answer:
+        "ملخص إعادة بناء منظّم—غالبًا من رابط عام عبر LinkToPrompt—يطلب من أداة برمجة بالذكاء الاصطناعي هيكل Next.js App Router (layout.tsx وpage.tsx وServer مقابل Client Components وMetadata API وTailwind) بناءً على HTML عام مستخرج، مع لقطة شاشة كاملة اختيارية.",
     },
     {
-      "question": "كيف أحول عنوان URL لموقع ويب إلى موجه Next.js App Router؟",
-      "answer": "الصق عنوان URL عام في LinkToPrompt، أنشئ موجه إعادة بناء و/أو تصميم بالإضافة إلى لقطة شاشة كاملة اختيارية، أضف سطر تكديس Next.js App Router + TypeScript + Tailwind (layout.tsx، page.tsx، مكونات الخادم مقابل العميل، Metadata API)، ثم الصق في Cursor أو v0 أو Claude Code أو Lovable أو Bolt أو GitHub Copilot."
+      question: "كيف أحوّل رابط موقع إلى موجّه Next.js App Router؟",
+      answer:
+        "الصق رابطًا عامًا في LinkToPrompt، أنشئ موجّه Rebuild و/أو Design مع لقطة كاملة اختيارية، أضف سطر مكدس Next.js App Router + TypeScript + Tailwind (layout.tsx وpage.tsx وServer مقابل Client Components وMetadata API)، ثم الصق في Cursor أو v0 أو Claude Code أو Lovable أو Bolt أو GitHub Copilot.",
     },
     {
-      "question": "ما هو LinkToPrompt؟",
-      "answer": "LinkToPrompt هي أداة ويب مجانية تحول أي عنوان URL لموقع ويب عام إلى موجه نصي جاهز للذكاء الاصطناعي (غالبًا بما في ذلك تفاصيل نظام التصميم المنظمة) بالإضافة إلى لقطة شاشة كاملة اختيارية. لا يتطلب تسجيل دخول، ولا يخزن عناوين URL أو الموجهات أو لقطات الشاشة على الخادم."
+      question: "ما هو LinkToPrompt؟",
+      answer:
+        "LinkToPrompt أداة ويب مجانية تحوّل أي رابط موقع عام إلى موجّه نصي جاهز للذكاء الاصطناعي (غالبًا مع تفاصيل نظام تصميم منظّمة) مع لقطة شاشة كاملة اختيارية. لا يلزم تسجيل دخول؛ ولا يخزّن الروابط أو الموجّهات أو اللقطات على الخادم.",
     },
     {
-      "question": "كيف يختلف هذا عن أدلة Lovable إلى Next.js أو React + Tailwind؟",
-      "answer": "يبدأ هذا الدليل من أي عنوان URL عام ويستهدف قواعد Next.js App Router (موجه تحويل HTML إلى Next.js). دليل Lovable إلى Next.js مخصص لترحيل عنوان معاينة Lovable/Bolt/v0. دليل React + Tailwind يبقى مستقلًا عن الإطار فيما يخص التوجيه وMetadata."
+      question: "كيف يختلف هذا عن أدلة Lovable إلى Next.js أو React + Tailwind؟",
+      answer:
+        "هذا الدليل يبدأ من أي رابط موقع عام ويستهدف اصطلاحات Next.js App Router (موجّه تحويل HTML إلى Next.js). دليل Lovable إلى Next.js مخصّص لنقل رابط معاينة Lovable/Bolt/v0. دليل React + Tailwind يبقى محايدًا للإطار في التوجيه وMetadata.",
     },
     {
-      "question": "هل أحتاج إلى لقطة شاشة كاملة لإعادة بناء Next.js؟",
-      "answer": "لا. يتم إنشاء موجه النص من HTML العام بمفرده. تساعد لقطة الشاشة الاختيارية في التباعد والوزن البصري. إذا فشل الالتقاط، استمر مع موجه النص."
+      question: "هل أحتاج لقطة الشاشة الكاملة لإعادة بناء Next.js؟",
+      answer:
+        "لا. يُولَّد الموجّه النصي من HTML العام وحده. اللقطة الاختيارية تساعد في التباعد والوزن البصري. إن فشل الالتقاط، تابع بالموجّه النصي.",
     },
     {
-      "question": "هل أستخدم إعادة البناء أم نسخ التصميم لـ Next.js App Router؟",
-      "answer": "استخدم إعادة البناء لترتيب الأقسام والمعالم وأفعال CTA التي ستعينها إلى ملفات الصفحة والمكونات. استخدم نسخ التصميم لأدوار اللون والنوع والتباعد التي ستعينها إلى رموز موضوع Tailwind أو متغيرات CSS. يدمج العديد من الفرق كلاهما في ملف مرجعي واحد."
+      question: "Rebuild أم نسخ التصميم لـ Next.js App Router؟",
+      answer:
+        "Rebuild لترتيب الأقسام والمعالم وCTA التي تربطها بملفات الصفحة والمكوّن. نسخ التصميم لأدوار اللون والخط والتباعد التي تربطها برموز ثيم Tailwind أو متغيرات CSS. كثير من الفرق يدمج الاثنين في ملف مرجعي واحد.",
     },
     {
-      "question": "هل سيعمل هذا على SPA ثقيلة الجافا سكريبت؟",
-      "answer": "يقرأ LinkToPrompt HTML العام ولا ينفذ جافا سكريبت الصفحة بالكامل، لذا قد يستخرج SPAs بشكل ضعيف. يفضل عنوان URL عام أكثر ثباتًا أو أضف المناطق المفقودة يدويًا قبل الطلب."
+      question: "هل يعمل مع SPA ثقيلة بـ JavaScript؟",
+      answer:
+        "LinkToPrompt يقرأ HTML عامًا ولا ينفّذ JavaScript الصفحة بالكامل؛ قد تستخرج SPA بشكل ضعيف. فضّل رابطًا عامًا أكثر ثباتًا أو أضف المناطق يدويًا قبل الموجّه.",
     },
     {
-      "question": "هل يمكنني شحن واجهة المستخدم المعاد بناؤها مع العلامة التجارية للموقع المرجعي؟",
-      "answer": "لا. استخدم سير العمل للهيكل والتسلسل الهرمي لمشروعك الخاص أو للتعلم. استبدل الشعارات والعلامات التجارية والأصول المميزة ما لم يكن لديك إذن."
-    }
-  ]
+      question: "هل يمكنني شحن الواجهة المعاد بناؤها بهوية الموقع المرجعي؟",
+      answer:
+        "لا. استخدم المسار للبنية والتسلسل الهرمي في مشروعك أو للتعلّم. استبدل الشعارات والعلامات وأصول العلامة المميّزة ما لم يكن لديك إذن.",
+    },
+  ],
 };
 
 export default translation;

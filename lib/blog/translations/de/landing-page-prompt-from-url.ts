@@ -10,7 +10,7 @@ const translation: BlogPostTranslation = {
       heading: "TL;DR: Wie schreibt man einen Landing-Page-Prompt aus einer URL?",
       paragraphs: [
         "**TL;DR —** Ein **Landing-Page-Prompt** (oder **prompt for landing page** für Rebuilds) funktioniert am besten, wenn er von einer **echten öffentlichen Referenz-URL** ausgeht, nicht von einer vagen Bitte „mach eine moderne Landing Page“. URL in [LinkToPrompt](https://www.linktoprompt.com/en) oder [/#tool](/#tool) im Modus **Rebuild** einfügen, ein KI-fertiges Textbriefing plus **optionalen Vollseiten-Screenshot** erzeugen, Stack/Nicht-Ziele/CTAs bearbeiten, dann in **v0, Lovable, Bolt oder Cursor** einfügen. Kostenlos, ohne Anmeldung. Wenn die Aufnahme fehlschlägt, **funktioniert der Text-Prompt weiter**.",
-        "Dieser Leitfaden ist die **URL → Builder-Übergabe**. Für ein tieferes Gerüst aus Conversion-Map und Akzeptanzkriterien (Hero, Proof, FAQ, Stop-Bedingungen) siehe [Landing page prompt for AI coding tools](/blog/rebuild-landing-page-prompt). Grundlagen der Extraktion: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt).",
+        "Dieser Leitfaden ist die **URL → Builder-Übergabe**. Für ein tieferes Gerüst aus Conversion-Map und Akzeptanzkriterien (Hero, Proof, FAQ, Stop-Bedingungen) siehe [Landing-Page-Prompt für KI-Coding-Tools](/blog/rebuild-landing-page-prompt). Grundlagen der Extraktion: [Website in einen KI-Prompt verwandeln](/blog/turn-website-into-ai-prompt).",
       ],
     },
     {
@@ -18,7 +18,7 @@ const translation: BlogPostTranslation = {
       paragraphs: [
         "Bloße „prompt for landing page“-Anfragen laden zu Template-Layouts ein: generischer Hero, drei Feature-Karten, erfundene Testimonials. Eine öffentliche URL fixiert **Abschnittsreihenfolge, Überschriften, CTA-Verben und Proof-Block-Formen** aus HTML, das Sie tatsächlich sehen.",
         "LinkToPrompt lädt öffentliches HTML (mit SSRF-Prüfungen), extrahiert nützliche Seitensignale und nutzt OpenAI, um einen ausgereiften Rebuild-Prompt für Ihr Ziel-Tool zu formen. Der optionale Screenshot ist ein visueller Begleiter für Abstände und Dichte—er wird von LinkToPrompt **nicht** an OpenAI gesendet, und die Textgenerierung wartet nicht auf den Erfolg der Aufnahme.",
-        "Ehrliche Grenzen: JavaScript-lastige Seiten können dünn extrahiert werden; nur-für-Login- und localhost-URLs sind nicht im Scope; URLs, Prompts und Screenshots werden serverseitig nicht gespeichert. Produktablauf: [How it works](/how-it-works).",
+        "Ehrliche Grenzen: JavaScript-lastige Seiten können dünn extrahiert werden; nur-für-Login- und localhost-URLs sind nicht im Scope; URLs, Prompts und Screenshots werden serverseitig nicht gespeichert. Produktablauf: [So funktioniert es](/how-it-works).",
       ],
       bullets: [
         "Referenz-URL → feste Labels und Abschnittsreihenfolge",
@@ -83,7 +83,7 @@ const translation: BlogPostTranslation = {
       paragraphs: [
         "Nennen Sie die **eine primäre Aktion** und sekundäre CTAs mit exaktem Button-Text aus dem Export. Listen Sie Bänder von oben nach unten: Hero, Social Proof, Feature-Grid, Vergleichs- oder Pricing-Teaser, FAQ, Footer-CTA.",
         "Markieren Sie heilig vs. dekorativ: welche Strings für QA der Referenz entsprechen müssen, welche Sie in Ihrer Markenstimme umschreiben. Verbieten Sie erfundene Testimonials, Awards und Metriken, die nicht im Textbriefing stehen.",
-        "Responsive-Hinweise in Prosa (Karten bei `md` stapeln, sticky Nav ja/nein). Für eine vollständigere Conversion-Checkliste und Akzeptanzkriterien-Muster: [Landing page prompt for AI coding tools](/blog/rebuild-landing-page-prompt). Stop-Bedingungen spezifizieren: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
+        "Responsive-Hinweise in Prosa (Karten bei `md` stapeln, sticky Nav ja/nein). Für eine vollständigere Conversion-Checkliste und Akzeptanzkriterien-Muster: [Landing-Page-Prompt für KI-Coding-Tools](/blog/rebuild-landing-page-prompt). Stop-Bedingungen spezifizieren: [Prompt-Engineering für KI-Coding-Tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
       bullets: [
         "Primäres CTA-Verb + Ziel (Anker oder Route)",
@@ -96,13 +96,13 @@ const translation: BlogPostTranslation = {
       heading: "Wann sollten Sie den optionalen Vollseiten-Screenshot anhängen?",
       paragraphs: [
         "Bild anhängen, wenn Abstände, Hero-Crop oder Kartendichte wichtig sind und der Builder multimodale Eingabe akzeptiert. Markdown als Quelle der Wahrheit für **Labels und Abschnittsreihenfolge** behalten; Bild für **Look**.",
-        "Wenn die Aufnahme fehlschlägt, mit dem Text-Prompt weitermachen und visuelle Unbekannte selbst notieren. Kostenlose Aufnahme-Optionen und Browser-Alternativen: [Free website thumbnail & homepage screenshot](/blog/full-page-website-screenshot-free). Begründung für die Kombination: [Screenshot-only vs URL-to-prompt](/blog/screenshot-to-code-vs-url-to-prompt).",
+        "Wenn die Aufnahme fehlschlägt, mit dem Text-Prompt weitermachen und visuelle Unbekannte selbst notieren. Kostenlose Aufnahme-Optionen und Browser-Alternativen: [Kostenlose Website-Vorschau & Homepage-Screenshot](/blog/full-page-website-screenshot-free). Begründung für die Kombination: [Nur Screenshot vs. URL-zu-Prompt](/blog/screenshot-to-code-vs-url-to-prompt).",
       ],
     },
     {
       heading: "Welche verwandten Leitfäden sollten Sie als Nächstes lesen?",
       paragraphs: [
-        "Builder-Einfügedetails: [Website to Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). Cursor-Datei-Workflow: [Cursor copy / clone a website](/blog/clone-website-with-cursor). App-Router-Gerüst: [HTML to Next.js conversion prompt](/blog/url-to-nextjs-prompt). Multi-Tool-UI-Klon: [Web app clone prompt](/blog/clone-web-app-ui-with-ai). Zuerst Chat-Analyse: [Website to prompt generator](/blog/website-to-prompt-chatgpt-claude).",
+        "Builder-Einfügedetails: [Website zu Lovable-, Bolt- oder v0-Prompt](/blog/website-to-lovable-bolt-v0-prompt). Cursor-Datei-Workflow: [Website mit Cursor kopieren / klonen](/blog/clone-website-with-cursor). App-Router-Gerüst: [HTML-zu-Next.js-Konversions-Prompt](/blog/url-to-nextjs-prompt). Multi-Tool-UI-Klon: [Web-App-UI-Klon-Prompt](/blog/clone-web-app-ui-with-ai). Zuerst Chat-Analyse: [Website-zu-Prompt-Generator](/blog/website-to-prompt-chatgpt-claude).",
         "Generierung starten unter [LinkToPrompt](https://www.linktoprompt.com/en) oder [/#tool](/#tool). Mehr im [Blog](/blog).",
       ],
     },
