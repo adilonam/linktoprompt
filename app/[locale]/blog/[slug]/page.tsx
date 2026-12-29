@@ -63,8 +63,9 @@ export default async function BlogPostPage({
   const { locale: raw, slug } = await params;
   if (!isLocale(raw)) notFound();
   const locale = raw as Locale;
-  const post = getPostBySlug(slug);
-  if (!post) notFound();
+  const english = getPostBySlug(slug);
+  if (!english) notFound();
+  const post = getLocalizedPost(slug, locale) ?? english;
   const dict = await getDictionary(locale);
   return <BlogArticle post={post} locale={locale} dict={dict} />;
 }

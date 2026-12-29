@@ -50,7 +50,7 @@ const ja: Dictionary = {
     about: "概要",
     privacy: "プライバシー",
     terms: "利用規約",
-    copyright: "© 2026 LinkToPrompt. All rights reserved.",
+    copyright: "© 2026 LinkToPrompt. 無断転載を禁じます。",
     privacyNote: "公開HTMLのみを読み取ります。アカウント不要。URLや結果は保存しません。",
     guideLinks: {
       websiteToPrd: "ウェブサイトからPRDプロンプト",

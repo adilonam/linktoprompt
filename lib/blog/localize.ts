@@ -1,8 +1,32 @@
-import type { BlogPost, BlogSection, BlogFaq } from "./types";
-import type { BlogPostTranslation } from "./translations/types";
+import type { BlogPost, BlogSection, BlogFaq, BlogTable } from "./types";
+import type { BlogPostTranslation, BlogSectionTranslation } from "./translations/types";
 import { getAllPosts, getPostBySlug } from "./index";
 import type { Locale } from "@/lib/i18n/locales";
 import { getBlogTranslations } from "./translations";
+
+function mergeTable(
+  english: BlogTable | undefined,
+  overlay: BlogSectionTranslation["table"],
+): BlogTable | undefined {
+  if (!english) {
+    return undefined;
+  }
+  if (!overlay) {
+    return english;
+  }
+  return {
+    headers: english.headers.map(
+      (header, index) => overlay.headers[index] ?? header,
+    ),
+    rows: english.rows.map((row, rowIndex) => {
+      const overlayRow = overlay.rows[rowIndex];
+      if (!overlayRow) {
+        return row;
+      }
+      return row.map((cell, cellIndex) => overlayRow[cellIndex] ?? cell);
+    }),
+  };
+}
 
 function mergeSections(
   english: BlogSection[],
@@ -33,7 +57,7 @@ function mergeSections(
       heading: patch.heading ?? section.heading,
       paragraphs,
       bullets,
-      table: section.table,
+      table: mergeTable(section.table, patch.table),
     };
   });
 }
