@@ -7,6 +7,8 @@ import cloneWebsiteWithGemini from "./clone-website-with-gemini";
 import cloneWebsiteWithGithubCopilot from "./clone-website-with-github-copilot";
 import cloneWebsiteWithLovable from "./clone-website-with-lovable";
 import cloneWebsiteWithV0 from "./clone-website-with-v0";
+import cloneWebsiteWithWindsurfReplitAgent from "./clone-website-with-windsurf-replit-agent";
+import copyUiSectionFromWebsiteAi from "./copy-ui-section-from-website-ai";
 import copyWebsiteDesignSystemAi from "./copy-website-design-system-ai";
 import fullPageWebsiteScreenshotFree from "./full-page-website-screenshot-free";
 import landingPagePromptFromUrl from "./landing-page-prompt-from-url";
@@ -40,6 +42,8 @@ const translations: BlogLocaleTranslations = {
   "clone-website-with-github-copilot": cloneWebsiteWithGithubCopilot,
   "clone-website-with-lovable": cloneWebsiteWithLovable,
   "clone-website-with-v0": cloneWebsiteWithV0,
+  "clone-website-with-windsurf-replit-agent": cloneWebsiteWithWindsurfReplitAgent,
+  "copy-ui-section-from-website-ai": copyUiSectionFromWebsiteAi,
   "copy-website-design-system-ai": copyWebsiteDesignSystemAi,
   "full-page-website-screenshot-free": fullPageWebsiteScreenshotFree,
   "landing-page-prompt-from-url": landingPagePromptFromUrl,

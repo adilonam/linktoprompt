@@ -2,101 +2,101 @@ import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
   "title": "Como Clonar um Site com GitHub Copilot (Modo Agente)",
-  "description": "Clone um site com o modo agente do GitHub Copilot no VS Code: cole uma URL no LinkToPrompt, copie o prompt (+ captura de tela opcional), depois itere no Copilot.",
+  "description": "Clone um site com o modo agente do GitHub Copilot no VS Code: cole uma URL no LinkToPrompt, copie o prompt (+ captura de tela opcional) e, em seguida, itere no Copilot.",
   "readingTime": "12 min",
   "sections": [
     {
       "heading": "Resposta curta: URL para prompt, depois modo agente do Copilot",
       "paragraphs": [
-        "Para **clonar um site com GitHub Copilot (modo agente)** usando um fluxo de trabalho URL-para-prompt: cole uma URL pública no [LinkToPrompt](https://www.linktoprompt.com/) (ou [a ferramenta da página inicial](/#tool)), copie o prompt de texto pronto para IA gerado e a captura de tela opcional da página inteira, então forneça esses artefatos ao Copilot no **modo agente** no VS Code e itere. Um chat simples “clone este site” deixa o agente adivinhando rótulos e layout; um briefing congelado mantém o foco.",
-        "O LinkToPrompt busca o HTML público, constrói o prompt de texto com OpenAI e pode mostrar uma captura de tela da página inteira usando sua API de screenshots. As capturas de tela **não** são enviadas para OpenAI pelo LinkToPrompt. A captura é opcional — se falhar, o **prompt de texto ainda funciona**.",
-        "Este guia foca no modo agente do GitHub Copilot no VS Code. Para menções @ em arquivos do Cursor, veja [Cursor clone prompt](/blog/clone-website-with-cursor). Para Claude Code, veja [Como clonar um site com Claude Code](/blog/clone-website-with-claude-code). Para Windsurf ou Replit Agent, veja [Clone um site com Windsurf ou Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Para Gemini / Google AI Studio, veja [Clone um site com Gemini](/blog/clone-website-with-gemini). Para um esqueleto reutilizável, veja [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Checklist de especificações: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Lovable/Bolt/v0 → App Router: [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt). Modernizando seu próprio site? Veja [Redesign your website with AI](/blog/redesign-website-with-ai-prompt). Noções básicas de extração: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt)."
+        "Para **clonar um site com GitHub Copilot (modo agente)** usando um fluxo de trabalho de URL para prompt: cole uma URL pública no [LinkToPrompt](https://www.linktoprompt.com/) (ou [a ferramenta da página inicial](/#tool)), copie o prompt de texto pronto para IA gerado e a captura de tela de página inteira opcional, e então forneça esses artefatos ao Copilot no **modo agente** no VS Code e itere. Um chat simples de “clonar este site” deixa o agente adivinhando rótulos e layout; um resumo fixo o mantém focado.",
+        "O LinkToPrompt busca HTML público, constrói o prompt de texto com OpenAI e pode mostrar uma captura de tela de página inteira de sua API de captura de tela. As capturas de tela **não** são enviadas para a OpenAI pelo LinkToPrompt. A captura de tela é opcional — se a captura falhar, o **prompt de texto ainda funciona**.",
+        "Este guia foca no modo agente do GitHub Copilot no VS Code. Para menções @ de arquivo do Cursor, veja [Prompt de clone do Cursor](/blog/clone-website-with-cursor). Para Claude Code, veja [Como clonar um site com Claude Code](/blog/clone-website-with-claude-code). Para Windsurf ou Replit Agent, veja [Clonar um site com Windsurf ou Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Para Gemini / Google AI Studio, veja [Clonar um site com Gemini](/blog/clone-website-with-gemini). Para um esqueleto reutilizável, veja [Prompt de clone de aplicativo web: um modelo de copiar e colar](/blog/web-app-clone-prompt-template). Lista de verificação de especificações: [Engenharia de prompt para ferramentas de codificação de IA](/blog/prompt-engineering-ai-coding-tools). Lovable/Bolt/v0 → App Router: [Lovable.dev para Next.js](/blog/lovable-to-nextjs-prompt). Modernizando seu próprio site? Veja [Redesenhe seu site com IA](/blog/redesign-website-with-ai-prompt). Noções básicas de extração: [Transforme um site em um prompt de IA](/blog/turn-website-into-ai-prompt)."
       ]
     },
     {
       "heading": "Direitos autorais e marcas registradas: reconstrua padrões, não ativos de marca",
       "paragraphs": [
-        "Use um site de referência para **aprender layout e arquitetura da informação** — ordem das seções, hierarquia, padrões de interação — para seu próprio produto. Não publique logos, marcas registradas, ilustrações proprietárias ou reivindicações de marketing textuais de outra empresa como se fossem suas.",
-        "Na prática: substitua nomes de marcas e CTAs de produtos pela sua cópia; mantenha ativos de terceiros fora da produção; use dados fictícios em vez de raspar conteúdo privado ou autenticado. O LinkToPrompt lê apenas **HTML público** e não concede direitos para reutilizar o site de referência.",
-        "Se estiver praticando, reconstrua uma tela por vez e documente o que mudou. Esse hábito também evita que agentes entrem no modo “clone perfeito em pixels” quando você só precisava de uma composição inicial."
+        "Use um site de referência para **aprender layout e arquitetura da informação** — ordem das seções, hierarquia, padrões de interação — para seu próprio produto. Não distribua logotipos, marcas registradas, ilustrações proprietárias ou declarações de marketing literais de outra empresa como se fossem suas.",
+        "Na prática: substitua nomes de marcas e CTAs de produtos por seu próprio texto; mantenha ativos de terceiros fora da produção; use dados simulados em vez de raspar conteúdo privado ou autenticado. O LinkToPrompt lê apenas **HTML público** e não concede direitos para reutilizar o site de referência.",
+        "Se você estiver praticando, reconstrua uma tela por vez e documente o que você mudou. Esse hábito também impede que os agentes entrem no modo de “clone pixel-perfect” quando você só precisava de uma composição inicial."
       ],
       "bullets": [
-        "Reconstrua layout e IA para seu projeto ou aprendizado",
-        "Substitua branding, textos e imagens antes de publicar",
-        "Ignore páginas com paywall, login ou não públicas",
+        "Reconstrua o layout e a IA para seu projeto ou aprendizado",
+        "Troque por sua marca, texto e imagens antes de lançar",
+        "Pule páginas pagas, apenas para login ou não públicas",
         "Uma URL pública por primeira passagem do agente"
       ]
     },
     {
-      "heading": "Passo a passo: cole URL → prompt (+ captura) → Copilot",
+      "heading": "Passo a passo: colar URL → prompt (+ captura de tela) → Copilot",
       "paragraphs": [
-        "**1. Escolha uma tela pública.** Opte por uma página de marketing, documentação ou landing simples onde títulos e CTAs aparecem no HTML inicial. Estruturas pesadas renderizadas no cliente podem extrair pouco porque o LinkToPrompt não executa totalmente o JavaScript da página.",
-        "**2. Gere no LinkToPrompt.** Abra [/#tool](/#tool). Modo: **Rebuild this web app** para regiões e CTAs, ou **Copy the design** para cores e tipografia. Alvo: **Cursor** ou **Generic** (ambos funcionam como briefs orientados a código). Mantenha a captura de tela opcional ativada se planeja anexar imagem no chat.",
-        "**3. Edite o markdown.** Corrija nomes de produtos, remova linhas de rodapé/legal ruidosas, adicione restrições de stack (“Next.js App Router, TypeScript, Tailwind”) e liste **não-objetivos** (sem autenticação, apenas dados fictícios). Salve como arquivo no repositório — por exemplo `references/page-spec.md`.",
-        "**4. Salve a captura quando aparecer.** Baixe a imagem da página inteira (por exemplo `references/page.png`). Se a captura falhar, continue com o prompt de texto e anote visualmente as lacunas — a geração do prompt não depende da captura.",
-        "**5. Faça o briefing para o Copilot no modo agente.** No VS Code, abra o Copilot Chat, mude o modo para **Agent**, anexe ou referencie com `#` o markdown limpo (e a imagem quando seu setup aceitar imagens), peça um plano curto que mapeie regiões para arquivos, depois implemente. Estruture primeiro, refine depois."
+        "**1. Escolha uma tela pública.** Escolha uma página de marketing, página de documentação ou URL de destino simples onde títulos e CTAs apareçam no HTML inicial. Shells pesados renderizados pelo cliente podem extrair pouco porque o LinkToPrompt não executa totalmente o JavaScript da página.",
+        "**2. Gere no LinkToPrompt.** Abra [/#tool](/#tool). Modo: **Reconstruir este aplicativo web** para regiões e CTAs, ou **Copiar o design** para cores e tipo. Alvo: **Cursor** ou **Genérico** (ambos funcionam como resumos orientados à codificação). Mantenha a captura de tela opcional ativada se você planeja anexar uma imagem no chat.",
+        "**3. Edite o markdown.** Corrija nomes de produtos, corte linhas de rodapé/legais ruidosas, adicione restrições de pilha (“Next.js App Router, TypeScript, Tailwind”) e liste **não-objetivos** (sem autenticação, apenas dados simulados). Salve como um arquivo no repositório — por exemplo, `references/page-spec.md`.",
+        "**4. Salve a captura de tela quando ela aparecer.** Baixe a imagem de página inteira (por exemplo, `references/page.png`). Se a captura falhar, continue com o prompt de texto e anote você mesmo as incógnitas visuais — a geração do prompt não depende da captura de tela.",
+        "**5. Dê o briefing ao Copilot no modo agente.** No VS Code, abra o Copilot Chat, mude o menu suspenso de modo para **Agent**, anexe ou referencie com `#` o markdown limpo (e a imagem quando sua configuração aceitar imagens), peça um plano curto que mapeie regiões para arquivos e, em seguida, implemente. Estrutura primeiro, polimento depois."
       ],
       "bullets": [
-        "Markdown editado no git vence um chat único colado",
+        "Markdown editado no git supera um colar de chat único",
         "Não-objetivos explícitos evitam backends surpresa",
-        "Checagens de aceitação ligadas a strings no prompt",
-        "Captura opcional; texto é o entregável principal"
+        "Verificações de aceitação vinculadas a strings no prompt",
+        "Captura de tela opcional; texto é o principal entregável"
       ]
     },
     {
-      "heading": "Modo agente do GitHub Copilot: como rodar o ciclo",
+      "heading": "Modo agente do GitHub Copilot: como executar o loop",
       "paragraphs": [
-        "No VS Code, abra a visão do Copilot Chat e selecione **Agent** no dropdown de agentes/modos (rótulos podem mudar; confira a documentação atual do GitHub Copilot se sua UI for diferente). O modo agente é feito para trabalho em múltiplas etapas: pode buscar no workspace, propor edições em arquivos e executar comandos no terminal que você aprovar até a tarefa ser concluída ou você redirecionar.",
-        "Prefira colocar o briefing no repositório para que o Copilot leia um caminho estável. Anexe `references/page-spec.md` com `#file` / Add Files, ou arraste o arquivo para o chat. Diga ao Copilot que o markdown é normativo para **rótulos e ordem das seções**; a captura (se anexada) é normativo para **espaçamento e peso visual**; proíba inventar depoimentos, métricas ou preços não presentes no texto.",
-        "Comece pedindo só um plano quando quiser controle: leia a referência, liste componentes e arquivos, não escreva código ainda. Confirme o plano, depois peça para implementar. Seguimentos devem ser cirúrgicos — “combine o texto do H1 na especificação”, “aperte o espaçamento do hero para combinar com a captura” — não “refaça a página inteira”.",
-        "Enquanto o agente roda, você pode guiar com seguimentos, aprovar ou rejeitar comandos no terminal e desfazer edições indesejadas. Trate o modo agente como interativo: itere em vez de esperar um passe perfeito na primeira vez.",
-        "Descreva o Copilot apenas em termos gerais como assistente de codificação IA do GitHub com chat estilo agente na IDE. Nomes exatos de painéis, seletores de modelo e suporte a anexos de imagem variam por versão e plano — baseie-se na documentação atual do produto para rótulos de botões."
+        "No VS Code, abra a visualização do Copilot Chat e selecione **Agent** no menu suspenso de agentes/modo (os rótulos podem mudar; verifique a documentação atual do GitHub Copilot se sua interface for diferente). O modo agente é construído para trabalho em várias etapas: ele pode pesquisar o espaço de trabalho, propor edições de arquivo e executar comandos de terminal que você aprova até que a tarefa seja concluída ou você a redirecione.",
+        "Prefira colocar o briefing no repositório para que o Copilot possa ler um caminho estável. Anexe `references/page-spec.md` com `#file` / Adicionar Arquivos, ou arraste o arquivo para o chat. Diga ao Copilot que o markdown é normativo para **rótulos e ordem das seções**; a captura de tela (se anexada) é normativa para **espaçamento e peso visual**; proíba a invenção de depoimentos, métricas ou preços não presentes no texto.",
+        "Comece com um pedido apenas de plano quando quiser controle: leia a referência, liste componentes e arquivos, não escreva código ainda. Confirme o plano e, em seguida, peça para implementá-lo. Os acompanhamentos devem ser cirúrgicos — “corresponder à string H1 na especificação”, “apertar a lacuna do herói para corresponder à captura de tela” — não “refazer a página inteira”.",
+        "Enquanto o agente é executado, você pode direcionar com um acompanhamento, aprovar ou rejeitar comandos de terminal e desfazer edições que você não deseja. Trate o modo agente como interativo: itere em vez de esperar uma primeira passagem perfeita.",
+        "Descreva o Copilot apenas em termos gerais como o assistente de codificação de IA do GitHub com um chat estilo agente no IDE. Nomes exatos de painéis, seletores de modelo e suporte a anexos de imagem variam por versão e plano — confie na documentação atual do produto para os rótulos dos botões."
       ]
     },
     {
-      "heading": "Dicas para um bom ciclo de iteração",
+      "heading": "Dicas para um bom loop de iteração",
       "paragraphs": [
-        "Separe passes de **estrutura** dos passes **visuais**. Primeiro combine títulos, CTAs e contagem de cards com o markdown; depois ajuste espaçamento e cor com base na captura. Misturar ambos em toda mensagem convida a reescrever layouts que já funcionam.",
-        "Mantenha uma fonte única de verdade: o arquivo LinkToPrompt editado. Quando o agente se desviar, cole só a seção desalinhada e cite critérios de aceitação — “Rótulo do CTA primário combina com o prompt”, “Sidebar tem cinco itens listados na seção de reconstrução”.",
-        "Condições de parada importam. Defina o que é feito antes de começar: rótulos de navegação batem, H1 do hero bate, ordem das seções bate, sem estatísticas inventadas. Expanda essa checklist com [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
-        "Limites honestos do produto: LinkToPrompt lê só HTML público; não executa totalmente páginas pesadas em JavaScript; não armazena URLs, prompts ou capturas no servidor; OpenAI processa conteúdo extraído para o prompt de texto; capturas não são enviadas para OpenAI pelo LinkToPrompt."
+        "Separe as passagens de **estrutura** das passagens **visuais**. Primeiro, combine títulos, CTAs e contagens de cartões com o markdown; depois, ajuste o espaçamento e a cor em relação à captura de tela. Misturar ambos em cada mensagem convida a reescritas de layout que já funcionam.",
+        "Mantenha uma única fonte de verdade: o arquivo LinkToPrompt editado. Quando o agente se desviar, cole apenas a seção incompatível e cite os critérios de aceitação — “O rótulo do CTA primário corresponde ao prompt”, “A barra lateral tem cinco itens listados na seção de reconstrução”.",
+        "As condições de parada importam. Defina o que está pronto antes de começar: rótulos de navegação correspondem, H1 do herói corresponde, ordem das seções corresponde, sem estatísticas inventadas. Expanda essa lista de verificação com [Engenharia de prompt para ferramentas de codificação de IA](/blog/prompt-engineering-ai-coding-tools).",
+        "Limites honestos do produto: o LinkToPrompt lê apenas HTML público; não executa totalmente páginas com muito JavaScript; não armazena URLs, prompts ou capturas de tela no servidor; a OpenAI processa o conteúdo extraído para o prompt de texto; as capturas de tela não são enviadas para a OpenAI pelo LinkToPrompt."
       ],
       "bullets": [
-        "Uma tela por geração quando possível",
-        "Planeje → implemente → cheque diferenças",
-        "Estruture primeiro, refine depois",
-        "Verifique fatos do prompt antes de publicar cópia"
+        "Uma tela por geração, quando possível",
+        "Plano → implementar → diferenças da lista de verificação",
+        "Estrutura primeiro, polimento depois",
+        "Verifique os fatos do prompt antes de enviar o texto"
       ]
     },
     {
       "heading": "Fluxos de trabalho relacionados",
       "paragraphs": [
-        "Prefere hábitos específicos de menção @ do Cursor? Veja [Como clonar um site com Cursor](/blog/clone-website-with-cursor). Prefere Claude Code ou Windsurf? Veja [Como clonar um site com Claude Code](/blog/clone-website-with-claude-code) e [Clone um site com Windsurf ou Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Prefere Gemini? Veja [Clone um site com Gemini](/blog/clone-website-with-gemini).",
-        "Construindo em Lovable, Bolt ou v0? Veja [Turn a website into a Lovable, Bolt or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). Quer um esqueleto para preencher antes de qualquer agente? Veja [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Condições de parada: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
-        "Comece de novo a qualquer momento a partir de [a ferramenta da página inicial](/#tool) ou navegue pelo [Blog](/blog) para mais guias de site-para-prompt."
+        "Prefere hábitos de menção @ específicos do Cursor? Veja [Como clonar um site com Cursor](/blog/clone-website-with-cursor). Prefere Claude Code ou Windsurf? Veja [Como clonar um site com Claude Code](/blog/clone-website-with-claude-code) e [Clonar um site com Windsurf ou Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Prefere Gemini? Veja [Clonar um site com Gemini](/blog/clone-website-with-gemini).",
+        "Construindo em Lovable, Bolt ou v0 em vez disso? Veja [Transforme um site em um prompt Lovable, Bolt ou v0](/blog/website-to-lovable-bolt-v0-prompt). Quer um esqueleto preenchível antes de qualquer agente? Veja [Prompt de clone de aplicativo web: um modelo de copiar e colar](/blog/web-app-clone-prompt-template). Condições de parada: [Engenharia de prompt para ferramentas de codificação de IA](/blog/prompt-engineering-ai-coding-tools).",
+        "Comece novamente a qualquer momento a partir da [ferramenta da página inicial](/#tool) ou navegue pelo [Blog](/blog) para mais guias de site para prompt."
       ]
     }
   ],
   "faq": [
     {
       "question": "O Copilot pode simplesmente abrir a URL ao vivo em vez disso?",
-      "answer": "Você pode colar uma URL no chat, mas agentes ainda precisam de uma descrição confiável da página. O LinkToPrompt transforma uma URL pública em um briefing markdown editado (e captura opcional) que você pode versionar no git e anexar consistentemente."
+      "answer": "Você pode colar uma URL no chat, mas os agentes ainda precisam de uma descrição de página confiável. O LinkToPrompt transforma uma URL pública em um resumo de markdown editado (e captura de tela opcional) que você pode versionar no git e anexar consistentemente."
     },
     {
-      "question": "A captura de tela precisa obrigatoriamente funcionar?",
-      "answer": "Não. O LinkToPrompt gera o prompt de texto mesmo quando a captura não está disponível. Anexe a imagem quando tiver; caso contrário, prossiga com o texto e anote as lacunas visuais você mesmo."
+      "question": "A captura de tela precisa ser bem-sucedida?",
+      "answer": "Não. O LinkToPrompt gera o prompt de texto mesmo quando a captura de tela não está disponível. Anexe a imagem quando a tiver; caso contrário, prossiga com o texto e anote você mesmo as lacunas visuais."
     },
     {
       "question": "Qual modo do LinkToPrompt devo usar para o modo agente do Copilot?",
-      "answer": "Use Rebuild para estrutura e CTAs; Design para tokens e hierarquia visual. Muitos fluxos executam ambos e mesclam as seções em um arquivo de referência antes de solicitar ao Copilot."
+      "answer": "Use Rebuild para estrutura e CTAs; Design para tokens e hierarquia visual. Muitos fluxos de trabalho executam ambos e mesclam as seções em um único arquivo de referência antes de solicitar ao Copilot."
     },
     {
       "question": "Isso é o mesmo que copiar a marca de outro site?",
-      "answer": "Não. Use o fluxo para reconstruir layout e estrutura para seu próprio projeto ou aprendizado. Substitua logos, marcas e ativos de marca distintivos a menos que tenha permissão."
+      "answer": "Não. Use o fluxo de trabalho para reconstruir o layout e a estrutura para seu próprio projeto ou para aprendizado. Substitua logotipos, marcas registradas e ativos de marca distintivos, a menos que você tenha permissão."
     },
     {
-      "question": "Isso funciona em uma SPA pesada em JavaScript?",
-      "answer": "O LinkToPrompt lê HTML público e não executa totalmente páginas pesadas em JavaScript, então SPAs podem extrair pouco. Prefira uma URL estática de marketing ou documentação, ou adicione regiões faltantes manualmente antes de fazer o briefing para o Copilot."
+      "question": "Isso funcionará em um SPA com muito JavaScript?",
+      "answer": "O LinkToPrompt lê HTML público e não executa totalmente o JavaScript da página, então SPAs podem extrair pouco. Prefira uma URL estática de marketing ou documentação, ou adicione regiões ausentes manualmente antes de dar o briefing ao Copilot."
     }
   ]
 };

@@ -7,15 +7,19 @@ import cloneWebsiteWithGemini from "./clone-website-with-gemini";
 import cloneWebsiteWithGithubCopilot from "./clone-website-with-github-copilot";
 import cloneWebsiteWithLovable from "./clone-website-with-lovable";
 import cloneWebsiteWithV0 from "./clone-website-with-v0";
+import cloneWebsiteWithWindsurfReplitAgent from "./clone-website-with-windsurf-replit-agent";
+import copyUiSectionFromWebsiteAi from "./copy-ui-section-from-website-ai";
 import copyWebsiteDesignSystemAi from "./copy-website-design-system-ai";
 import fullPageWebsiteScreenshotFree from "./full-page-website-screenshot-free";
 import landingPagePromptFromUrl from "./landing-page-prompt-from-url";
 import lovableToNextjsPrompt from "./lovable-to-nextjs-prompt";
 import promptEngineeringAiCodingTools from "./prompt-engineering-ai-coding-tools";
+import rebuildLandingPagePrompt from "./rebuild-landing-page-prompt";
 import rebuildOnlineStoreBoltLovable from "./rebuild-online-store-bolt-lovable";
 import redesignWebsiteWithAiPrompt from "./redesign-website-with-ai-prompt";
 import reverseEngineerWebsiteWithAi from "./reverse-engineer-website-with-ai";
 import screenshotToCodeVsUrlToPrompt from "./screenshot-to-code-vs-url-to-prompt";
+import screenshotToPromptWebsiteRebuild from "./screenshot-to-prompt-website-rebuild";
 import turnWebsiteIntoAiPrompt from "./turn-website-into-ai-prompt";
 import urlToHtmlCssPrompt from "./url-to-html-css-prompt";
 import urlToMarkdownAiContextPrompt from "./url-to-markdown-ai-context-prompt";
@@ -38,15 +42,19 @@ const translations: BlogLocaleTranslations = {
   "clone-website-with-github-copilot": cloneWebsiteWithGithubCopilot,
   "clone-website-with-lovable": cloneWebsiteWithLovable,
   "clone-website-with-v0": cloneWebsiteWithV0,
+  "clone-website-with-windsurf-replit-agent": cloneWebsiteWithWindsurfReplitAgent,
+  "copy-ui-section-from-website-ai": copyUiSectionFromWebsiteAi,
   "copy-website-design-system-ai": copyWebsiteDesignSystemAi,
   "full-page-website-screenshot-free": fullPageWebsiteScreenshotFree,
   "landing-page-prompt-from-url": landingPagePromptFromUrl,
   "lovable-to-nextjs-prompt": lovableToNextjsPrompt,
   "prompt-engineering-ai-coding-tools": promptEngineeringAiCodingTools,
+  "rebuild-landing-page-prompt": rebuildLandingPagePrompt,
   "rebuild-online-store-bolt-lovable": rebuildOnlineStoreBoltLovable,
   "redesign-website-with-ai-prompt": redesignWebsiteWithAiPrompt,
   "reverse-engineer-website-with-ai": reverseEngineerWebsiteWithAi,
   "screenshot-to-code-vs-url-to-prompt": screenshotToCodeVsUrlToPrompt,
+  "screenshot-to-prompt-website-rebuild": screenshotToPromptWebsiteRebuild,
   "turn-website-into-ai-prompt": turnWebsiteIntoAiPrompt,
   "url-to-html-css-prompt": urlToHtmlCssPrompt,
   "url-to-markdown-ai-context-prompt": urlToMarkdownAiContextPrompt,

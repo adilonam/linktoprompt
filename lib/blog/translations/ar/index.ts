@@ -7,6 +7,8 @@ import cloneWebsiteWithGemini from "./clone-website-with-gemini";
 import cloneWebsiteWithGithubCopilot from "./clone-website-with-github-copilot";
 import cloneWebsiteWithLovable from "./clone-website-with-lovable";
 import cloneWebsiteWithV0 from "./clone-website-with-v0";
+import cloneWebsiteWithWindsurfReplitAgent from "./clone-website-with-windsurf-replit-agent";
+import copyUiSectionFromWebsiteAi from "./copy-ui-section-from-website-ai";
 import copyWebsiteDesignSystemAi from "./copy-website-design-system-ai";
 import fullPageWebsiteScreenshotFree from "./full-page-website-screenshot-free";
 import landingPagePromptFromUrl from "./landing-page-prompt-from-url";
@@ -17,6 +19,7 @@ import rebuildOnlineStoreBoltLovable from "./rebuild-online-store-bolt-lovable";
 import redesignWebsiteWithAiPrompt from "./redesign-website-with-ai-prompt";
 import reverseEngineerWebsiteWithAi from "./reverse-engineer-website-with-ai";
 import screenshotToCodeVsUrlToPrompt from "./screenshot-to-code-vs-url-to-prompt";
+import screenshotToPromptWebsiteRebuild from "./screenshot-to-prompt-website-rebuild";
 import turnWebsiteIntoAiPrompt from "./turn-website-into-ai-prompt";
 import urlToHtmlCssPrompt from "./url-to-html-css-prompt";
 import urlToMarkdownAiContextPrompt from "./url-to-markdown-ai-context-prompt";
@@ -25,6 +28,7 @@ import urlToShadcnTailwindPrompt from "./url-to-shadcn-tailwind-prompt";
 import urlToTailwindReactPrompt from "./url-to-tailwind-react-prompt";
 import webAppClonePromptTemplate from "./web-app-clone-prompt-template";
 import websiteToFigmaPrompt from "./website-to-figma-prompt";
+import websiteToLovableBoltV0Prompt from "./website-to-lovable-bolt-v0-prompt";
 import websiteToPrdPrompt from "./website-to-prd-prompt";
 import websiteToPromptChatgptClaude from "./website-to-prompt-chatgpt-claude";
 import whatIsLinktoprompt from "./what-is-linktoprompt";
@@ -38,6 +42,8 @@ const translations: BlogLocaleTranslations = {
   "clone-website-with-github-copilot": cloneWebsiteWithGithubCopilot,
   "clone-website-with-lovable": cloneWebsiteWithLovable,
   "clone-website-with-v0": cloneWebsiteWithV0,
+  "clone-website-with-windsurf-replit-agent": cloneWebsiteWithWindsurfReplitAgent,
+  "copy-ui-section-from-website-ai": copyUiSectionFromWebsiteAi,
   "copy-website-design-system-ai": copyWebsiteDesignSystemAi,
   "full-page-website-screenshot-free": fullPageWebsiteScreenshotFree,
   "landing-page-prompt-from-url": landingPagePromptFromUrl,
@@ -48,6 +54,7 @@ const translations: BlogLocaleTranslations = {
   "redesign-website-with-ai-prompt": redesignWebsiteWithAiPrompt,
   "reverse-engineer-website-with-ai": reverseEngineerWebsiteWithAi,
   "screenshot-to-code-vs-url-to-prompt": screenshotToCodeVsUrlToPrompt,
+  "screenshot-to-prompt-website-rebuild": screenshotToPromptWebsiteRebuild,
   "turn-website-into-ai-prompt": turnWebsiteIntoAiPrompt,
   "url-to-html-css-prompt": urlToHtmlCssPrompt,
   "url-to-markdown-ai-context-prompt": urlToMarkdownAiContextPrompt,
@@ -56,6 +63,7 @@ const translations: BlogLocaleTranslations = {
   "url-to-tailwind-react-prompt": urlToTailwindReactPrompt,
   "web-app-clone-prompt-template": webAppClonePromptTemplate,
   "website-to-figma-prompt": websiteToFigmaPrompt,
+  "website-to-lovable-bolt-v0-prompt": websiteToLovableBoltV0Prompt,
   "website-to-prd-prompt": websiteToPrdPrompt,
   "website-to-prompt-chatgpt-claude": websiteToPromptChatgptClaude,
   "what-is-linktoprompt": whatIsLinktoprompt,

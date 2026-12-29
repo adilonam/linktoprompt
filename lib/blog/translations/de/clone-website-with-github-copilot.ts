@@ -2,101 +2,101 @@ import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
   "title": "Wie man eine Website mit GitHub Copilot (Agentenmodus) klont",
-  "description": "Klonen Sie eine Website mit dem GitHub Copilot Agentenmodus in VS Code: URL in LinkToPrompt einfügen, Prompt (+ optionaler Screenshot) kopieren und dann mit Copilot iterieren.",
+  "description": "Klonen Sie eine Website mit dem GitHub Copilot Agentenmodus in VS Code: Fügen Sie eine URL in LinkToPrompt ein, kopieren Sie den Prompt (+ optionalen Screenshot) und iterieren Sie dann in Copilot.",
   "readingTime": "12 Min.",
   "sections": [
     {
       "heading": "Kurze Antwort: URL zu Prompt, dann Copilot Agentenmodus",
       "paragraphs": [
-        "Um eine **Website mit GitHub Copilot (Agentenmodus)** über einen URL-zu-Prompt-Workflow zu klonen: Fügen Sie eine öffentliche URL in [LinkToPrompt](https://www.linktoprompt.com/) (oder [das Homepage-Tool](/#tool)) ein, kopieren Sie den generierten KI-bereiten Textprompt und optionalen Vollseiten-Screenshot und übergeben Sie diese Artefakte dann an Copilot im **Agentenmodus** in VS Code, um zu iterieren. Ein bloßes „klone diese Seite“-Chat lässt den Agenten Labels und Layout erraten; ein festes Briefing hält ihn auf Kurs.",
-        "LinkToPrompt ruft öffentliches HTML ab, erstellt den Textprompt mit OpenAI und kann einen Vollseiten-Screenshot über seine Screenshot-API anzeigen. Screenshots werden von LinkToPrompt **nicht** an OpenAI gesendet. Der Screenshot ist optional – falls die Aufnahme fehlschlägt, funktioniert der **Textprompt weiterhin**.",
-        "Diese Anleitung konzentriert sich auf den GitHub Copilot Agentenmodus in VS Code. Für Cursor-Datei-@-Erwähnungen siehe [Cursor clone prompt](/blog/clone-website-with-cursor). Für Claude Code siehe [Wie man eine Website mit Claude Code klont](/blog/clone-website-with-claude-code). Für Windsurf oder Replit Agent siehe [Website klonen mit Windsurf oder Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Für Gemini / Google AI Studio siehe [Website klonen mit Gemini](/blog/clone-website-with-gemini). Für ein wiederverwendbares Grundgerüst siehe [Web app clone prompt: eine Copy-Paste-Vorlage](/blog/web-app-clone-prompt-template). Checkliste: [Prompt Engineering für KI-Coding-Tools](/blog/prompt-engineering-ai-coding-tools). Lovable/Bolt/v0 → App Router: [Lovable.dev zu Next.js](/blog/lovable-to-nextjs-prompt). Modernisieren Sie Ihre eigene Seite? Siehe [Redesign your website with AI](/blog/redesign-website-with-ai-prompt). Grundlagen der Extraktion: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt)."
+        "Um **eine Website mit GitHub Copilot (Agentenmodus) zu klonen** mithilfe eines URL-zu-Prompt-Workflows: Fügen Sie eine öffentliche URL in [LinkToPrompt](https://www.linktoprompt.com/) (oder [das Homepage-Tool](/#tool)) ein, kopieren Sie den generierten KI-bereiten Text-Prompt und den optionalen Screenshot der gesamten Seite, geben Sie diese Artefakte dann an Copilot im **Agentenmodus** in VS Code und iterieren Sie. Ein bloßer „Klone diese Seite“-Chat lässt den Agenten Bezeichnungen und Layout erraten; ein feststehendes Briefing hält ihn auf dem Boden.",
+        "LinkToPrompt ruft öffentliches HTML ab, erstellt den Text-Prompt mit OpenAI und kann einen Screenshot der gesamten Seite von seiner Screenshot-API anzeigen. Screenshots werden von LinkToPrompt **nicht** an OpenAI gesendet. Der Screenshot ist optional – wenn die Erfassung fehlschlägt, **funktioniert der Text-Prompt weiterhin**.",
+        "Dieser Leitfaden konzentriert sich auf den GitHub Copilot Agentenmodus in VS Code. Für Cursor-Datei-@-Erwähnungen siehe [Cursor-Klon-Prompt](/blog/clone-website-with-cursor). Für Claude Code siehe [Wie man eine Website mit Claude Code klont](/blog/clone-website-with-claude-code). Für Windsurf oder Replit Agent siehe [Eine Website mit Windsurf oder Replit Agent klonen](/blog/clone-website-with-windsurf-replit-agent). Für Gemini / Google AI Studio siehe [Eine Website mit Gemini klonen](/blog/clone-website-with-gemini). Für ein wiederverwendbares Skelett siehe [Web-App-Klon-Prompt: Eine Kopier-Einfüge-Vorlage](/blog/web-app-clone-prompt-template). Spezifikations-Checkliste: [Prompt Engineering für KI-Codierungstools](/blog/prompt-engineering-ai-coding-tools). Lovable/Bolt/v0 → App Router: [Lovable.dev zu Next.js](/blog/lovable-to-nextjs-prompt). Modernisieren Sie Ihre eigene Website? Siehe [Gestalten Sie Ihre Website mit KI neu](/blog/redesign-website-with-ai-prompt). Grundlagen der Extraktion: [Verwandeln Sie eine Website in einen KI-Prompt](/blog/turn-website-into-ai-prompt)."
       ]
     },
     {
-      "heading": "Urheberrecht und Marken: Muster nachbauen, keine Markenassets",
+      "heading": "Urheberrechte und Marken: Muster neu erstellen, nicht Markenwerte",
       "paragraphs": [
-        "Nutzen Sie eine Referenzseite, um **Layout und Informationsarchitektur** zu lernen – Abschnittsreihenfolge, Hierarchie, Interaktionsmuster – für Ihr eigenes Produkt. Verwenden Sie nicht die Logos, Marken, proprietären Illustrationen oder wortwörtlichen Marketingaussagen eines anderen Unternehmens, als wären sie Ihre eigenen.",
-        "In der Praxis: Ersetzen Sie Markennamen und Produkt-CTAs durch Ihre eigenen Texte; halten Sie Drittanbieter-Assets aus der Produktion fern; verwenden Sie Mock-Daten statt private oder authentifizierte Inhalte zu scrapen. LinkToPrompt liest nur **öffentliches HTML** und gewährt keine Rechte zur Wiederverwendung der Referenzseite.",
-        "Wenn Sie üben, bauen Sie jeweils einen Bildschirm nach und dokumentieren Sie Ihre Änderungen. Diese Gewohnheit verhindert auch, dass Agenten in den „pixelperfekten Klon“-Modus verfallen, wenn Sie nur eine Startkomposition brauchten."
+        "Nutzen Sie eine Referenzseite, um **Layout und Informationsarchitektur** – Abschnittsreihenfolge, Hierarchie, Interaktionsmuster – für Ihr eigenes Produkt zu lernen. Versenden Sie keine Logos, Marken, proprietären Illustrationen oder wörtlichen Marketingaussagen eines anderen Unternehmens, als wären sie Ihre eigenen.",
+        "In der Praxis: Ersetzen Sie Markennamen und Produkt-CTAs durch Ihre eigenen Texte; halten Sie Drittanbieter-Assets aus der Produktion fern; verwenden Sie Mock-Daten anstelle des Scrapings privater oder authentifizierter Inhalte. LinkToPrompt liest nur **öffentliches HTML** und gewährt keine Rechte zur Wiederverwendung der Referenzseite.",
+        "Wenn Sie üben, bauen Sie einen Bildschirm nach dem anderen neu auf und dokumentieren Sie, was Sie geändert haben. Diese Gewohnheit verhindert auch, dass Agenten in den „Pixel-perfekten Klon“-Modus geraten, wenn Sie nur eine Ausgangskomposition benötigten."
       ],
       "bullets": [
-        "Layout und Informationsarchitektur für Ihr Projekt oder Lernen nachbauen",
-        "Vor dem Versand Branding, Texte und Bilder austauschen",
-        "Paywall-geschützte, loginpflichtige oder nicht öffentliche Seiten überspringen",
+        "Layout und IA für Ihr Projekt oder zum Lernen neu erstellen",
+        "Ihre Markenidentität, Texte und Bilder vor dem Versand einfügen",
+        "Paywall-geschützte, nur mit Login zugängliche oder nicht-öffentliche Seiten überspringen",
         "Eine öffentliche URL pro erstem Agenten-Durchlauf"
       ]
     },
     {
-      "heading": "Schritt-für-Schritt: URL einfügen → Prompt (+ Screenshot) → Copilot",
+      "heading": "Schritt für Schritt: URL einfügen → Prompt (+ Screenshot) → Copilot",
       "paragraphs": [
-        "**1. Wählen Sie einen öffentlichen Bildschirm.** Wählen Sie eine Marketingseite, Dokumentationsseite oder einfache Landing-URL, bei der Überschriften und CTAs im initialen HTML erscheinen. Stark client-gerenderte Shells können dünn extrahieren, da LinkToPrompt die Seiten-JavaScript nicht vollständig ausführt.",
-        "**2. Generieren in LinkToPrompt.** Öffnen Sie [/#tool](/#tool). Modus: **Diese Web-App nachbauen** für Regionen und CTAs oder **Design kopieren** für Farben und Typografie. Ziel: **Cursor** oder **Generic** (beide funktionieren als coding-orientierte Briefings). Lassen Sie den optionalen Screenshot aktiviert, wenn Sie planen, ein Bild im Chat anzuhängen.",
-        "**3. Markdown bearbeiten.** Korrigieren Sie Produktnamen, kürzen Sie störende Footer-/Rechtstexte, fügen Sie Stack-Einschränkungen hinzu („Next.js App Router, TypeScript, Tailwind“) und listen Sie **Nicht-Ziele** auf (kein Auth, nur Mock-Daten). Speichern Sie die Datei im Repo – z. B. `references/page-spec.md`.",
-        "**4. Screenshot speichern, wenn er erscheint.** Laden Sie das Vollseitenbild herunter (z. B. `references/page.png`). Falls die Aufnahme fehlschlägt, fahren Sie mit dem Textprompt fort und notieren Sie visuelle Unbekannte selbst – die Prompt-Erstellung hängt nicht vom Screenshot ab.",
-        "**5. Briefen Sie Copilot im Agentenmodus.** Öffnen Sie in VS Code Copilot Chat, wechseln Sie im Modus-Dropdown zu **Agent**, hängen Sie das bereinigte Markdown an oder referenzieren Sie es mit `#` (und das Bild, wenn Ihr Setup Bilder akzeptiert), bitten Sie um einen kurzen Plan, der Regionen auf Dateien abbildet, und implementieren Sie dann. Erst Struktur, dann Feinschliff."
+        "**1. Wählen Sie einen öffentlichen Bildschirm.** Wählen Sie eine Marketingseite, eine Dokumentationsseite oder eine einfache Landingpage-URL, bei der Überschriften und CTAs im anfänglichen HTML erscheinen. Stark clientseitig gerenderte Shells können nur spärlich extrahiert werden, da LinkToPrompt das Seiten-JavaScript nicht vollständig ausführt.",
+        "**2. Generieren Sie in LinkToPrompt.** Öffnen Sie [/#tool](/#tool). Modus: **Diese Web-App neu erstellen** für Regionen und CTAs, oder **Das Design kopieren** für Farben und Typ. Ziel: **Cursor** oder **Generic** (beide funktionieren als codierungsorientierte Briefings). Lassen Sie den optionalen Screenshot aktiviert, wenn Sie planen, ein Bild im Chat anzuhängen.",
+        "**3. Bearbeiten Sie das Markdown.** Korrigieren Sie Produktnamen, kürzen Sie störende Fußzeilen/rechtliche Hinweise, fügen Sie Stack-Einschränkungen hinzu („Next.js App Router, TypeScript, Tailwind“) und listen Sie **Nicht-Ziele** auf (keine Authentifizierung, nur Mock-Daten). Speichern Sie dies als Datei im Repository – zum Beispiel `references/page-spec.md`.",
+        "**4. Speichern Sie den Screenshot, wenn er erscheint.** Laden Sie das vollständige Seitenbild herunter (zum Beispiel `references/page.png`). Wenn die Erfassung fehlschlägt, fahren Sie mit dem Text-Prompt fort und notieren Sie visuelle Unbekannte selbst – die Prompt-Generierung hängt nicht vom Screenshot ab.",
+        "**5. Briefen Sie Copilot im Agentenmodus.** Öffnen Sie in VS Code den Copilot Chat, wechseln Sie im Modus-Dropdown zu **Agent**, hängen Sie das bereinigte Markdown an oder referenzieren Sie es mit `#` (und das Bild, wenn Ihr Setup Bilder akzeptiert), bitten Sie um einen kurzen Plan, der Regionen Dateien zuordnet, und implementieren Sie dann. Zuerst die Struktur, dann der Feinschliff."
       ],
       "bullets": [
-        "Bearbeitetes Markdown in Git schlägt einmaliges Chat-Einfügen",
+        "Bearbeitetes Markdown in Git ist besser als ein einmaliges Einfügen im Chat",
         "Explizite Nicht-Ziele verhindern überraschende Backends",
-        "Akzeptanzprüfungen an Strings im Prompt gebunden",
-        "Screenshot optional; Text ist das Kernprodukt"
+        "Akzeptanzprüfungen, die an Strings im Prompt gebunden sind",
+        "Screenshot optional; Text ist das Kern-Ergebnis"
       ]
     },
     {
-      "heading": "GitHub Copilot Agentenmodus: So läuft die Schleife",
+      "heading": "GitHub Copilot Agentenmodus: So läuft der Loop",
       "paragraphs": [
-        "Öffnen Sie in VS Code die Copilot Chat-Ansicht und wählen Sie **Agent** im Agenten-/Modus-Dropdown (Bezeichnungen können sich ändern; prüfen Sie die aktuellen GitHub Copilot-Dokumente, falls Ihre UI abweicht). Der Agentenmodus ist für mehrstufige Arbeit konzipiert: Er kann den Workspace durchsuchen, Dateiänderungen vorschlagen und Terminalbefehle ausführen, die Sie genehmigen, bis die Aufgabe erledigt ist oder Sie ihn umleiten.",
-        "Legen Sie das Briefing möglichst im Repo ab, damit Copilot einen stabilen Pfad lesen kann. Hängen Sie `references/page-spec.md` mit `#file` / Dateien hinzufügen an oder ziehen Sie die Datei in den Chat. Teilen Sie Copilot mit, dass das Markdown normativ für **Labels und Abschnittsreihenfolge** ist; der Screenshot (falls angehängt) ist normativ für **Abstände und visuelles Gewicht**; erfinden Sie keine Testimonials, Metriken oder Preise, die im Text nicht vorhanden sind.",
-        "Beginnen Sie mit einer reinen Plan-Anfrage, wenn Sie Kontrolle wollen: Lesen Sie die Referenz, listen Sie Komponenten und Dateien auf, schreiben Sie noch keinen Code. Bestätigen Sie den Plan, dann bitten Sie um die Umsetzung. Folgeanfragen sollten gezielt sein – „Stimme die H1-Zeichenkette mit der Spezifikation ab“, „verkleinere den Hero-Abstand passend zum Screenshot“ – nicht „mach die ganze Seite neu“. ",
-        "Während der Agent arbeitet, können Sie mit Folgeanfragen steuern, Terminalbefehle genehmigen oder ablehnen und unerwünschte Änderungen rückgängig machen. Behandeln Sie den Agentenmodus interaktiv: Iterieren Sie, statt einen perfekten ersten Durchlauf zu erwarten.",
-        "Beschreiben Sie Copilot nur allgemein als GitHubs KI-Coding-Assistent mit einem agentenartigen Chat in der IDE. Exakte Panelnamen, Modell-Auswahlen und Bildanhang-Unterstützung variieren je nach Version und Plan – verlassen Sie sich auf aktuelle Produktdokumentationen für Button-Bezeichnungen."
+        "Öffnen Sie in VS Code die Copilot Chat-Ansicht und wählen Sie **Agent** aus dem Dropdown-Menü für Agenten/Modus (Bezeichnungen können sich ändern; überprüfen Sie die aktuellen GitHub Copilot-Dokumente, falls Ihre Benutzeroberfläche abweicht). Der Agentenmodus ist für mehrstufige Arbeiten konzipiert: Er kann den Arbeitsbereich durchsuchen, Dateibearbeitungen vorschlagen und Terminalbefehle ausführen, die Sie genehmigen, bis die Aufgabe erledigt ist oder Sie sie umleiten.",
+        "Ziehen Sie es vor, das Briefing im Repo abzulegen, damit Copilot einen stabilen Pfad lesen kann. Hängen Sie `references/page-spec.md` mit `#file` / Dateien hinzufügen an oder ziehen Sie die Datei in den Chat. Sagen Sie Copilot, dass das Markdown normativ für **Bezeichnungen und Abschnittsreihenfolge** ist; der Screenshot (falls angehängt) ist normativ für **Abstände und visuelles Gewicht**; verbieten Sie das Erfinden von Testimonials, Metriken oder Preisen, die nicht im Text vorhanden sind.",
+        "Beginnen Sie mit einer reinen Planungsanfrage, wenn Sie Kontrolle wünschen: Lesen Sie die Referenz, listen Sie Komponenten und Dateien auf, schreiben Sie noch keinen Code. Bestätigen Sie den Plan und bitten Sie dann um die Implementierung. Nachfragen sollten präzise sein – „stimmen Sie den H1-String in der Spezifikation ab“, „verringern Sie den Hero-Abstand, um dem Screenshot zu entsprechen“ – und nicht „die ganze Seite neu machen“.",
+        "Während der Agent läuft, können Sie mit einer Nachfrage steuern, Terminalbefehle genehmigen oder ablehnen und unerwünschte Bearbeitungen rückgängig machen. Behandeln Sie den Agentenmodus als interaktiv: Iterieren Sie, anstatt einen perfekten ersten Durchlauf zu erwarten.",
+        "Beschreiben Sie Copilot nur allgemein als GitHubs KI-Codierungsassistent mit einem Agenten-ähnlichen Chat in der IDE. Genaue Panelnamen, Modellauswahlen und die Unterstützung für Bildanhänge variieren je nach Version und Plan – verlassen Sie sich auf die aktuellen Produktdokumente für Schaltflächenbeschriftungen."
       ]
     },
     {
-      "heading": "Tipps für eine gute Iterationsschleife",
+      "heading": "Tipps für einen guten Iterations-Loop",
       "paragraphs": [
-        "Trennen Sie **Struktur**-Durchläufe von **visuellen** Durchläufen. Stimmen Sie zuerst Überschriften, CTAs und Kartenanzahl auf das Markdown ab; passen Sie dann Abstände und Farben am Screenshot an. Beides in jeder Nachricht zu mischen lädt zu Überarbeitungen eines funktionierenden Layouts ein.",
-        "Behalten Sie eine einzige Quelle der Wahrheit: die bearbeitete LinkToPrompt-Datei. Wenn der Agent abdriftet, fügen Sie nur den nicht passenden Abschnitt ein und zitieren Sie Akzeptanzkriterien – „Primärer CTA-Label stimmt mit dem Prompt überein“, „Sidebar listet fünf Elemente im Nachbau-Abschnitt“.",
-        "Stop-Bedingungen sind wichtig. Definieren Sie „fertig“ bevor Sie starten: Navigationslabels stimmen, Hero-H1 stimmt, Abschnittsreihenfolge stimmt, keine erfundenen Statistiken. Erweitern Sie diese Checkliste mit [Prompt Engineering für KI-Coding-Tools](/blog/prompt-engineering-ai-coding-tools).",
-        "Ehrliche Produktgrenzen: LinkToPrompt liest nur öffentliches HTML; führt JavaScript-lastige Seiten nicht vollständig aus; speichert URLs, Prompts oder Screenshots nicht serverseitig; OpenAI verarbeitet extrahierte Inhalte für den Textprompt; Screenshots werden von LinkToPrompt nicht an OpenAI gesendet."
+        "Trennen Sie **Struktur**-Durchläufe von **visuellen** Durchläufen. Gleichen Sie zuerst Überschriften, CTAs und Kartenanzahlen mit dem Markdown ab; passen Sie dann Abstände und Farben anhand des Screenshots an. Das Mischen beider in jeder Nachricht führt zu Neuschreibungen des funktionierenden Layouts.",
+        "Halten Sie eine einzige Quelle der Wahrheit: die bearbeitete LinkToPrompt-Datei. Wenn der Agent abweicht, fügen Sie nur den nicht übereinstimmenden Abschnitt ein und zitieren Sie Akzeptanzkriterien – „Primäres CTA-Label stimmt mit dem Prompt überein“, „Sidebar hat fünf Elemente, die im Neuaufbau-Abschnitt aufgeführt sind.“",
+        "Stoppbedingungen sind wichtig. Definieren Sie „fertig“, bevor Sie beginnen: Navigationsbeschriftungen stimmen überein, Hero H1 stimmt überein, Abschnittsreihenfolge stimmt überein, keine erfundenen Statistiken. Erweitern Sie diese Checkliste mit [Prompt Engineering für KI-Codierungstools](/blog/prompt-engineering-ai-coding-tools).",
+        "Ehrliche Produktgrenzen: LinkToPrompt liest nur öffentliches HTML; führt JavaScript-lastige Seiten nicht vollständig aus; speichert keine URLs, Prompts oder Screenshots serverseitig; OpenAI verarbeitet extrahierte Inhalte für den Text-Prompt; Screenshots werden von LinkToPrompt nicht an OpenAI gesendet."
       ],
       "bullets": [
-        "Wenn möglich, eine Seite pro Generierung",
-        "Planen → umsetzen → Checklisten-Diffs",
-        "Erst Struktur, dann Feinschliff",
-        "Fakten aus dem Prompt vor Versand der Texte verifizieren"
+        "Ein Bildschirm pro Generierung, wenn möglich",
+        "Plan → implementieren → Checklisten-Differenzen",
+        "Zuerst Struktur, dann Feinschliff",
+        "Fakten aus dem Prompt überprüfen, bevor der Text versendet wird"
       ]
     },
     {
       "heading": "Verwandte Workflows",
       "paragraphs": [
-        "Bevorzugen Sie Cursor-spezifische @-Erwähnungs-Gewohnheiten? Siehe [Wie man eine Website mit Cursor klont](/blog/clone-website-with-cursor). Bevorzugen Sie Claude Code oder Windsurf? Siehe [Wie man eine Website mit Claude Code klont](/blog/clone-website-with-claude-code) und [Website klonen mit Windsurf oder Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Bevorzugen Sie Gemini? Siehe [Website klonen mit Gemini](/blog/clone-website-with-gemini).",
-        "Bauen Sie in Lovable, Bolt oder v0? Siehe [Turn a website into a Lovable, Bolt or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). Möchten Sie ein ausfüllbares Grundgerüst vor jedem Agenten? Siehe [Web app clone prompt: eine Copy-Paste-Vorlage](/blog/web-app-clone-prompt-template). Stop-Bedingungen: [Prompt Engineering für KI-Coding-Tools](/blog/prompt-engineering-ai-coding-tools).",
-        "Starten Sie jederzeit neu vom [Homepage-Tool](/#tool) oder stöbern Sie im [Blog](/blog) für weitere Website-zu-Prompt-Anleitungen."
+        "Bevorzugen Sie Cursor-spezifische @-Erwähnungsgewohnheiten? Siehe [Wie man eine Website mit Cursor klont](/blog/clone-website-with-cursor). Bevorzugen Sie Claude Code oder Windsurf? Siehe [Wie man eine Website mit Claude Code klont](/blog/clone-website-with-claude-code) und [Eine Website mit Windsurf oder Replit Agent klonen](/blog/clone-website-with-windsurf-replit-agent). Bevorzugen Sie Gemini? Siehe [Eine Website mit Gemini klonen](/blog/clone-website-with-gemini).",
+        "Bauen Sie stattdessen in Lovable, Bolt oder v0? Siehe [Verwandeln Sie eine Website in einen Lovable, Bolt oder v0 Prompt](/blog/website-to-lovable-bolt-v0-prompt). Möchten Sie ein ausfüllbares Skelett vor jedem Agenten? Siehe [Web-App-Klon-Prompt: Eine Kopier-Einfüge-Vorlage](/blog/web-app-clone-prompt-template). Stoppbedingungen: [Prompt Engineering für KI-Codierungstools](/blog/prompt-engineering-ai-coding-tools).",
+        "Beginnen Sie jederzeit erneut mit [dem Homepage-Tool](/#tool) oder durchsuchen Sie den [Blog](/blog) für weitere Website-zu-Prompt-Anleitungen."
       ]
     }
   ],
   "faq": [
     {
       "question": "Kann Copilot stattdessen einfach die Live-URL öffnen?",
-      "answer": "Sie können eine URL in den Chat einfügen, aber Agenten benötigen weiterhin eine verlässliche Seitenbeschreibung. LinkToPrompt verwandelt eine öffentliche URL in ein bearbeitetes Markdown-Briefing (und optional einen Screenshot), das Sie in Git versionieren und konsistent anhängen können."
+      "answer": "Sie können eine URL in den Chat einfügen, aber Agenten benötigen immer noch eine zuverlässige Seitenbeschreibung. LinkToPrompt verwandelt eine öffentliche URL in ein bearbeitetes Markdown-Briefing (und optionalen Screenshot), das Sie in Git versionieren und konsistent anhängen können."
     },
     {
-      "question": "Muss der Screenshot unbedingt gelingen?",
-      "answer": "Nein. LinkToPrompt generiert den Textprompt auch, wenn der Screenshot nicht verfügbar ist. Hängen Sie das Bild an, wenn Sie es haben; andernfalls fahren Sie mit dem Text fort und notieren visuelle Lücken selbst."
+      "question": "Muss der Screenshot erfolgreich sein?",
+      "answer": "Nein. LinkToPrompt generiert den Text-Prompt auch dann, wenn der Screenshot nicht verfügbar ist. Hängen Sie das Bild an, wenn Sie es haben; fahren Sie andernfalls mit dem Text fort und notieren Sie visuelle Lücken selbst."
     },
     {
-      "question": "Welchen LinkToPrompt-Modus soll ich für den Copilot Agentenmodus verwenden?",
-      "answer": "Verwenden Sie Rebuild für Struktur und CTAs; Design für Tokens und visuelle Hierarchie. Viele Workflows führen beide aus und fügen die Abschnitte vor dem Prompten von Copilot in einer Referenzdatei zusammen."
+      "question": "Welchen LinkToPrompt-Modus sollte ich für den Copilot Agentenmodus verwenden?",
+      "answer": "Verwenden Sie „Rebuild“ für Struktur und CTAs; „Design“ für Tokens und visuelle Hierarchie. Viele Workflows führen beide aus und fassen die Abschnitte in einer Referenzdatei zusammen, bevor sie Copilot anweisen."
     },
     {
-      "question": "Ist das dasselbe wie das Kopieren des Brandings einer anderen Seite?",
-      "answer": "Nein. Verwenden Sie den Workflow, um Layout und Struktur für Ihr eigenes Projekt oder zum Lernen nachzubauen. Ersetzen Sie Logos, Marken und markante Brand-Assets, sofern Sie keine Erlaubnis haben."
+      "question": "Ist das dasselbe wie das Kopieren des Brandings einer anderen Website?",
+      "answer": "Nein. Verwenden Sie den Workflow, um Layout und Struktur für Ihr eigenes Projekt oder zum Lernen neu aufzubauen. Ersetzen Sie Logos, Marken und unverwechselbare Markenwerte, es sei denn, Sie haben die Erlaubnis dazu."
     },
     {
-      "question": "Funktioniert das bei einer JavaScript-lastigen SPA?",
-      "answer": "LinkToPrompt liest öffentliches HTML und führt Seiten-JavaScript nicht vollständig aus, daher kann die Extraktion bei SPAs dünn ausfallen. Bevorzugen Sie eine statische Marketing- oder Dokumentations-URL oder fügen Sie fehlende Regionen manuell hinzu, bevor Sie Copilot briefen."
+      "question": "Funktioniert das auch bei einer JavaScript-lastigen SPA?",
+      "answer": "LinkToPrompt liest öffentliches HTML und führt Seiten-JavaScript nicht vollständig aus, daher können SPAs nur spärlich extrahiert werden. Bevorzugen Sie eine statische Marketing- oder Dokumentations-URL, oder fügen Sie fehlende Regionen manuell hinzu, bevor Sie Copilot briefen."
     }
   ]
 };
