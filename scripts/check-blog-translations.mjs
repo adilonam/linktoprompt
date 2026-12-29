@@ -4,7 +4,7 @@
  *
  * Run: pnpm exec tsx scripts/check-blog-translations.mjs
  */
-import { readdirSync, existsSync, readFileSync } from "fs";
+import { existsSync } from "fs";
 import { join } from "path";
 import { getAllPosts } from "../lib/blog/index.ts";
 import { LOCALES } from "../lib/i18n/locales.ts";
