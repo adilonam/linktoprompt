@@ -2,12 +2,12 @@ import type { BlogLocaleTranslations } from "./types";
 
 const translations: BlogLocaleTranslations = {
   "clone-web-app-ui-with-ai": {
-    title: "Copie cualquier UI: clon de app web con IA (+ captura)",
-    description: "Copie cualquier UI o clone una app web con IA: URL pública → prompt de reconstrucción más captura opcional de página completa para Cursor, v0, Lovable o Bolt. El texto funciona si falla la captura.",
+    title: "Prompt de web app clone: copie cualquier UI",
+    description: "Web app clone / website cloning prompt: URL pública → brief de reconstrucción más captura opcional para Cursor, v0, Lovable o Bolt. Gratis.",
     readingTime: "12 min",
     sections: [
       {
-        heading: "TL;DR: copie cualquier UI / clone de app web desde una URL pública",
+        heading: "TL;DR: ¿qué es un web app clone / website cloning prompt?",
         paragraphs: ["Un **web app clone** que le permite **copy any UI with AI** comienza convirtiendo una URL pública en un resumen de reconstrucción y luego pega esa especificación congelada en Cursor, GitHub Copilot, v0, Lovable o Bolt. Un vago “hacer que se parezca a esta aplicación” falla porque los modelos inventan tarjetas y diseños genéricos; en su lugar, una captura de pantalla **URL to prompt** más una captura de pantalla opcional de página completa brinda estructura, jerarquía, etiquetas y base visual."],
       },
       {
@@ -128,12 +128,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-cursor": {
-    title: "Cómo clonar un sitio web con Cursor (+ captura)",
-    description: "Cómo clonar un sitio con Cursor: pegue una URL pública para un prompt de reconstrucción gratis más captura opcional de página completa; guarde ambos en el repo.",
+    title: "Cursor copy: clone un sitio con un prompt",
+    description: "Cursor copy / clonar un sitio: pegue una URL pública para un prompt de reconstrucción gratis más captura opcional; guarde ambos en el repo.",
     readingTime: "11 min",
     sections: [
       {
-        heading: "TL;DR: cómo clonar un sitio con Cursor (URL → prompt + captura)",
+        heading: "TL;DR: ¿cómo clonar un sitio con Cursor (cursor copy)?",
         paragraphs: ["Para **clone a website with ⟦B1⟧** (reconstrucción de la interfaz de usuario, no `git clone`), pegue una URL pública en [/](https://www.linktoprompt.com/)[, elija](/#tool)**Rebuild** (o **Design**), establezca el destino en **⟦B2⟧** y genere un resumen **free URL-to-prompt** más un **optional full-page screenshot**. Guarde ambos en el repositorio, menciónelos con @ y reconstruya una pantalla con criterios de aceptación claros. Pedirle a Cursor que \"clone este sitio web\" a partir de una URL simple generalmente falla: el agente llena los vacíos con diseños genéricos."],
       },
       {
@@ -616,12 +616,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "full-page-website-screenshot-free": {
-    title: "Captura de pantalla del sitio web de página completa y captura de miniaturas (gratis)",
-    description: "Captura de pantalla gratuita del sitio web de página completa o captura de miniaturas del sitio web desde cualquier URL pública: herramientas del navegador o LinkToPrompt para la imagen más un mensaje de texto listo para IA (sin extensión ni cuenta).",
+    title: "Miniatura web y captura de homepage gratis",
+    description: "Captura gratis de miniatura o homepage de cualquier URL pública: herramientas del navegador o LinkToPrompt para la imagen más un prompt de texto listo para IA.",
     readingTime: "10 min",
     sections: [
       {
-        heading: "Respuesta corta: captura de pantalla del sitio web de página completa/captura de miniatura del sitio web gratis",
+        heading: "TL;DR: ¿cómo capturo una miniatura o screenshot de homepage gratis?",
         paragraphs: ["¿Necesita un **full-page website screenshot**, una vía gratuita a **screenshot my website** o un **website thumbnail capture**? Utilice las herramientas integradas de su navegador (Chrome DevTools “Capturar captura de pantalla a tamaño completo” o Firefox “Tomar captura de pantalla → Guardar página completa”) o pegue una URL pública en [/](https://www.linktoprompt.com/)[para obtener una imagen de página completa opcional](/#tool)**plus** y un mensaje de texto listo para IA, sin extensión del navegador ni registro. La captura de LinkToPrompt es una referencia de página completa (útil como miniatura grande para reconstruir chats), no un pequeño recorte de imagen OG."],
       },
       {
@@ -1437,12 +1437,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "website-to-prompt-chatgpt-claude": {
-    title: "Sitio web a prompt de ChatGPT o Claude (+ captura)",
-    description: "Convierta cualquier sitio público en un prompt listo para ChatGPT o Claude más captura opcional de página completa—gratis, sin login. El texto funciona si falla la captura.",
+    title: "Generador website to prompt (ChatGPT y Claude)",
+    description: "Website to prompt / generador link to prompt: convierta una URL pública en un brief listo para ChatGPT o Claude más captura opcional. Gratis.",
     readingTime: "10 min",
     sections: [
       {
-        heading: "TL;DR: URL pública → prompt listo para ChatGPT o Claude + captura opcional",
+        heading: "TL;DR: ¿qué es un website to prompt / link to prompt generator?",
         paragraphs: ["**Website to prompt** para ChatGPT y Claude significa convertir una página web pública en un descuento legible (títulos, texto del cuerpo, listas y metadatos) y luego pegar ese bloque **URL to prompt** como contexto. LinkToPrompt también ofrece un **optional full-page screenshot** al lado del texto. Un enlace desnudo es sólo una cadena; la mayoría de los chats no buscan la página por ti. Utilice [o](https://www.linktoprompt.com/)[en modo](/#tool)**Context** para producir ese documento de forma gratuita, sin cuenta. Si la captura de pantalla no está disponible, el **text prompt still works**."],
       },
       {

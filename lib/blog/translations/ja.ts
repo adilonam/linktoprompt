@@ -2,12 +2,12 @@ import type { BlogLocaleTranslations } from "./types";
 
 const translations: BlogLocaleTranslations = {
   "clone-web-app-ui-with-ai": {
-    title: "任意のUIをコピー：AIでWebアプリクローン（+スクショ）",
-    description: "任意のUIをコピー／WebアプリをAIでクローン：公開URL→再構築プロンプトと任意のフルページスクショ（Cursor、v0、Lovable、Bolt向け）。キャプチャ失敗時もテキストは使えます。",
+    title: "Web app cloneプロンプト：任意UIをコピー",
+    description: "Web app clone / website cloning prompt：公開URL→再構築ブリーフ＋任意スクショをCursor、v0、Lovable、Boltへ。無料。",
     readingTime: "12分",
     sections: [
       {
-        heading: "TL;DR：公開URLから任意のUI／Webアプリをクローン",
+        heading: "TL;DR：web app clone / website cloning promptとは？",
         paragraphs: ["**copy any UI with AI** を可能にする **web app clone** は、パブリック URL を再構築ブリーフに変換することから始まり、次にその凍結された仕様を Cursor、GitHub Copilot、v0、Lovable、または Bolt に貼り付けます。漠然とした「このアプリのように見せよう」という考えは失敗します。なぜなら、モデルは汎用的なカードやレイアウトを発明するからです。 **URL to prompt** とオプションの全ページ スクリーンショットは、代わりに構造、階層、ラベル、視覚的な基礎を提供します。"],
       },
       {
@@ -128,12 +128,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-cursor": {
-    title: "Cursorでウェブサイトをクローンする方法（+スクショ）",
-    description: "Cursorでサイトをクローン：公開URLから無料の再構築プロンプトと任意のフルページスクショを取得し、両方をリポジトリに保存。",
+    title: "Cursor copy：プロンプトでサイトをクローン",
+    description: "Cursor copy / サイトのクローン：公開URLから無料の再構築プロンプト＋任意スクショを取得し、両方をリポジトリに保存。",
     readingTime: "11分",
     sections: [
       {
-        heading: "TL;DR：Cursorでサイトをクローン（URL→プロンプト+スクショ）",
+        heading: "TL;DR：Cursorでサイトをクローンする（cursor copy）には？",
         paragraphs: ["**clone a website with ⟦B1⟧** (`git clone` ではなく UI を再構築) するには、公開 URL を [/](https://www.linktoprompt.com/)[に貼り付け、](/#tool)**Rebuild** (または **Design**) を選択し、ターゲットを **⟦B2⟧** に設定し、**free URL-to-prompt** 概要と **optional full-page screenshot** を生成します。両方をリポジトリ内に保存し、@ メンションして、明確な受け入れ基準を使用して 1 つの画面を再構築します。 Cursor に、裸の URL から「この Web サイトのクローンを作成する」ように依頼すると、通常は失敗します。エージェントは一般的なレイアウトでギャップを埋めます。"],
       },
       {
@@ -616,12 +616,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "full-page-website-screenshot-free": {
-    title: "Web サイトの全ページのスクリーンショットとサムネイルのキャプチャ (無料)",
-    description: "任意の公開 URL からの無料の Web サイトのフルページのスクリーンショットまたは Web サイトのサムネイル キャプチャ。ブラウザ ツール、または画像の LinkToPrompt と AI 対応のテキスト プロンプト (拡張子やアカウントなし)。",
+    title: "無料のサイトサムネイル＆ホーム画面キャプチャ",
+    description: "公開URLから無料でサイトのサムネイルやホームページのスクリーンショットを取得。ブラウザツール、またはLinkToPromptで画像＋AI向けテキストプロンプト。",
     readingTime: "10分",
     sections: [
       {
-        heading: "簡単な答え: Web サイトの全ページのスクリーンショット / Web サイトのサムネイル キャプチャは無料です",
+        heading: "TL;DR：サイトのサムネイルやホームページのスクショを無料で撮るには？",
         paragraphs: ["**full-page website screenshot**、**screenshot my website**、または**website thumbnail capture** への無料の方法が必要ですか?ブラウザの組み込みツール (Chrome DevTools の「フル サイズのスクリーンショットをキャプチャ」または Firefox の「スクリーンショットを取得 → ページ全体を保存」) を使用するか、公開 URL を [/](https://www.linktoprompt.com/)[に貼り付けて、オプションのフルページ画像](/#tool)**plus** AI 対応のテキスト プロンプトを使用します。ブラウザ拡張機能やサインアップは必要ありません。 LinkToPrompt のキャプチャはページ全体のリファレンス (チャットを再構築するための大きなサムネイルとして役立ちます) であり、OG イメージの小さな切り抜きではありません。"],
       },
       {
@@ -1437,12 +1437,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "website-to-prompt-chatgpt-claude": {
-    title: "ウェブサイト→ChatGPT/Claudeプロンプト（+スクショ）",
-    description: "公開サイトをChatGPTまたはClaudeに貼れるプロンプトと任意のフルページスクショに変換。無料・ログイン不要。キャプチャ失敗時もテキストは使えます。",
+    title: "Website to promptジェネレーター（ChatGPT＆Claude）",
+    description: "Website to prompt / link to promptジェネレーター：公開URLをChatGPTやClaude向けブリーフ＋任意の全ページスクショに。無料。",
     readingTime: "10分",
     sections: [
       {
-        heading: "TL;DR：公開URL→ChatGPT/Claude向けプロンプト＋任意スクショ",
+        heading: "TL;DR：website to prompt / link to promptジェネレーターとは？",
         paragraphs: ["ChatGPT および Claude の **Website to prompt** は、公開 Web ページを読み取り可能なマークダウン (見出し、本文コピー、リスト、メタデータ) に変換し、その **URL to prompt** ブロックをコンテキストとして貼り付けることを意味します。 LinkToPrompt では、テキストの横に **optional full-page screenshot** も表示されます。裸のリンクは単なる文字列です。ほとんどのチャットではページを取得しません。 **Context** モードで [または](https://www.linktoprompt.com/)[を使用すると、アカウントなしでそのドキュメントを無料で作成できます。スクリーンショットが利用できない場合は、](/#tool)**text prompt still works**。"],
       },
       {

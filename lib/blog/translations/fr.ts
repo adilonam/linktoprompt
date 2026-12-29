@@ -2,12 +2,12 @@ import type { BlogLocaleTranslations } from "./types";
 
 const translations: BlogLocaleTranslations = {
   "clone-web-app-ui-with-ai": {
-    title: "Copiez toute UI : clone d’app web avec IA (+ capture)",
-    description: "Copiez toute UI ou clonez une app web avec l’IA : URL publique → prompt de rebuild plus capture pleine page optionnelle pour Cursor, v0, Lovable ou Bolt. Le texte fonctionne si la capture échoue.",
+    title: "Prompt web app clone : copiez n’importe quelle UI",
+    description: "Web app clone / website cloning prompt : URL publique → brief de rebuild plus capture optionnelle pour Cursor, v0, Lovable ou Bolt. Gratuit.",
     readingTime: "12 min",
     sections: [
       {
-        heading: "TL;DR : copiez toute UI / clone d’app web depuis une URL publique",
+        heading: "TL;DR : qu’est-ce qu’un web app clone / website cloning prompt ?",
         paragraphs: ["Un **web app clone** qui vous permet **copy any UI with AI** commence par transformer une URL publique en un brief de reconstruction, puis en collant cette spécification gelée dans Cursor, GitHub Copilot, v0, Lovable ou Bolt. Un vague « faire ressembler cette application » échoue parce que les modèles inventent des cartes et des mises en page génériques ; un **URL to prompt** plus une capture d'écran facultative pleine page donne à la place la structure, la hiérarchie, les étiquettes et les bases visuelles."],
       },
       {
@@ -128,12 +128,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-cursor": {
-    title: "Comment cloner un site avec Cursor (+ capture)",
-    description: "Cloner un site avec Cursor : collez une URL publique pour un prompt de rebuild gratuit plus capture pleine page optionnelle ; enregistrez les deux dans le dépôt.",
+    title: "Cursor copy : clonez un site avec un prompt",
+    description: "Cursor copy / cloner un site : collez une URL publique pour un prompt de rebuild gratuit plus capture optionnelle ; enregistrez les deux dans le dépôt.",
     readingTime: "11 min",
     sections: [
       {
-        heading: "TL;DR : comment cloner un site avec Cursor (URL → prompt + capture)",
+        heading: "TL;DR : comment cloner un site avec Cursor (cursor copy) ?",
         paragraphs: ["Pour **clone a website with ⟦B1⟧** (reconstruction de l'interface utilisateur – pas `git clone`), collez une URL publique dans [/](https://www.linktoprompt.com/)[, choisissez](/#tool)**Rebuild** (ou **Design**), définissez la cible sur **⟦B2⟧** et générez un brief **free URL-to-prompt** plus un **optional full-page screenshot**. Enregistrez les deux dans le dépôt, @-mentionnez-les et reconstruisez un écran avec des critères d'acceptation clairs. Demander à Cursor de « cloner ce site Web » à partir d'une simple URL échoue généralement : l'agent comble les lacunes avec des mises en page génériques."],
       },
       {
@@ -616,12 +616,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "full-page-website-screenshot-free": {
-    title: "Capture d'écran d'une page Web complète et capture de vignettes (gratuites)",
-    description: "Capture d'écran gratuite d'une page entière d'un site Web ou capture d'une miniature d'un site Web à partir de n'importe quelle URL publique : outils de navigateur ou LinkToPrompt pour l'image plus une invite de texte prête pour l'IA (pas d'extension ni de compte).",
+    title: "Miniature web et capture d’accueil gratuites",
+    description: "Capture gratuite de miniature ou de page d’accueil depuis une URL publique—outils navigateur ou LinkToPrompt pour l’image plus un prompt texte prêt pour l’IA.",
     readingTime: "10 min",
     sections: [
       {
-        heading: "Réponse courte : capture d'écran d'une page complète du site Web/capture de miniatures du site Web gratuite",
+        heading: "TL;DR : comment capturer une miniature ou une capture de page d’accueil gratuitement ?",
         paragraphs: ["Besoin d'un **full-page website screenshot**, d'un moyen gratuit vers **screenshot my website** ou d'un **website thumbnail capture** ? Utilisez les outils intégrés de votre navigateur (Chrome DevTools « Capturer une capture d'écran en taille réelle » ou Firefox « Prendre une capture d'écran → Enregistrer la page complète »), ou collez une URL publique dans [/](https://www.linktoprompt.com/)[pour une image pleine page facultative](/#tool)**plus** une invite de texte prête pour l'IA — pas d'extension de navigateur ni d'inscription. La capture de LinkToPrompt est une référence pleine page (utile comme grande vignette pour reconstruire les discussions), et non un petit recadrage d'image OG."],
       },
       {
@@ -1437,12 +1437,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "website-to-prompt-chatgpt-claude": {
-    title: "Site web vers prompt ChatGPT ou Claude (+ capture)",
-    description: "Transformez tout site public en prompt prêt à coller pour ChatGPT ou Claude plus capture pleine page optionnelle—gratuit, sans compte. Le texte fonctionne si la capture échoue.",
+    title: "Générateur website to prompt (ChatGPT & Claude)",
+    description: "Website to prompt / générateur link to prompt : transformez une URL publique en brief prêt pour ChatGPT ou Claude plus capture optionnelle. Gratuit.",
     readingTime: "10 min",
     sections: [
       {
-        heading: "TL;DR : URL publique → prompt prêt pour ChatGPT ou Claude + capture optionnelle",
+        heading: "TL;DR : qu’est-ce qu’un website to prompt / link to prompt generator ?",
         paragraphs: ["**Website to prompt** pour ChatGPT et Claude signifie convertir une page Web publique en démarques lisibles (titres, corps du texte, listes et métadonnées), puis coller ce bloc **URL to prompt** comme contexte. LinkToPrompt propose également un **optional full-page screenshot** à côté du texte. Un lien nu n’est qu’une chaîne ; la plupart des discussions ne récupèrent pas la page pour vous. Utilisez [ou](https://www.linktoprompt.com/)[en mode](/#tool)**Context** pour produire ce document gratuitement, sans compte. Si la capture d'écran n'est pas disponible, le **text prompt still works**."],
       },
       {

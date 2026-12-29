@@ -2,12 +2,12 @@ import type { BlogLocaleTranslations } from "./types";
 
 const translations: BlogLocaleTranslations = {
   "clone-web-app-ui-with-ai": {
-    title: "कोई भी UI कॉपी करें: AI से वेब ऐप क्लोन (+ स्क्रीनशॉट)",
-    description: "AI से कोई भी UI कॉपी या वेब ऐप क्लोन करें: सार्वजनिक URL → रीबिल्ड प्रॉम्प्ट और वैकल्पिक फुल-पेज स्क्रीनशॉट (Cursor, v0, Lovable, Bolt)। कैप्चर फेल होने पर भी टेक्स्ट काम करता है।",
+    title: "Web app clone प्रॉम्प्ट: कोई भी UI कॉपी करें",
+    description: "Web app clone / website cloning prompt: सार्वजनिक URL → रीबिल्ड ब्रीफ़ प्लस वैकल्पिक स्क्रीनशॉट Cursor, v0, Lovable या Bolt के लिए। मुफ़्त।",
     readingTime: "12 मिनट",
     sections: [
       {
-        heading: "TL;DR: सार्वजनिक URL से कोई भी UI / वेब ऐप क्लोन",
+        heading: "TL;DR: web app clone / website cloning prompt क्या है?",
         paragraphs: ["एक **web app clone** जो आपको **copy any UI with AI** देता है, एक सार्वजनिक URL को पुनर्निर्माण संक्षिप्त में बदलकर शुरू होता है, फिर उस जमे हुए विनिर्देश को Cursor, GitHub Copilot, v0, Lovable, या Bolt में चिपकाता है। एक अस्पष्ट \"इसे इस ऐप की तरह बनाएं\" विफल हो जाता है क्योंकि मॉडल सामान्य कार्ड और लेआउट का आविष्कार करते हैं; एक **URL to prompt** प्लस वैकल्पिक पूर्ण-पृष्ठ स्क्रीनशॉट इसके बजाय संरचना, पदानुक्रम, लेबल और विज़ुअल ग्राउंडिंग देता है।"],
       },
       {
@@ -128,12 +128,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-cursor": {
-    title: "Cursor से वेबसाइट क्लोन कैसे करें (+ स्क्रीनशॉट)",
-    description: "Cursor से वेबसाइट क्लोन करें: सार्वजनिक URL से मुफ़्त रीबिल्ड प्रॉम्प्ट और वैकल्पिक फुल-पेज स्क्रीनशॉट पाएँ; दोनों रेपो में सेव करें।",
+    title: "Cursor copy: प्रॉम्प्ट से वेबसाइट क्लोन करें",
+    description: "Cursor copy / वेबसाइट क्लोन: सार्वजनिक URL पेस्ट करें—मुफ़्त रीबिल्ड प्रॉम्प्ट प्लस वैकल्पिक स्क्रीनशॉट; दोनों रेपो में सेव करें।",
     readingTime: "11 मिनट",
     sections: [
       {
-        heading: "TL;DR: Cursor से वेबसाइट क्लोन करें (URL → प्रॉम्प्ट + स्क्रीनशॉट)",
+        heading: "TL;DR: Cursor से वेबसाइट कैसे क्लोन करें (cursor copy)?",
         paragraphs: ["**clone a website with ⟦B1⟧** (UI पुनर्निर्माण-नहीं `git clone`) के लिए, एक सार्वजनिक URL को [/](https://www.linktoprompt.com/)[में पेस्ट करें,](/#tool)**Rebuild** (या **Design**) चुनें, लक्ष्य को **⟦B2⟧** पर सेट करें, और एक **free URL-to-prompt** संक्षिप्त प्लस एक **optional full-page screenshot** उत्पन्न करें। दोनों को इन-रेपो में सहेजें, @-उनका उल्लेख करें, और स्पष्ट स्वीकृति मानदंडों के साथ एक स्क्रीन का पुनर्निर्माण करें। Cursor को एक नंगे यूआरएल से \"इस वेबसाइट को क्लोन करने\" के लिए कहना आम तौर पर विफल रहता है - एजेंट सामान्य लेआउट के साथ अंतराल भरता है।"],
       },
       {
@@ -616,12 +616,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "full-page-website-screenshot-free": {
-    title: "पूर्ण-पृष्ठ वेबसाइट स्क्रीनशॉट और थंबनेल कैप्चर (निःशुल्क)",
-    description: "किसी भी सार्वजनिक यूआरएल-ब्राउज़र टूल, या छवि के लिए LinkToPrompt और एआई-तैयार टेक्स्ट प्रॉम्प्ट (कोई एक्सटेंशन या खाता नहीं) से निःशुल्क पूर्ण-पृष्ठ वेबसाइट स्क्रीनशॉट या वेबसाइट थंबनेल कैप्चर।",
+    title: "मुफ़्त वेबसाइट थंबनेल और होमपेज स्क्रीनशॉट",
+    description: "किसी भी सार्वजनिक URL से मुफ़्त वेबसाइट थंबनेल या होमपेज स्क्रीनशॉट—ब्राउज़र टूल, या LinkToPrompt से छवि प्लस AI-रेडी टेक्स्ट प्रॉम्प्ट।",
     readingTime: "10 मिनट",
     sections: [
       {
-        heading: "संक्षिप्त उत्तर: पूर्ण-पृष्ठ वेबसाइट स्क्रीनशॉट/वेबसाइट थंबनेल कैप्चर निःशुल्क",
+        heading: "TL;DR: मुफ़्त में वेबसाइट थंबनेल या होमपेज स्क्रीनशॉट कैसे लें?",
         paragraphs: ["**full-page website screenshot**, **screenshot my website** का निःशुल्क तरीका या **website thumbnail capture** चाहिए? अपने ब्राउज़र के अंतर्निहित टूल का उपयोग करें (Chrome DevTools \"पूर्ण आकार का स्क्रीनशॉट कैप्चर करें,\" या फ़ायरफ़ॉक्स \"स्क्रीनशॉट लें → पूर्ण पृष्ठ सहेजें\"), या एक वैकल्पिक पूर्ण-पृष्ठ छवि के लिए [/](https://www.linktoprompt.com/)[में एक सार्वजनिक URL पेस्ट करें](/#tool)**plus** एक AI-रेडी टेक्स्ट प्रॉम्प्ट - कोई ब्राउज़र एक्सटेंशन नहीं और कोई साइन-अप नहीं। LinkToPrompt का कैप्चर एक पूर्ण-पृष्ठ संदर्भ है (चैट के पुनर्निर्माण के लिए एक बड़े थंबनेल के रूप में उपयोगी), न कि एक छोटी ओजी-छवि क्रॉप।"],
       },
       {
@@ -1437,12 +1437,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "website-to-prompt-chatgpt-claude": {
-    title: "वेबसाइट से ChatGPT या Claude प्रॉम्प्ट (+ स्क्रीनशॉट)",
-    description: "किसी भी सार्वजनिक वेबसाइट को ChatGPT या Claude के लिए पेस्ट-रेडी प्रॉम्प्ट और वैकल्पिक फुल-पेज स्क्रीनशॉट में बदलें—मुफ़्त, बिना लॉगिन। कैप्चर फेल होने पर भी टेक्स्ट काम करता है।",
+    title: "Website to prompt जनरेटर (ChatGPT और Claude)",
+    description: "Website to prompt / link to prompt जनरेटर: सार्वजनिक URL को ChatGPT या Claude के लिए पेस्ट-रेडी ब्रीफ़ प्लस वैकल्पिक स्क्रीनशॉट में बदलें। मुफ़्त।",
     readingTime: "10 मिनट",
     sections: [
       {
-        heading: "TL;DR: सार्वजनिक URL → ChatGPT या Claude के लिए पेस्ट-रेडी प्रॉम्प्ट + वैकल्पिक स्क्रीनशॉट",
+        heading: "TL;DR: website to prompt / link to prompt जनरेटर क्या है?",
         paragraphs: ["ChatGPT और Claude के लिए **Website to prompt** का अर्थ है एक सार्वजनिक वेबपेज को पढ़ने योग्य मार्कडाउन-हेडिंग, बॉडी कॉपी, सूचियां और मेटाडेटा में परिवर्तित करना-फिर उस **URL to prompt** ब्लॉक को संदर्भ के रूप में चिपकाना। LinkToPrompt टेक्स्ट के बगल में एक **optional full-page screenshot** भी प्रदान करता है। एक नंगी कड़ी केवल एक स्ट्रिंग है; अधिकांश चैट आपके लिए पेज नहीं लातीं। उस दस्तावेज़ को बिना किसी खाते के निःशुल्क तैयार करने के लिए **Context** मोड में [या](https://www.linktoprompt.com/)[का उपयोग करें। यदि स्क्रीनशॉट अनुपलब्ध है, तो](/#tool)**text prompt still works**."],
       },
       {

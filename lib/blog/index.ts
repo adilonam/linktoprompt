@@ -31,8 +31,10 @@ import { post as urlToMarkdownAiContextPrompt } from "./posts/url-to-markdown-ai
 import { post as urlToNextjsPrompt } from "./posts/url-to-nextjs-prompt";
 import { post as whatIsLinktoprompt } from "./posts/what-is-linktoprompt";
 import { post as screenshotToCodeVsUrlToPrompt } from "./posts/screenshot-to-code-vs-url-to-prompt";
+import { post as landingPagePromptFromUrl } from "./posts/landing-page-prompt-from-url";
 
 const posts: BlogPost[] = [
+  landingPagePromptFromUrl,
   screenshotToCodeVsUrlToPrompt,
   whatIsLinktoprompt,
   urlToNextjsPrompt,

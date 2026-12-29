@@ -2,12 +2,12 @@ import type { BlogLocaleTranslations } from "./types";
 
 const translations: BlogLocaleTranslations = {
   "clone-web-app-ui-with-ai": {
-    title: "Kopieer elke UI: webapp-kloon met AI (+ screenshot)",
-    description: "Kopieer elke UI of kloon een webapp met AI: openbare URL → rebuild-prompt plus optionele full-page screenshot voor Cursor, v0, Lovable of Bolt. Tekst werkt als de capture mislukt.",
+    title: "Web app clone-prompt: kopieer elke UI",
+    description: "Web app clone / website cloning prompt: openbare URL → rebuild-brief plus optionele screenshot voor Cursor, v0, Lovable of Bolt. Gratis.",
     readingTime: "12 min",
     sections: [
       {
-        heading: "TL;DR: kopieer elke UI / webapp-kloon vanaf een openbare URL",
+        heading: "TL;DR: wat is een web app clone / website cloning prompt?",
         paragraphs: ["Een **web app clone** waarmee je **copy any UI with AI** kunt beginnen door een openbare URL om te zetten in een herbouwopdracht en vervolgens die bevroren specificatie in Cursor, GitHub Copilot, v0, Lovable of Bolt te plakken. Een vaag ‘laat het op deze app lijken’ mislukt omdat modellen generieke kaarten en lay-outs bedenken; een **URL to prompt** plus een optionele schermvullende schermafbeelding geeft in plaats daarvan structuur, hiërarchie, labels en visuele basis."],
       },
       {
@@ -128,12 +128,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-cursor": {
-    title: "Een website klonen met Cursor (+ screenshot)",
-    description: "Website klonen met Cursor: plak een openbare URL voor een gratis rebuild-prompt plus optionele full-page screenshot; bewaar beide in de repo.",
+    title: "Cursor copy: clone een site met een prompt",
+    description: "Cursor copy / een site clonen: plak een openbare URL voor een gratis rebuild-prompt plus optionele screenshot; bewaar beide in-repo.",
     readingTime: "11 min",
     sections: [
       {
-        heading: "TL;DR: een website klonen met Cursor (URL → prompt + screenshot)",
+        heading: "TL;DR: hoe clone je een website met Cursor (cursor copy)?",
         paragraphs: ["Om **clone a website with ⟦B1⟧** (UI opnieuw op te bouwen – niet `git clone`), plakt u een openbare URL in [/](https://www.linktoprompt.com/)[, kiest u](/#tool)**Rebuild** (of **Design**), stelt u het doel in op **⟦B2⟧** en genereert u een **free URL-to-prompt** brief plus een **optional full-page screenshot**. Bewaar beide in de repository, @-vermeld ze en bouw één scherm opnieuw op met duidelijke acceptatiecriteria. Het vragen van Cursor om “deze website te klonen” vanaf een kale URL mislukt meestal: de agent vult gaten op met generieke lay-outs."],
       },
       {
@@ -616,12 +616,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "full-page-website-screenshot-free": {
-    title: "Screenshot en miniatuurweergave van volledige pagina website (gratis)",
-    description: "Gratis screenshot van een volledige pagina van de website of miniatuurweergave van een website vanaf elke openbare URL: browsertools, of LinkToPrompt voor de afbeelding plus een AI-ready tekstprompt (geen extensie of account).",
+    title: "Gratis website-thumbnail & homepage-screenshot",
+    description: "Gratis website-thumbnail of homepage-screenshot van elke openbare URL—browsertools of LinkToPrompt voor de afbeelding plus een AI-klare tekstprompt.",
     readingTime: "10 min",
     sections: [
       {
-        heading: "Kort antwoord: screenshot van de volledige pagina van de website / miniatuurafbeelding van de website gratis",
+        heading: "TL;DR: hoe maak ik gratis een website-thumbnail of homepage-screenshot?",
         paragraphs: ["Heb je een **full-page website screenshot**, een gratis weg naar **screenshot my website** of een **website thumbnail capture** nodig? Gebruik de ingebouwde tools van uw browser (Chrome DevTools “Maak screenshot op volledige grootte” of Firefox “Maak screenshot → Volledige pagina opslaan”), of plak een openbare URL in [/](https://www.linktoprompt.com/)[voor een optionele afbeelding van volledige pagina](/#tool)**plus**, een AI-ready tekstprompt – geen browserextensie en geen aanmelding. De opname van LinkToPrompt is een verwijzing naar de volledige pagina (handig als grote miniatuur voor het opnieuw opbouwen van chats), en niet een kleine uitsnede van een OG-afbeelding."],
       },
       {
@@ -1437,12 +1437,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "website-to-prompt-chatgpt-claude": {
-    title: "Website naar ChatGPT- of Claude-prompt (+ screenshot)",
-    description: "Zet elke openbare website om in een plakklare ChatGPT- of Claude-prompt plus optionele full-page screenshot—gratis, geen login. Tekst werkt als de capture mislukt.",
+    title: "Website-to-prompt-generator (ChatGPT & Claude)",
+    description: "Website to prompt / link-to-prompt-generator: maak van een openbare URL een ChatGPT- of Claude-brief plus optionele full-page screenshot. Gratis.",
     readingTime: "10 min",
     sections: [
       {
-        heading: "TL;DR: openbare URL → plakklare ChatGPT- of Claude-prompt + optionele screenshot",
+        heading: "TL;DR: wat is een website-to-prompt- / link-to-prompt-generator?",
         paragraphs: ["**Website to prompt** voor ChatGPT en Claude betekent het converteren van een openbare webpagina naar leesbare markdown (koppen, hoofdtekst, lijsten en metagegevens) en vervolgens het **URL to prompt**-blok als context plakken. LinkToPrompt biedt ook een **optional full-page screenshot** naast de tekst. Een kale link is slechts een string; de meeste chats halen de pagina niet voor je op. Gebruik [of](https://www.linktoprompt.com/)[in de](/#tool)**Context**-modus om dat document gratis en zonder account te produceren. Als de schermafbeelding niet beschikbaar is, wordt het bestand **text prompt still works**."],
       },
       {

@@ -15,6 +15,9 @@ const SHORT_TITLE_SLUGS = new Set([
   "clone-web-app-ui-with-ai",
   "website-to-prompt-chatgpt-claude",
   "clone-website-with-claude-code",
+  "full-page-website-screenshot-free",
+  "url-to-nextjs-prompt",
+  "landing-page-prompt-from-url",
 ]);
 
 export function generateStaticParams() {

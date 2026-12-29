@@ -2,12 +2,12 @@ import type { BlogLocaleTranslations } from "./types";
 
 const translations: BlogLocaleTranslations = {
   "clone-web-app-ui-with-ai": {
-    title: "انسخ أي واجهة: استنساخ تطبيق ويب بالذكاء الاصطناعي (+ لقطة)",
-    description: "انسخ أي واجهة أو استنسخ تطبيق ويب بالذكاء الاصطناعي: رابط عام → موجّه إعادة بناء ولقطة اختيارية لصفحة كاملة لـ Cursor أو v0 أو Lovable أو Bolt. النص يعمل إن فشلت اللقطة.",
+    title: "موجه web app clone: انسخ أي واجهة",
+    description: "Web app clone / website cloning prompt: رابط عام → ملخّص إعادة بناء مع لقطة اختيارية لـCursor أو v0 أو Lovable أو Bolt. مجاني.",
     readingTime: "12 دقيقة",
     sections: [
       {
-        heading: "ملخص: انسخ أي واجهة / استنساخ تطبيق ويب من رابط عام",
+        heading: "الخلاصة: ما هو web app clone / website cloning prompt؟",
         paragraphs: ["**web app clone** الذي يتيح لك **copy any UI with AI** يبدأ بتحويل عنوان URL العام إلى ملخص إعادة البناء، ثم لصق تلك المواصفات المجمدة في Cursor أو GitHub Copilot أو v0 أو Lovable أو Bolt. تفشل عبارة \"جعله يبدو مثل هذا التطبيق\" الغامضة لأن النماذج تخترع بطاقات وتخطيطات عامة؛ توفر لقطة شاشة **URL to prompt** بالإضافة إلى لقطة شاشة اختيارية بملء الصفحة البنية والتسلسل الهرمي والتسميات والأساس المرئي بدلاً من ذلك."],
       },
       {
@@ -128,12 +128,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-cursor": {
-    title: "كيف تنسخ موقعًا باستخدام Cursor (+ لقطة)",
-    description: "استنساخ موقع مع Cursor: الصق رابطًا عامًا لتحصل على موجّه إعادة بناء مجاني ولقطة اختيارية لصفحة كاملة؛ احفظهما في المستودع.",
+    title: "Cursor copy: استنسخ موقعًا بموجّه",
+    description: "Cursor copy / استنساخ موقع: الصق رابطًا عامًا للحصول على موجّه إعادة بناء مجاني مع لقطة اختيارية، واحفظهما في المستودع.",
     readingTime: "11 دقيقة",
     sections: [
       {
-        heading: "ملخص: كيف تنسخ موقعًا باستخدام Cursor (رابط → موجّه + لقطة)",
+        heading: "الخلاصة: كيف تستنسخ موقعًا باستخدام Cursor (cursor copy)؟",
         paragraphs: ["من أجل **clone a website with ⟦B1⟧** (إعادة بناء واجهة المستخدم - وليس `git clone`)، الصق عنوان URL العام في [/](https://www.linktoprompt.com/)[، اختر](/#tool)**Rebuild** (أو **Design**)، اضبط الهدف على **⟦B2⟧**، وأنشئ ملخص **free URL-to-prompt** بالإضافة إلى **optional full-page screenshot**. احفظ كليهما في الريبو، وأشر إليهما @، وأعد إنشاء شاشة واحدة بمعايير قبول واضحة. عادةً ما يفشل طلب Cursor \"استنساخ موقع الويب هذا\" من عنوان URL مجرد - حيث يملأ الوكيل الفجوات بتخطيطات عامة."],
       },
       {
@@ -616,12 +616,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "full-page-website-screenshot-free": {
-    title: "لقطة شاشة لموقع ويب كامل الصفحة والتقاط صورة مصغرة (مجانًا)",
-    description: "لقطة شاشة مجانية لموقع الويب بملء الصفحة أو التقاط صورة مصغرة لموقع الويب من أي عنوان URL عام — أدوات المتصفح، أو LinkToPrompt للصورة بالإضافة إلى مطالبة نصية جاهزة للذكاء الاصطناعي (بدون امتداد أو حساب).",
+    title: "صورة مصغّرة ولقطة للصفحة الرئيسية مجانًا",
+    description: "التقاط مجاني لصورة مصغّرة أو لقطة للصفحة الرئيسية من أي رابط عام—أدوات المتصفح أو LinkToPrompt للصورة مع موجه نصّي جاهز للذكاء الاصطناعي.",
     readingTime: "10 دقيقة",
     sections: [
       {
-        heading: "إجابة مختصرة: لقطة شاشة لموقع الويب بملء الصفحة / التقاط الصورة المصغرة لموقع الويب مجانًا",
+        heading: "الخلاصة: كيف ألتقط صورة مصغّرة أو لقطة للصفحة الرئيسية مجانًا؟",
         paragraphs: ["هل تحتاج إلى **full-page website screenshot**، أو طريقة مجانية إلى **screenshot my website**، أو **website thumbnail capture**؟ استخدم الأدوات المدمجة في متصفحك (Chrome DevTools \"التقاط لقطة شاشة بالحجم الكامل\" أو Firefox \"التقاط لقطة شاشة → حفظ الصفحة بأكملها\")، أو الصق عنوان URL العام في [/](https://www.linktoprompt.com/)[للحصول على صورة اختيارية بملء الصفحة](/#tool)**plus** مطالبة نصية جاهزة للذكاء الاصطناعي - بدون امتداد متصفح ولا اشتراك. يُعد التقاط LinkToPrompt مرجعًا بملء الصفحة (مفيد كصورة مصغرة كبيرة لإعادة بناء الدردشات)، وليس اقتصاصًا صغيرًا لصورة OG."],
       },
       {
@@ -1437,12 +1437,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "website-to-prompt-chatgpt-claude": {
-    title: "من موقع إلى موجّه ChatGPT أو Claude (+ لقطة)",
-    description: "حوّل أي موقع عام إلى موجّه جاهز للصق في ChatGPT أو Claude مع لقطة اختيارية لصفحة كاملة—مجاني وبدون تسجيل. النص يعمل إن فشلت اللقطة.",
+    title: "مولّد website to prompt (ChatGPT وClaude)",
+    description: "Website to prompt / مولّد link to prompt: حوّل رابطًا عامًا إلى ملخّص جاهز لـChatGPT أو Claude مع لقطة اختيارية. مجاني.",
     readingTime: "10 دقيقة",
     sections: [
       {
-        heading: "ملخص: رابط عام → موجّه جاهز لـ ChatGPT أو Claude + لقطة اختيارية",
+        heading: "الخلاصة: ما هو website to prompt / link to prompt generator؟",
         paragraphs: ["**Website to prompt** لـ ChatGPT وClaude يعني تحويل صفحة ويب عامة إلى تخفيض قابل للقراءة - عناوين ونسخة أساسية وقوائم وبيانات وصفية - ثم لصق كتلة **URL to prompt** كسياق. LinkToPrompt يقدم أيضًا **optional full-page screenshot** بجانب النص. الرابط العاري هو مجرد سلسلة؛ معظم الدردشات لا تجلب لك الصفحة. استخدم [أو](https://www.linktoprompt.com/)[في الوضع](/#tool)**Context** لإنتاج هذا المستند مجانًا، بدون حساب. إذا لم تكن لقطة الشاشة متاحة، فسيتم تغيير **text prompt still works**."],
       },
       {

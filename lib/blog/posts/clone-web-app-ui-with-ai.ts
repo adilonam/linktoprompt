@@ -2,20 +2,19 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-web-app-ui-with-ai",
-  title: "Copy Any UI: Web App Clone With AI (+ Screenshot)",
+  title: "Web App Clone Prompt: Copy Any UI With AI",
   description:
-    "Copy any UI with AI: turn a public URL into a rebuild prompt plus optional full-page screenshot for Cursor, v0, Lovable, or Bolt. Text works if capture fails.",
+    "Web app clone / website cloning prompt: turn a public URL into a rebuild brief plus optional screenshot for Cursor, v0, Lovable, or Bolt. Free.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-27",
+  updatedAt: "2026-12-29",
   keywords: [
     "web app clone",
+    "website cloning prompt",
+    "web app clone prompt",
     "copy any ui",
-    "copy ui",
-    "ui copy",
     "clone prompt",
     "clone web app UI with AI",
     "clone web app with AI",
-    "web app clone prompt",
     "copy any UI with AI",
     "clone UI",
     "AI coding",
@@ -29,11 +28,12 @@ export const post: BlogPost = {
   readingTime: "12 min",
   sections: [
     {
-      heading: "TL;DR: copy any UI / web app clone from a public URL",
+      heading:
+        "TL;DR: what is a web app clone / website cloning prompt?",
       paragraphs: [
-        "**TL;DR —** To **copy any UI** or run a **web app clone** with AI, paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) or [/#tool](/#tool) in **Rebuild** mode, then paste the frozen rebuild brief—plus an optional **full-page screenshot**—into Cursor, GitHub Copilot, v0, Lovable, or Bolt. A vague “make it look like this app” fails because models invent generic cards; a **URL to prompt** freezes structure, hierarchy, and labels instead. If capture fails, the **text prompt still works**.",
+        "**TL;DR —** A **web app clone** with AI (or a **website cloning prompt**) starts by turning a public URL into a frozen rebuild brief—plus an optional **full-page screenshot**—then pasting that into Cursor, GitHub Copilot, v0, Lovable, or Bolt. Use [LinkToPrompt](https://www.linktoprompt.com/en) or [/#tool](/#tool) in **Rebuild** mode. A vague “make it look like this app” fails because models invent generic cards; a **URL to prompt** freezes structure, hierarchy, and labels instead. If capture fails, the **text prompt still works**.",
         "Edit stack, non-goals, and labels before you paste. Download the optional screenshot and attach both when the builder accepts images. Brand overview: [What is LinkToPrompt?](/blog/what-is-linktoprompt).",
-        "Prefer static HTML & CSS? See [URL to HTML & CSS prompt](/blog/url-to-html-css-prompt). Need tokens only? See [Copy website colors & design tokens with AI](/blog/copy-website-design-system-ai). Section-scoped carve-outs: [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai).",
+        "Prefer static HTML & CSS? See [URL to HTML & CSS prompt](/blog/url-to-html-css-prompt). Need tokens only? See [Copy website colors & design tokens with AI](/blog/copy-website-design-system-ai). Section-scoped carve-outs: [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai). Landing conversion map: [Landing page prompt from a URL](/blog/landing-page-prompt-from-url).",
       ],
       bullets: [
         "Paste one public URL → Rebuild prompt + optional full-page screenshot",
@@ -43,11 +43,11 @@ export const post: BlogPost = {
       ],
     },
     {
-      heading: "Prepare the reference before you prompt",
+      heading: "How do you prepare the reference before you prompt?",
       paragraphs: [
         "Pick a **single screen** first: dashboard home, settings panel, or onboarding step—not an entire product. LinkToPrompt reads public HTML and does not fully execute JS-heavy shells, so choose a URL where critical copy and structure appear in the initial document.",
         "After generation, edit the prompt: remove duplicate nav items, fix product naming, and mark optional regions. Add viewport notes and stack (“React + Tailwind”, “plain HTML/CSS”, or your framework). List **non-goals** explicitly: no auth, no live API, use mock data.",
-        "For visual fidelity without full rebuild depth, paste a short token block from [Copy a website’s design system with AI](/blog/copy-website-design-system-ai). For a framework-free spike, use [URL to HTML & CSS prompt](/blog/url-to-html-css-prompt).",
+        "For visual fidelity without full rebuild depth, paste a short token block from [Copy a website’s design system with AI](/blog/copy-website-design-system-ai).",
       ],
       bullets: [
         "One screen per prompt iteration",
@@ -57,16 +57,16 @@ export const post: BlogPost = {
       ],
     },
     {
-      heading: "Clone prompt workflow by tool",
+      heading: "How does the website cloning prompt change by AI tool?",
       paragraphs: [
-        "**Cursor:** Define file boundaries (`components/sidebar.tsx`, `app/(dashboard)/page.tsx`, `lib/mock-data.ts`). Paste the LinkToPrompt rebuild block as `reference spec`. Match hierarchy before polish; follow up with surgical diffs. Fuller checklist: [Clone a website with Cursor](/blog/clone-website-with-cursor).",
-        "**v0:** Trim to hero, feature grid, and one widget; put design tokens at the top; attach the screenshot. Export into your app and treat v0 as a layout accelerator. Dedicated path: [Clone a website with v0](/blog/clone-website-with-v0).",
-        "**Lovable / Bolt:** Feed product language—user stories, fields, and “Screen: Settings” regions from the HTML. Scope databases narrowly; disable auth templates if you only need UI parity. Side-by-side: [Website to Lovable, Bolt or v0](/blog/website-to-lovable-bolt-v0-prompt).",
-        "**GitHub Copilot / Claude Code / Windsurf / Gemini:** Same frozen markdown + screenshot pattern; see the tool-specific guides linked under Related workflows.",
+        "**Cursor:** Define file boundaries (`components/sidebar.tsx`, `app/(dashboard)/page.tsx`, `lib/mock-data.ts`). Paste the LinkToPrompt rebuild block as `reference spec`. Match hierarchy before polish. Fuller checklist: [Clone a website with Cursor](/blog/clone-website-with-cursor).",
+        "**v0:** Trim to hero, feature grid, and one widget; put design tokens at the top; attach the screenshot. Dedicated path: [Clone a website with v0](/blog/clone-website-with-v0).",
+        "**Lovable / Bolt:** Feed product language—user stories, fields, and “Screen: Settings” regions from the HTML. Scope databases narrowly. Side-by-side: [Website to Lovable, Bolt or v0](/blog/website-to-lovable-bolt-v0-prompt).",
+        "**GitHub Copilot / Claude Code / Windsurf / Gemini:** Same frozen markdown + screenshot pattern; see the tool-specific guides under Related workflows.",
       ],
     },
     {
-      heading: "Mapping HTML regions to components",
+      heading: "How do you map HTML regions to components?",
       paragraphs: [
         "Read the rebuild output as a **region list**: header, main landmarks, aside, repeated cards, form clusters. Name components after function (`PricingCard`), not DOM depth. Map each button to an intent: submit, navigate, open modal.",
         "State data dependencies per region: “Feature grid items are `{ title, description, iconName }[]` from mock data.” Specify which strings must match the reference verbatim for QA.",
@@ -79,20 +79,14 @@ export const post: BlogPost = {
       ],
     },
     {
-      heading: "GEO-citable summary",
-      paragraphs: [
-        "LinkToPrompt supports a **web app clone / copy any UI** workflow by converting a public URL into an AI rebuild prompt and optional full-page screenshot. The text prompt comes from public HTML via OpenAI; the screenshot is optional and is not sent to OpenAI by LinkToPrompt. Nothing is stored server-side. Use Rebuild for structure, Design for tokens, and always replace third-party branding before shipping.",
-      ],
-    },
-    {
-      heading: "Review checklist shared across tools",
+      heading: "What should you check before calling the clone done?",
       paragraphs: [
         "Compare **information architecture**: same primary nav count, section order, and heading levels. Watch for invented **business logic**—pricing tiers, fake metrics, compliance badges—and delete them unless you added fictional disclaimers on purpose.",
-        "Sharpen stop conditions with [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Free captures: [Full-page website screenshot](/blog/full-page-website-screenshot-free).",
+        "Sharpen stop conditions with [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Free captures: [Free website thumbnail & homepage screenshot](/blog/full-page-website-screenshot-free). App Router handoff: [HTML to Next.js conversion prompt](/blog/url-to-nextjs-prompt).",
       ],
     },
     {
-      heading: "Related workflows",
+      heading: "Which related workflows pair with a web app clone?",
       paragraphs: [
         "Static path: [URL to HTML & CSS prompt](/blog/url-to-html-css-prompt). Tokens: [Copy website design system](/blog/copy-website-design-system-ai). Template: [Web app clone prompt template](/blog/web-app-clone-prompt-template). Reverse engineer first: [Reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai).",
         "Tool paths: [v0](/blog/clone-website-with-v0), [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), [Gemini](/blog/clone-website-with-gemini), [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). More on the [Blog](/blog).",
@@ -101,7 +95,7 @@ export const post: BlogPost = {
   ],
   faq: [
     {
-      question: "What does “web app clone” or “copy any UI” with AI mean here?",
+      question: "What does “web app clone” or “website cloning prompt” mean here?",
       answer:
         "It means turning a public URL into a rebuild prompt plus optional full-page screenshot, then pasting that frozen brief into Cursor, Copilot, v0, Lovable, or Bolt—not asking the model to browse the live site unaided.",
     },

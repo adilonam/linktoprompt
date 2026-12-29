@@ -2,12 +2,12 @@ import type { BlogLocaleTranslations } from "./types";
 
 const translations: BlogLocaleTranslations = {
   "clone-web-app-ui-with-ai": {
-    title: "复制任意 UI：用 AI 克隆 Web 应用（+截图）",
-    description: "用 AI 复制任意 UI 或克隆 Web 应用：公开 URL → 重建提示词和可选整页截图，用于 Cursor、v0、Lovable 或 Bolt。截图失败时文本仍可用。",
+    title: "Web app clone 提示：用 AI 复制任意 UI",
+    description: "Web app clone / website cloning prompt：公开 URL → 重建简报加可选截图，用于 Cursor、v0、Lovable 或 Bolt。免费。",
     readingTime: "12 分钟",
     sections: [
       {
-        heading: "TL;DR：从公开 URL 复制任意 UI / 克隆 Web 应用",
+        heading: "TL;DR：什么是 web app clone / website cloning prompt？",
         paragraphs: ["一个让您**copy any UI with AI**的**web app clone**首先将公共URL转换为重建摘要，然后将冻结的规范粘贴到Cursor，GitHubCopilot，v0，Lovable或Bolt。模糊的“让它看起来像这个应用程序”失败了，因为模型发明了通用卡片和布局； **URL to prompt** 加上可选的全页屏幕截图提供了结构、层次结构、标签和视觉基础。"],
       },
       {
@@ -128,12 +128,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "clone-website-with-cursor": {
-    title: "如何用 Cursor 克隆网站（+截图）",
-    description: "用 Cursor 克隆网站：粘贴公开 URL，获得免费重建提示词和可选整页截图，两者存入仓库。",
+    title: "Cursor copy：用提示克隆网站",
+    description: "Cursor copy / 克隆网站：粘贴公开 URL，获取免费重建提示加可选截图，一并保存到仓库后重建一屏。",
     readingTime: "11 分钟",
     sections: [
       {
-        heading: "TL;DR：用 Cursor 克隆网站（URL → 提示词 + 截图）",
+        heading: "TL;DR：如何用 Cursor 克隆网站（cursor copy）？",
         paragraphs: ["对于 **clone a website with ⟦B1⟧**（UI 重建 - 不是 `git clone`），将公共 URL 粘贴到 [/](https://www.linktoprompt.com/)[，选择](/#tool)**Rebuild**（或 **Design**），将目标设置为 **⟦B2⟧**，并生成 **free URL-to-prompt** 摘要和 **optional full-page screenshot**。保存两个 in-repo，@-提及它们，并使用明确的验收标准重建一个屏幕。要求 Cursor 从裸露 URL“克隆此网站”通常会失败 - 代理会使用通用布局来填补空白。"],
       },
       {
@@ -616,12 +616,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "full-page-website-screenshot-free": {
-    title: "全页网站屏幕截图和缩略图捕获（免费）",
-    description: "从任何公共 URL（浏览器工具）或图像的 LinkToPrompt 获取免费的全页网站屏幕截图或网站缩略图，再加上人工智能就绪的文本提示（无扩展程序或帐户）。",
+    title: "免费网站缩略图与首页截图",
+    description: "从任意公开 URL 免费获取网站缩略图或首页截图——可用浏览器工具，或用 LinkToPrompt 同时得到图片与 AI 文本提示。",
     readingTime: "10 分钟",
     sections: [
       {
-        heading: "简短回答：全页网站截图/网站缩略图免费捕获",
+        heading: "TL;DR：如何免费截取网站缩略图或首页截图？",
         paragraphs: ["需要 **full-page website screenshot**、免费通往 **screenshot my website** 或 **website thumbnail capture**？使用浏览器的内置工具（Chrome DevTools“捕获全尺寸屏幕截图”或 Firefox“截取屏幕截图 → 保存整页”），或将公共 URL 粘贴到 [/](https://www.linktoprompt.com/)[以获得可选的全页图像](/#tool)**plus** AI 就绪文本提示 — 无需浏览器扩展，无需注册。 LinkToPrompt 的捕获是整页参考（可用作重建聊天的大缩略图），而不是微小的 OG 图像裁剪。"],
       },
       {
@@ -1437,12 +1437,12 @@ const translations: BlogLocaleTranslations = {
     ],
   },
   "website-to-prompt-chatgpt-claude": {
-    title: "网站到 ChatGPT 或 Claude 提示词（+截图）",
-    description: "把任意公开网站变成可粘贴到 ChatGPT 或 Claude 的提示词，并附可选整页截图——免费、无需登录。截图失败时文本仍可用。",
+    title: "Website to prompt 生成器（ChatGPT 与 Claude）",
+    description: "Website to prompt / link to prompt 生成器：把公开 URL 变成可粘贴到 ChatGPT 或 Claude 的简报，外加可选整页截图。免费。",
     readingTime: "10 分钟",
     sections: [
       {
-        heading: "TL;DR：公开 URL → 可粘贴到 ChatGPT 或 Claude 的提示词 + 可选截图",
+        heading: "TL;DR：什么是 website to prompt / link to prompt 生成器？",
         paragraphs: ["ChatGPT 和 Claude 的 **Website to prompt** 意味着将公共网页转换为可读的 Markdown（标题、正文、列表和元数据），然后将 **URL to prompt** 块粘贴为上下文。 LinkToPrompt 在文本旁边还提供了 **optional full-page screenshot**。裸链接只是一个字符串；大多数聊天不会为您获取页面。在**Context**模式下使用[或](https://www.linktoprompt.com/)[即可免费生成该文档，无需帐户。如果屏幕截图不可用，则](/#tool)**text prompt still works**。"],
       },
       {

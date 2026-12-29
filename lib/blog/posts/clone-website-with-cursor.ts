@@ -2,18 +2,18 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-website-with-cursor",
-  title: "How to Clone a Website With Cursor (+ Screenshot)",
+  title: "Cursor Copy: Clone a Website With a Prompt",
   description:
-    "How to clone a website with Cursor: paste a public URL for a free rebuild prompt plus optional full-page screenshot, save both in-repo, rebuild one screen.",
+    "Cursor copy / clone a website: paste a public URL for a free rebuild prompt plus optional screenshot, save both in-repo, rebuild one screen.",
   publishedAt: "2026-12-05",
-  updatedAt: "2026-12-27",
+  updatedAt: "2026-12-29",
   keywords: [
+    "cursor copy",
     "how to clone a website with Cursor",
     "clone website with Cursor",
     "Cursor copy website",
-    "cursor copy",
-    "clone prompt",
     "website cloning prompt",
+    "clone prompt",
     "Cursor prompt from website",
     "URL to prompt for Cursor",
     "Cursor rebuild website",
@@ -24,20 +24,20 @@ export const post: BlogPost = {
   readingTime: "11 min",
   sections: [
     {
-      heading: "TL;DR: how to clone a website with Cursor (URL → prompt + screenshot)",
+      heading:
+        "TL;DR: how do you clone a website with Cursor (cursor copy)?",
       paragraphs: [
-        "**TL;DR —** To **clone a website with Cursor** (UI rebuild—not `git clone`), paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) / [the homepage tool](/#tool), choose **Rebuild** (or **Design**), set the target to **Cursor**, and generate a **free URL-to-prompt** brief plus an **optional full-page screenshot**. Save both in-repo, @-mention them, and rebuild one screen with clear acceptance criteria. Asking Cursor to “clone this website” from a bare URL usually fails—the agent fills gaps with generic layouts. If the image is unavailable, the **text prompt still works**.",
+        "**TL;DR —** **Cursor copy** / **clone a website with Cursor** means a UI rebuild from a structured prompt—not `git clone` of a repo. Paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/en) / [/#tool](/#tool), choose **Rebuild** (or **Design**), set the target to **Cursor**, and generate a free URL-to-prompt brief plus an **optional full-page screenshot**. Save both in-repo, @-mention them, and rebuild one screen with clear acceptance criteria. Asking Cursor to “clone this website” from a bare URL usually fails—the agent fills gaps with generic layouts. If the image is unavailable, the **text prompt still works**.",
         "You get an AI-ready text prompt from public HTML via OpenAI, plus an optional full-page screenshot you can download. The screenshot is **not** sent to OpenAI by LinkToPrompt. Brand overview: [What is LinkToPrompt?](/blog/what-is-linktoprompt).",
-        "Prefer Figma Make / wireframes instead of code? See [Website URL to Figma prompt](/blog/website-to-figma-prompt). Multi-tool UI playbook: [Copy any UI / web app clone with AI](/blog/clone-web-app-ui-with-ai). Lovable/Bolt/v0 paste steps: [Website to Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt).",
-        "Related agent paths: [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Gemini](/blog/clone-website-with-gemini). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Product-spec first: [Website to PRD](/blog/website-to-prd-prompt). One section: [Copy a UI section](/blog/copy-ui-section-from-website-ai). More on the [Blog](/blog).",
+        "Multi-tool UI playbook: [Web app clone prompt](/blog/clone-web-app-ui-with-ai). Lovable/Bolt/v0 paste steps: [Website to Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). Landing handoff: [Landing page prompt from a URL](/blog/landing-page-prompt-from-url).",
       ],
     },
     {
-      heading: "What you get from a public URL",
+      heading: "What do you get from a public URL for Cursor?",
       paragraphs: [
         "LinkToPrompt fetches public HTML (with SSRF checks), extracts signals such as title, meta/OG tags, headings, nav links, buttons, forms, visible text within a budget, image alts, colors, and linked fonts, then asks OpenAI to shape a polished prompt for your mode and target tool.",
-        "Modes that matter for cloning: **Rebuild this web app** for regions, components, and CTAs; **Copy the design** for colors, type, and spacing cues; **Page as context** when you want research notes rather than a rebuild brief; **Custom** when you add your own goal text. Output language can be English, French, Spanish, Arabic, or German.",
-        "Honest limits: the app reads public HTML only and does not fully run JavaScript-heavy pages; it does not store URLs, prompts, or screenshots server-side. Prefer marketing or docs URLs where structure appears in the initial document. For a product tour of the steps, see [How it works](/how-it-works).",
+        "Modes that matter for cloning: **Rebuild this web app** for regions, components, and CTAs; **Copy the design** for colors, type, and spacing cues; **Page as context** when you want research notes rather than a rebuild brief; **Custom** when you add your own goal text.",
+        "Honest limits: the app reads public HTML only and does not fully run JavaScript-heavy pages; it does not store URLs, prompts, or screenshots server-side. Prefer marketing or docs URLs where structure appears in the initial document. Product tour: [How it works](/how-it-works).",
       ],
       bullets: [
         "Text prompt: labels, hierarchy, and layout cues from public HTML",
@@ -47,12 +47,12 @@ export const post: BlogPost = {
       ],
     },
     {
-      heading: "Step-by-step: URL to Cursor prompt + screenshot",
+      heading: "What are the steps from URL to a Cursor clone prompt?",
       paragraphs: [
         "**1. Pick one screen.** Choose a single public page—landing hero, pricing, or settings—not an entire product. Open [/#tool](/#tool) and paste the URL.",
         "**2. Configure generation.** Mode: Rebuild (structure) or Design (tokens). Target: **Cursor**. Keep the optional screenshot enabled if you plan to attach a visual reference in the agent chat.",
         "**3. Edit the markdown.** Fix product names, trim noisy footer/legal lines, add stack constraints (“Next.js App Router, TypeScript, Tailwind”), and list **non-goals** (no auth, mock data only). Save as something like `references/page-spec.md` in your repo.",
-        "**4. Save the screenshot.** Download the full-page image when it appears (for example `references/page.png`). If capture fails, proceed with the text prompt and note visual unknowns yourself—generation does not depend on the image.",
+        "**4. Save the screenshot.** Download the full-page image when it appears (for example `references/page.png`). If capture fails, proceed with the text prompt and note visual unknowns yourself.",
         "**5. Brief Cursor.** In Agent/Chat, @-mention the markdown (and the image when your Cursor setup accepts images). Ask for a short plan that maps regions to files, then implement. Prefer structure first, polish second.",
       ],
       bullets: [
@@ -63,36 +63,28 @@ export const post: BlogPost = {
       ],
     },
     {
-      heading: "How to brief Cursor so the clone stays on rails",
+      heading: "How do you brief Cursor so the clone stays on rails?",
       paragraphs: [
         "Name **file boundaries** up front: `app/page.tsx`, `components/hero.tsx`, `components/site-header.tsx`, `lib/mock-data.ts`. Paste or @-attach the LinkToPrompt rebuild section as a fenced `reference spec`. Tell Cursor the markdown is normative for **labels and section order**; the screenshot (if attached) is normative for **spacing, alignment, and visual weight**—and forbid inventing testimonials, metrics, or pricing not present in the text.",
-        "Request a plan before large diffs: list components, props for data-driven bands, and mock fixtures matching reference strings. Then approve implementation. Follow-ups should be surgical (“match H1 to the string in `page-spec.md`,” “tighten hero gap to match the screenshot”) rather than “redo the page.”",
+        "Request a plan before large diffs: list components, props for data-driven bands, and mock fixtures matching reference strings. Then approve implementation. Follow-ups should be surgical (“match H1 to the string in `page-spec.md`”) rather than “redo the page.”",
         "Keep the reference artifacts in the repo so later sessions can @-mention the same files. LinkToPrompt does not keep a history of generations for you—git is the audit trail.",
-        "For landing-page conversion structure on top of this workflow, see [How to write a good prompt to rebuild a landing page](/blog/rebuild-landing-page-prompt). For acceptance criteria, stop conditions, and security defaults, use [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
+        "Landing conversion structure: [Landing page prompt from a URL](/blog/landing-page-prompt-from-url) and [rebuild landing page prompts](/blog/rebuild-landing-page-prompt). Spec discipline: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
       ],
     },
     {
-      heading: "Rebuild vs Design mode inside a Cursor thread",
+      heading: "When should you use Rebuild vs Design mode in Cursor?",
       paragraphs: [
         "Run **Rebuild** when you need component regions and CTA copy. Run **Design** when the first pass looks structurally right but colors, type roles, or spacing feel off—then paste a short token block into the same Cursor thread. Many teams merge both exports into one `page-spec.md` before asking for code.",
-        "If you mainly need research notes for ChatGPT or Claude rather than a file plan, use Context mode and the guide [Give ChatGPT and Claude a page as context](/blog/website-to-prompt-chatgpt-claude)—then bring conclusions back into Cursor as constraints.",
-        "When the destination is Lovable, Bolt, or v0 instead of a local repo, switch the LinkToPrompt target and follow [website to Lovable, Bolt or v0 prompts](/blog/website-to-lovable-bolt-v0-prompt). The Cursor path stays strongest when you already own the repository and want incremental diffs.",
+        "If you mainly need research notes for ChatGPT or Claude rather than a file plan, use Context mode and [Website to prompt generator](/blog/website-to-prompt-chatgpt-claude)—then bring conclusions back into Cursor as constraints.",
+        "Targeting App Router files next? See [HTML to Next.js conversion prompt](/blog/url-to-nextjs-prompt).",
       ],
     },
     {
-      heading: "Review checklist before you call the clone done",
+      heading: "What should you review before calling the Cursor clone done?",
       paragraphs: [
         "Compare **information architecture**: same primary nav labels, same section order, same heading levels as the cleaned prompt. Then check visual hierarchy against the screenshot on a desktop width you named in the brief.",
-        "Delete invented business copy—fake stats, awards, or testimonials. Public HTML is your allowed source for reference strings unless you replace them with your own product voice.",
-        "Confirm responsive behavior yourself; agents often ship desktop-first layouts. Add a follow-up only for breakpoints you care about.",
-        "Browse more workflows on the [Blog](/blog), or return to [LinkToPrompt](https://www.linktoprompt.com) when the live reference page changes and you need a fresh export.",
-      ],
-    },
-    {
-      heading: "Related workflows",
-      paragraphs: [
-        "Prefer other agents? See [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), or [Gemini / Google AI Studio](/blog/clone-website-with-gemini). Building in Lovable, Bolt, or v0? See [Website to Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). Figma / wireframe path: [Website URL to Figma prompt](/blog/website-to-figma-prompt). Multi-tool UI clone: [Copy any UI with AI](/blog/clone-web-app-ui-with-ai). Moving a Lovable/Bolt/v0 preview into App Router? See [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt).",
-        "Start with a fill-in skeleton in [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template), or a structure teardown in [How to reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Free captures: [Screenshot my website free](/blog/full-page-website-screenshot-free). Browse the [Blog](/blog).",
+        "Delete invented business copy—fake stats, awards, or testimonials. Confirm responsive behavior yourself; agents often ship desktop-first layouts.",
+        "Browse more workflows on the [Blog](/blog), or return to [LinkToPrompt](https://www.linktoprompt.com/en) when the live reference page changes and you need a fresh export. Free captures: [Website thumbnail & homepage screenshot](/blog/full-page-website-screenshot-free).",
       ],
     },
   ],
@@ -103,7 +95,7 @@ export const post: BlogPost = {
         "Cloning a website in Cursor means rebuilding a public page from a structured prompt—not running git clone. Generate a URL-to-prompt brief (and optional screenshot) with LinkToPrompt, save it in your repo, @-mention it, and ask Cursor to implement one screen with clear acceptance criteria.",
     },
     {
-      question: "What is a Cursor clone prompt or website cloning prompt?",
+      question: "What does “cursor copy” or a website cloning prompt mean?",
       answer:
         "It is a frozen, AI-ready markdown brief (plus optional full-page screenshot) that describes a public page’s labels, sections, and layout so Cursor can copy/rebuild the screen without guessing from a bare URL.",
     },

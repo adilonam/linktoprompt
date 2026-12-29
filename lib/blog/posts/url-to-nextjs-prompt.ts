@@ -2,12 +2,14 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "url-to-nextjs-prompt",
-  title: "Website URL to Next.js App Router Prompt (+ Screenshot)",
+  title: "HTML to Next.js Conversion Prompt From a URL",
   description:
-    "Turn any public website URL into a Next.js App Router rebuild prompt plus optional full-page screenshot for Cursor, v0, Claude Code, Lovable, or Bolt.",
+    "HTML to Next.js conversion prompt from a public URL: App Router rebuild brief (layout.tsx, page.tsx) plus optional full-page screenshot. Free.",
   publishedAt: "2026-12-26",
-  updatedAt: "2026-12-26",
+  updatedAt: "2026-12-29",
   keywords: [
+    "HTML to Next.js conversion prompt",
+    "html to next.js conversion",
     "URL to Next.js prompt",
     "website to Next.js App Router",
     "Next.js App Router from URL",
@@ -24,19 +26,19 @@ export const post: BlogPost = {
   sections: [
     {
       heading:
-        "TL;DR: public URL → Next.js App Router prompt + optional screenshot",
+        "TL;DR: what is an HTML to Next.js conversion prompt from a URL?",
       paragraphs: [
-        "**LinkToPrompt** is a free web tool (no login) that turns any public website URL into an AI-ready text prompt—often including structured design-system details grounded in extracted site signals—plus an optional full-page screenshot. Paste the URL at [LinkToPrompt](https://www.linktoprompt.com/en) (or [/#tool](/#tool)), choose **Rebuild this web app** and/or **Copy the design**, generate, then ask Cursor, v0, Claude Code, Lovable, Bolt, or GitHub Copilot for a **Next.js App Router** scaffold (`app/layout.tsx`, `app/page.tsx`, Server vs Client Components, `Metadata` API, Tailwind tokens). If the screenshot is unavailable, the **text prompt still works**.",
+        "**TL;DR —** An **HTML to Next.js conversion prompt** turns a public page’s extracted HTML signals into a Next.js App Router rebuild brief—`app/layout.tsx`, `app/page.tsx`, Server vs Client Components, Metadata API, Tailwind tokens—plus an optional full-page screenshot. Paste the URL at [LinkToPrompt](https://www.linktoprompt.com/en) (or [/#tool](/#tool)), choose **Rebuild this web app** and/or **Copy the design**, generate, then ask Cursor, v0, Claude Code, Lovable, Bolt, or GitHub Copilot for the App Router scaffold. Free, no login. If the screenshot is unavailable, the **text prompt still works**.",
         "Migrating a **Lovable/Bolt/v0 preview** into App Router is a different guide: [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt). Generic React + Tailwind without App Router conventions: [URL to React & Tailwind prompt](/blog/url-to-tailwind-react-prompt). shadcn-first mapping: [URL to shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt).",
       ],
     },
     {
       heading:
-        "How do you turn a website URL into a Next.js App Router prompt?",
+        "How do you write an HTML to Next.js conversion prompt from a website URL?",
       paragraphs: [
         "Most “rebuild this in Next.js” chats fail when you only paste a bare URL. The model invents routes, invents copy, and skips App Router boundaries. A LinkToPrompt export freezes **what the public HTML actually shows**—nav labels, heading order, CTA verbs, and design cues—so you can map each band into `layout.tsx` / `page.tsx` / focused components instead of guessing.",
-        "Open [LinkToPrompt](https://www.linktoprompt.com/en). Paste a **public http(s) URL** where structure appears in the initial HTML (marketing pages and docs usually work better than heavy client-rendered shells). Prefer **Rebuild this web app** for section order and CTAs; add **Copy the design** when you need color/type/spacing roles to express as Tailwind theme tokens or CSS variables. Target **Cursor**, **v0**, **Lovable**, **Bolt**, **Claude**, or **generic**.",
-        "Generate, skim the markdown, fix product names, and download the optional full-page screenshot. Prepend a stack line: “Next.js App Router, TypeScript, Tailwind CSS. Prefer Server Components by default; add `'use client'` only for interactivity. Use the Metadata API for title/description.” End-to-end product flow: [How it works](/how-it-works).",
+        "Open [LinkToPrompt](https://www.linktoprompt.com/en). Paste a **public http(s) URL** where structure appears in the initial HTML (marketing pages and docs usually work better than heavy client-rendered shells). Prefer **Rebuild this web app** for section order and CTAs; add **Copy the design** when you need color/type/spacing roles to express as Tailwind theme tokens or CSS variables.",
+        "Generate, skim the markdown, fix product names, and download the optional full-page screenshot. Prepend a stack line: “Next.js App Router, TypeScript, Tailwind CSS. Prefer Server Components by default; add `'use client'` only for interactivity. Use the Metadata API for title/description.” Product flow: [How it works](/how-it-works).",
       ],
       bullets: [
         "One public URL / one screen per first App Router pass",
@@ -47,7 +49,7 @@ export const post: BlogPost = {
     },
     {
       heading:
-        "What should a Next.js App Router rebuild prompt ask for?",
+        "What should an HTML to Next.js conversion prompt ask the coding agent for?",
       paragraphs: [
         "After you have the LinkToPrompt brief, tell the coding agent which App Router pieces to produce. Keep the ask **architecture-shaped**—file boundaries and rendering rules—not invented product claims.",
         "A practical header looks like: root `app/layout.tsx` (fonts, global CSS, shared chrome), `app/page.tsx` for the screen, Server Components by default, Client Components only for menus/forms/dialogs, and `export const metadata` (or `generateMetadata`) aligned to the page title/description in the brief. Map Design-mode color/type/spacing roles into Tailwind utilities or theme tokens before polishing.",
@@ -62,7 +64,7 @@ export const post: BlogPost = {
     },
     {
       heading:
-        "Static HTML/CSS vs React + Tailwind vs Next.js App Router—what changes?",
+        "How does HTML/CSS vs React + Tailwind vs Next.js App Router change the prompt?",
       paragraphs: [
         "The LinkToPrompt export is the same frozen brief. The difference is your **stack header and file map**. The table below lists **architecture facts only**—no rankings, benchmarks, or invented performance claims.",
       ],
@@ -90,7 +92,7 @@ export const post: BlogPost = {
             "Next.js App Router",
             "`app/layout.tsx`, `app/page.tsx`, Server/Client split, Metadata",
             "Route segment, RSC defaults, metadata, Tailwind tokens",
-            "This guide",
+            "This guide (HTML to Next.js conversion prompt)",
           ],
           [
             "Lovable/Bolt/v0 preview → Next.js",
@@ -107,9 +109,8 @@ export const post: BlogPost = {
       paragraphs: [
         "Text locks **labels, hierarchy, and token roles**. A full-page screenshot locks **visual weight**—airy vs dense, fixed vs fluid width, hero crop, card density. Attach the image when the coding tool accepts multimodal input.",
         "**Cursor / Claude Code / GitHub Copilot:** Save `references/page-spec.md` and `references/page.png`, @-mention both, require App Router file paths and Tailwind utilities, and acceptance checks against prompt labels.",
-        "**v0:** Paste a short stack line + trimmed Rebuild/Design block; attach the image; ask for one screen you can drop into a Next.js App Router repo. Companion: [Clone a website with v0](/blog/clone-website-with-v0).",
-        "**Lovable / Bolt:** Lead with “single screen, Next.js App Router + Tailwind, mock data only.” Attach the image when available. If capture fails, continue with the text prompt—LinkToPrompt never blocks generation on screenshot success.",
-        "Screenshots are captured through a server proxy for display and download; they are **not** sent to OpenAI by LinkToPrompt. Pairing notes: [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild).",
+        "**v0 / Lovable / Bolt:** Paste a short stack line + trimmed Rebuild/Design block; attach the image; ask for one screen. If capture fails, continue with the text prompt—LinkToPrompt never blocks generation on screenshot success.",
+        "Screenshots are captured through a server proxy for display and download; they are **not** sent to OpenAI by LinkToPrompt. Pairing notes: [Screenshot to prompt for website rebuilds](/blog/screenshot-to-prompt-website-rebuild). Free capture options: [Website thumbnail & homepage screenshot](/blog/full-page-website-screenshot-free).",
       ],
     },
     {
@@ -121,13 +122,18 @@ export const post: BlogPost = {
       ],
     },
     {
-      heading: "Related workflows",
+      heading: "Which related workflows pair with this conversion prompt?",
       paragraphs: [
-        "Start at [LinkToPrompt](https://www.linktoprompt.com/en) or [/#tool](/#tool). Product tour: [How it works](/how-it-works). Lovable preview → App Router: [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). shadcn + Tailwind: [URL to shadcn/ui](/blog/url-to-shadcn-tailwind-prompt). Generic React: [URL to Tailwind React](/blog/url-to-tailwind-react-prompt). v0: [Clone with v0](/blog/clone-website-with-v0). Cursor: [Clone with Cursor](/blog/clone-website-with-cursor). More on the [Blog](/blog).",
+        "Start at [LinkToPrompt](https://www.linktoprompt.com/en) or [/#tool](/#tool). Product tour: [How it works](/how-it-works). Lovable preview → App Router: [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). Landing builders: [Landing page prompt from a URL](/blog/landing-page-prompt-from-url). Cursor: [Clone with Cursor](/blog/clone-website-with-cursor). More on the [Blog](/blog).",
       ],
     },
   ],
   faq: [
+    {
+      question: "What is an HTML to Next.js conversion prompt?",
+      answer:
+        "It is a structured rebuild brief—usually started from a public URL via LinkToPrompt—that asks an AI coding tool for a Next.js App Router scaffold (layout.tsx, page.tsx, Server vs Client Components, Metadata API, Tailwind) based on extracted public HTML, plus an optional full-page screenshot.",
+    },
     {
       question:
         "How do I turn a website URL into a Next.js App Router prompt?",
@@ -143,7 +149,7 @@ export const post: BlogPost = {
       question:
         "How is this different from Lovable to Next.js or React + Tailwind guides?",
       answer:
-        "This guide starts from any public website URL and targets Next.js App Router conventions. The Lovable to Next.js guide is specifically for migrating a Lovable/Bolt/v0 preview URL. The React + Tailwind guide stays framework-agnostic about routing and Metadata.",
+        "This guide starts from any public website URL and targets Next.js App Router conventions (an HTML to Next.js conversion prompt). The Lovable to Next.js guide is specifically for migrating a Lovable/Bolt/v0 preview URL. The React + Tailwind guide stays framework-agnostic about routing and Metadata.",
     },
     {
       question: "Do I need the full-page screenshot for a Next.js rebuild?",
