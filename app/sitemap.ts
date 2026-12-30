@@ -11,7 +11,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
   const latestPost =
     posts[0]?.updatedAt || posts[0]?.publishedAt || "2026-12-04";
-  const sitePagesUpdated = "2026-12-29";
+  // Blog URLs come from getAllPosts() (every registered post × LOCALES).
+  // Keep this in sync with RSS (app/blog/rss.xml) and public/llms.txt.
+  const sitePagesUpdated = "2026-12-30";
 
   const staticBare = [
     "/",

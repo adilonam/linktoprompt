@@ -1,14 +1,14 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Copier n'importe quelle interface utilisateur d'un site web (Prompt + Capture d'écran)",
-  "description": "Copiez l'interface utilisateur de n'importe quel site web : collez une URL publique dans LinkToPrompt pour obtenir un prompt IA de section et une capture d'écran complète facultative. Gratuit ; le texte fonctionne si la capture échoue.",
+  "title": "Copier toute UI d'un site web avec l'IA (+ capture)",
+  "description": "Copiez toute UI d'un site web : collez une URL publique pour un prompt IA de section plus capture d'écran pleine page en option. Gratuit ; le texte fonctionne si la capture échoue.",
   "readingTime": "11 min",
   "sections": [
     {
       "heading": "TL;DR : copier n'importe quelle interface utilisateur / copier une section d'interface utilisateur en ligne — prompt + capture d'écran facultative",
       "paragraphs": [
-        "**TL;DR —** Pour **copier n'importe quelle interface utilisateur** ou **copier une section d'interface utilisateur en ligne** sans reconstruire toute la page, collez une URL publique dans [LinkToPrompt](https://www.linktoprompt.com/en) (ou [/#tool](/#tool)), générez un prompt textuel prêt pour l'IA ainsi qu'une capture d'écran complète facultative, puis indiquez à Cursor, v0, Lovable ou Bolt quelle bande implémenter — barre de navigation, section hero, tarifs, pied de page, grille de fonctionnalités ou FAQ — et ce qu'il faut ignorer. Gratuit, sans connexion. Si la capture échoue, le **prompt textuel fonctionne toujours**.",
+        "**TL;DR —** Pour **copier n'importe quelle interface utilisateur** ou **copier une section d'interface utilisateur en ligne** sans reconstruire toute la page, collez une URL publique dans [LinkToPrompt](https://www.linktoprompt.com/en) (ou [/#tool](/#tool)), générez un prompt textuel prêt pour l'IA ainsi qu'une capture d'écran complète facultative, puis indiquez à Cursor, v0, Lovable ou Bolt quelle bande implémenter — barre de navigation, section hero, tarifs, pied de page, grille de fonctionnalités ou FAQ — et ce qu'il faut ignorer. Gratuit, sans connexion. Si la capture échoue, le **prompt textuel fonctionne toujours**. Plutôt une refonte pleine page ? Voir [Refonte de site web par IA depuis une URL](/blog/redesign-website-with-ai-prompt).",
         "Ceci est différent d'un **clone d'application web** en plein écran ou d'une **reconstruction complète de page d'atterrissage**. Ces guides figent de nombreuses régions à la fois. Ici, vous figez **une seule limite de composant**, de sorte que le modèle livre une pièce réutilisable au lieu d'un brouillon de page étendu.",
         "Clones de page complète : [Clone d'application web : copier n'importe quelle interface utilisateur avec l'IA](/blog/clone-web-app-ui-with-ai). Capture d'écran vs brief textuel : [Capture d'écran seule vs URL-vers-prompt](/blog/screenshot-to-code-vs-url-to-prompt). Mappage shadcn/ui + Tailwind : [URL vers prompt shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt). Bases de l'extraction : [Comment transformer un site web en prompt IA](/blog/turn-website-into-ai-prompt)."
       ]

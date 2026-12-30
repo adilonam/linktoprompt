@@ -1,9 +1,9 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  title: "URLから作る HTML から Next.js への変換プロンプト",
+  title: "任意URLからのHTML→Next.js変換プロンプト",
   description:
-    "公開 URL からの HTML から Next.js への変換プロンプト：App Router 再構築ブリーフ（layout.tsx、page.tsx）とオプションのフルページスクリーンショット。無料。",
+    "任意の公開URLからのHTML→Next.js変換プロンプト：App Routerブリーフ（layout.tsx、page.tsx、Server vs Client）と任意のフルページスクリーンショット。無料。",
   readingTime: "11分",
   sections: [
     {

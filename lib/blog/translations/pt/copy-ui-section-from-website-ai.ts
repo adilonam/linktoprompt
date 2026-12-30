@@ -1,14 +1,14 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Copie Qualquer UI de um Site (Prompt + Captura de Tela)",
-  "description": "Copie UI de qualquer site: cole uma URL pública no LinkToPrompt para obter um prompt de IA para uma seção mais captura de tela opcional de página inteira. Gratuito; o texto funciona se a captura falhar.",
+  "title": "Copiar qualquer UI de um site com IA (+ captura)",
+  "description": "Copie qualquer UI de um site: cole um URL público para um prompt de IA de secção mais captura de ecrã de página inteira opcional. Grátis; o texto funciona se a captura falhar.",
   "readingTime": "11 min",
   "sections": [
     {
       "heading": "TL;DR: copie qualquer UI / copie seção de UI online — prompt + captura de tela opcional",
       "paragraphs": [
-        "**TL;DR —** Para **copiar qualquer UI** ou **copiar uma seção de UI online** sem reconstruir a página inteira, cole uma URL pública no [LinkToPrompt](https://www.linktoprompt.com/en) (ou [/#tool](/#tool)), gere um prompt de texto pronto para IA mais captura de tela opcional de página inteira, depois diga ao Cursor, v0, Lovable ou Bolt qual faixa implementar — navbar, hero, pricing, footer, grade de recursos ou FAQ — e o que ignorar. Gratuito, sem login. Se a captura falhar, o **prompt de texto ainda funciona**.",
+        "**TL;DR —** Para **copiar qualquer UI** ou **copiar uma seção de UI online** sem reconstruir a página inteira, cole uma URL pública no [LinkToPrompt](https://www.linktoprompt.com/en) (ou [/#tool](/#tool)), gere um prompt de texto pronto para IA mais captura de tela opcional de página inteira, depois diga ao Cursor, v0, Lovable ou Bolt qual faixa implementar — navbar, hero, pricing, footer, grade de recursos ou FAQ — e o que ignorar. Gratuito, sem login. Se a captura falhar, o **prompt de texto ainda funciona**. Prefere um redesenho de página inteira? Veja [Redesenho de site com IA a partir de URL](/blog/redesign-website-with-ai-prompt).",
         "Isso é diferente de um **clone de app web** em tela cheia ou uma **reconstrução completa de landing page**. Esses guias congelam várias regiões ao mesmo tempo. Aqui você congela **um limite de componente**, para que o modelo entregue uma peça reutilizável em vez de um rascunho extenso da página.",
         "Clones de página inteira: [Clone de app web: copie qualquer UI com IA](/blog/clone-web-app-ui-with-ai). Captura de tela vs resumo em texto: [Apenas captura de tela vs URL para prompt](/blog/screenshot-to-code-vs-url-to-prompt). Mapeamento shadcn/ui + Tailwind: [URL para prompt shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt). Noções básicas de extração: [Como transformar um site em um prompt de IA](/blog/turn-website-into-ai-prompt)."
       ]

@@ -3,10 +3,10 @@ import type { Dictionary } from "../types";
 const hi: Dictionary = {
   meta: {
     title:
-      "LinkToPrompt: लिंक → AI प्रॉम्प्ट + स्क्रीनशॉट",
+      "Link to Prompt: किसी भी URL से AI प्रॉम्प्ट + स्क्रीनशॉट",
     titleTemplate: "%s | LinkToPrompt — प्रॉम्प्ट + स्क्रीनशॉट",
     description:
-      "LinkToPrompt किसी भी सार्वजनिक URL को AI-तैयार टेक्स्ट प्रॉम्प्ट और वैकल्पिक पूर्ण-पृष्ठ स्क्रीनशॉट में बदलता है। मुफ़्त, बिना लॉगिन। ChatGPT, Claude, Cursor, v0, Lovable, Bolt के लिए।",
+      "Link to prompt: किसी भी सार्वजनिक URL को पेस्ट करें—AI-तैयार टेक्स्ट प्रॉम्प्ट और वैकल्पिक पूर्ण-पृष्ठ स्क्रीनशॉट। मुफ़्त, बिना लॉगिन—ChatGPT, Claude, Cursor, v0, Bolt।",
     keywords: [
       "link to prompt",
       "LinkToPrompt",

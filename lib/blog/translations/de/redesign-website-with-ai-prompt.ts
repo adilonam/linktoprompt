@@ -2,7 +2,7 @@ import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
   "title": "KI-Website-Redesign aus URL (+ Screenshot)",
-  "description": "KI-Website-Redesign aus URL: Erhalte einen strukturierten Rebuild-Prompt plus optionalen Vollseiten-Screenshot – kostenlos, ohne Anmeldung. Text funktioniert weiterhin, falls die Erfassung fehlschlägt.",
+  "description": "KI-Website-Redesign aus URL: Füge deine öffentliche Seite ein für einen strukturierten Rebuild-Prompt plus optionalen Ganzseiten-Screenshot. Kostenlos; Text funktioniert, wenn die Aufnahme fehlschlägt.",
   "readingTime": "11 Min.",
   "sections": [
     {
@@ -14,7 +14,7 @@ const translation: BlogPostTranslation = {
       ]
     },
     {
-      "heading": "Warum ein eingefrorener Prompt besser ist als „gestalte diese Seite neu“ im Chat",
+      "heading": "Warum schlägt ein eingefrorener Prompt „gestalte diese Seite neu“ im Chat?",
       "paragraphs": [
         "Die meisten Modelle können deine Live-Seite während des Chats nicht zuverlässig durchsuchen. Eine nackte URL oder „meine Seite wirkt veraltet“ erzeugt generische Hero-plus-Drei-Spalten-Vorlagen und erfundene Statistiken. Ein LinkToPrompt-Export friert **das heutige Bestehende** ein – Navigationsbeschriftungen, Abschnittsreihenfolge, Button-Verben – sodass der Redesign-Prompt sagen kann, was beibehalten und was neu gestaltet werden soll.",
         "Der optionale Vollseiten-Screenshot gibt visuelles Gewicht: dicht vs luftig, Karte vs offenes Layout, Hero-Ausschnitt. Kombiniere Text (Beschriftungen und Hierarchie) mit dem Bild (Abstände und Look). Kostenlose Erfassungsoptionen: [Screenshot my website free](/blog/full-page-website-screenshot-free).",
@@ -28,7 +28,7 @@ const translation: BlogPostTranslation = {
       ]
     },
     {
-      "heading": "Schritt-für-Schritt: alte URL → moderner Rebuild-Prompt + Screenshot",
+      "heading": "Wie verwandelst du eine alte URL in einen modernen Rebuild-Prompt + Screenshot?",
       "paragraphs": [
         "**1. Wähle die zu modernisierende Seite.** Beginne mit der Startseite oder der meistbesuchten Landing-URL, auf der wichtiger Text im initialen HTML erscheint.",
         "**2. Generiere in LinkToPrompt.** Öffne [/#tool](/#tool). Modus: **Rebuild this web app** für Bereiche und CTAs, dann optional **Copy the design** für Farben/Typografie, die du *ersetzen* möchtest (damit du die Basis kennst). Ziel: **v0**, **Lovable**, **Bolt**, **Cursor** oder **generic**. Optionalen Screenshot aktiviert lassen.",
@@ -37,27 +37,27 @@ const translation: BlogPostTranslation = {
       ]
     },
     {
-      "heading": "Rebuild- vs Design-Modus für ein Redesign",
+      "heading": "Solltest du Rebuild- oder Design-Modus für ein Redesign nutzen?",
       "paragraphs": [
         "Nutze **Rebuild**, um Abschnittsreihenfolge und Beschriftungen vor visuellen Änderungen zu fixieren. Nutze **Design**, wenn du eine Token-Inventur der *alten* Seite möchtest, um dem Modell zu sagen, welche Tokens aussortiert werden sollen (z. B. „ersetze primäres #… mit unserem neuen Markenblau; behalte Überschriften-Hierarchie“). Viele Teams kombinieren beide Exporte in einer `redesign-spec.md`.",
         "Wenn du hauptsächlich eine Produktspezifikations-Ebene vor der UI brauchst, starte mit [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). Wenn du nur einen Bereich (Navbar oder Hero) brauchst, nutze [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai). Wenn das Redesign in App Router-Dateien landet, nutze [URL to Next.js App Router prompt](/blog/url-to-nextjs-prompt) für den Stack-Header."
       ]
     },
     {
-      "heading": "Werkzeugspezifische Hinweise: v0, Lovable, Bolt, Cursor",
+      "heading": "Wie nutzen v0, Lovable, Bolt und Cursor denselben Redesign-Prompt?",
       "paragraphs": [
         "**v0:** Kürze auf die Bereiche, die du zuerst neu gestalten willst; setze neue Design-Tokens oben; hänge den Screenshot an; exportiere in dein Repo für responsive Feinarbeit.",
         "**Lovable / Bolt:** Beginne mit „gestalte diesen einzelnen Bildschirm für unser Produkt neu; nur Mock-Daten.“ Füge den bereinigten Prompt ein und hänge das Bild an. Shop- oder Kategorieseiten: [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable).",
         "**Cursor:** Speichere `references/old-page.md` und `references/old-page.png`, erwähne beide per @, benenne Dateigrenzen und fordere Akzeptanzprüfungen gegen die Behalten-Liste. Vollständiger Pfad: [Cursor clone prompt](/blog/clone-website-with-cursor).",
-        "Willst du eine Lovable/Bolt/v0-Vorschau später in App Router verschieben? Siehe [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Copilot-Agent-Übergabe: [Clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot)."
+        "Willst du eine Lovable/Bolt/v0-Vorschau später in App Router verschieben? Siehe [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Copilot-Agent-Übergabe: [Clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). Zuerst im Chat analysieren? Siehe [Website zu Prompt für ChatGPT & Claude](/blog/website-to-prompt-chatgpt-claude)."
       ]
     },
     {
-      "heading": "Checkliste vor dem Versand des Redesigns",
+      "heading": "Was solltest du prüfen, bevor du das Redesign auslieferst?",
       "paragraphs": [
         "Bestätige die **Informationsarchitektur**: gleiche primäre Navigationsfunktionen und Abschnittsreihenfolge, außer du hast bewusst einen Bereich entfernt. Bestätige **Texttreue** für Preise, Rechtliches und CTAs, die du behalten wolltest. Bestätige **keine erfundene soziale Bewährtheit**.",
         "Prüfe selbst mobil; Agenten liefern oft zuerst Desktop. Vergleiche die neue UI mit dem alten Vollseiten-Screenshot hinsichtlich Hierarchie – nicht für pixelgenaue Übereinstimmung.",
-        "Wenn sich die Live-Seite ändert, generiere neu mit LinkToPrompt und füge Diffs in deinen Redesign-Brief ein, statt widersprüchliche Chat-Verläufe zu stapeln. Entdecke weitere Workflows im [Blog](/blog)."
+        "Wenn sich die Live-Seite ändert, generiere neu mit LinkToPrompt und füge Diffs in deinen Redesign-Brief ein, statt widersprüchliche Chat-Verläufe zu stapeln. Entdecke weitere Workflows im [Blog](/blog). Verwandt: [Website in einen KI-Prompt verwandeln](/blog/turn-website-into-ai-prompt), [Beliebige UI kopieren](/blog/copy-ui-section-from-website-ai), [HTML-zu-Next.js-Konvertierungs-Prompt](/blog/url-to-nextjs-prompt). Mehr im [Blog](/blog) oder öffne [/#tool](/#tool)."
       ]
     }
   ],

@@ -4,9 +4,9 @@ export const post: BlogPost = {
   slug: "redesign-website-with-ai-prompt",
   title: "AI Website Redesign From URL (+ Screenshot)",
   description:
-    "AI website redesign from URL: get a structured rebuild prompt plus optional full-page screenshot—free, no login. Text still works if capture fails.",
+    "AI website redesign from URL: paste your public page for a structured rebuild prompt plus optional full-page screenshot. Free; text works if capture fails.",
   publishedAt: "2026-12-17",
-  updatedAt: "2026-12-26",
+  updatedAt: "2026-12-30",
   keywords: [
     "AI website redesign from URL",
     "redesign website with AI",
@@ -33,7 +33,7 @@ export const post: BlogPost = {
       ],
     },
     {
-      heading: "Why a frozen prompt beats “redesign this site” in chat",
+      heading: "Why does a frozen prompt beat “redesign this site” in chat?",
       paragraphs: [
         "Most models cannot reliably browse your live site mid-chat. A bare URL or “my site feels dated” produces generic hero-plus-three-columns templates and invented stats. A LinkToPrompt export freezes **what exists today**—nav labels, section order, button verbs—so the redesign prompt can say what to keep versus what to restyle.",
         "The optional full-page screenshot grounds visual weight: dense vs airy, card vs open layout, hero crop. Pair text (labels and hierarchy) with the image (spacing and look). Free capture options: [Screenshot my website free](/blog/full-page-website-screenshot-free).",
@@ -47,7 +47,8 @@ export const post: BlogPost = {
       ],
     },
     {
-      heading: "Step-by-step: old URL → modern rebuild prompt + screenshot",
+      heading:
+        "How do you turn an old URL into a modern rebuild prompt + screenshot?",
       paragraphs: [
         "**1. Pick the page to modernize.** Start with the homepage or the highest-traffic landing URL where important copy appears in the initial HTML.",
         "**2. Generate in LinkToPrompt.** Open [/#tool](/#tool). Mode: **Rebuild this web app** for regions and CTAs, then optionally **Copy the design** for colors/type you want to *replace* (so you know the baseline). Target: **v0**, **Lovable**, **Bolt**, **Cursor**, or **generic**. Keep the optional screenshot enabled.",
@@ -56,27 +57,28 @@ export const post: BlogPost = {
       ],
     },
     {
-      heading: "Rebuild vs Design mode for a redesign",
+      heading: "Should you use Rebuild or Design mode for a redesign?",
       paragraphs: [
         "Use **Rebuild** to lock section order and labels before any visual change. Use **Design** when you want a token inventory of the *old* site so you can instruct the model which tokens to retire (e.g., “replace primary #… with our new brand blue; keep heading hierarchy”). Many teams merge both exports into one `redesign-spec.md`.",
         "If you mainly need a product-spec layer before UI, start with [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). If you only need one band (navbar or hero), use [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai). When the redesign lands in App Router files, use [URL to Next.js App Router prompt](/blog/url-to-nextjs-prompt) for the stack header.",
       ],
     },
     {
-      heading: "Tool-specific notes: v0, Lovable, Bolt, Cursor",
+      heading:
+        "How do v0, Lovable, Bolt, and Cursor use the same redesign prompt?",
       paragraphs: [
         "**v0:** Trim to the bands you will restyle first; put new design tokens at the top; attach the screenshot; export into your repo for responsive polish.",
         "**Lovable / Bolt:** Lead with “redesign this single screen for our product; mock data only.” Paste the cleaned prompt and attach the image. Shop or collection pages: [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable).",
         "**Cursor:** Save `references/old-page.md` and `references/old-page.png`, @-mention both, name file boundaries, and require acceptance checks against the keep-list. Full path: [Cursor clone prompt](/blog/clone-website-with-cursor).",
-        "Moving a Lovable/Bolt/v0 preview into App Router later? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Copilot agent handoff: [Clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot).",
+        "Moving a Lovable/Bolt/v0 preview into App Router later? See [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Copilot agent handoff: [Clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). Prefer chat analysis first? See [Website to prompt for ChatGPT & Claude](/blog/website-to-prompt-chatgpt-claude).",
       ],
     },
     {
-      heading: "Review checklist before you ship the redesign",
+      heading: "What should you check before you ship the redesign?",
       paragraphs: [
         "Confirm **information architecture**: same primary nav jobs and section order unless you intentionally cut a band. Confirm **copy fidelity** for pricing, legal, and CTAs you meant to keep. Confirm **no invented social proof**.",
         "Check mobile yourself; agents often ship desktop-first. Compare the new UI against the old full-page screenshot for hierarchy—not for pixel-perfect sameness.",
-        "When the live site changes, regenerate from LinkToPrompt and merge diffs into your redesign brief instead of stacking contradictory chat turns. Browse more workflows on the [Blog](/blog).",
+        "When the live site changes, regenerate from LinkToPrompt and merge diffs into your redesign brief instead of stacking contradictory chat turns. Related: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt), [Copy any UI](/blog/copy-ui-section-from-website-ai), [HTML to Next.js conversion prompt](/blog/url-to-nextjs-prompt). Browse more on the [Blog](/blog) or open [/#tool](/#tool).",
       ],
     },
   ],

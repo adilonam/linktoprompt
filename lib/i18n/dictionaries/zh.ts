@@ -3,10 +3,10 @@ import type { Dictionary } from "../types";
 const zh: Dictionary = {
   meta: {
     title:
-      "LinkToPrompt：链接转 AI 提示词 + 截图",
+      "Link to Prompt：任意 URL 转 AI 提示词 + 截图",
     titleTemplate: "%s | LinkToPrompt — 提示词 + 截图",
     description:
-      "LinkToPrompt 将公开 URL 转为可用的 AI 文本提示词，并可生成可选整页截图。免费、无需登录。适用于 ChatGPT、Claude、Cursor、v0、Lovable、Bolt。",
+      "Link to prompt：粘贴公开 URL，获取 AI 文本提示词及可选整页截图。免费、无需登录—适用于 ChatGPT、Claude、Cursor、v0、Bolt。",
     keywords: [
       "link to prompt",
       "LinkToPrompt",

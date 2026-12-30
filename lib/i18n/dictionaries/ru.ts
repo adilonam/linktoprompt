@@ -3,10 +3,10 @@ import type { Dictionary } from "../types";
 const ru: Dictionary = {
   meta: {
     title:
-      "LinkToPrompt: ссылка → ИИ-промпт + скриншот",
+      "Link to Prompt: ИИ-промпт + скриншот с любого URL",
     titleTemplate: "%s | LinkToPrompt — Промпт + скриншот",
     description:
-      "LinkToPrompt превращает публичный URL в готовый текстовый ИИ-промпт плюс опциональный полностраничный скриншот. Бесплатно, без входа. Для ChatGPT, Claude, Cursor, v0, Lovable, Bolt.",
+      "Link to prompt: вставьте публичный URL для готового текстового ИИ-промпта плюс опциональный полностраничный скриншот. Бесплатно, без входа—ChatGPT, Claude, Cursor, v0, Bolt.",
     keywords: [
       "link to prompt",
       "LinkToPrompt",

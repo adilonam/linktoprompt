@@ -1,9 +1,9 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  title: "URL से HTML से Next.js रूपांतरण प्रॉम्प्ट",
+  title: "HTML से Next.js रूपांतरण प्रॉम्प्ट (किसी भी URL से)",
   description:
-    "सार्वजनिक URL से HTML से Next.js रूपांतरण प्रॉम्प्ट: App Router रीबिल्ड ब्रीफ (layout.tsx, page.tsx) और वैकल्पिक फुल-पेज स्क्रीनशॉट। मुफ़्त।",
+    "किसी भी सार्वजनिक URL से HTML से Next.js रूपांतरण प्रॉम्प्ट: App Router ब्रीफ (layout.tsx, page.tsx, Server vs Client) और वैकल्पिक पूर्ण-पृष्ठ स्क्रीनशॉट। मुफ़्त।",
   readingTime: "11 मिनट",
   sections: [
     {

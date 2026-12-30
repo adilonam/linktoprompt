@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Website naar Prompt Generator (ChatGPT & Claude)",
-  "description": "Website naar prompt / link naar prompt generator: verander een openbare URL in een kant-en-klare ChatGPT of Claude brief plus optionele screenshot van de volledige pagina. Gratis.",
+  "title": "Link-naar-prompt generator voor ChatGPT & Claude",
+  "description": "Link-naar-prompt generator: zet elke openbare website-URL om in een plakklare ChatGPT- of Claude-brief plus optionele full-page screenshot. Gratis, geen login.",
   "readingTime": "10 min",
   "sections": [
     {

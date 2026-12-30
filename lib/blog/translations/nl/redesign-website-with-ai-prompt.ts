@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "AI Website Redesign Vanaf URL (+ Screenshot)",
-  "description": "AI website redesign vanaf URL: ontvang een gestructureerde herbouwprompt plus optionele full-page screenshot – gratis, geen login. Tekst werkt nog steeds als de opname mislukt.",
+  "title": "AI-websiteredesign vanaf URL (+ screenshot)",
+  "description": "AI-websiteredesign vanaf URL: plak je openbare pagina voor een gestructureerde herbouwprompt plus optionele full-page screenshot. Gratis; tekst werkt als de capture faalt.",
   "readingTime": "11 min",
   "sections": [
     {
@@ -14,7 +14,7 @@ const translation: BlogPostTranslation = {
       ]
     },
     {
-      "heading": "Waarom een bevroren prompt beter is dan “redesign deze site” in chat",
+      "heading": "Waarom wint een bevroren prompt van «redesign deze site» in de chat?",
       "paragraphs": [
         "De meeste modellen kunnen je live site niet betrouwbaar doorzoeken tijdens een chat. Een kale URL of “mijn site voelt gedateerd” produceert generieke hero-plus-drie-kolommen sjablonen en verzonnen statistieken. Een LinkToPrompt-export bevriest **wat vandaag bestaat** — navigatielabels, sectievolgorde, knopwerkwoorden — zodat de redesignprompt kan aangeven wat te behouden versus wat opnieuw te stylen.",
         "De optionele full-page screenshot aardt het visuele gewicht: dicht versus luchtig, kaart versus open lay-out, hero-uitsnede. Combineer tekst (labels en hiërarchie) met de afbeelding (spatiëring en uiterlijk). Gratis opnameopties: [Screenshot mijn website gratis](/blog/full-page-website-screenshot-free).",
@@ -28,7 +28,7 @@ const translation: BlogPostTranslation = {
       ]
     },
     {
-      "heading": "Stap-voor-stap: oude URL → moderne herbouwprompt + screenshot",
+      "heading": "Hoe maak je van een oude URL een moderne herbouwprompt + screenshot?",
       "paragraphs": [
         "**1. Kies de pagina om te moderniseren.** Begin met de homepage of de URL van de landingspagina met het meeste verkeer, waar belangrijke tekst in de initiële HTML verschijnt.",
         "**2. Genereer in LinkToPrompt.** Open [/#tool](/#tool). Modus: **Herbouw deze web-app** voor regio's en CTA's, en optioneel **Kopieer het ontwerp** voor kleuren/typen die je wilt *vervangen* (zodat je de basis kent). Doel: **v0**, **Lovable**, **Bolt**, **Cursor**, of **generiek**. Houd de optionele screenshot ingeschakeld.",
@@ -37,27 +37,27 @@ const translation: BlogPostTranslation = {
       ]
     },
     {
-      "heading": "Herbouw- versus Ontwerpmodus voor een redesign",
+      "heading": "Moet je Herbouw- of Ontwerpmodus gebruiken voor een redesign?",
       "paragraphs": [
         "Gebruik **Herbouw** om de sectievolgorde en labels vast te leggen vóór elke visuele wijziging. Gebruik **Ontwerp** wanneer je een tokeninventaris van de *oude* site wilt, zodat je het model kunt instrueren welke tokens moeten worden uitgefaseerd (bijv. “vervang primair #… door ons nieuwe merkkleur blauw; behoud de kophiërarchie”). Veel teams voegen beide exports samen in één `redesign-spec.md`.",
         "Als je voornamelijk een product-spec-laag nodig hebt vóór de UI, begin dan met [Website naar PRD: product specificatie prompt voor AI-bouwers](/blog/website-to-prd-prompt). Als je slechts één band (navbar of hero) nodig hebt, gebruik dan [Kopieer een UI-sectie van elke website met AI](/blog/copy-ui-section-from-website-ai). Wanneer de redesign in App Router-bestanden terechtkomt, gebruik dan [URL naar Next.js App Router prompt](/blog/url-to-nextjs-prompt) voor de stack-header."
       ]
     },
     {
-      "heading": "Tool-specifieke opmerkingen: v0, Lovable, Bolt, Cursor",
+      "heading": "Hoe gebruiken v0, Lovable, Bolt en Cursor dezelfde redesign-prompt?",
       "paragraphs": [
         "**v0:** Trim tot de banden die je eerst opnieuw wilt stylen; plaats nieuwe ontwerptokens bovenaan; voeg de screenshot toe; exporteer naar je repo voor responsieve verfijning.",
         "**Lovable / Bolt:** Begin met “redesign dit ene scherm voor ons product; alleen mock-data.” Plak de opgeschoonde prompt en voeg de afbeelding toe. Winkel- of collectiepagina's: [Herbouw een online winkel met Bolt of Lovable](/blog/rebuild-online-store-bolt-lovable).",
         "**Cursor:** Sla `references/old-page.md` en `references/old-page.png` op, @-vermeld beide, benoem bestandsgrenzen en vereis acceptatiecontroles tegen de 'te behouden'-lijst. Volledig pad: [Cursor kloon prompt](/blog/clone-website-with-cursor).",
-        "Een Lovable/Bolt/v0 preview later verplaatsen naar App Router? Zie [Lovable.dev naar Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Copilot agent overdracht: [Kloon een website met GitHub Copilot](/blog/clone-website-with-github-copilot)."
+        "Een Lovable/Bolt/v0 preview later verplaatsen naar App Router? Zie [Lovable.dev naar Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Copilot agent overdracht: [Kloon een website met GitHub Copilot](/blog/clone-website-with-github-copilot). Eerst in de chat analyseren? Zie [Website naar prompt voor ChatGPT & Claude](/blog/website-to-prompt-chatgpt-claude)."
       ]
     },
     {
-      "heading": "Controlelijst vóór het lanceren van de redesign",
+      "heading": "Wat moet je controleren voordat je de redesign uitrolt?",
       "paragraphs": [
         "Bevestig de **informatiearchitectuur**: dezelfde primaire navigatietaken en sectievolgorde, tenzij je opzettelijk een band hebt verwijderd. Bevestig de **tekstgetrouwheid** voor prijzen, juridische zaken en CTA's die je wilde behouden. Bevestig **geen verzonnen social proof**.",
         "Controleer zelf de mobiele weergave; agents leveren vaak desktop-first. Vergelijk de nieuwe UI met de oude full-page screenshot voor hiërarchie — niet voor pixel-perfecte gelijkheid.",
-        "Wanneer de live site verandert, regenereer dan vanuit LinkToPrompt en voeg verschillen samen in je redesign-briefing in plaats van tegenstrijdige chatbeurten op te stapelen. Blader door meer workflows op de [Blog](/blog)."
+        "Wanneer de live site verandert, regenereer dan vanuit LinkToPrompt en voeg verschillen samen in je redesign-briefing in plaats van tegenstrijdige chatbeurten op te stapelen. Blader door meer workflows op de [Blog](/blog). Gerelateerd: [Zet een website om in een AI-prompt](/blog/turn-website-into-ai-prompt), [Kopieer elke UI](/blog/copy-ui-section-from-website-ai), [HTML naar Next.js-conversieprompt](/blog/url-to-nextjs-prompt). Meer op de [Blog](/blog) of open [/#tool](/#tool)."
       ]
     }
   ],

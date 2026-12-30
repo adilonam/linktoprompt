@@ -1,14 +1,15 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "从网站复制任何 UI（提示 + 截图）",
-  "description": "从任何网站复制 UI：将公共 URL 粘贴到 LinkToPrompt，生成一个部分 AI 提示和可选的整页截图。免费；如果截图失败，文本仍然有效。",
+  title: "用 AI 从网站复制任意 UI（+ 截图）",
+  description:
+    "从网站复制任意 UI：粘贴公开 URL 获取区块 AI 提示词及可选全页截图。免费；截图失败时文本仍可用。",
   "readingTime": "11 分钟",
   "sections": [
     {
       "heading": "TL;DR：复制任何 UI / 在线复制 UI 部分——提示 + 可选截图",
       "paragraphs": [
-        "**TL;DR —** 要**复制任何 UI**或**在线复制 UI 部分**而不重建整个页面，只需将公共 URL 粘贴到[LinkToPrompt](https://www.linktoprompt.com/en)（或[/#tool](/#tool)），生成 AI 准备好的文本提示和可选的整页截图，然后告诉 Cursor、v0、Lovable 或 Bolt 实现哪个区域——导航栏、主视觉、定价、页脚、功能网格或常见问题——以及忽略哪些内容。免费，无需登录。如果截图失败，**文本提示仍然有效**。",
+        "**TL;DR —** 要**复制任何 UI**或**在线复制 UI 部分**而不重建整个页面，只需将公共 URL 粘贴到[LinkToPrompt](https://www.linktoprompt.com/en)（或[/#tool](/#tool)），生成 AI 准备好的文本提示和可选的整页截图，然后告诉 Cursor、v0、Lovable 或 Bolt 实现哪个区域——导航栏、主视觉、定价、页脚、功能网格或常见问题——以及忽略哪些内容。免费，无需登录。如果截图失败，**文本提示仍然有效**。 若要整页重设计，请看：[从 URL 进行 AI 网站重设计](/blog/redesign-website-with-ai-prompt)。",
         "这不同于全屏的**Web 应用克隆**或整个**着陆页重建**。那些指南会同时冻结多个区域。这里你只冻结**一个组件边界**，因此模型输出的是可复用的部分，而不是庞大的页面草稿。",
         "整页克隆参考：[Web 应用克隆：用 AI 复制任何 UI](/blog/clone-web-app-ui-with-ai)。截图与文本简报对比：[仅截图 vs URL 转提示](/blog/screenshot-to-code-vs-url-to-prompt)。shadcn/ui + Tailwind 映射：[URL 转 shadcn/ui + Tailwind 提示](/blog/url-to-shadcn-tailwind-prompt)。提取基础：[如何将网站转为 AI 提示](/blog/turn-website-into-ai-prompt)。"
       ]

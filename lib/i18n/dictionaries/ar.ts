@@ -3,10 +3,10 @@ import type { Dictionary } from "../types";
 const ar: Dictionary = {
   meta: {
     title:
-      "LinkToPrompt: رابط → مطالبة ذكاء اصطناعي + لقطة",
+      "Link to Prompt: مطالبة ذكاء اصطناعي + لقطة من أي رابط",
     titleTemplate: "%s | LinkToPrompt — مطالبة + لقطة",
     description:
-      "LinkToPrompt يحوّل أي URL عام إلى مطالبة نصية جاهزة للذكاء الاصطناعي مع لقطة شاشة اختيارية كاملة. مجاني بلا تسجيل. لـ ChatGPT وClaude وCursor وv0 وLovable وBolt.",
+      "Link to prompt: الصق أي URL عام للحصول على مطالبة نصية جاهزة للذكاء الاصطناعي مع لقطة شاشة اختيارية كاملة. مجاني بلا تسجيل—ChatGPT وClaude وCursor وv0 وBolt.",
     keywords: [
       "link to prompt",
       "LinkToPrompt",

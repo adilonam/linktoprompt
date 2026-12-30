@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Gerador de Prompt a partir de Website (ChatGPT & Claude)",
-  "description": "Gerador de prompt a partir de website / link para prompt: transforme uma URL pública em um resumo pronto para colar no ChatGPT ou Claude, além de uma captura de tela opcional de página inteira. Gratuito.",
+  "title": "Gerador de link para prompt para ChatGPT e Claude",
+  "description": "Gerador de link para prompt: transforme qualquer URL público de site num briefing pronto para colar no ChatGPT ou Claude mais captura de ecrã de página inteira opcional. Grátis, sem login.",
   "readingTime": "10 min",
   "sections": [
     {

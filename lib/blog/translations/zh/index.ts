@@ -1,6 +1,7 @@
 import type { BlogLocaleTranslations } from "../types";
 import cloneWebAppUiWithAi from "./clone-web-app-ui-with-ai";
 import cloneWebsiteWithBolt from "./clone-website-with-bolt";
+import cloneWebsiteWithClaudeArtifacts from "./clone-website-with-claude-artifacts";
 import cloneWebsiteWithClaudeCode from "./clone-website-with-claude-code";
 import cloneWebsiteWithCursor from "./clone-website-with-cursor";
 import cloneWebsiteWithGemini from "./clone-website-with-gemini";
@@ -36,6 +37,7 @@ import whatIsLinktoprompt from "./what-is-linktoprompt";
 const translations: BlogLocaleTranslations = {
   "clone-web-app-ui-with-ai": cloneWebAppUiWithAi,
   "clone-website-with-bolt": cloneWebsiteWithBolt,
+  "clone-website-with-claude-artifacts": cloneWebsiteWithClaudeArtifacts,
   "clone-website-with-claude-code": cloneWebsiteWithClaudeCode,
   "clone-website-with-cursor": cloneWebsiteWithCursor,
   "clone-website-with-gemini": cloneWebsiteWithGemini,

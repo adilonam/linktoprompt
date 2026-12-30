@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "website-to-prompt-chatgpt-claude",
-  title: "Website to Prompt Generator (ChatGPT & Claude)",
+  title: "Link to Prompt Generator for ChatGPT & Claude",
   description:
-    "Website to prompt / link to prompt generator: turn a public URL into a ChatGPT or Claude paste-ready brief plus optional full-page screenshot. Free.",
+    "Link to prompt generator: turn any public website URL into a ChatGPT or Claude paste-ready brief plus optional full-page screenshot. Free, no login.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-29",
+  updatedAt: "2026-12-30",
   keywords: [
     "website to prompt",
     "link to prompt generator",

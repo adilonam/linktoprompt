@@ -1,8 +1,9 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "वेबसाइट से प्रॉम्प्ट जनरेटर (ChatGPT & Claude)",
-  "description": "वेबसाइट से प्रॉम्प्ट / लिंक टू प्रॉम्प्ट जनरेटर: एक सार्वजनिक URL को ChatGPT या Claude के लिए पेस्ट-रेडी संक्षेप में बदलें, साथ ही वैकल्पिक पूर्ण-पृष्ठ स्क्रीनशॉट। मुफ्त।",
+  title: "ChatGPT और Claude के लिए Link to Prompt जनरेटर",
+  description:
+    "Link to prompt generator: किसी भी सार्वजनिक वेबसाइट URL को ChatGPT या Claude के लिए पेस्ट-तैयार ब्रीफ और वैकल्पिक पूर्ण-पृष्ठ स्क्रीनशॉट में बदलें। मुफ़्त, लॉगिन नहीं।",
   "readingTime": "10 मिनट",
   "sections": [
     {

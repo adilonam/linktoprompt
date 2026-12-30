@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Refonte de site web par IA à partir d'une URL (+ Capture d'écran)",
-  "description": "Refonte de site web par IA à partir d'une URL : obtenez une invite de reconstruction structurée et une capture d'écran pleine page facultative — gratuit, sans connexion. Le texte fonctionne toujours si la capture échoue.",
+  "title": "Refonte de site web par IA depuis une URL (+ capture)",
+  "description": "Refonte de site web par IA depuis une URL : collez votre page publique pour une invite de reconstruction structurée plus capture d'écran pleine page en option. Gratuit ; le texte fonctionne si la capture échoue.",
   "readingTime": "11 min",
   "sections": [
     {
@@ -14,7 +14,7 @@ const translation: BlogPostTranslation = {
       ]
     },
     {
-      "heading": "Pourquoi une invite figée est meilleure que « refaire ce site » dans un chat",
+      "heading": "Pourquoi une invite figée bat « refaire ce site » dans le chat ?",
       "paragraphs": [
         "La plupart des modèles ne peuvent pas naviguer de manière fiable sur votre site en direct au milieu d'une conversation. Une simple URL ou « mon site semble démodé » produit des modèles génériques de héros plus trois colonnes et des statistiques inventées. Une exportation LinkToPrompt fige **ce qui existe aujourd'hui** — libellés de navigation, ordre des sections, verbes des boutons — afin que l'invite de refonte puisse indiquer ce qu'il faut conserver par rapport à ce qu'il faut restyler.",
         "La capture d'écran pleine page facultative ancre le poids visuel : dense ou aéré, carte ou mise en page ouverte, recadrage du héros. Associez le texte (libellés et hiérarchie) à l'image (espacement et apparence). Options de capture gratuites : [Capturer mon site web gratuitement](/blog/full-page-website-screenshot-free).",
@@ -28,7 +28,7 @@ const translation: BlogPostTranslation = {
       ]
     },
     {
-      "heading": "Étape par étape : ancienne URL → invite de reconstruction moderne + capture d'écran",
+      "heading": "Comment transformer une ancienne URL en invite de reconstruction moderne + capture ?",
       "paragraphs": [
         "**1. Choisissez la page à moderniser.** Commencez par la page d'accueil ou l'URL de destination la plus fréquentée où le contenu important apparaît dans le HTML initial.",
         "**2. Générez dans LinkToPrompt.** Ouvrez [/#tool](/#tool). Mode : **Reconstruire cette application web** pour les régions et les CTA, puis éventuellement **Copier le design** pour les couleurs/types que vous souhaitez *remplacer* (afin de connaître la base de référence). Cible : **v0**, **Lovable**, **Bolt**, **Cursor**, ou **générique**. Gardez la capture d'écran facultative activée.",
@@ -37,27 +37,27 @@ const translation: BlogPostTranslation = {
       ]
     },
     {
-      "heading": "Mode Reconstruction vs Design pour une refonte",
+      "heading": "Faut-il utiliser le mode Rebuild ou Design pour une refonte ?",
       "paragraphs": [
         "Utilisez **Reconstruction** pour figer l'ordre des sections et les libellés avant toute modification visuelle. Utilisez **Design** lorsque vous souhaitez un inventaire des tokens de l'*ancien* site afin de pouvoir indiquer au modèle quels tokens retirer (par exemple, « remplacer le primaire #… par notre nouveau bleu de marque ; conserver la hiérarchie des titres »). De nombreuses équipes fusionnent les deux exportations dans un seul fichier `redesign-spec.md`.",
         "Si vous avez principalement besoin d'une couche de spécification produit avant l'interface utilisateur, commencez par [Site web vers PRD : invite de spécification produit pour les constructeurs IA](/blog/website-to-prd-prompt). Si vous n'avez besoin que d'une seule bande (barre de navigation ou héros), utilisez [Copier une section d'interface utilisateur de n'importe quel site web avec l'IA](/blog/copy-ui-section-from-website-ai). Lorsque la refonte aboutit dans les fichiers App Router, utilisez [URL vers l'invite Next.js App Router](/blog/url-to-nextjs-prompt) pour l'en-tête de la pile."
       ]
     },
     {
-      "heading": "Notes spécifiques aux outils : v0, Lovable, Bolt, Cursor",
+      "heading": "Comment v0, Lovable, Bolt et Cursor utilisent-ils la même invite de refonte ?",
       "paragraphs": [
         "**v0 :** Réduisez aux bandes que vous allez restyler en premier ; placez les nouveaux tokens de design en haut ; joignez la capture d'écran ; exportez dans votre dépôt pour un polissage réactif.",
         "**Lovable / Bolt :** Commencez par « refaire cet écran unique pour notre produit ; données fictives uniquement. » Collez l'invite nettoyée et joignez l'image. Pages de boutique ou de collection : [Reconstruire une boutique en ligne avec Bolt ou Lovable](/blog/rebuild-online-store-bolt-lovable).",
         "**Cursor :** Enregistrez `references/old-page.md` et `references/old-page.png`, mentionnez les deux avec @, nommez les limites de fichiers et exigez des vérifications d'acceptation par rapport à la liste de conservation. Chemin complet : [Invite de clonage Cursor](/blog/clone-website-with-cursor).",
-        "Déplacer un aperçu Lovable/Bolt/v0 vers App Router plus tard ? Voir [Lovable.dev vers Next.js : flux de travail d'invite IA](/blog/lovable-to-nextjs-prompt). Transfert d'agent Copilot : [Cloner un site web avec GitHub Copilot](/blog/clone-website-with-github-copilot)."
+        "Déplacer un aperçu Lovable/Bolt/v0 vers App Router plus tard ? Voir [Lovable.dev vers Next.js : flux de travail d'invite IA](/blog/lovable-to-nextjs-prompt). Transfert d'agent Copilot : [Cloner un site web avec GitHub Copilot](/blog/clone-website-with-github-copilot). Analyser d’abord dans le chat ? Voir [Site web vers prompt pour ChatGPT et Claude](/blog/website-to-prompt-chatgpt-claude)."
       ]
     },
     {
-      "heading": "Liste de contrôle avant de livrer la refonte",
+      "heading": "Que devez-vous vérifier avant de publier la refonte ?",
       "paragraphs": [
         "Confirmez l'**architecture de l'information** : mêmes fonctions de navigation principale et ordre des sections, sauf si vous avez intentionnellement supprimé une bande. Confirmez la **fidélité du contenu** pour les tarifs, les mentions légales et les CTA que vous souhaitiez conserver. Confirmez l'**absence de preuve sociale inventée**.",
         "Vérifiez vous-même sur mobile ; les agents livrent souvent en priorité pour le bureau. Comparez la nouvelle interface utilisateur avec l'ancienne capture d'écran pleine page pour la hiérarchie — pas pour une similitude parfaite au pixel près.",
-        "Lorsque le site en direct change, régénérez à partir de LinkToPrompt et fusionnez les différences dans votre brief de refonte au lieu d'empiler des tours de chat contradictoires. Parcourez d'autres flux de travail sur le [Blog](/blog)."
+        "Lorsque le site en direct change, régénérez à partir de LinkToPrompt et fusionnez les différences dans votre brief de refonte au lieu d'empiler des tours de chat contradictoires. Parcourez d'autres flux de travail sur le [Blog](/blog). Associé : [Transformer un site en prompt IA](/blog/turn-website-into-ai-prompt), [Copier toute UI](/blog/copy-ui-section-from-website-ai), [Prompt de conversion HTML vers Next.js](/blog/url-to-nextjs-prompt). Plus sur le [Blog](/blog) ou ouvrez [/#tool](/#tool)."
       ]
     }
   ],

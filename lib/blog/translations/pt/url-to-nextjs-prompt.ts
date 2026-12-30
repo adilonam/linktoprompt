@@ -1,9 +1,9 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  title: "Prompt de conversão de HTML para Next.js a partir de um URL",
+  title: "Prompt de conversão de HTML para Next.js (a partir de qualquer URL)",
   description:
-    "Prompt de conversão de HTML para Next.js a partir de um URL público: briefing de reconstrução App Router (layout.tsx, page.tsx) mais captura de ecrã de página inteira opcional. Grátis.",
+    "Prompt de conversão de HTML para Next.js a partir de qualquer URL público: briefing App Router (layout.tsx, page.tsx, Server vs Client) mais captura de ecrã de página inteira opcional. Grátis.",
   readingTime: "11 min",
   sections: [
     {

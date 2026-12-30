@@ -1,8 +1,9 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "网站到提示生成器（ChatGPT & Claude）",
-  "description": "网站到提示/链接到提示生成器：将公共 URL 转换为 ChatGPT 或 Claude 可粘贴的简要内容，并可选择性地生成完整页面截图。免费。",
+  title: "ChatGPT 与 Claude 的链接转提示词生成器",
+  description:
+    "链接转提示词生成器：将任意公开网站 URL 转为 ChatGPT 或 Claude 可直接粘贴的简报，及可选全页截图。免费，无需登录。",
   "readingTime": "10 分钟",
   "sections": [
     {

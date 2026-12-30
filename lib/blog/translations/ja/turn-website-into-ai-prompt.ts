@@ -1,14 +1,15 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "あらゆるウェブサイトをAIプロンプトに変換（＋スクリーンショット付き）",
-  "description": "無料のウェブサイト→プロンプトツール：任意の公開URLを貼り付けるだけで、AI対応のテキストプロンプトとオプションの全ページスクリーンショットを取得。ログイン不要で、キャプチャ失敗時もテキストは機能します。",
+  title: "ウェブサイトをAIプロンプトに変換（＋フルページスクリーンショット）",
+  description:
+    "任意の公開URLを貼り付けてウェブサイトをAIプロンプトと任意のフルページスクリーンショットに変換。無料のリンク→プロンプトツール—ログイン不要。キャプチャ失敗時もテキストは使えます。",
   "readingTime": "11分",
   "sections": [
     {
       "heading": "TL;DR：あらゆるウェブサイトをAIプロンプトに変換（＋オプションの全ページスクリーンショット）",
       "paragraphs": [
-        "**TL;DR —** あらゆるウェブサイトをAIプロンプトに変換するには、公開URLを[LinkToPrompt](https://www.linktoprompt.com/)（または[ホームページのツール](/#tool)）に貼り付け、モードとターゲットツールを選択すると、構造化されたAI対応のマークダウンと**オプションの全ページスクリーンショット**が得られます。無料でログイン不要。キャプチャに失敗しても**テキストプロンプトは機能します**。ChatGPT、Claude、Cursor、Bolt、Lovable、v0などのツールでエクスポートを活用してください。LinkToPromptが初めての方は[LinkToPromptとは？](/blog/what-is-linktoprompt)をご覧ください。",
+        "**TL;DR —** あらゆるウェブサイトをAIプロンプトに変換するには、公開URLを[LinkToPrompt](https://www.linktoprompt.com/)（または[ホームページのツール](/#tool)）に貼り付け、モードとターゲットツールを選択すると、構造化されたAI対応のマークダウンと**オプションの全ページスクリーンショット**が得られます。無料でログイン不要。キャプチャに失敗しても**テキストプロンプトは機能します**。ChatGPT、Claude、Cursor、Bolt、Lovable、v0などのツールでエクスポートを活用してください。LinkToPromptが初めての方は[LinkToPromptとは？](/blog/what-is-linktoprompt)をご覧ください。 チャット優先の貼り付け手順：[ChatGPTとClaude向けウェブサイトからプロンプト](/blog/website-to-prompt-chatgpt-claude)。",
         "AIモデルにウェブページを理解させたいとき、スクリーンショットを貼り付けたり、目に見えるテキストを手動でコピーしたくなるのが普通です。しかしスクリーンショットは構造を失います：見出しやボタンラベル、フォームフィールドがピクセル化され、モデルは推測しなければなりません。ブラウザからのコピー＆ペーストは階層がなく断片的で、不要なナビゲーション部分も含まれがちです。まずはURLからプロンプトテキストを生成する方法を推奨します。比較は[スクリーンショットのみ vs URLからのプロンプト](/blog/screenshot-to-code-vs-url-to-prompt)をご覧ください。",
         "ビルダー用のペーストパス：[Website to Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt)。ローカルエージェント用：[Cursorでウェブサイトをクローン](/blog/clone-website-with-cursor)。マルチツールUI再構築：[Webアプリクローン：AIで任意のUIをコピー](/blog/clone-web-app-ui-with-ai)。Figma／ワイヤーフレームの引き渡し：[Website URL to Figma prompt](/blog/website-to-figma-prompt)。",
         "さらに3つのプレイブックが同じエクスポートを再利用します：[Bolt.newでウェブサイトをクローン](/blog/clone-website-with-bolt)、[v0でウェブサイトをクローン](/blog/clone-website-with-v0)、[GitHub Copilotエージェントモード](/blog/clone-website-with-github-copilot)。ビルダープレビューをApp Routerに移行？[Lovable.devからNext.jsへ](/blog/lovable-to-nextjs-prompt)をご覧ください。仕様チェックリスト：[AIコーディングツールのためのプロンプトエンジニアリング](/blog/prompt-engineering-ai-coding-tools)。ビジュアルペアリング：[スクリーンショットからプロンプトへ](/blog/screenshot-to-prompt-website-rebuild)。その他多数は[ブログ](/blog)でご覧いただけます。"

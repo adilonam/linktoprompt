@@ -1,14 +1,15 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "将任何网站转换为 AI 提示（+ 截图）",
-  "description": "免费的网站转提示工具：粘贴任何公开 URL，获取 AI 准备好的文本提示及可选的全页截图。无需登录——即使截图失败，文本仍然有效。",
+  title: "将网站转为 AI 提示词（+ 全页截图）",
+  description:
+    "粘贴任意公开 URL，将网站转为 AI 提示词及可选全页截图。免费链接转提示词工具——无需登录；截图失败时文本仍可用。",
   "readingTime": "11 分钟",
   "sections": [
     {
       "heading": "TL;DR：将任何网站转换为 AI 提示（+ 可选全页截图）",
       "paragraphs": [
-        "**TL;DR —** 要**将任何网站转换为 AI 提示**，只需将公开 URL 粘贴到 [LinkToPrompt](https://www.linktoprompt.com/)（或[首页工具](/#tool)），选择模式和目标工具，即可获得结构化的 AI 准备好 Markdown 以及**可选的全页截图**。免费，无需登录。如果截图失败，**文本提示仍然有效**。可导出用于 ChatGPT、Claude、Cursor、Bolt、Lovable、v0 及类似工具。刚接触本品牌？请参见[什么是 LinkToPrompt？](/blog/what-is-linktoprompt)。",
+        "**TL;DR —** 要**将任何网站转换为 AI 提示**，只需将公开 URL 粘贴到 [LinkToPrompt](https://www.linktoprompt.com/)（或[首页工具](/#tool)），选择模式和目标工具，即可获得结构化的 AI 准备好 Markdown 以及**可选的全页截图**。免费，无需登录。如果截图失败，**文本提示仍然有效**。可导出用于 ChatGPT、Claude、Cursor、Bolt、Lovable、v0 及类似工具。刚接触本品牌？请参见[什么是 LinkToPrompt？](/blog/what-is-linktoprompt)。 先在对话中粘贴：[面向 ChatGPT 与 Claude 的网站转提示词](/blog/website-to-prompt-chatgpt-claude)。",
         "当你希望 AI 模型理解网页时，直觉通常是粘贴截图或手动复制可见文本。截图会丢失结构：标题、按钮标签和表单字段变成模型必须猜测的像素。浏览器复制粘贴则得到无层级的碎片，且常包含你不关心的导航元素。优先使用 URL 转提示文本；比较两种方法请见[仅截图 vs URL 转提示](/blog/screenshot-to-code-vs-url-to-prompt)。",
         "构建者粘贴路径：[网站到 Lovable、Bolt 或 v0 提示](/blog/website-to-lovable-bolt-v0-prompt)。本地代理路径：[用 Cursor 克隆网站](/blog/clone-website-with-cursor)。多工具 UI 重建：[网页应用克隆：用 AI 复制任何 UI](/blog/clone-web-app-ui-with-ai)。Figma / 线框交接：[网站 URL 到 Figma 提示](/blog/website-to-figma-prompt)。",
         "另外三个玩法复用相同导出：[用 Bolt.new 克隆网站](/blog/clone-website-with-bolt)；[用 v0 克隆网站](/blog/clone-website-with-v0)；[GitHub Copilot 代理模式](/blog/clone-website-with-github-copilot)。将构建者预览迁移到 App Router？请见[Lovable.dev 到 Next.js](/blog/lovable-to-nextjs-prompt)。规范清单：[AI 编码工具的提示工程](/blog/prompt-engineering-ai-coding-tools)。视觉配对：[截图转提示](/blog/screenshot-to-prompt-website-rebuild)。更多内容请浏览[博客](/blog)。"

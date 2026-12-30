@@ -1,14 +1,15 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "ウェブサイトから任意のUIをコピー（プロンプト＋スクリーンショット）",
-  "description": "任意のウェブサイトからUIをコピー：公開URLをLinkToPromptに貼り付けると、セクションAIプロンプトとオプションのフルページスクリーンショットが生成されます。無料。キャプチャに失敗してもテキストは機能します。",
+  title: "AIでウェブサイトから任意のUIをコピー（＋スクリーンショット）",
+  description:
+    "ウェブサイトから任意のUIをコピー：公開URLを貼ってセクション向けAIプロンプトと任意のフルページスクリーンショットを取得。無料。キャプチャ失敗時もテキストは使えます。",
   "readingTime": "11分",
   "sections": [
     {
       "heading": "TL;DR: オンラインのUI全体またはUIセクションをコピー — プロンプト＋オプションのスクリーンショット",
       "paragraphs": [
-        "**TL;DR —** ページ全体を再構築せずに**任意のUIをコピー**したり、**オンラインのUIセクションをコピー**するには、公開URLを[LinkToPrompt](https://www.linktoprompt.com/en)（または[/#tool](/#tool)）に貼り付け、AI対応のテキストプロンプトとオプションのフルページスクリーンショットを生成します。その後、Cursor、v0、Lovable、またはBoltに、ナビゲーションバー、ヒーロー、価格設定、フッター、機能グリッド、FAQなど、どのバンドを実装し、何を無視するかを伝えます。無料でログイン不要。キャプチャに失敗しても、**テキストプロンプトは機能します**。",
+        "**TL;DR —** ページ全体を再構築せずに**任意のUIをコピー**したり、**オンラインのUIセクションをコピー**するには、公開URLを[LinkToPrompt](https://www.linktoprompt.com/en)（または[/#tool](/#tool)）に貼り付け、AI対応のテキストプロンプトとオプションのフルページスクリーンショットを生成します。その後、Cursor、v0、Lovable、またはBoltに、ナビゲーションバー、ヒーロー、価格設定、フッター、機能グリッド、FAQなど、どのバンドを実装し、何を無視するかを伝えます。無料でログイン不要。キャプチャに失敗しても、**テキストプロンプトは機能します**。 全ページの再設計なら：[URLからのAIウェブサイト再設計](/blog/redesign-website-with-ai-prompt)。",
         "これは、全画面の**ウェブアプリクローン**や、**ランディングページ全体の再構築**とは異なります。それらのガイドでは、一度に多くの領域を固定します。ここでは**1つのコンポーネント境界**を固定するため、モデルは広範なページドラフトではなく、再利用可能な部品を出力します。",
         "フルページクローン：[AIで任意のUIをコピーするウェブアプリクローン](/blog/clone-web-app-ui-with-ai)。スクリーンショットとテキストの概要：[スクリーンショットのみ vs URLからプロンプト](/blog/screenshot-to-code-vs-url-to-prompt)。shadcn/ui + Tailwindマッピング：[URLからshadcn/ui + Tailwindプロンプト](/blog/url-to-shadcn-tailwind-prompt)。抽出の基本：[ウェブサイトをAIプロンプトに変換する方法](/blog/turn-website-into-ai-prompt)。"
       ]

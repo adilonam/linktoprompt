@@ -1,14 +1,14 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Kopieer elke UI van een website (Prompt + Schermafbeelding)",
-  "description": "Kopieer UI van elke website: plak een openbare URL in LinkToPrompt voor een AI-prompt voor een sectie plus een optionele schermafbeelding van de volledige pagina. Gratis; tekst werkt als de opname mislukt.",
+  "title": "Kopieer elke UI van een website met AI (+ screenshot)",
+  "description": "Kopieer elke UI van een website: plak een openbare URL voor een sectie-AI-prompt plus optionele full-page screenshot. Gratis; tekst werkt als de capture faalt.",
   "readingTime": "11 min",
   "sections": [
     {
       "heading": "TL;DR: kopieer elke UI / kopieer UI-sectie online – prompt + optionele schermafbeelding",
       "paragraphs": [
-        "**TL;DR —** Om **elke UI** of **een UI-sectie online te kopiëren** zonder de hele pagina opnieuw op te bouwen, plakt u een openbare URL in [LinkToPrompt](https://www.linktoprompt.com/en) (of [/#tool](/#tool)), genereert u een AI-ready tekstprompt plus een optionele schermafbeelding van de volledige pagina, en vertelt u vervolgens Cursor, v0, Lovable of Bolt welke band moet worden geïmplementeerd – navbar, hero, pricing, footer, feature grid of FAQ – en wat moet worden genegeerd. Gratis, geen login. Als de opname mislukt, **werkt de tekstprompt nog steeds**.",
+        "**TL;DR —** Om **elke UI** of **een UI-sectie online te kopiëren** zonder de hele pagina opnieuw op te bouwen, plakt u een openbare URL in [LinkToPrompt](https://www.linktoprompt.com/en) (of [/#tool](/#tool)), genereert u een AI-ready tekstprompt plus een optionele schermafbeelding van de volledige pagina, en vertelt u vervolgens Cursor, v0, Lovable of Bolt welke band moet worden geïmplementeerd – navbar, hero, pricing, footer, feature grid of FAQ – en wat moet worden genegeerd. Gratis, geen login. Als de opname mislukt, **werkt de tekstprompt nog steeds**. Liever een full-page redesign? Zie [AI-websiteredesign vanaf URL](/blog/redesign-website-with-ai-prompt).",
         "Dit is anders dan een full-screen **web app clone** of een volledige **landing page rebuild**. Die handleidingen bevriezen veel regio's tegelijk. Hier bevriest u **één componentgrens**, zodat het model een herbruikbaar stuk levert in plaats van een uitgestrekt pagina-ontwerp.",
         "Volledige pagina-klonen: [Web app clone: kopieer elke UI met AI](/blog/clone-web-app-ui-with-ai). Schermafbeelding versus tekstbrief: [Alleen schermafbeelding versus URL-naar-prompt](/blog/screenshot-to-code-vs-url-to-prompt). shadcn/ui + Tailwind mapping: [URL naar shadcn/ui + Tailwind prompt](/blog/url-to-shadcn-tailwind-prompt). Basisprincipes van extractie: [Hoe een website om te zetten in een AI-prompt](/blog/turn-website-into-ai-prompt)."
       ]

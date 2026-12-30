@@ -1,8 +1,9 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "مولد الموجه من الموقع الإلكتروني (ChatGPT و Claude)",
-  "description": "مولد الموجه من الموقع الإلكتروني / رابط إلى مولد الموجه: حوّل عنوان URL عام إلى موجز جاهز للصق في ChatGPT أو Claude بالإضافة إلى لقطة شاشة كاملة الصفحة اختيارية. مجاني.",
+  title: "مولّد link to prompt لـ ChatGPT وClaude",
+  description:
+    "مولّد link to prompt: حوّل أي URL عام لموقع إلى موجز جاهز للصق في ChatGPT أو Claude ولقطة شاشة كاملة اختيارية. مجاني، بلا تسجيل دخول.",
   "readingTime": "10 دقيقة",
   "sections": [
     {

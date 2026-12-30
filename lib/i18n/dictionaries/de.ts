@@ -3,10 +3,10 @@ import type { Dictionary } from "../types";
 const de: Dictionary = {
   meta: {
     title:
-      "LinkToPrompt: Website-Link zu KI-Prompt + Screenshot",
+      "Link to Prompt: KI-Prompt + Screenshot von jeder URL",
     titleTemplate: "%s | LinkToPrompt — Prompt + Screenshot",
     description:
-      "LinkToPrompt macht aus einer öffentlichen URL einen KI-fertigen Text-Prompt plus optionalen Vollbild-Screenshot. Kostenlos, ohne Login. Für ChatGPT, Claude, Cursor, v0, Lovable, Bolt.",
+      "Link to prompt: öffentliche URL einfügen für einen KI-fertigen Textprompt plus optionalen Vollseiten-Screenshot. Kostenlos, ohne Login—ChatGPT, Claude, Cursor, v0, Bolt.",
     keywords: [
       "link to prompt",
       "LinkToPrompt",

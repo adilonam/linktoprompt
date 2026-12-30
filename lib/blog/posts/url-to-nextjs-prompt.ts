@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "url-to-nextjs-prompt",
-  title: "HTML to Next.js Conversion Prompt From a URL",
+  title: "HTML to Next.js Conversion Prompt (From Any URL)",
   description:
-    "HTML to Next.js conversion prompt from a public URL: App Router rebuild brief (layout.tsx, page.tsx) plus optional full-page screenshot. Free.",
+    "HTML to Next.js conversion prompt from any public URL: App Router brief (layout.tsx, page.tsx, Server vs Client) plus optional full-page screenshot. Free.",
   publishedAt: "2026-12-26",
-  updatedAt: "2026-12-29",
+  updatedAt: "2026-12-30",
   keywords: [
     "HTML to Next.js conversion prompt",
     "html to next.js conversion",

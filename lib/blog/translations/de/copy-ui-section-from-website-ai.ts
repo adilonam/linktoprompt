@@ -1,14 +1,14 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Kopiere jede UI von einer Website (Prompt + Screenshot)",
-  "description": "Kopiere UI von jeder Website: Füge eine öffentliche URL in LinkToPrompt ein, um einen AI-Bereitschaftstext-Prompt für einen Abschnitt plus optionalen Vollseiten-Screenshot zu erhalten. Kostenlos; Text funktioniert auch, wenn die Erfassung fehlschlägt.",
+  "title": "Beliebige UI von einer Website mit KI kopieren (+ Screenshot)",
+  "description": "Kopiere beliebige UI von einer Website: Füge eine öffentliche URL für einen Abschnitts-KI-Prompt plus optionalen Ganzseiten-Screenshot ein. Kostenlos; Text funktioniert, wenn die Aufnahme fehlschlägt.",
   "readingTime": "11 Min.",
   "sections": [
     {
       "heading": "TL;DR: Kopiere jede UI / kopiere UI-Abschnitt online – Prompt + optionaler Screenshot",
       "paragraphs": [
-        "**TL;DR —** Um **jede UI zu kopieren** oder **einen UI-Abschnitt online zu kopieren**, ohne die ganze Seite neu zu erstellen, füge eine öffentliche URL in [LinkToPrompt](https://www.linktoprompt.com/en) (oder [/#tool](/#tool)) ein, generiere einen AI-bereiten Text-Prompt plus optionalen Vollseiten-Screenshot und sage dann Cursor, v0, Lovable oder Bolt, welchen Bereich sie umsetzen sollen – Navbar, Hero, Pricing, Footer, Feature Grid oder FAQ – und was ignoriert werden soll. Kostenlos, keine Anmeldung. Wenn die Erfassung fehlschlägt, funktioniert der **Text-Prompt trotzdem**.",
+        "**TL;DR —** Um **jede UI zu kopieren** oder **einen UI-Abschnitt online zu kopieren**, ohne die ganze Seite neu zu erstellen, füge eine öffentliche URL in [LinkToPrompt](https://www.linktoprompt.com/en) (oder [/#tool](/#tool)) ein, generiere einen AI-bereiten Text-Prompt plus optionalen Vollseiten-Screenshot und sage dann Cursor, v0, Lovable oder Bolt, welchen Bereich sie umsetzen sollen – Navbar, Hero, Pricing, Footer, Feature Grid oder FAQ – und was ignoriert werden soll. Kostenlos, keine Anmeldung. Wenn die Erfassung fehlschlägt, funktioniert der **Text-Prompt trotzdem**. Lieber ein Ganzseiten-Redesign? Siehe [KI-Website-Redesign aus URL](/blog/redesign-website-with-ai-prompt).",
         "Das unterscheidet sich von einem Vollbild-**Web-App-Klon** oder einem kompletten **Landing-Page-Neubau**. Diese Anleitungen frieren viele Bereiche gleichzeitig ein. Hier frierst du **eine Komponenten-Grenze** ein, sodass das Modell ein wiederverwendbares Stück liefert statt eines weitläufigen Seitenentwurfs.",
         "Vollseiten-Klone: [Web app clone: copy any UI with AI](/blog/clone-web-app-ui-with-ai). Screenshot vs. Text-Brief: [Screenshot-only vs URL-to-prompt](/blog/screenshot-to-code-vs-url-to-prompt). shadcn/ui + Tailwind Mapping: [URL to shadcn/ui + Tailwind prompt](/blog/url-to-shadcn-tailwind-prompt). Grundlagen der Extraktion: [How to turn a website into an AI prompt](/blog/turn-website-into-ai-prompt)."
       ]

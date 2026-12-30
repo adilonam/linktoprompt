@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Redesign de Site com IA a partir de URL (+ Captura de Tela)",
-  "description": "Redesign de site com IA a partir de URL: obtenha um prompt estruturado para reconstrução mais captura de tela opcional de página inteira—grátis, sem login. O texto ainda funciona se a captura falhar.",
+  "title": "Redesign de site com IA a partir de URL (+ captura)",
+  "description": "Redesign de site com IA a partir de URL: cole a sua página pública para um prompt de reconstrução estruturado mais captura de ecrã de página inteira opcional. Grátis; o texto funciona se a captura falhar.",
   "readingTime": "11 min",
   "sections": [
     {
@@ -14,7 +14,7 @@ const translation: BlogPostTranslation = {
       ]
     },
     {
-      "heading": "Por que um prompt congelado é melhor que “redesenhe este site” no chat",
+      "heading": "Por que um prompt congelado vence «redesenhe este site» no chat?",
       "paragraphs": [
         "A maioria dos modelos não consegue navegar de forma confiável no seu site ao vivo durante o chat. Uma URL simples ou “meu site parece desatualizado” gera templates genéricos de herói com três colunas e estatísticas inventadas. Uma exportação do LinkToPrompt congela **o que existe hoje**—rótulos de navegação, ordem das seções, verbos dos botões—para que o prompt de redesign possa indicar o que manter e o que restilizar.",
         "A captura de tela opcional de página inteira fundamenta o peso visual: denso vs arejado, layout em cartão vs aberto, corte do herói. Combine texto (rótulos e hierarquia) com a imagem (espaçamento e aparência). Opções gratuitas de captura: [Screenshot my website free](/blog/full-page-website-screenshot-free).",
@@ -28,7 +28,7 @@ const translation: BlogPostTranslation = {
       ]
     },
     {
-      "heading": "Passo a passo: URL antiga → prompt moderno de reconstrução + captura de tela",
+      "heading": "Como transformar um URL antigo num prompt de reconstrução moderno + captura?",
       "paragraphs": [
         "**1. Escolha a página para modernizar.** Comece pela homepage ou pela URL de landing com maior tráfego onde o texto importante aparece no HTML inicial.",
         "**2. Gere no LinkToPrompt.** Abra [/#tool](/#tool). Modo: **Rebuild this web app** para regiões e CTAs, depois opcionalmente **Copy the design** para cores/tipografia que deseja *substituir* (para saber a base). Alvo: **v0**, **Lovable**, **Bolt**, **Cursor** ou **genérico**. Mantenha a captura de tela opcional ativada.",
@@ -37,27 +37,27 @@ const translation: BlogPostTranslation = {
       ]
     },
     {
-      "heading": "Modo Rebuild vs Design para um redesign",
+      "heading": "Deve usar o modo Rebuild ou Design para um redesign?",
       "paragraphs": [
         "Use **Rebuild** para travar a ordem das seções e rótulos antes de qualquer mudança visual. Use **Design** quando quiser um inventário de tokens do *site antigo* para instruir o modelo quais tokens aposentar (ex.: “substitua o primário #… pelo nosso novo azul da marca; mantenha a hierarquia dos títulos”). Muitas equipes juntam ambas as exportações em um único `redesign-spec.md`.",
         "Se você precisa principalmente de uma camada de especificação de produto antes da UI, comece com [Website to PRD: product spec prompt for AI builders](/blog/website-to-prd-prompt). Se só precisa de uma faixa (navbar ou herói), use [Copy a UI section from any website with AI](/blog/copy-ui-section-from-website-ai). Quando o redesign for para arquivos App Router, use [URL to Next.js App Router prompt](/blog/url-to-nextjs-prompt) para o cabeçalho da stack."
       ]
     },
     {
-      "heading": "Notas específicas para ferramentas: v0, Lovable, Bolt, Cursor",
+      "heading": "Como é que v0, Lovable, Bolt e Cursor usam o mesmo prompt de redesign?",
       "paragraphs": [
         "**v0:** Reduza para as faixas que você vai restilizar primeiro; coloque novos tokens de design no topo; anexe a captura de tela; exporte para seu repositório para polimento responsivo.",
         "**Lovable / Bolt:** Comece com “redesenhe esta única tela para nosso produto; apenas dados simulados.” Cole o prompt limpo e anexe a imagem. Páginas de loja ou coleção: [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable).",
         "**Cursor:** Salve `references/old-page.md` e `references/old-page.png`, mencione ambos com @, nomeie os limites dos arquivos e exija checagens de aceitação contra a lista de manter. Caminho completo: [Cursor clone prompt](/blog/clone-website-with-cursor).",
-        "Vai mover uma prévia Lovable/Bolt/v0 para App Router depois? Veja [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Transferência para agente Copilot: [Clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot)."
+        "Vai mover uma prévia Lovable/Bolt/v0 para App Router depois? Veja [Lovable.dev to Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt). Transferência para agente Copilot: [Clone a website with GitHub Copilot](/blog/clone-website-with-github-copilot). Prefere analisar primeiro no chat? Veja [Site para prompt para ChatGPT e Claude](/blog/website-to-prompt-chatgpt-claude)."
       ]
     },
     {
-      "heading": "Checklist de revisão antes de lançar o redesign",
+      "heading": "O que deve verificar antes de publicar o redesign?",
       "paragraphs": [
         "Confirme a **arquitetura da informação**: mesmas funções principais da navegação e ordem das seções, a menos que tenha cortado uma faixa intencionalmente. Confirme a **fidelidade do texto** para preços, legais e CTAs que você quis manter. Confirme **ausência de provas sociais inventadas**.",
         "Verifique o mobile você mesmo; agentes frequentemente entregam primeiro para desktop. Compare a nova UI com a captura de tela antiga de página inteira para hierarquia—não para igualdade pixel a pixel.",
-        "Quando o site ao vivo mudar, regenere pelo LinkToPrompt e mescle as diferenças no seu briefing de redesign em vez de acumular turnos contraditórios no chat. Explore mais fluxos no [Blog](/blog)."
+        "Quando o site ao vivo mudar, regenere pelo LinkToPrompt e mescle as diferenças no seu briefing de redesign em vez de acumular turnos contraditórios no chat. Explore mais fluxos no [Blog](/blog). Relacionado: [Transformar um site num prompt de IA](/blog/turn-website-into-ai-prompt), [Copiar qualquer UI](/blog/copy-ui-section-from-website-ai), [Prompt de conversão de HTML para Next.js](/blog/url-to-nextjs-prompt). Mais no [Blog](/blog) ou abra [/#tool](/#tool)."
       ]
     }
   ],

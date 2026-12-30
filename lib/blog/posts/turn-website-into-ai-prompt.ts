@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "turn-website-into-ai-prompt",
-  title: "Turn Any Website Into an AI Prompt (+ Screenshot)",
+  title: "Turn Website Into AI Prompt + Full-Page Screenshot",
   description:
-    "Free website-to-prompt tool: paste any public URL for an AI-ready text prompt plus optional full-page screenshot. No login—text still works if capture fails.",
+    "Paste any public URL to turn a website into an AI prompt plus optional full-page screenshot. Free link-to-prompt tool—no login; text works if capture fails.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-28",
+  updatedAt: "2026-12-30",
   keywords: [
     "turn website into AI prompt",
     "website to prompt",
@@ -28,7 +28,7 @@ export const post: BlogPost = {
     {
       heading: "TL;DR: turn any website into an AI prompt (+ optional full-page screenshot)",
       paragraphs: [
-        "**TL;DR —** To **turn any website into an AI prompt**, paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), choose a mode and target tool, and get structured AI-ready markdown plus an **optional full-page screenshot**. Free, no login. If capture fails, the **text prompt still works**. Use the export in ChatGPT, Claude, Cursor, Bolt, Lovable, v0, and similar tools. New to the brand? See [What is LinkToPrompt?](/blog/what-is-linktoprompt).",
+        "**TL;DR —** To **turn any website into an AI prompt**, paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), choose a mode and target tool, and get structured AI-ready markdown plus an **optional full-page screenshot**. Free **link-to-prompt** tool, no login. If capture fails, the **text prompt still works**. Use the export in ChatGPT, Claude, Cursor, Bolt, Lovable, v0, and similar tools. New to the brand? See [What is LinkToPrompt?](/blog/what-is-linktoprompt). Chat-first paste path: [Website to prompt for ChatGPT & Claude](/blog/website-to-prompt-chatgpt-claude).",
         "When you want an AI model to understand a web page, the instinct is often to paste a screenshot or manually copy visible text. Screenshots lose structure: headings, button labels, and form fields become pixels the model has to guess about. Copy-pasting from the browser gives you fragments with no hierarchy and often includes navigation chrome you do not care about. Prefer URL-to-prompt text first; compare approaches in [Screenshot-only vs URL-to-prompt](/blog/screenshot-to-code-vs-url-to-prompt).",
         "Builder paste paths: [Website to Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). Local agent path: [Clone a website with Cursor](/blog/clone-website-with-cursor). Multi-tool UI rebuild: [Web app clone: copy any UI with AI](/blog/clone-web-app-ui-with-ai). Figma / wireframe handoff: [Website URL to Figma prompt](/blog/website-to-figma-prompt).",
         "Three more playbooks reuse the same export: [Clone a website with Bolt.new](/blog/clone-website-with-bolt); [Clone a website with v0](/blog/clone-website-with-v0); [GitHub Copilot agent mode](/blog/clone-website-with-github-copilot). Moving a builder preview into App Router? See [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Visual pairing: [Screenshot to prompt](/blog/screenshot-to-prompt-website-rebuild). Browse more on the [Blog](/blog).",

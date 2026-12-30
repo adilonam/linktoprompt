@@ -1,8 +1,9 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Генератор подсказок для веб-сайтов (ChatGPT и Claude)",
-  "description": "Генератор подсказок / ссылка на генератор подсказок: преобразуйте общедоступный URL в готовую к вставке подсказку для ChatGPT или Claude, плюс необязательный скриншот всей страницы. Бесплатно.",
+  title: "Генератор link to prompt для ChatGPT и Claude",
+  description:
+    "Link to prompt generator: любой публичный URL сайта — в бриф для ChatGPT или Claude, готовый к вставке, плюс необязательный полностраничный скриншот. Бесплатно, без входа.",
   "readingTime": "10 мин",
   "sections": [
     {

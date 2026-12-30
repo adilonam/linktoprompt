@@ -1,8 +1,9 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "ウェブサイトからプロンプト生成器 (ChatGPT & Claude)",
-  "description": "ウェブサイトからプロンプト / リンクからプロンプト生成器：公開URLをChatGPTまたはClaude用のペースト準備済みのブリーフに変換し、オプションでフルページのスクリーンショットを追加します。無料です。",
+  title: "ChatGPTとClaude向けリンク→プロンプト生成器",
+  description:
+    "リンク→プロンプト生成器：任意の公開ウェブサイトURLをChatGPTまたはClaudeに貼れるブリーフと任意のフルページスクリーンショットに変換。無料、ログイン不要。",
   "readingTime": "10分",
   "sections": [
     {

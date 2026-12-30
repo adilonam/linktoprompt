@@ -1,9 +1,9 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  title: "Промпт конвертации HTML в Next.js по URL",
+  title: "Промпт конвертации HTML в Next.js (с любого URL)",
   description:
-    "Промпт конвертации HTML в Next.js из публичного URL: бриф пересборки App Router (layout.tsx, page.tsx) плюс опциональный скриншот всей страницы. Бесплатно.",
+    "Промпт конвертации HTML в Next.js с любого публичного URL: бриф App Router (layout.tsx, page.tsx, Server vs Client) плюс необязательный полностраничный скриншот. Бесплатно.",
   readingTime: "11 мин",
   sections: [
     {

@@ -1,9 +1,9 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  title: "从 URL 生成 HTML 转 Next.js 的提示词",
+  title: "HTML 转 Next.js 提示词（任意 URL）",
   description:
-    "从公开 URL 生成 HTML 转 Next.js 的提示词：App Router 重建简报（layout.tsx、page.tsx）及可选整页截图。免费。",
+    "任意公开 URL 的 HTML 转 Next.js 提示词：App Router 简报（layout.tsx、page.tsx、Server vs Client）及可选全页截图。免费。",
   readingTime: "11 分钟",
   sections: [
     {

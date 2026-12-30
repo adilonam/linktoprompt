@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "copy-ui-section-from-website-ai",
-  title: "Copy Any UI From a Website (Prompt + Screenshot)",
+  title: "Copy Any UI From a Website With AI (+ Screenshot)",
   description:
-    "Copy UI from any website: paste a public URL into LinkToPrompt for a section AI prompt plus optional full-page screenshot. Free; text works if capture fails.",
+    "Copy any UI from a website: paste a public URL for a section AI prompt plus optional full-page screenshot. Free; text works if capture fails.",
   publishedAt: "2026-12-16",
-  updatedAt: "2026-12-28",
+  updatedAt: "2026-12-30",
   keywords: [
     "copy any ui",
     "copy ui",
@@ -32,7 +32,7 @@ export const post: BlogPost = {
       heading:
         "TL;DR: copy any UI / copy UI section online—prompt + optional screenshot",
       paragraphs: [
-        "**TL;DR —** To **copy any UI** or **copy a UI section online** without rebuilding the whole page, paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/en) (or [/#tool](/#tool)), generate an AI-ready text prompt plus optional full-page screenshot, then tell Cursor, v0, Lovable, or Bolt which band to implement—navbar, hero, pricing, footer, feature grid, or FAQ—and what to ignore. Free, no login. If capture fails, the **text prompt still works**.",
+        "**TL;DR —** To **copy any UI** or **copy UI** from a public page without rebuilding the whole screen, paste a URL into [LinkToPrompt](https://www.linktoprompt.com/en) (or [/#tool](/#tool)), generate an AI-ready text prompt plus optional full-page screenshot, then tell Cursor, v0, Lovable, or Bolt which band to implement—navbar, hero, pricing, footer, feature grid, or FAQ—and what to ignore. Free, no login. If capture fails, the **text prompt still works**. Full-page redesign instead? See [AI website redesign from URL](/blog/redesign-website-with-ai-prompt).",
         "This is different from a full-screen **web app clone** or a whole **landing page rebuild**. Those guides freeze many regions at once. Here you freeze **one component boundary**, so the model ships a reusable piece instead of a sprawling page draft.",
         "Full-page clones: [Web app clone: copy any UI with AI](/blog/clone-web-app-ui-with-ai). Screenshot vs text brief: [Screenshot-only vs URL-to-prompt](/blog/screenshot-to-code-vs-url-to-prompt). shadcn/ui + Tailwind mapping: [URL to shadcn/ui + Tailwind prompt](/blog/url-to-shadcn-tailwind-prompt). Extraction basics: [How to turn a website into an AI prompt](/blog/turn-website-into-ai-prompt).",
       ],

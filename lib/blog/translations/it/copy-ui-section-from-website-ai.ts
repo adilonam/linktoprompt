@@ -1,14 +1,14 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Copia qualsiasi UI da un sito web (Prompt + Screenshot)",
-  "description": "Copia la UI da qualsiasi sito web: incolla un URL pubblico in LinkToPrompt per un prompt AI di sezione più uno screenshot opzionale a pagina intera. Gratuito; il testo funziona anche se l'acquisizione fallisce.",
+  "title": "Copia qualsiasi UI da un sito web con IA (+ screenshot)",
+  "description": "Copia qualsiasi UI da un sito web: incolla un URL pubblico per un prompt IA di sezione più screenshot full-page opzionale. Gratuito; il testo funziona se la cattura fallisce.",
   "readingTime": "11 min",
   "sections": [
     {
       "heading": "TL;DR: copia qualsiasi UI / copia sezione UI online—prompt + screenshot opzionale",
       "paragraphs": [
-        "**TL;DR —** Per **copiare qualsiasi UI** o **copiare una sezione UI online** senza ricostruire l'intera pagina, incolla un URL pubblico in [LinkToPrompt](https://www.linktoprompt.com/en) (o [/#tool](/#tool)), genera un prompt di testo pronto per l'AI più uno screenshot opzionale a pagina intera, quindi indica a Cursor, v0, Lovable o Bolt quale banda implementare—navbar, hero, pricing, footer, griglia di funzionalità o FAQ—e cosa ignorare. Gratuito, senza login. Se l'acquisizione fallisce, il **prompt di testo funziona comunque**.",
+        "**TL;DR —** Per **copiare qualsiasi UI** o **copiare una sezione UI online** senza ricostruire l'intera pagina, incolla un URL pubblico in [LinkToPrompt](https://www.linktoprompt.com/en) (o [/#tool](/#tool)), genera un prompt di testo pronto per l'AI più uno screenshot opzionale a pagina intera, quindi indica a Cursor, v0, Lovable o Bolt quale banda implementare—navbar, hero, pricing, footer, griglia di funzionalità o FAQ—e cosa ignorare. Gratuito, senza login. Se l'acquisizione fallisce, il **prompt di testo funziona comunque**. Preferisci un redesign a pagina intera? Vedi [Riprogettazione sito web con IA da URL](/blog/redesign-website-with-ai-prompt).",
         "Questo è diverso da un **clone di web app** a schermo intero o da una **ricostruzione di landing page** completa. Quelle guide congelano molte regioni contemporaneamente. Qui congeli **un confine di componente**, in modo che il modello produca un pezzo riutilizzabile invece di una bozza di pagina estesa.",
         "Cloni a pagina intera: [Clonare un'app web: copia qualsiasi UI con l'AI](/blog/clone-web-app-ui-with-ai). Screenshot vs. brief testuale: [Solo screenshot vs. URL-to-prompt](/blog/screenshot-to-code-vs-url-to-prompt). Mappatura shadcn/ui + Tailwind: [URL a prompt shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt). Basi di estrazione: [Come trasformare un sito web in un prompt AI](/blog/turn-website-into-ai-prompt)."
       ]
