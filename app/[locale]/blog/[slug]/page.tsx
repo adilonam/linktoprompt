@@ -20,6 +20,10 @@ const SHORT_TITLE_SLUGS = new Set([
   "landing-page-prompt-from-url",
   "redesign-website-with-ai-prompt",
   "clone-website-with-claude-artifacts",
+  "bolt-to-nextjs-prompt",
+  "clone-website-with-github-copilot",
+  "lovable-to-nextjs-prompt",
+  "clone-website-with-bolt",
 ]);
 
 export function generateStaticParams() {

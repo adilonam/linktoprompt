@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "GitHub Copilot (एजेंट मोड) के साथ एक वेबसाइट को कैसे क्लोन करें",
-  "description": "VS Code में GitHub Copilot एजेंट मोड के साथ एक वेबसाइट को क्लोन करें: LinkToPrompt में एक URL पेस्ट करें, प्रॉम्प्ट (+ वैकल्पिक स्क्रीनशॉट) कॉपी करें, फिर Copilot में दोहराएं।",
+  "title": "GitHub Copilot: URL से वेबसाइट क्लोन करें",
+  "description": "GitHub Copilot एजेंट मोड से साइट क्लोन करें: LinkToPrompt में URL पेस्ट कर AI प्रॉम्प्ट + वैकल्पिक फुल-पेज स्क्रीनशॉट लें, फिर VS Code में दोहराएँ।",
   "readingTime": "12 मिनट",
   "sections": [
     {
@@ -10,7 +10,7 @@ const translation: BlogPostTranslation = {
       "paragraphs": [
         "URL-से-प्रॉम्प्ट वर्कफ़्लो का उपयोग करके **GitHub Copilot (एजेंट मोड) के साथ एक वेबसाइट को क्लोन करने के लिए**: [LinkToPrompt](https://www.linktoprompt.com/) (या [होमपेज टूल](/#tool)) में एक सार्वजनिक URL पेस्ट करें, जनरेट किए गए AI-तैयार टेक्स्ट प्रॉम्प्ट और वैकल्पिक पूर्ण-पृष्ठ स्क्रीनशॉट को कॉपी करें, फिर उन कलाकृतियों को VS Code में **एजेंट मोड** में Copilot को दें और दोहराएं। एक साधारण 'इस साइट को क्लोन करें' चैट एजेंट को लेबल और लेआउट का अनुमान लगाने के लिए छोड़ देती है; एक स्थिर संक्षिप्त विवरण इसे ज़मीन से जोड़े रखता है।",
         "LinkToPrompt सार्वजनिक HTML प्राप्त करता है, OpenAI के साथ टेक्स्ट प्रॉम्प्ट बनाता है, और अपने स्क्रीनशॉट API से एक पूर्ण-पृष्ठ स्क्रीनशॉट दिखा सकता है। LinkToPrompt द्वारा स्क्रीनशॉट OpenAI को **नहीं** भेजे जाते हैं। स्क्रीनशॉट वैकल्पिक है—यदि कैप्चर विफल हो जाता है, तो **टेक्स्ट प्रॉम्प्ट अभी भी काम करता है**।",
-        "यह मार्गदर्शिका VS Code में GitHub Copilot एजेंट मोड पर केंद्रित है। Cursor फ़ाइल @-उल्लेखों के लिए, [Cursor क्लोन प्रॉम्प्ट](/blog/clone-website-with-cursor) देखें। Claude Code के लिए, [Claude Code के साथ एक वेबसाइट को कैसे क्लोन करें](/blog/clone-website-with-claude-code) देखें। Windsurf या Replit Agent के लिए, [Windsurf या Replit Agent के साथ एक वेबसाइट को क्लोन करें](/blog/clone-website-with-windsurf-replit-agent) देखें। Gemini / Google AI Studio के लिए, [Gemini के साथ एक वेबसाइट को क्लोन करें](/blog/clone-website-with-gemini) देखें। पुन: प्रयोज्य स्केलेटन के लिए, [वेब ऐप क्लोन प्रॉम्प्ट: एक कॉपी-पेस्ट टेम्पलेट](/blog/web-app-clone-prompt-template) देखें। स्पेक चेकलिस्ट: [AI कोडिंग टूल के लिए प्रॉम्प्ट इंजीनियरिंग](/blog/prompt-engineering-ai-coding-tools)। Lovable/Bolt/v0 → App Router: [Lovable.dev से Next.js](/blog/lovable-to-nextjs-prompt)। अपनी साइट को आधुनिक बना रहे हैं? [AI के साथ अपनी वेबसाइट को फिर से डिज़ाइन करें](/blog/redesign-website-with-ai-prompt) देखें। एक्सट्रैक्शन मूल बातें: [एक वेबसाइट को AI प्रॉम्प्ट में बदलें](/blog/turn-website-into-ai-prompt)।"
+        "यह मार्गदर्शिका VS Code में GitHub Copilot एजेंट मोड पर केंद्रित है। Cursor फ़ाइल @-उल्लेखों के लिए, [Cursor क्लोन प्रॉम्प्ट](/blog/clone-website-with-cursor) देखें। Claude Code के लिए, [Claude Code के साथ एक वेबसाइट को कैसे क्लोन करें](/blog/clone-website-with-claude-code) देखें। Windsurf या Replit Agent के लिए, [Windsurf या Replit Agent के साथ एक वेबसाइट को क्लोन करें](/blog/clone-website-with-windsurf-replit-agent) देखें। Gemini / Google AI Studio के लिए, [Gemini के साथ एक वेबसाइट को क्लोन करें](/blog/clone-website-with-gemini) देखें। पुन: प्रयोज्य स्केलेटन के लिए, [वेब ऐप क्लोन प्रॉम्प्ट: एक कॉपी-पेस्ट टेम्पलेट](/blog/web-app-clone-prompt-template) देखें। स्पेक चेकलिस्ट: [AI कोडिंग टूल के लिए प्रॉम्प्ट इंजीनियरिंग](/blog/prompt-engineering-ai-coding-tools)। Lovable/Bolt/v0 → App Router: [Lovable.dev से Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new से Next.js](/blog/bolt-to-nextjs-prompt)। अपनी साइट को आधुनिक बना रहे हैं? [AI के साथ अपनी वेबसाइट को फिर से डिज़ाइन करें](/blog/redesign-website-with-ai-prompt) देखें। एक्सट्रैक्शन मूल बातें: [एक वेबसाइट को AI प्रॉम्प्ट में बदलें](/blog/turn-website-into-ai-prompt)।"
       ]
     },
     {

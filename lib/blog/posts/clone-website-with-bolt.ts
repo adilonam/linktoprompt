@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-website-with-bolt",
-  title: "Clone a Website With Bolt.new: Free URL to AI Prompt + Screenshot",
+  title: "Clone a Website With Bolt.new (+ Screenshot)",
   description:
-    "Clone a website with Bolt.new: paste a public URL into LinkToPrompt, generate a Bolt-ready Markdown prompt plus optional full-page screenshot, then rebuild section by section in bolt.new.",
+    "Clone a website with Bolt.new: paste a public URL into LinkToPrompt for a Bolt-ready Markdown prompt + optional full-page screenshot, then rebuild in bolt.new.",
   publishedAt: "2026-12-21",
-  updatedAt: "2026-12-21",
+  updatedAt: "2026-12-31",
   keywords: [
     "clone website with Bolt",
     "bolt.new website clone prompt",
@@ -23,11 +23,11 @@ export const post: BlogPost = {
   readingTime: "11 min",
   sections: [
     {
-      heading: "Short answer: URL → Bolt.new prompt (+ screenshot)",
+      heading: "TL;DR: how do you clone a website with Bolt.new from a URL?",
       paragraphs: [
-        "To **clone a website with Bolt.new**, paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), choose mode **Rebuild this web app** or **Copy the design**, set the target tool to **Bolt**, then copy the AI-ready Markdown prompt. Paste that brief into Bolt.new and optionally attach LinkToPrompt’s full-page screenshot in the same chat turn for layout fidelity. Iterate section by section (header/nav, hero, features, pricing or store grid, footer), then refine with checklist replies—not vague “make it closer” asks.",
-        "A bare “clone this site in Bolt” message leaves the model guessing labels and hierarchy. A frozen **website to prompt** / **bolt.new website clone prompt** brief locks what the public HTML actually shows. Screenshots are **not** sent to OpenAI by LinkToPrompt; if capture fails, the **text prompt still works**.",
-        "This guide is **Bolt.new-specific**. For a side-by-side builder comparison (Bolt, Lovable, and v0), see [Turn any website into a Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). For shop/storefront shells, see [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable). Dedicated siblings: [Clone a website with Lovable](/blog/clone-website-with-lovable) and [Clone a website with v0](/blog/clone-website-with-v0). Extraction basics: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Browse more on the [Blog](/blog).",
+        "**TL;DR —** To **clone a website with Bolt.new**, paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), choose mode **Rebuild this web app** or **Copy the design**, set the target tool to **Bolt**, then copy the AI-ready Markdown prompt. Paste that brief into Bolt.new and optionally attach LinkToPrompt’s full-page screenshot in the same chat turn for layout fidelity. Iterate section by section. Free, no login. If capture fails, the **text prompt still works**.",
+        "A bare “clone this site in Bolt” message leaves the model guessing labels and hierarchy. A frozen **website to prompt** / **bolt.new website clone prompt** brief locks what the public HTML actually shows. Screenshots are **not** sent to OpenAI by LinkToPrompt.",
+        "This guide is **Bolt.new-specific** (stay inside the builder). Migrating a finished Bolt preview into a Next.js App Router repo you own? See [Bolt.new to Next.js](/blog/bolt-to-nextjs-prompt). For a side-by-side builder comparison (Bolt, Lovable, and v0), see [Turn any website into a Lovable, Bolt, or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). For shop/storefront shells, see [Rebuild an online store with Bolt or Lovable](/blog/rebuild-online-store-bolt-lovable). Dedicated siblings: [Clone a website with Lovable](/blog/clone-website-with-lovable) and [Clone a website with v0](/blog/clone-website-with-v0). Extraction basics: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt). Browse more on the [Blog](/blog).",
       ],
     },
     {

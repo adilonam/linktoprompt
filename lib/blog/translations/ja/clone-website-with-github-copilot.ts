@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "GitHub Copilot (エージェントモード) でウェブサイトをクローンする方法",
-  "description": "VS Code の GitHub Copilot エージェントモードでウェブサイトをクローンする方法：LinkToPrompt に URL を貼り付け、プロンプト（+オプションのスクリーンショット）をコピーし、Copilot で反復します。",
+  "title": "GitHub Copilot：URLからウェブサイトをクローン",
+  "description": "GitHub Copilotのエージェントモードでサイトをクローン：URLをLinkToPromptに貼り、AIプロンプト＋任意のフルページスクリーンショットを得て、VS Codeで反復します。",
   "readingTime": "12分",
   "sections": [
     {
@@ -10,7 +10,7 @@ const translation: BlogPostTranslation = {
       "paragraphs": [
         "URL-to-prompt ワークフローを使用して **GitHub Copilot (エージェントモード) でウェブサイトをクローンする**には、公開 URL を [LinkToPrompt](https://www.linktoprompt.com/)（または [ホームページツール](/#tool)）に貼り付け、生成された AI 対応のテキストプロンプトとオプションのフルページスクリーンショットをコピーし、それらの成果物を VS Code の **エージェントモード** で Copilot に与えて反復します。単に「このサイトをクローンして」とチャットするだけでは、エージェントはラベルやレイアウトを推測することになりますが、固定されたブリーフを与えることで、エージェントは的を絞って作業できます。",
         "LinkToPrompt は公開 HTML を取得し、OpenAI を使用してテキストプロンプトを構築し、スクリーンショット API からフルページスクリーンショットを表示できます。スクリーンショットは LinkToPrompt によって OpenAI には**送信されません**。スクリーンショットはオプションであり、キャプチャが失敗した場合でも、**テキストプロンプトは機能します**。",
-        "このガイドでは、VS Code の GitHub Copilot エージェントモードに焦点を当てています。Cursor のファイル @-メンションについては、[Cursor クローンプロンプト](/blog/clone-website-with-cursor) を参照してください。Claude Code については、[Claude Code でウェブサイトをクローンする方法](/blog/clone-website-with-claude-code) を参照してください。Windsurf または Replit Agent については、[Windsurf または Replit Agent でウェブサイトをクローンする](/blog/clone-website-with-windsurf-replit-agent) を参照してください。Gemini / Google AI Studio については、[Gemini でウェブサイトをクローンする](/blog/clone-website-with-gemini) を参照してください。再利用可能なスケルトンについては、[ウェブアプリクローンプロンプト：コピー＆ペーストテンプレート](/blog/web-app-clone-prompt-template) を参照してください。仕様チェックリスト：[AI コーディングツール向けプロンプトエンジニアリング](/blog/prompt-engineering-ai-coding-tools)。Lovable/Bolt/v0 → App Router：[Lovable.dev から Next.js へ](/blog/lovable-to-nextjs-prompt)。ご自身のサイトを最新化しますか？[AI でウェブサイトを再設計する](/blog/redesign-website-with-ai-prompt) を参照してください。抽出の基本：[ウェブサイトを AI プロンプトに変換する](/blog/turn-website-into-ai-prompt)。"
+        "このガイドでは、VS Code の GitHub Copilot エージェントモードに焦点を当てています。Cursor のファイル @-メンションについては、[Cursor クローンプロンプト](/blog/clone-website-with-cursor) を参照してください。Claude Code については、[Claude Code でウェブサイトをクローンする方法](/blog/clone-website-with-claude-code) を参照してください。Windsurf または Replit Agent については、[Windsurf または Replit Agent でウェブサイトをクローンする](/blog/clone-website-with-windsurf-replit-agent) を参照してください。Gemini / Google AI Studio については、[Gemini でウェブサイトをクローンする](/blog/clone-website-with-gemini) を参照してください。再利用可能なスケルトンについては、[ウェブアプリクローンプロンプト：コピー＆ペーストテンプレート](/blog/web-app-clone-prompt-template) を参照してください。仕様チェックリスト：[AI コーディングツール向けプロンプトエンジニアリング](/blog/prompt-engineering-ai-coding-tools)。Lovable/Bolt/v0 → App Router：[Lovable.dev から Next.js へ](/blog/lovable-to-nextjs-prompt) · [Bolt.new から Next.js](/blog/bolt-to-nextjs-prompt)。ご自身のサイトを最新化しますか？[AI でウェブサイトを再設計する](/blog/redesign-website-with-ai-prompt) を参照してください。抽出の基本：[ウェブサイトを AI プロンプトに変換する](/blog/turn-website-into-ai-prompt)。"
       ]
     },
     {

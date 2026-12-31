@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-website-with-github-copilot",
-  title: "How to Clone a Website With GitHub Copilot (Agent Mode)",
+  title: "GitHub Copilot: Clone a Website From a URL",
   description:
-    "Clone a website with GitHub Copilot agent mode in VS Code: paste a URL into LinkToPrompt, copy the prompt (+ optional screenshot), then iterate in Copilot.",
+    "Clone a website with GitHub Copilot agent mode: paste a URL into LinkToPrompt for an AI prompt + optional full-page screenshot, then iterate in VS Code.",
   publishedAt: "2026-12-10",
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-31",
   keywords: [
     "clone website with GitHub Copilot",
     "GitHub Copilot agent mode",
@@ -20,11 +20,11 @@ export const post: BlogPost = {
   readingTime: "12 min",
   sections: [
     {
-      heading: "Short answer: URL to prompt, then Copilot agent mode",
+      heading: "TL;DR: how do you clone a website with GitHub Copilot from a URL?",
       paragraphs: [
-        "To **clone a website with GitHub Copilot (agent mode)** using a URL-to-prompt workflow: paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), copy the generated AI-ready text prompt and optional full-page screenshot, then give those artifacts to Copilot in **agent mode** in VS Code and iterate. A bare “clone this site” chat leaves the agent guessing labels and layout; a frozen brief keeps it grounded.",
-        "LinkToPrompt fetches public HTML, builds the text prompt with OpenAI, and can show a full-page screenshot from its screenshot API. Screenshots are **not** sent to OpenAI by LinkToPrompt. The screenshot is optional—if capture fails, the **text prompt still works**.",
-        "This guide focuses on GitHub Copilot agent mode in VS Code. For Cursor file @-mentions, see [Cursor clone prompt](/blog/clone-website-with-cursor). For Claude Code, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Windsurf or Replit Agent, see [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). For Gemini / Google AI Studio, see [Clone a website with Gemini](/blog/clone-website-with-gemini). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Lovable/Bolt/v0 → App Router: [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt). Modernizing your own site? See [Redesign your website with AI](/blog/redesign-website-with-ai-prompt). Extraction basics: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt).",
+        "**TL;DR —** To **clone a website with GitHub Copilot** from a URL: paste a public URL into [LinkToPrompt](https://www.linktoprompt.com/) (or [the homepage tool](/#tool)), copy the AI-ready text prompt and optional full-page screenshot, then give those artifacts to Copilot in **agent mode** in VS Code and iterate. A bare “clone this site” chat leaves the agent guessing labels and layout; a frozen brief keeps it grounded. Free, no login. If capture fails, the **text prompt still works**.",
+        "LinkToPrompt fetches public HTML, builds the text prompt with OpenAI, and can show a full-page screenshot from its screenshot API. Screenshots are **not** sent to OpenAI by LinkToPrompt.",
+        "This guide focuses on GitHub Copilot agent mode in VS Code. For Cursor file @-mentions, see [Cursor clone prompt](/blog/clone-website-with-cursor). For Claude Code, see [How to clone a website with Claude Code](/blog/clone-website-with-claude-code). For Windsurf or Replit Agent, see [Clone a website with Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent). For Gemini / Google AI Studio, see [Clone a website with Gemini](/blog/clone-website-with-gemini). For a reusable skeleton, see [Web app clone prompt: a copy-paste template](/blog/web-app-clone-prompt-template). Spec checklist: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Lovable/Bolt/v0 → App Router: [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new to Next.js](/blog/bolt-to-nextjs-prompt). Modernizing your own site? See [Redesign your website with AI](/blog/redesign-website-with-ai-prompt). Extraction basics: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt).",
       ],
     },
     {
@@ -42,7 +42,7 @@ export const post: BlogPost = {
       ],
     },
     {
-      heading: "Step-by-step: paste URL → prompt (+ screenshot) → Copilot",
+      heading: "How do you paste a URL into a Copilot-ready prompt (+ screenshot)?",
       paragraphs: [
         "**1. Pick one public screen.** Choose a marketing page, docs page, or simple landing URL where headings and CTAs appear in the initial HTML. Heavy client-rendered shells may extract thinly because LinkToPrompt does not fully run page JavaScript.",
         "**2. Generate in LinkToPrompt.** Open [/#tool](/#tool). Mode: **Rebuild this web app** for regions and CTAs, or **Copy the design** for colors and type. Target: **Cursor** or **Generic** (both work as coding-oriented briefs). Keep the optional screenshot enabled if you plan to attach an image in chat.",
@@ -58,7 +58,7 @@ export const post: BlogPost = {
       ],
     },
     {
-      heading: "GitHub Copilot agent mode: how to run the loop",
+      heading: "How do you run the GitHub Copilot agent mode loop?",
       paragraphs: [
         "In VS Code, open the Copilot Chat view and select **Agent** from the agents/mode dropdown (labels can change; check current GitHub Copilot docs if your UI differs). Agent mode is built for multi-step work: it can search the workspace, propose file edits, and run terminal commands you approve until the task is done or you redirect it.",
         "Prefer putting the brief in the repo so Copilot can read a stable path. Attach `references/page-spec.md` with `#file` / Add Files, or drag the file into chat. Tell Copilot the markdown is normative for **labels and section order**; the screenshot (if attached) is normative for **spacing and visual weight**; forbid inventing testimonials, metrics, or pricing not present in the text.",

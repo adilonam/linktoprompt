@@ -9,7 +9,7 @@ const translation: BlogPostTranslation = {
       "heading": "TL;DR: ¿qué es un aviso de conversión de HTML a Next.js desde una URL?",
       "paragraphs": [
         "**TL;DR —** Un **aviso de conversión de HTML a Next.js** convierte las señales HTML extraídas de una página pública en un breve de reconstrucción del App Router de Next.js—`app/layout.tsx`, `app/page.tsx`, Componentes del Servidor vs Componentes del Cliente, Metadata API, tokens de Tailwind—más una captura de pantalla de página completa opcional. Pega la URL en [LinkToPrompt](https://www.linktoprompt.com/en) (o [/#tool](/#tool)), elige **Reconstruir esta aplicación web** y/o **Copiar el diseño**, genera, y luego pide a Cursor, v0, Claude Code, Lovable, Bolt o GitHub Copilot el andamiaje del App Router. Gratis, sin inicio de sesión. Si la captura de pantalla no está disponible, el **aviso de texto aún funciona**.",
-        "Migrar una **vista previa de Lovable/Bolt/v0** al App Router es una guía diferente: [Lovable.dev a Next.js](/blog/lovable-to-nextjs-prompt). React + Tailwind genérico sin convenciones del App Router: [URL a React & Tailwind prompt](/blog/url-to-tailwind-react-prompt). Mapeo de shadcn primero: [URL a shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt)."
+        "Migrar una **vista previa de Lovable/Bolt/v0** al App Router es una guía diferente: [Lovable.dev a Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new a Next.js](/blog/bolt-to-nextjs-prompt). React + Tailwind genérico sin convenciones del App Router: [URL a React & Tailwind prompt](/blog/url-to-tailwind-react-prompt). Mapeo de shadcn primero: [URL a shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt)."
       ]
     },
     {
@@ -100,7 +100,7 @@ const translation: BlogPostTranslation = {
     {
       "heading": "¿Qué flujos de trabajo relacionados se emparejan con este aviso de conversión?",
       "paragraphs": [
-        "Comienza en [LinkToPrompt](https://www.linktoprompt.com/en) o [/#tool](/#tool). Tour del producto: [Cómo funciona](/how-it-works). Vista previa de Lovable → App Router: [Lovable a Next.js](/blog/lovable-to-nextjs-prompt). Constructores de landing: [Aviso de página de aterrizaje desde una URL](/blog/landing-page-prompt-from-url). Cursor: [Clonar con Cursor](/blog/clone-website-with-cursor). Más en el [Blog](/blog)."
+        "Comienza en [LinkToPrompt](https://www.linktoprompt.com/en) o [/#tool](/#tool). Tour del producto: [Cómo funciona](/how-it-works). Vista previa de Lovable → App Router: [Lovable a Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new a Next.js](/blog/bolt-to-nextjs-prompt). Constructores de landing: [Aviso de página de aterrizaje desde una URL](/blog/landing-page-prompt-from-url). Cursor: [Clonar con Cursor](/blog/clone-website-with-cursor). Más en el [Blog](/blog)."
       ]
     }
   ],

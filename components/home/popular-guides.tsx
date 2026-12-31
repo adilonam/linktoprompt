@@ -6,12 +6,12 @@ import type { Dictionary } from "@/lib/i18n/types";
 import { formatDate } from "@/lib/utils";
 
 const FEATURED_SLUGS = [
+  "bolt-to-nextjs-prompt",
   "clone-website-with-claude-artifacts",
   "what-is-linktoprompt",
   "turn-website-into-ai-prompt",
-  "copy-ui-section-from-website-ai",
   "url-to-nextjs-prompt",
-  "redesign-website-with-ai-prompt",
+  "lovable-to-nextjs-prompt",
 ] as const;
 
 type Props = {

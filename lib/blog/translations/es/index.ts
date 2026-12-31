@@ -1,4 +1,5 @@
 import type { BlogLocaleTranslations } from "../types";
+import boltToNextjsPrompt from "./bolt-to-nextjs-prompt";
 import cloneWebAppUiWithAi from "./clone-web-app-ui-with-ai";
 import cloneWebsiteWithBolt from "./clone-website-with-bolt";
 import cloneWebsiteWithClaudeArtifacts from "./clone-website-with-claude-artifacts";
@@ -35,6 +36,7 @@ import websiteToPromptChatgptClaude from "./website-to-prompt-chatgpt-claude";
 import whatIsLinktoprompt from "./what-is-linktoprompt";
 
 const translations: BlogLocaleTranslations = {
+  "bolt-to-nextjs-prompt": boltToNextjsPrompt,
   "clone-web-app-ui-with-ai": cloneWebAppUiWithAi,
   "clone-website-with-bolt": cloneWebsiteWithBolt,
   "clone-website-with-claude-artifacts": cloneWebsiteWithClaudeArtifacts,

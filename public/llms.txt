@@ -34,16 +34,17 @@ Default and `x-default` is `en`. Bare paths like `/` and `/blog` permanently red
 
 ## Blog posts
 
+- /en/blog/bolt-to-nextjs-prompt — Bolt.new to Next.js conversion prompt: public Bolt preview URL → AI Markdown + optional full-page screenshot → App Router scaffold in Cursor/Claude Code/Copilot
 - /en/blog/clone-website-with-claude-artifacts — Website clone prompt for Claude Artifacts: URL → AI text prompt + optional full-page screenshot → one-screen Artifact (also reusable for v0, Lovable, Bolt, Cursor)
 - /en/blog/landing-page-prompt-from-url — Landing page prompt from a URL: write a prompt for landing page rebuilds in v0, Lovable, Bolt, or Cursor from a real reference site (+ optional screenshot)
 - /en/blog/screenshot-to-code-vs-url-to-prompt — Screenshot-only vs URL-to-prompt for AI rebuilds: honest comparison of image-only screenshot-to-code vs LinkToPrompt’s HTML text export (+ optional screenshot)
-- /en/blog/what-is-linktoprompt — What is LinkToPrompt? Free link-to-prompt tool (often searched as “link my prompt” / LinkMyPrompt): public URL → AI prompt + optional full-page screenshot
-- /en/blog/url-to-nextjs-prompt — HTML to Next.js conversion prompt from any URL: App Router layout.tsx / page.tsx / Server vs Client / Metadata + optional full-page screenshot
+- /en/blog/what-is-linktoprompt — Link to prompt generator: what is LinkToPrompt? Free URL → AI prompt + optional full-page screenshot (also searched as “link my prompt” / LinkMyPrompt)
+- /en/blog/url-to-nextjs-prompt — HTML to Next.js conversion prompt from any URL: App Router layout.tsx / page.tsx / Server vs Client / Metadata + optional full-page screenshot (builder migrations: Lovable / Bolt guides)
 - /en/blog/url-to-markdown-ai-context-prompt — URL to Markdown & AI context prompt: Page as context + Download as Markdown (+ optional full-page screenshot) for ChatGPT, Claude, or Cursor
 - /en/blog/url-to-shadcn-tailwind-prompt — URL to shadcn/ui + Tailwind prompt: reusable component brief + optional full-page screenshot for Cursor, v0, Lovable, Bolt, or Claude Code
 - /en/blog/website-to-figma-prompt — Website URL to Figma prompt: structured UI/design-system spec + full-page screenshot for Figma Make / Figma AI / wireframes
 - /en/blog/url-to-html-css-prompt — URL to HTML & CSS prompt: turn any website into clean static HTML/CSS (+ optional full-page screenshot)
-- /en/blog/clone-website-with-bolt — Clone a website with Bolt.new: free URL → Bolt Markdown prompt + optional full-page screenshot → section rebuild in bolt.new
+- /en/blog/clone-website-with-bolt — Clone a website with Bolt.new (+ screenshot): URL → Bolt Markdown prompt + optional full-page screenshot → section rebuild in bolt.new
 - /en/blog/clone-website-with-lovable — Clone a website with Lovable: URL → Lovable Markdown prompt + optional full-page screenshot → section rebuild in lovable.dev
 - /en/blog/clone-website-with-v0 — Clone a website with v0: URL → v0 Markdown prompt + optional full-page screenshot → Tailwind/shadcn → Next.js
 - /en/blog/url-to-tailwind-react-prompt — Website URL to React & Tailwind code: AI prompt + optional full-page screenshot for Cursor, v0, Lovable, Bolt, ChatGPT, or Claude
@@ -52,9 +53,9 @@ Default and `x-default` is `en`. Bare paths like `/` and `/blog` permanently red
 - /en/blog/website-to-prd-prompt — Website to PRD: turn any web app URL into a product-spec prompt (+ optional screenshot) for AI builders
 - /en/blog/clone-website-with-gemini — Clone website with Gemini / AI Studio (+ screenshot): URL prompt → Gemini app, Google AI Studio, or CLI
 - /en/blog/rebuild-online-store-bolt-lovable — Rebuild an online store with Bolt or Lovable: URL prompt + optional screenshot for shop/collection/product pages
-- /en/blog/lovable-to-nextjs-prompt — Lovable.dev to Next.js: AI prompt workflow (URL prompt + optional screenshot → App Router scaffold)
+- /en/blog/lovable-to-nextjs-prompt — Lovable.dev to Next.js conversion prompt: public preview URL → AI Markdown + optional full-page screenshot → App Router scaffold
 - /en/blog/reverse-engineer-website-with-ai — Reverse engineer a website with AI (prompt + screenshot): structure teardown → rebuild brief
-- /en/blog/clone-website-with-github-copilot — How to clone a website with GitHub Copilot (agent mode): URL to prompt + optional screenshot
+- /en/blog/clone-website-with-github-copilot — GitHub Copilot: clone a website from a URL (agent mode + AI prompt + optional full-page screenshot)
 - /en/blog/clone-website-with-windsurf-replit-agent — Clone a website with Windsurf or Replit Agent using a URL-to-prompt (+ optional screenshot)
 - /en/blog/clone-website-with-claude-code — How to clone a website with Claude Code (URL prompt + optional full-page screenshot)
 - /en/blog/web-app-clone-prompt-template — Web app clone prompt: a copy-paste template to clone any site with AI

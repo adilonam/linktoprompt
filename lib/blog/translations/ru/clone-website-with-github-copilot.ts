@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Как клонировать веб-сайт с помощью GitHub Copilot (режим агента)",
-  "description": "Клонируйте веб-сайт с помощью режима агента GitHub Copilot в VS Code: вставьте URL-адрес в LinkToPrompt, скопируйте промпт (+ необязательный скриншот), затем итерируйте в Copilot.",
+  "title": "GitHub Copilot: клонируйте сайт по URL",
+  "description": "Клонируйте сайт с GitHub Copilot в режиме агента: вставьте URL в LinkToPrompt для ИИ-промпта + опционального скриншота страницы, затем итерируйте в VS Code.",
   "readingTime": "12 мин",
   "sections": [
     {
@@ -10,7 +10,7 @@ const translation: BlogPostTranslation = {
       "paragraphs": [
         "Чтобы **клонировать веб-сайт с помощью GitHub Copilot (режим агента)**, используя рабочий процесс «URL в промпт»: вставьте публичный URL-адрес в [LinkToPrompt](https://www.linktoprompt.com/) (или [инструмент на главной странице](/#tool)), скопируйте сгенерированный текстовый промпт, готовый для ИИ, и необязательный полностраничный скриншот, затем передайте эти артефакты Copilot в **режиме агента** в VS Code и итерируйте. Простой запрос «клонируй этот сайт» заставляет агента угадывать метки и макет; зафиксированный бриф держит его в рамках.",
         "LinkToPrompt извлекает публичный HTML, создает текстовый промпт с помощью OpenAI и может показывать полностраничный скриншот через свой API скриншотов. Скриншоты **не** отправляются в OpenAI через LinkToPrompt. Скриншот необязателен — если захват не удался, **текстовый промпт все равно работает**.",
-        "Это руководство посвящено режиму агента GitHub Copilot в VS Code. Для упоминаний файлов Cursor с помощью @-см. [Промпт клонирования Cursor](/blog/clone-website-with-cursor). Для Claude Code см. [Как клонировать веб-сайт с помощью Claude Code](/blog/clone-website-with-claude-code). Для Windsurf или Replit Agent см. [Клонировать веб-сайт с помощью Windsurf или Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Для Gemini / Google AI Studio см. [Клонировать веб-сайт с помощью Gemini](/blog/clone-website-with-gemini). Для многоразового скелета см. [Промпт клонирования веб-приложения: шаблон для копирования-вставки](/blog/web-app-clone-prompt-template). Контрольный список спецификаций: [Промпт-инжиниринг для инструментов кодирования ИИ](/blog/prompt-engineering-ai-coding-tools). Lovable/Bolt/v0 → App Router: [Lovable.dev в Next.js](/blog/lovable-to-nextjs-prompt). Модернизируете свой собственный сайт? См. [Перепроектируйте свой веб-сайт с помощью ИИ](/blog/redesign-website-with-ai-prompt). Основы извлечения: [Превратите веб-сайт в промпт для ИИ](/blog/turn-website-into-ai-prompt)."
+        "Это руководство посвящено режиму агента GitHub Copilot в VS Code. Для упоминаний файлов Cursor с помощью @-см. [Промпт клонирования Cursor](/blog/clone-website-with-cursor). Для Claude Code см. [Как клонировать веб-сайт с помощью Claude Code](/blog/clone-website-with-claude-code). Для Windsurf или Replit Agent см. [Клонировать веб-сайт с помощью Windsurf или Replit Agent](/blog/clone-website-with-windsurf-replit-agent). Для Gemini / Google AI Studio см. [Клонировать веб-сайт с помощью Gemini](/blog/clone-website-with-gemini). Для многоразового скелета см. [Промпт клонирования веб-приложения: шаблон для копирования-вставки](/blog/web-app-clone-prompt-template). Контрольный список спецификаций: [Промпт-инжиниринг для инструментов кодирования ИИ](/blog/prompt-engineering-ai-coding-tools). Lovable/Bolt/v0 → App Router: [Lovable.dev в Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new в Next.js](/blog/bolt-to-nextjs-prompt). Модернизируете свой собственный сайт? См. [Перепроектируйте свой веб-сайт с помощью ИИ](/blog/redesign-website-with-ai-prompt). Основы извлечения: [Превратите веб-сайт в промпт для ИИ](/blog/turn-website-into-ai-prompt)."
       ]
     },
     {

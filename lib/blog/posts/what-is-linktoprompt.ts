@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "what-is-linktoprompt",
-  title: "What Is LinkToPrompt? Free Link-to-Prompt Tool",
+  title: "Link to Prompt Generator: What Is LinkToPrompt?",
   description:
-    "LinkToPrompt (Link to Prompt)—often searched as “link my prompt” or LinkMyPrompt—turns any public URL into an AI prompt + optional full-page screenshot. Free.",
+    "Link to prompt generator (LinkToPrompt): paste any public URL for an AI-ready text prompt + optional full-page screenshot. Free, no login.",
   publishedAt: "2026-12-27",
-  updatedAt: "2026-12-27",
+  updatedAt: "2026-12-31",
   keywords: [
     "what is LinkToPrompt",
     "link to prompt",
@@ -24,9 +24,9 @@ export const post: BlogPost = {
   sections: [
     {
       heading:
-        "TL;DR: LinkToPrompt is a free link-to-prompt generator (URL → AI prompt + screenshot)",
+        "TL;DR: what is a link to prompt generator (LinkToPrompt)?",
       paragraphs: [
-        "**TL;DR —** **LinkToPrompt** (say it as **link to prompt**) is a free web tool at [linktoprompt.com](https://www.linktoprompt.com/en): paste any **public http(s) URL**, choose a mode and target tool, and get an **AI-ready text prompt** plus an **optional full-page screenshot**. No login. If capture fails, the **text prompt still works**. People sometimes type **“link my prompt”** or **LinkMyPrompt** in search—this product is **LinkToPrompt / link to prompt**, not a separate “link my prompt” app.",
+        "**TL;DR —** **LinkToPrompt** is a free **link to prompt generator** at [linktoprompt.com](https://www.linktoprompt.com/en): paste any **public http(s) URL**, choose a mode and target tool, and get an **AI-ready text prompt** plus an **optional full-page screenshot**. No login. If capture fails, the **text prompt still works**. People sometimes type **“link my prompt”** or **LinkMyPrompt** in search—this product is **LinkToPrompt / link to prompt**, not a separate “link my prompt” app.",
         "Open the tool at [LinkToPrompt](https://www.linktoprompt.com/en) or [/#tool](/#tool). Product tour: [How it works](/how-it-works). First workflow guide: [Turn a website into an AI prompt](/blog/turn-website-into-ai-prompt).",
       ],
     },

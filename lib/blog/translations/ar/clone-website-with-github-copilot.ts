@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "كيف تستنسخ موقعًا إلكترونيًا باستخدام GitHub Copilot (وضع الوكيل)",
-  "description": "استنسخ موقعًا إلكترونيًا باستخدام وضع وكيل GitHub Copilot في VS Code: الصق عنوان URL في LinkToPrompt، وانسخ المطالبة (+ لقطة شاشة اختيارية)، ثم كرر العملية في Copilot.",
+  "title": "GitHub Copilot: استنسخ موقعًا من عنوان URL",
+  "description": "استنسخ موقعًا باستخدام GitHub Copilot في وضع الوكيل: الصق عنوان URL في LinkToPrompt للحصول على موجه ذكاء اصطناعي + لقطة شاشة كاملة اختيارية، ثم كرّر في VS Code.",
   "readingTime": "12 دقيقة",
   "sections": [
     {
@@ -10,7 +10,7 @@ const translation: BlogPostTranslation = {
       "paragraphs": [
         "**لاستنساخ موقع إلكتروني باستخدام GitHub Copilot (وضع الوكيل)** باستخدام سير عمل من عنوان URL إلى مطالبة: الصق عنوان URL عامًا في [LinkToPrompt](https://www.linktoprompt.com/) (أو [أداة الصفحة الرئيسية](/#tool))، وانسخ المطالبة النصية الجاهزة للذكاء الاصطناعي ولقطة الشاشة الاختيارية للصفحة الكاملة، ثم قدم هذه المخرجات إلى Copilot في **وضع الوكيل** في VS Code وكرر العملية. تترك محادثة “استنسخ هذا الموقع” المجردة الوكيل يخمن التسميات والتخطيط؛ بينما يحافظ الموجز الثابت على تركيزه.",
         "يستجلب LinkToPrompt HTML العام، وينشئ المطالبة النصية باستخدام OpenAI، ويمكنه عرض لقطة شاشة كاملة للصفحة من واجهة برمجة تطبيقات لقطات الشاشة الخاصة به. لا يتم إرسال لقطات الشاشة إلى OpenAI بواسطة LinkToPrompt. لقطة الشاشة اختيارية — إذا فشل الالتقاط، فإن **المطالبة النصية لا تزال تعمل**.",
-        "يركز هذا الدليل على وضع وكيل GitHub Copilot في VS Code. للاستخدام مع إشارات @-ملف Cursor، راجع [مطالبة استنساخ Cursor](/blog/clone-website-with-cursor). لـ Claude Code، راجع [كيفية استنساخ موقع إلكتروني باستخدام Claude Code](/blog/clone-website-with-claude-code). لـ Windsurf أو Replit Agent، راجع [استنساخ موقع إلكتروني باستخدام Windsurf أو Replit Agent](/blog/clone-website-with-windsurf-replit-agent). لـ Gemini / Google AI Studio، راجع [استنساخ موقع إلكتروني باستخدام Gemini](/blog/clone-website-with-gemini). للحصول على هيكل قابل لإعادة الاستخدام، راجع [مطالبة استنساخ تطبيق الويب: قالب نسخ ولصق](/blog/web-app-clone-prompt-template). قائمة التحقق من المواصفات: [هندسة المطالبات لأدوات برمجة الذكاء الاصطناعي](/blog/prompt-engineering-ai-coding-tools). Lovable/Bolt/v0 ← App Router: [Lovable.dev إلى Next.js](/blog/lovable-to-nextjs-prompt). هل تقوم بتحديث موقعك الخاص؟ راجع [إعادة تصميم موقعك الإلكتروني باستخدام الذكاء الاصطناعي](/blog/redesign-website-with-ai-prompt). أساسيات الاستخراج: [تحويل موقع إلكتروني إلى مطالبة ذكاء اصطناعي](/blog/turn-website-into-ai-prompt)."
+        "يركز هذا الدليل على وضع وكيل GitHub Copilot في VS Code. للاستخدام مع إشارات @-ملف Cursor، راجع [مطالبة استنساخ Cursor](/blog/clone-website-with-cursor). لـ Claude Code، راجع [كيفية استنساخ موقع إلكتروني باستخدام Claude Code](/blog/clone-website-with-claude-code). لـ Windsurf أو Replit Agent، راجع [استنساخ موقع إلكتروني باستخدام Windsurf أو Replit Agent](/blog/clone-website-with-windsurf-replit-agent). لـ Gemini / Google AI Studio، راجع [استنساخ موقع إلكتروني باستخدام Gemini](/blog/clone-website-with-gemini). للحصول على هيكل قابل لإعادة الاستخدام، راجع [مطالبة استنساخ تطبيق الويب: قالب نسخ ولصق](/blog/web-app-clone-prompt-template). قائمة التحقق من المواصفات: [هندسة المطالبات لأدوات برمجة الذكاء الاصطناعي](/blog/prompt-engineering-ai-coding-tools). Lovable/Bolt/v0 ← App Router: [Lovable.dev إلى Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new إلى Next.js](/blog/bolt-to-nextjs-prompt). هل تقوم بتحديث موقعك الخاص؟ راجع [إعادة تصميم موقعك الإلكتروني باستخدام الذكاء الاصطناعي](/blog/redesign-website-with-ai-prompt). أساسيات الاستخراج: [تحويل موقع إلكتروني إلى مطالبة ذكاء اصطناعي](/blog/turn-website-into-ai-prompt)."
       ]
     },
     {

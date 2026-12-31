@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "如何使用 GitHub Copilot（代理模式）克隆网站",
-  "description": "在 VS Code 中使用 GitHub Copilot 代理模式克隆网站：将 URL 粘贴到 LinkToPrompt，复制提示词（+可选截图），然后在 Copilot 中迭代。",
+  "title": "GitHub Copilot：从 URL 克隆网站",
+  "description": "用 GitHub Copilot 代理模式克隆网站：将 URL 粘贴到 LinkToPrompt，获取 AI 提示词 + 可选整页截图，然后在 VS Code 中迭代。",
   "readingTime": "12 分钟",
   "sections": [
     {
@@ -10,7 +10,7 @@ const translation: BlogPostTranslation = {
       "paragraphs": [
         "要使用 URL 转提示词工作流**通过 GitHub Copilot（代理模式）克隆网站**：将公共 URL 粘贴到 [LinkToPrompt](https://www.linktoprompt.com/)（或[主页工具](/#tool)），复制生成的 AI 就绪文本提示词和可选的全页截图，然后将这些内容提供给 VS Code 中处于**代理模式**的 Copilot 并进行迭代。一个简单的“克隆此网站”聊天会让代理猜测标签和布局；一个固定的简报能让它保持专注。",
         "LinkToPrompt 获取公共 HTML，使用 OpenAI 构建文本提示词，并能通过其截图 API 显示全页截图。LinkToPrompt **不会**将截图发送给 OpenAI。截图是可选的——如果捕获失败，**文本提示词仍然有效**。",
-        "本指南重点介绍 VS Code 中的 GitHub Copilot 代理模式。对于 Cursor 文件 @-提及，请参阅[Cursor 克隆提示词](/blog/clone-website-with-cursor)。对于 Claude Code，请参阅[如何使用 Claude Code 克隆网站](/blog/clone-website-with-claude-code)。对于 Windsurf 或 Replit Agent，请参阅[使用 Windsurf 或 Replit Agent 克隆网站](/blog/clone-website-with-windsurf-replit-agent)。对于 Gemini / Google AI Studio，请参阅[使用 Gemini 克隆网站](/blog/clone-website-with-gemini)。对于可重用骨架，请参阅[Web 应用克隆提示词：一个复制粘贴模板](/blog/web-app-clone-prompt-template)。规格清单：[AI 编码工具的提示工程](/blog/prompt-engineering-ai-coding-tools)。Lovable/Bolt/v0 → App Router：[Lovable.dev 到 Next.js](/blog/lovable-to-nextjs-prompt)。正在现代化您的网站？请参阅[使用 AI 重新设计您的网站](/blog/redesign-website-with-ai-prompt)。提取基础知识：[将网站转换为 AI 提示词](/blog/turn-website-into-ai-prompt)。"
+        "本指南重点介绍 VS Code 中的 GitHub Copilot 代理模式。对于 Cursor 文件 @-提及，请参阅[Cursor 克隆提示词](/blog/clone-website-with-cursor)。对于 Claude Code，请参阅[如何使用 Claude Code 克隆网站](/blog/clone-website-with-claude-code)。对于 Windsurf 或 Replit Agent，请参阅[使用 Windsurf 或 Replit Agent 克隆网站](/blog/clone-website-with-windsurf-replit-agent)。对于 Gemini / Google AI Studio，请参阅[使用 Gemini 克隆网站](/blog/clone-website-with-gemini)。对于可重用骨架，请参阅[Web 应用克隆提示词：一个复制粘贴模板](/blog/web-app-clone-prompt-template)。规格清单：[AI 编码工具的提示工程](/blog/prompt-engineering-ai-coding-tools)。Lovable/Bolt/v0 → App Router：[Lovable.dev 到 Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new 到 Next.js](/blog/bolt-to-nextjs-prompt)。正在现代化您的网站？请参阅[使用 AI 重新设计您的网站](/blog/redesign-website-with-ai-prompt)。提取基础知识：[将网站转换为 AI 提示词](/blog/turn-website-into-ai-prompt)。"
       ]
     },
     {

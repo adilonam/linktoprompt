@@ -33,8 +33,10 @@ import { post as whatIsLinktoprompt } from "./posts/what-is-linktoprompt";
 import { post as screenshotToCodeVsUrlToPrompt } from "./posts/screenshot-to-code-vs-url-to-prompt";
 import { post as landingPagePromptFromUrl } from "./posts/landing-page-prompt-from-url";
 import { post as cloneWebsiteWithClaudeArtifacts } from "./posts/clone-website-with-claude-artifacts";
+import { post as boltToNextjsPrompt } from "./posts/bolt-to-nextjs-prompt";
 
 const posts: BlogPost[] = [
+  boltToNextjsPrompt,
   cloneWebsiteWithClaudeArtifacts,
   landingPagePromptFromUrl,
   screenshotToCodeVsUrlToPrompt,

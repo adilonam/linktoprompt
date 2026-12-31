@@ -6,7 +6,7 @@ export const post: BlogPost = {
   description:
     "HTML to Next.js conversion prompt from any public URL: App Router brief (layout.tsx, page.tsx, Server vs Client) plus optional full-page screenshot. Free.",
   publishedAt: "2026-12-26",
-  updatedAt: "2026-12-30",
+  updatedAt: "2026-12-31",
   keywords: [
     "HTML to Next.js conversion prompt",
     "html to next.js conversion",
@@ -29,7 +29,7 @@ export const post: BlogPost = {
         "TL;DR: what is an HTML to Next.js conversion prompt from a URL?",
       paragraphs: [
         "**TL;DR —** An **HTML to Next.js conversion prompt** turns a public page’s extracted HTML signals into a Next.js App Router rebuild brief—`app/layout.tsx`, `app/page.tsx`, Server vs Client Components, Metadata API, Tailwind tokens—plus an optional full-page screenshot. Paste the URL at [LinkToPrompt](https://www.linktoprompt.com/en) (or [/#tool](/#tool)), choose **Rebuild this web app** and/or **Copy the design**, generate, then ask Cursor, v0, Claude Code, Lovable, Bolt, or GitHub Copilot for the App Router scaffold. Free, no login. If the screenshot is unavailable, the **text prompt still works**.",
-        "Migrating a **Lovable/Bolt/v0 preview** into App Router is a different guide: [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt). Generic React + Tailwind without App Router conventions: [URL to React & Tailwind prompt](/blog/url-to-tailwind-react-prompt). shadcn-first mapping: [URL to shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt).",
+        "Migrating a **Lovable/Bolt/v0 preview** into App Router is a different guide: [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new to Next.js](/blog/bolt-to-nextjs-prompt). Generic React + Tailwind without App Router conventions: [URL to React & Tailwind prompt](/blog/url-to-tailwind-react-prompt). shadcn-first mapping: [URL to shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt).",
       ],
     },
     {
@@ -124,7 +124,7 @@ export const post: BlogPost = {
     {
       heading: "Which related workflows pair with this conversion prompt?",
       paragraphs: [
-        "Start at [LinkToPrompt](https://www.linktoprompt.com/en) or [/#tool](/#tool). Product tour: [How it works](/how-it-works). Lovable preview → App Router: [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). Landing builders: [Landing page prompt from a URL](/blog/landing-page-prompt-from-url). Cursor: [Clone with Cursor](/blog/clone-website-with-cursor). More on the [Blog](/blog).",
+        "Start at [LinkToPrompt](https://www.linktoprompt.com/en) or [/#tool](/#tool). Product tour: [How it works](/how-it-works). Builder preview → App Router: [Lovable to Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new to Next.js](/blog/bolt-to-nextjs-prompt). Landing builders: [Landing page prompt from a URL](/blog/landing-page-prompt-from-url). Cursor: [Clone with Cursor](/blog/clone-website-with-cursor). More on the [Blog](/blog).",
       ],
     },
   ],

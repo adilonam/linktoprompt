@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "¿Qué es LinkToPrompt? Herramienta gratuita de enlace a prompt",
-  "description": "LinkToPrompt (enlace a prompt)—a menudo buscado como “enlaza mi prompt” o LinkMyPrompt—convierte cualquier URL pública en un prompt de IA + captura de pantalla de página completa opcional. Gratis.",
+  "title": "Generador enlace a prompt: ¿qué es LinkToPrompt?",
+  "description": "Generador enlace a prompt (LinkToPrompt): pega cualquier URL pública para un prompt de texto listo para IA + captura de página completa opcional. Gratis, sin inicio de sesión.",
   "readingTime": "9 min",
   "sections": [
     {
