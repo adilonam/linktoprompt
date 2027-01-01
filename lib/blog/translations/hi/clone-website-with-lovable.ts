@@ -69,7 +69,7 @@ const translation: BlogPostTranslation = {
       paragraphs: [
         "LinkToPrompt केवल **सार्वजनिक HTML** पढ़ता है। auth-गेटेड पेज, पेवॉल और localhost URL स्कोप से बाहर। JS-भारी SPA पतला निकल सकता है क्योंकि पेज JS पूरी तरह नहीं चलता—स्थिर मार्केटिंग या docs URL चुनें, या Lovable में पेस्ट से पहले गायब क्षेत्र मैन्युअल जोड़ें।",
         "वैकल्पिक स्क्रीनशॉट स्पेसिंग और दृश्य वजन को स्थिर करता है; प्रॉम्प्ट जनरेशन के लिए कभी जरूरी नहीं, और LinkToPrompt स्क्रीनशॉट OpenAI को नहीं भेजता। शिप करने से पहले तृतीय-पक्ष लोगो और विशिष्ट ब्रांडिंग हमेशा बदलें।",
-        "पूर्ण ऐप/शॉप शेल के लिए बिल्डर तुलना? [Website to Lovable, Bolt & v0 prompt](/blog/website-to-lovable-bolt-v0-prompt)। समर्पित v0 रास्ता? [v0 से वेबसाइट क्लोन](/blog/clone-website-with-v0)। [होमपेज टूल](/#tool) से फिर शुरू करें या [ब्लॉग](/blog) ब्राउज़ करें।",
+        "पूर्ण ऐप/शॉप शेल के लिए बिल्डर तुलना? [Website to Lovable, Bolt & v0 prompt](/blog/website-to-lovable-bolt-v0-prompt)। Base44 पसंद? [Base44 के साथ वेबसाइट क्लोन करें](/blog/clone-website-with-base44)। समर्पित v0 रास्ता? [v0 से वेबसाइट क्लोन](/blog/clone-website-with-v0)। [होमपेज टूल](/#tool) से फिर शुरू करें या [ब्लॉग](/blog) ब्राउज़ करें।",
       ],
     },
   ],

@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Website naar Lovable, Bolt, of v0 Prompt (+ Screenshot)",
-  "description": "Plak een openbare URL voor een Lovable, Bolt.new, of v0 herbouwprompt plus optionele volledige paginascreenshot – klaar om in een van de drie builders te plakken.",
+  "title": "Website naar Lovable, Bolt of v0 Prompt (+ Screenshot)",
+  "description": "Zet elke openbare website-URL om in een Lovable-, Bolt.new- of v0-herbouwprompt plus optionele volledige pagina-screenshot—plak in de builder. Gratis, geen login.",
   "readingTime": "11 min",
   "sections": [
     {
@@ -84,7 +84,7 @@ const translation: BlogPostTranslation = {
     {
       "heading": "Gerelateerde workflows",
       "paragraphs": [
-        "Specifieke builder-paden: [Kloon een website met Bolt.new](/blog/clone-website-with-bolt), [Kloon een website met Lovable](/blog/clone-website-with-lovable), [Kloon een website met v0](/blog/clone-website-with-v0). Een storefront of productraster bouwen? Zie [Herbouw een online winkel met Bolt of Lovable](/blog/rebuild-online-store-bolt-lovable). Bouwen in een lokale agent in plaats daarvan? Zie [Hoe een website te klonen met Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf of Replit Agent](/blog/clone-website-with-windsurf-replit-agent), of [Gemini / Google AI Studio](/blog/clone-website-with-gemini). Een Lovable/Bolt/v0 app exporteren naar Next.js App Router? Zie [Lovable.dev naar Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt).",
+        "Specifieke builder-paden: [Kloon een website met Bolt.new](/blog/clone-website-with-bolt), [Kloon een website met Lovable](/blog/clone-website-with-lovable), [Kloon een website met v0](/blog/clone-website-with-v0), [Kloon een website met Base44](/blog/clone-website-with-base44). Een storefront of productraster bouwen? Zie [Herbouw een online winkel met Bolt of Lovable](/blog/rebuild-online-store-bolt-lovable). Bouwen in een lokale agent in plaats daarvan? Zie [Hoe een website te klonen met Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf of Replit Agent](/blog/clone-website-with-windsurf-replit-agent), of [Gemini / Google AI Studio](/blog/clone-website-with-gemini). Een Lovable/Bolt/v0 app exporteren naar Next.js App Router? Zie [Lovable.dev naar Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt).",
         "Figma / wireframe pad: [Website URL naar Figma prompt](/blog/website-to-figma-prompt). Multi-tool UI kloon: [Kopieer elke UI met AI](/blog/clone-web-app-ui-with-ai). Herbruikbaar skelet: [Web-app kloon prompt sjabloon](/blog/web-app-clone-prompt-template). Spec checklist: [Prompt engineering voor AI-coderingstools](/blog/prompt-engineering-ai-coding-tools). Gratis captures: [Volledige paginascreenshot van website](/blog/full-page-website-screenshot-free). Blader door de [Blog](/blog)."
       ]
     }

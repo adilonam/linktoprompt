@@ -3,7 +3,7 @@ import type { BlogPostTranslation } from "../types";
 const translation: BlogPostTranslation = {
   "title": "HTML से Next.js रूपांतरण प्रॉम्प्ट (किसी भी URL से)",
   "description": "किसी भी सार्वजनिक URL से HTML से Next.js रूपांतरण प्रॉम्प्ट: App Router ब्रीफ (layout.tsx, page.tsx, Server vs Client) और वैकल्पिक पूर्ण-पृष्ठ स्क्रीनशॉट। मुफ़्त।",
-  "readingTime": "11 मिनट",
+  "readingTime": "13 मिनट",
   "sections": [
     {
       "heading": "TL;DR: URL से HTML से Next.js रूपांतरण प्रॉम्प्ट क्या है?",
@@ -38,6 +38,34 @@ const translation: BlogPostTranslation = {
         "डिफ़ॉल्ट Server Components; इंटरैक्टिविटी के लिए ही Client Components",
         "जमे ब्रीफ से शीर्षक/विवरण के लिए Metadata API",
         "पहले पास में सिर्फ mock डेटा; auth या लाइव API नहीं"
+      ]
+    },
+    {
+      "heading": "HTML से Next.js रूपांतरण प्रॉम्प्ट (कॉपी-पेस्ट टेम्पलेट)",
+      "paragraphs": [
+        "LinkToPrompt एक्सपोर्ट साफ़ करने के बाद इसे पुन: उपयोग योग्य **HTML से Next.js रूपांतरण प्रॉम्प्ट** के रूप में इस्तेमाल करें। ब्लॉक Cursor, Claude Code, GitHub Copilot, v0, Lovable या Bolt में पेस्ट करें, फिर टूल छवियाँ स्वीकार करे तो वैकल्पिक पूर्ण-पृष्ठ स्क्रीनशॉट जोड़ें।",
+        "**Goal** — रेफरेंस स्क्रीन को mock डेटा के साथ Next.js App Router डेमो में बदलें। रेफरेंस स्पेक से सेक्शन क्रम और प्राथमिक CTA लेबल मिलाएँ। कीमत, प्रशंसापत्र, रेटिंग, मेट्रिक या पुरस्कार न गढ़ें।",
+        "**Reference spec** — यहाँ साफ़ LinkToPrompt Rebuild (और वैकल्पिक Design) markdown पेस्ट करें। लेबल, पदानुक्रम और CTA क्रियाओं के लिए इसे मानक मानें।",
+        "**Visual reference** — पूर्ण-पृष्ठ स्क्रीनशॉट जुड़ी हो तो केवल spacing, संरेखण और दृश्य भार के लिए। OCR अनुमान से टकराएँ तो markdown की टेक्स्ट स्ट्रिंग प्राथमिक रखें।",
+        "**Stack** — Next.js App Router, TypeScript, Tailwind CSS। फ़ॉन्ट, ग्लोबल CSS और साझा chrome के लिए रूट `app/layout.tsx`। इस स्क्रीन के लिए `app/page.tsx`। डिफ़ॉल्ट Server Components; मेनू, फ़ॉर्म, डायलॉग या अन्य इंटरैक्टिविटी के लिए ही `'use client'`। छवियों के लिए `next/image` और आंतरिक नेविगेशन के लिए `next/link`। Design-मोड रंग/टाइप/spacing भूमिकाओं को Tailwind उपयोगिताओं या थीम टोकन में मैप करें।",
+        "**Metadata** — `export const metadata` (या `generateMetadata`) जोड़ें ताकि शीर्षक/विवरण जमे ब्रीफ से मेल खाएँ। प्रॉम्प्ट में न हो तो SEO दावे न गढ़ें।",
+        "**Non-goals** — कोई प्रमाणीकरण नहीं, कोई लाइव API नहीं, कोई भुगतान नहीं, UI में तृतीय-पक्ष लोगो या ट्रेडमार्क शब्द चिह्न कॉपी नहीं।",
+        "**Process** — (1) फ़ाइलें और कंपोनेंट रूपरेखा, (2) `layout.tsx` / `page.tsx` संरचना और कॉपी लागू करें, (3) `next/link` + `next/image` जोड़ें, (4) मौजूद हो तो स्क्रीनशॉट से spacing मिलाएँ, (5) रुकें और स्वीकृति सूची के मुकाबले विसंगतियाँ सारांशित करें।",
+        "**Acceptance checklist** — प्राथमिक नेव लेबल स्पेक से मेल; हीरो H1 और प्राथमिक CTA स्पेक से मेल; सेक्शन संख्या और क्रम मेल; जरूरत हो तभी Client द्वीपों के साथ डिफ़ॉल्ट Server Components; कोई गढ़ा आँकड़ा या प्रशंसापत्र नहीं; केवल अपना ब्रांडिंग।"
+      ],
+      "bullets": [
+        "फ़ाइलों के लिए पूछने से पहले Reference spec के अंत में LinkToPrompt markdown पेस्ट करें",
+        "स्टैक हेडर में `app/layout.tsx`, `app/page.tsx`, `next/image`, `next/link` नाम दें",
+        "पहले संरचना, फिर दृश्य पॉलिश",
+        "पहले रूपांतरण पास के लिए एक सार्वजनिक URL / एक स्क्रीन"
+      ]
+    },
+    {
+      "heading": "तीन छोटे चरणों में रूपांतरण कैसे चलाएँ?",
+      "paragraphs": [
+        "**1. पेज जमाएँ।** [LinkToPrompt](https://www.linktoprompt.com/en) में सार्वजनिक URL से Rebuild (+ वैकल्पिक Design) एक्सपोर्ट जनरेट करें, प्रोडक्ट नाम संपादित करें, उपलब्ध हो तो स्क्रीनशॉट डाउनलोड करें।",
+        "**2. टेम्पलेट पेस्ट करें।** ऊपर का कॉपी-पेस्ट ब्लॉक अपने कोडिंग टूल में रखें, Reference spec के अंत में साफ़ markdown डालें, और टूल छवियाँ स्वीकार करे तो स्क्रीनशॉट जोड़ें।",
+        "**3. स्वीकृति जाँचें।** किसी पॉलिश पास से पहले नेव लेबल, H1, CTA क्रिया और सेक्शन क्रम प्रॉम्प्ट के मुकाबले पुष्टि करें। [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools) से स्टॉप शर्तें बढ़ाएँ।"
       ]
     },
     {
@@ -136,6 +164,18 @@ const translation: BlogPostTranslation = {
     {
       "question": "क्या मैं संदर्भ साइट के ब्रांडिंग के साथ रीबिल्ट UI शिप कर सकता हूँ?",
       "answer": "नहीं। संरचना और पदानुक्रम के लिए अपने प्रोजेक्ट या सीखने में इस वर्कफ़्लो का उपयोग करें। अनुमति के बिना लोगो, ट्रेडमार्क और विशिष्ट ब्रांड एसेट बदलें।"
+    },
+    {
+      "question": "HTML से Next.js रूपांतरण प्रॉम्प्ट में क्या शामिल होना चाहिए?",
+      "answer": "स्पष्ट App Router स्टैक हेडर (layout.tsx, page.tsx, Server बनाम Client Components, Metadata API), next/image और next/link अपेक्षाएँ, Tailwind या थीम-टोकन मैपिंग, गैर-लक्ष्य (कोई auth/लाइव API नहीं), साफ़ LinkToPrompt रेफरेंस markdown, और उस ब्रीफ की लेबल से जुड़ी स्वीकृति चेकलिस्ट।"
+    },
+    {
+      "question": "क्या पहले रूपांतरण पास में next/image और next/link इस्तेमाल करूँ?",
+      "answer": "हाँ जब कोडिंग टूल वास्तविक App Router स्कैफ़ोल्ड जनरेट कर रहा हो। bitmap एसेट के लिए next/image और आंतरिक रूट के लिए next/link मांगें ताकि पहला पास कच्चे img/a टैग की बजाय Next.js कन्वेंशन अपनाए—जब तक जानबूझकर केवल स्थिर HTML प्रोटोटाइप नहीं कर रहे।"
+    },
+    {
+      "question": "कॉपी-पेस्ट टेम्पलेट सिर्फ Cursor में URL पेस्ट करने से कैसे अलग है?",
+      "answer": "नंगा URL मॉडल को रूट और कॉपी गढ़ने देता है। टेम्पलेट LinkToPrompt से सार्वजनिक HTML लेबल जमाता है, App Router फ़ाइलें नाम देता है, और स्वीकृति चेक सेट करता है ताकि एजेंट बहु-पृष्ठ ऐप अनुमान लगाने की बजाय एक स्क्रीन रीबिल्ड करे।"
     }
   ]
 };

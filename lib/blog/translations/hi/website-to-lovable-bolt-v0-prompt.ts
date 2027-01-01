@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "वेबसाइट से Lovable, Bolt, या v0 प्रॉम्प्ट (+ स्क्रीनशॉट)",
-  "description": "Lovable, Bolt.new, या v0 रीबिल्ड प्रॉम्प्ट के साथ एक सार्वजनिक URL पेस्ट करें और वैकल्पिक पूर्ण-पृष्ठ स्क्रीनशॉट भी—जो तीनों बिल्डरों में से किसी में भी पेस्ट करने के लिए तैयार हो।",
+  "title": "वेबसाइट से Lovable, Bolt या v0 प्रॉम्प्ट (+ स्क्रीनशॉट)",
+  "description": "किसी भी सार्वजनिक वेबसाइट URL को Lovable, Bolt.new या v0 रीबिल्ड प्रॉम्प्ट और वैकल्पिक पूर्ण-पृष्ठ स्क्रीनशॉट में बदलें—बिल्डर में पेस्ट करें। मुफ़्त, लॉगिन नहीं।",
   "readingTime": "11 मिनट",
   "sections": [
     {
@@ -84,7 +84,7 @@ const translation: BlogPostTranslation = {
     {
       "heading": "संबंधित वर्कफ़्लो",
       "paragraphs": [
-        "समर्पित बिल्डर पाथ: [Bolt.new के साथ एक वेबसाइट क्लोन करें](/blog/clone-website-with-bolt), [Lovable के साथ एक वेबसाइट क्लोन करें](/blog/clone-website-with-lovable), [v0 के साथ एक वेबसाइट क्लोन करें](/blog/clone-website-with-v0)। एक स्टोरफ्रंट या उत्पाद ग्रिड बना रहे हैं? [Bolt या Lovable के साथ एक ऑनलाइन स्टोर का पुनर्निर्माण करें](/blog/rebuild-online-store-bolt-lovable) देखें। इसके बजाय एक स्थानीय एजेंट में निर्माण कर रहे हैं? [Cursor के साथ एक वेबसाइट कैसे क्लोन करें](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf या Replit Agent](/blog/clone-website-with-windsurf-replit-agent), या [Gemini / Google AI Studio](/blog/clone-website-with-gemini) देखें। एक Lovable/Bolt/v0 ऐप को Next.js App Router में एक्सपोर्ट कर रहे हैं? [Lovable.dev से Next.js: AI प्रॉम्प्ट वर्कफ़्लो](/blog/lovable-to-nextjs-prompt) देखें।",
+        "समर्पित बिल्डर पाथ: [Bolt.new के साथ एक वेबसाइट क्लोन करें](/blog/clone-website-with-bolt), [Lovable के साथ एक वेबसाइट क्लोन करें](/blog/clone-website-with-lovable), [v0 के साथ एक वेबसाइट क्लोन करें](/blog/clone-website-with-v0), [Base44 के साथ वेबसाइट क्लोन करें](/blog/clone-website-with-base44)। एक स्टोरफ्रंट या उत्पाद ग्रिड बना रहे हैं? [Bolt या Lovable के साथ एक ऑनलाइन स्टोर का पुनर्निर्माण करें](/blog/rebuild-online-store-bolt-lovable) देखें। इसके बजाय एक स्थानीय एजेंट में निर्माण कर रहे हैं? [Cursor के साथ एक वेबसाइट कैसे क्लोन करें](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf या Replit Agent](/blog/clone-website-with-windsurf-replit-agent), या [Gemini / Google AI Studio](/blog/clone-website-with-gemini) देखें। एक Lovable/Bolt/v0 ऐप को Next.js App Router में एक्सपोर्ट कर रहे हैं? [Lovable.dev से Next.js: AI प्रॉम्प्ट वर्कफ़्लो](/blog/lovable-to-nextjs-prompt) देखें।",
         "Figma / वायरफ्रेम पाथ: [वेबसाइट URL से Figma प्रॉम्प्ट](/blog/website-to-figma-prompt)। मल्टी-टूल UI क्लोन: [AI के साथ कोई भी UI कॉपी करें](/blog/clone-web-app-ui-with-ai)। पुन: प्रयोज्य कंकाल: [वेब ऐप क्लोन प्रॉम्प्ट टेम्पलेट](/blog/web-app-clone-prompt-template)। विशिष्ट चेकलिस्ट: [AI कोडिंग टूल के लिए प्रॉम्प्ट इंजीनियरिंग](/blog/prompt-engineering-ai-coding-tools)। मुफ्त कैप्चर: [पूर्ण-पृष्ठ वेबसाइट स्क्रीनशॉट](/blog/full-page-website-screenshot-free)। [ब्लॉग](/blog) ब्राउज़ करें।"
       ]
     }

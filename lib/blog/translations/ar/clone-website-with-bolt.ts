@@ -64,7 +64,7 @@ const translation: BlogPostTranslation = {
       "paragraphs": [
         "LinkToPrompt يقرأ **HTML عامًا فقط**. صفحات محمية بـ auth وحواجز الدفع وروابط localhost خارج النطاق. SPAs ثقيلة بـ JavaScript قد تُستخرج بشكل رقيق لأن JS الصفحة لا يُنفَّذ بالكامل—فضّل رابط تسويق أو وثائق أو متجر عام ثابت، أو أضف المناطق الناقصة يدويًا قبل اللصق في Bolt.",
         "اللقطة الاختيارية تثبت التباعد والوزن البصري؛ ليست مطلوبة أبدًا لتوليد المطالبة، وLinkToPrompt لا يرسل اللقطات إلى OpenAI. استبدل دائمًا شعارات الغير والعلامة المميزة قبل الإطلاق.",
-        "مقارنة المنشئين لهياكل تطبيق/متجر كاملة؟ [موقع إلى مطالبة Lovable وBolt وv0](/blog/website-to-lovable-bolt-v0-prompt). تفضّل Lovable أو v0؟ راجع [استنساخ مع Lovable](/blog/clone-website-with-lovable) أو [استنساخ مع v0](/blog/clone-website-with-v0). ابدأ من [أداة الصفحة الرئيسية](/#tool) أو [المدونة](/blog)."
+        "مقارنة المنشئين لهياكل تطبيق/متجر كاملة؟ [موقع إلى مطالبة Lovable وBolt وv0](/blog/website-to-lovable-bolt-v0-prompt). تفضّل Base44؟ راجع [استنساخ موقع مع Base44](/blog/clone-website-with-base44). تفضّل Lovable أو v0؟ راجع [استنساخ مع Lovable](/blog/clone-website-with-lovable) أو [استنساخ مع v0](/blog/clone-website-with-v0). ابدأ من [أداة الصفحة الرئيسية](/#tool) أو [المدونة](/blog)."
       ]
     }
   ],

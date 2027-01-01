@@ -3,7 +3,7 @@ import type { BlogPostTranslation } from "../types";
 const translation: BlogPostTranslation = {
   "title": "HTML-naar-Next.js-conversieprompt (van elke URL)",
   "description": "HTML-naar-Next.js-conversieprompt van elke openbare URL: App Router-brief (layout.tsx, page.tsx, Server vs Client) plus optionele full-page screenshot. Gratis.",
-  "readingTime": "11 min",
+  "readingTime": "13 min",
   "sections": [
     {
       "heading": "TL;DR: wat is een HTML-naar-Next.js-conversieprompt vanaf een URL?",
@@ -38,6 +38,34 @@ const translation: BlogPostTranslation = {
         "Server Components standaard; Client Components alleen voor interactiviteit",
         "Metadata API voor titel/beschrijving uit de bevroren brief",
         "Alleen mockdata; geen auth of live API’s in de eerste pass"
+      ]
+    },
+    {
+      "heading": "HTML-naar-Next.js-conversieprompt (kopieer-plaksjabloon)",
+      "paragraphs": [
+        "Gebruik dit als herbruikbare **HTML-naar-Next.js-conversieprompt** nadat je de LinkToPrompt-export hebt opgeschoond. Plak het blok in Cursor, Claude Code, GitHub Copilot, v0, Lovable of Bolt, en voeg de optionele volledige pagina-screenshot toe wanneer de tool afbeeldingen accepteert.",
+        "**Doel** — Zet het referentiescherm om in een Next.js App Router-demo met mockdata. Volg sectievolgorde en primaire CTA-labels uit de referentiespecificatie. Verzin geen prijzen, testimonials, ratings, metrics of awards.",
+        "**Referentiespecificatie** — Plak hier de opgeschoonde LinkToPrompt Rebuild- (en optionele Design-) markdown. Behandel die als normatief voor labels, hiërarchie en CTA-werkwoorden.",
+        "**Visuele referentie** — Als een volledige pagina-screenshot is bijgevoegd, gebruik die alleen voor spacing, uitlijning en visueel gewicht. Verkies tekststrings uit de markdown wanneer ze niet overeenkomen met OCR-gissingen.",
+        "**Stack** — Next.js App Router, TypeScript, Tailwind CSS. Root `app/layout.tsx` voor fonts, globale CSS en gedeelde chrome. `app/page.tsx` voor dit scherm. Standaard Server Components; `'use client'` alleen voor menu’s, formulieren, dialogen of andere interactiviteit. Gebruik `next/image` voor afbeeldingen en `next/link` voor interne navigatie. Map Design-modus kleur/type/spacing-rollen naar Tailwind-utilities of themetokens.",
+        "**Metadata** — Voeg `export const metadata` (of `generateMetadata`) toe zodat titel/beschrijving overeenkomen met de bevroren briefing. Verzin geen SEO-claims die niet in de prompt staan.",
+        "**Niet-doelen** — Geen authenticatie, geen live API’s, geen betalingen, geen logo’s van derden of gedeponeerde woordmerken in de UI kopiëren.",
+        "**Proces** — (1) Bestanden en componenten schetsen, (2) `layout.tsx` / `page.tsx`-structuur en copy implementeren, (3) `next/link` + `next/image` aansluiten, (4) spacing afstemmen op de screenshot indien aanwezig, (5) stoppen en mismatches tegen de acceptatielijst samenvatten.",
+        "**Acceptatiechecklist** — Primaire nav-labels komen overeen met de spec; hero H1 en primaire CTA komen overeen met de spec; aantal en volgorde van secties komen overeen; Server Components standaard met Client-eilanden alleen waar nodig; geen verzonnen stats of testimonials; alleen eigen branding."
+      ],
+      "bullets": [
+        "Plak LinkToPrompt-markdown onder Referentiespecificatie vóór je om bestanden vraagt",
+        "Noem `app/layout.tsx`, `app/page.tsx`, `next/image` en `next/link` in de stackheader",
+        "Structuur eerst, visuele polish tweede",
+        "Eén openbare URL / één scherm per eerste conversiepass"
+      ]
+    },
+    {
+      "heading": "Hoe voer je de conversie uit in drie korte stappen?",
+      "paragraphs": [
+        "**1. Bevries de pagina.** Genereer een Rebuild- (+ optionele Design-) export van een openbare URL in [LinkToPrompt](https://www.linktoprompt.com/en), corrigeer productnamen en download de screenshot indien beschikbaar.",
+        "**2. Plak het sjabloon.** Zet het kopieer-plakblok hierboven in je codingtool, voeg de opgeschoonde markdown in onder Referentiespecificatie en voeg de screenshot toe wanneer de tool afbeeldingen accepteert.",
+        "**3. Controleer acceptatie.** Bevestig nav-labels, H1, CTA-werkwoorden en sectievolgorde tegen de prompt vóór een polish-pass. Breid stopcondities uit met [Prompt engineering voor AI-codingtools](/blog/prompt-engineering-ai-coding-tools)."
       ]
     },
     {
@@ -136,6 +164,18 @@ const translation: BlogPostTranslation = {
     {
       "question": "Kan ik de herbouwde UI met branding van de referentiesite uitrollen?",
       "answer": "Nee. Gebruik de workflow voor structuur en hiërarchie voor je eigen project of om te leren. Vervang logo’s, handelsmerken en onderscheidende merkassets tenzij je toestemming hebt."
+    },
+    {
+      "question": "Wat moet een HTML-naar-Next.js-conversieprompt bevatten?",
+      "answer": "Een duidelijke App Router-stackheader (layout.tsx, page.tsx, Server vs Client Components, Metadata API), verwachtingen voor next/image en next/link, Tailwind- of themetoken-mapping, niet-doelen (geen auth/live API’s), de opgeschoonde LinkToPrompt-referentiemarkdown, en een acceptatiechecklist gekoppeld aan labels in die briefing."
+    },
+    {
+      "question": "Moet ik next/image en next/link gebruiken in de eerste conversiepass?",
+      "answer": "Ja wanneer de codingtool een echt App Router-skelet genereert. Vraag om next/image voor bitmap-assets en next/link voor interne routes zodat de eerste pass Next.js-conventies volgt in plaats van kale img/a-tags—tenzij je bewust alleen statische HTML prototypt."
+    },
+    {
+      "question": "Hoe verschilt het kopieer-plaksjabloon van alleen een URL in Cursor plakken?",
+      "answer": "Een kale URL laat het model routes en copy verzinnen. Het sjabloon bevriest openbare-HTML-labels uit LinkToPrompt, noemt App Router-bestanden en zet acceptatiechecks zodat de agent één scherm herbouwt in plaats van een meerpagina-app te gokken."
     }
   ]
 };

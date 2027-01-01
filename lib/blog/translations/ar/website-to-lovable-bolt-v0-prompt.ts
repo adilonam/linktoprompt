@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "موقع ويب إلى Lovable أو Bolt أو v0 Prompt (+ لقطة شاشة)",
-  "description": "الصق عنوان URL عام للحصول على موجه إعادة بناء Lovable أو Bolt.new أو v0 بالإضافة إلى لقطة شاشة كاملة الصفحة - جاهز للصق في أي من الثلاثة منشئين.",
+  "title": "موقع إلى Lovable أو Bolt أو v0 Prompt (+ لقطة شاشة)",
+  "description": "حوّل أي رابط موقع عام إلى موجّه إعادة بناء Lovable أو Bolt.new أو v0 مع لقطة شاشة كاملة اختيارية—الصق في المنشئ. مجانًا، دون تسجيل دخول.",
   "readingTime": "11 دقيقة",
   "sections": [
     {
@@ -84,7 +84,7 @@ const translation: BlogPostTranslation = {
     {
       "heading": "سير العمل ذات الصلة",
       "paragraphs": [
-        "مسارات منشئ مخصصة: [استنساخ موقع ويب باستخدام Bolt.new](/blog/clone-website-with-bolt)، [استنساخ موقع ويب باستخدام Lovable](/blog/clone-website-with-lovable)، [استنساخ موقع ويب باستخدام v0](/blog/clone-website-with-v0). هل تبني واجهة متجر أو شبكة منتجات؟ انظر [إعادة بناء متجر عبر الإنترنت باستخدام Bolt أو Lovable](/blog/rebuild-online-store-bolt-lovable). هل تبني في وكيل محلي بدلاً من ذلك؟ انظر [كيفية استنساخ موقع ويب باستخدام Cursor](/blog/clone-website-with-cursor)، [GitHub Copilot](/blog/clone-website-with-github-copilot)، [Claude Code](/blog/clone-website-with-claude-code)، [Windsurf أو Replit Agent](/blog/clone-website-with-windsurf-replit-agent)، أو [Gemini / Google AI Studio](/blog/clone-website-with-gemini). هل تقوم بتصدير تطبيق Lovable/Bolt/v0 إلى Next.js App Router؟ انظر [Lovable.dev إلى Next.js: سير عمل موجه الذكاء الاصطناعي](/blog/lovable-to-nextjs-prompt).",
+        "مسارات منشئ مخصصة: [استنساخ موقع ويب باستخدام Bolt.new](/blog/clone-website-with-bolt)، [استنساخ موقع ويب باستخدام Lovable](/blog/clone-website-with-lovable)، [استنساخ موقع ويب باستخدام v0](/blog/clone-website-with-v0)، [استنساخ موقع مع Base44](/blog/clone-website-with-base44). هل تبني واجهة متجر أو شبكة منتجات؟ انظر [إعادة بناء متجر عبر الإنترنت باستخدام Bolt أو Lovable](/blog/rebuild-online-store-bolt-lovable). هل تبني في وكيل محلي بدلاً من ذلك؟ انظر [كيفية استنساخ موقع ويب باستخدام Cursor](/blog/clone-website-with-cursor)، [GitHub Copilot](/blog/clone-website-with-github-copilot)، [Claude Code](/blog/clone-website-with-claude-code)، [Windsurf أو Replit Agent](/blog/clone-website-with-windsurf-replit-agent)، أو [Gemini / Google AI Studio](/blog/clone-website-with-gemini). هل تقوم بتصدير تطبيق Lovable/Bolt/v0 إلى Next.js App Router؟ انظر [Lovable.dev إلى Next.js: سير عمل موجه الذكاء الاصطناعي](/blog/lovable-to-nextjs-prompt).",
         "مسار Figma / الإطار: [عنوان URL للموقع إلى موجه Figma](/blog/website-to-figma-prompt). استنساخ واجهة متعددة الأدوات: [نسخ أي واجهة مستخدم باستخدام الذكاء الاصطناعي](/blog/clone-web-app-ui-with-ai). هيكل قابل لإعادة الاستخدام: [قالب موجه استنساخ تطبيق الويب](/blog/web-app-clone-prompt-template). قائمة مراجعة المواصفات: [هندسة الموجه لأدوات البرمجة بالذكاء الاصطناعي](/blog/prompt-engineering-ai-coding-tools). لقطات مجانية: [لقطة شاشة كاملة للموقع](/blog/full-page-website-screenshot-free). تصفح [المدونة](/blog)."
       ]
     }
