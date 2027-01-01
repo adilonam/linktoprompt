@@ -3,7 +3,7 @@ import type { BlogPostTranslation } from "../types";
 const translation: BlogPostTranslation = {
   "title": "Prompt de conversión de HTML a Next.js (desde cualquier URL)",
   "description": "Prompt de conversión de HTML a Next.js desde cualquier URL pública: briefing de App Router (layout.tsx, page.tsx, Server vs Client) más captura de pantalla completa opcional. Gratis.",
-  "readingTime": "11 min",
+  "readingTime": "13 min",
   "sections": [
     {
       "heading": "TL;DR: ¿qué es un aviso de conversión de HTML a Next.js desde una URL?",
@@ -38,6 +38,34 @@ const translation: BlogPostTranslation = {
         "Componentes del Servidor por defecto; Componentes del Cliente solo para interactividad",
         "Metadata API para título/descripción del breve congelado",
         "Datos simulados solamente; sin autenticación ni APIs en vivo en el primer pase"
+      ]
+    },
+    {
+      "heading": "Prompt de conversión de HTML a Next.js (plantilla para copiar y pegar)",
+      "paragraphs": [
+        "Usa esto como **prompt de conversión de HTML a Next.js** reutilizable después de limpiar la exportación de LinkToPrompt. Pega el bloque en Cursor, Claude Code, GitHub Copilot, v0, Lovable o Bolt, y adjunta la captura de pantalla de página completa opcional cuando la herramienta acepte imágenes.",
+        "**Goal** — Convertir la pantalla de referencia en una demo de Next.js App Router con datos simulados. Coincidir con el orden de secciones y las etiquetas de CTA principales de la especificación de referencia. No inventar precios, testimonios, valoraciones, métricas ni premios.",
+        "**Reference spec** — Pega aquí el markdown limpio de Rebuild (y opcionalmente Design) de LinkToPrompt. Trátalo como normativo para etiquetas, jerarquía y verbos de CTA.",
+        "**Visual reference** — Si se adjunta una captura de pantalla de página completa, úsala solo para espaciado, alineación y peso visual. Prefiere las cadenas de texto del markdown cuando discrepen de suposiciones OCR.",
+        "**Stack** — Next.js App Router, TypeScript, Tailwind CSS. `app/layout.tsx` raíz para fuentes, CSS global y chrome compartido. `app/page.tsx` para esta pantalla. Prefiere Componentes del Servidor por defecto; añade `'use client'` solo para menús, formularios, diálogos u otra interactividad. Usa `next/image` para imágenes y `next/link` para navegación interna. Mapea roles de color/tipo/espaciado del modo Design a utilidades de Tailwind o tokens de tema.",
+        "**Metadata** — Añade `export const metadata` (o `generateMetadata`) para que título/descripción coincidan con el brief congelado. No inventes claims SEO que no estén en el prompt.",
+        "**Non-goals** — Sin autenticación, sin APIs en vivo, sin pagos, sin copiar logotipos de terceros ni marcas registradas en la UI.",
+        "**Process** — (1) Esquematizar archivos y componentes, (2) implementar estructura y copy de `layout.tsx` / `page.tsx`, (3) conectar `next/link` + `next/image`, (4) alinear espaciado a la captura si está presente, (5) parar y resumir desajustes frente a la lista de aceptación.",
+        "**Acceptance checklist** — Etiquetas de nav principal coinciden con la spec; H1 del hero y CTA principal coinciden con la spec; recuento y orden de secciones coinciden; Componentes del Servidor por defecto con islas Client solo donde haga falta; sin estadísticas ni testimonios inventados; solo branding propio."
+      ],
+      "bullets": [
+        "Pega el markdown de LinkToPrompt bajo Reference spec antes de pedir archivos",
+        "Nombra `app/layout.tsx`, `app/page.tsx`, `next/image` y `next/link` en el encabezado de stack",
+        "Estructura primero, pulido visual después",
+        "Una URL pública / una pantalla por primer pase de conversión"
+      ]
+    },
+    {
+      "heading": "¿Cómo ejecutar la conversión en tres pasos breves?",
+      "paragraphs": [
+        "**1. Congela la página.** Genera una exportación Rebuild (+ Design opcional) desde una URL pública en [LinkToPrompt](https://www.linktoprompt.com/en), edita nombres de producto y descarga la captura si está disponible.",
+        "**2. Pega la plantilla.** Pon el bloque copiar-pegar de arriba en tu herramienta de codificación, inserta el markdown limpio bajo Reference spec y adjunta la captura cuando la herramienta acepte imágenes.",
+        "**3. Comprueba la aceptación.** Confirma etiquetas de nav, H1, verbos de CTA y orden de secciones frente al prompt antes de cualquier pasada de pulido. Amplía condiciones de parada con [Ingeniería de avisos para herramientas de codificación AI](/blog/prompt-engineering-ai-coding-tools)."
       ]
     },
     {
@@ -93,7 +121,7 @@ const translation: BlogPostTranslation = {
       "heading": "¿Cuáles son los límites de la extracción de URL basada en HTML?",
       "paragraphs": [
         "LinkToPrompt lee **HTML público** solamente y no ejecuta completamente páginas pesadas en JavaScript. Las SPAs, aplicaciones con muros de pago y paneles solo para inicio de sesión pueden extraer de manera limitada—prefiere una URL de marketing estática o añade regiones faltantes manualmente antes de solicitar archivos del App Router.",
-        "OpenAI procesa el contenido HTML extraído para generar el aviso de texto. Las capturas de pantalla opcionales son solo para visualización/descarga y no se envían a OpenAI por LinkToPrompt. El producto no almacena URLs, avisos o capturas de pantalla en el servidor.",
+        "OpenAI procesa el contenido HTML extraído para generar el aviso de texto. Las capturas de pantalla opcionales son solo para visualización/descarga y no se envían a OpenAI por LinkToPrompt. El producto no almacena URLs, avisos o capturas de pantalla en el servidor. La generación tiene límite de velocidad por IP.",
         "¿Necesitas primitivas de shadcn sobre el App Router? Consulta [URL a shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt). ¿Prefieres un árbol de React genérico sin nombrar rutas de Next.js? Consulta [URL a React & Tailwind](/blog/url-to-tailwind-react-prompt)."
       ]
     },
@@ -136,6 +164,18 @@ const translation: BlogPostTranslation = {
     {
       "question": "¿Puedo enviar la interfaz de usuario reconstruida con la marca del sitio de referencia?",
       "answer": "No. Usa el flujo de trabajo para la estructura y jerarquía para tu propio proyecto o para aprender. Reemplaza logotipos, marcas registradas y activos de marca distintivos a menos que tengas permiso."
+    },
+    {
+      "question": "¿Qué debe incluir un prompt de conversión de HTML a Next.js?",
+      "answer": "Un encabezado de stack App Router claro (layout.tsx, page.tsx, Componentes del Servidor vs Cliente, Metadata API), expectativas de next/image y next/link, mapeo de Tailwind o tokens de tema, no objetivos (sin auth/APIs en vivo), el markdown de referencia de LinkToPrompt limpio y una lista de aceptación ligada a las etiquetas de ese brief."
+    },
+    {
+      "question": "¿Debo usar next/image y next/link en el primer pase de conversión?",
+      "answer": "Sí cuando la herramienta de codificación genera un scaffold real de App Router. Pide next/image para bitmaps y next/link para rutas internas para que el primer pase siga las convenciones de Next.js en lugar de etiquetas img/a crudas—salvo que prototypes solo HTML estático a propósito."
+    },
+    {
+      "question": "¿En qué se diferencia la plantilla copiar-pegar de solo pegar una URL en Cursor?",
+      "answer": "Una URL desnuda deja al modelo inventar rutas y copy. La plantilla congela etiquetas del HTML público desde LinkToPrompt, nombra archivos App Router y fija comprobaciones de aceptación para que el agente reconstruya una pantalla en lugar de adivinar una app multipágina."
     }
   ]
 };

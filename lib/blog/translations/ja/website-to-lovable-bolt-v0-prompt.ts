@@ -2,7 +2,7 @@ import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
   "title": "ウェブサイトを Lovable、Bolt、または v0 プロンプト (+ スクリーンショット)",
-  "description": "Lovable、Bolt.new、または v0 のリビルドプロンプトとオプションのフルページスクリーンショットのために、パブリック URL を貼り付けて、3 つのビルダーのいずれかにペーストできるように準備します。",
+  "description": "任意の公開 URL を Lovable、Bolt.new、v0 向けリビルドプロンプトとオプションのフルページスクリーンショットに変換—ビルダーに貼り付け。無料、ログイン不要。",
   "readingTime": "11分",
   "sections": [
     {
@@ -84,7 +84,7 @@ const translation: BlogPostTranslation = {
     {
       "heading": "関連ワークフロー",
       "paragraphs": [
-        "専用のビルダーパス: [Bolt.new でウェブサイトをクローンする](/blog/clone-website-with-bolt)、[Lovable でウェブサイトをクローンする](/blog/clone-website-with-lovable)、[v0 でウェブサイトをクローンする](/blog/clone-website-with-v0)。ストアフロントや製品グリッドを構築していますか？ [Bolt または Lovable でオンラインストアを再構築する](/blog/rebuild-online-store-bolt-lovable) を参照してください。ローカルエージェントで構築していますか？ [Cursor でウェブサイトをクローンする方法](/blog/clone-website-with-cursor)、[GitHub Copilot](/blog/clone-website-with-github-copilot)、[Claude Code](/blog/clone-website-with-claude-code)、[Windsurf または Replit Agent](/blog/clone-website-with-windsurf-replit-agent)、または [Gemini / Google AI Studio](/blog/clone-website-with-gemini) を参照してください。Lovable/Bolt/v0 アプリを Next.js App Router にエクスポートしていますか？ [Lovable.dev から Next.js への AI プロンプトワークフロー](/blog/lovable-to-nextjs-prompt) を参照してください。",
+        "専用のビルダーパス: [Bolt.new でウェブサイトをクローンする](/blog/clone-website-with-bolt)、[Lovable でウェブサイトをクローンする](/blog/clone-website-with-lovable)、[v0 でウェブサイトをクローンする](/blog/clone-website-with-v0)、[Base44 でウェブサイトをクローンする](/blog/clone-website-with-base44)。ストアフロントや製品グリッドを構築していますか？ [Bolt または Lovable でオンラインストアを再構築する](/blog/rebuild-online-store-bolt-lovable) を参照してください。ローカルエージェントで構築していますか？ [Cursor でウェブサイトをクローンする方法](/blog/clone-website-with-cursor)、[GitHub Copilot](/blog/clone-website-with-github-copilot)、[Claude Code](/blog/clone-website-with-claude-code)、[Windsurf または Replit Agent](/blog/clone-website-with-windsurf-replit-agent)、または [Gemini / Google AI Studio](/blog/clone-website-with-gemini) を参照してください。Lovable/Bolt/v0 アプリを Next.js App Router にエクスポートしていますか？ [Lovable.dev から Next.js への AI プロンプトワークフロー](/blog/lovable-to-nextjs-prompt) を参照してください。",
         "Figma / ワイヤーフレームパス: [ウェブサイト URL から Figma プロンプト](/blog/website-to-figma-prompt)。マルチツール UI クローン: [AI で任意の UI をコピーする](/blog/clone-web-app-ui-with-ai)。再利用可能なスケルトン: [ウェブアプリクローンプンプトテンプレート](/blog/web-app-clone-prompt-template)。仕様チェックリスト: [AI コーディングツールのためのプロンプトエンジニアリング](/blog/prompt-engineering-ai-coding-tools)。無料キャプチャ: [フルページウェブサイトスクリーンショット](/blog/full-page-website-screenshot-free)。[ブログ](/blog) を閲覧してください。"
       ]
     }

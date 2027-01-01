@@ -64,7 +64,7 @@ const translation: BlogPostTranslation = {
       "paragraphs": [
         "LinkToPrompt liest **nur öffentliches HTML**. Auth-geschützte Seiten, Paywalls und localhost-URLs sind außerhalb des Scopes. JavaScript-lastige SPAs extrahieren möglicherweise dünn, weil Seiten-JS nicht voll ausgeführt wird—bevorzugen Sie eine statische Marketing-, Docs- oder öffentliche Shop-URL oder ergänzen Sie fehlende Regionen manuell vor dem Einfügen in Bolt.",
         "Der optionale Screenshot verankert Abstand und visuelles Gewicht; er ist nie für die Prompt-Erzeugung nötig, und LinkToPrompt sendet Screenshots nicht an OpenAI. Ersetzen Sie immer Drittanbieter-Logos und markante Branding vor dem Shippen.",
-        "Builder für vollständige App-/Shop-Shells vergleichen? [Website zu Lovable-, Bolt- & v0-Prompt](/blog/website-to-lovable-bolt-v0-prompt). Lieber Lovable oder v0? Siehe [Website mit Lovable klonen](/blog/clone-website-with-lovable) oder [Website mit v0 klonen](/blog/clone-website-with-v0). Von vorn mit [dem Startseiten-Tool](/#tool) oder im [Blog](/blog) stöbern."
+        "Builder für vollständige App-/Shop-Shells vergleichen? [Website zu Lovable-, Bolt- & v0-Prompt](/blog/website-to-lovable-bolt-v0-prompt). Lieber Base44? Siehe [Website mit Base44 klonen](/blog/clone-website-with-base44). Lieber Lovable oder v0? Siehe [Website mit Lovable klonen](/blog/clone-website-with-lovable) oder [Website mit v0 klonen](/blog/clone-website-with-v0). Von vorn mit [dem Startseiten-Tool](/#tool) oder im [Blog](/blog) stöbern."
       ]
     }
   ],

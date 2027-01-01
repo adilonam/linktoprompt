@@ -69,7 +69,7 @@ const translation: BlogPostTranslation = {
       paragraphs: [
         "LinkToPrompt は**公開 HTML のみ**を読みます。auth 保護、ペイウォール、localhost は対象外。JS 偏重 SPA はページ JS を完全実行しないため抽出が薄いことがあります—静的なマーケ／docs URL を選ぶか、Lovable に貼る前に不足領域を手動追加。",
         "オプションのスクリーンショットは余白と視覚的重みを固定するが、プロンプト生成に必須ではなく、LinkToPrompt はスクリーンショットを OpenAI に送らない。公開前に第三者ロゴと特徴的ブランディングは必ず差し替え。",
-        "フル app／shop シェルでビルダー比較？[Website to Lovable, Bolt & v0 prompt](/blog/website-to-lovable-bolt-v0-prompt)。v0 専用は [v0 でサイトをクローン](/blog/clone-website-with-v0)。[ホームのツール](/#tool)から再開、[ブログ](/blog)も。",
+        "フル app／shop シェルでビルダー比較？[Website to Lovable, Bolt & v0 prompt](/blog/website-to-lovable-bolt-v0-prompt)。Base44 がよければ [Base44 でサイトをクローン](/blog/clone-website-with-base44)。v0 専用は [v0 でサイトをクローン](/blog/clone-website-with-v0)。[ホームのツール](/#tool)から再開、[ブログ](/blog)も。",
       ],
     },
   ],

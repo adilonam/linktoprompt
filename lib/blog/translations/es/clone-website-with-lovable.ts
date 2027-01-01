@@ -69,7 +69,7 @@ const translation: BlogPostTranslation = {
       paragraphs: [
         "LinkToPrompt solo lee **HTML público**. Páginas con auth, paywalls y URLs localhost quedan fuera de alcance. Las SPAs pesadas en JavaScript pueden extraerse con poco contenido porque el JS de la página no se ejecuta por completo—prefiere una URL de marketing o docs estática, o añade regiones faltantes a mano antes de pegar en Lovable.",
         "La captura opcional ancla espaciado y peso visual; nunca es obligatoria para generar el prompt, y LinkToPrompt no envía capturas a OpenAI. Sustituye siempre logotipos de terceros y branding distintivo antes de publicar.",
-        "¿Comparas builders para cascarones completos de app/tienda? Usa [Sitio web a prompt de Lovable, Bolt y v0](/blog/website-to-lovable-bolt-v0-prompt). ¿Prefieres una ruta dedicada a v0? Consulta [Clonar un sitio web con v0](/blog/clone-website-with-v0). Empieza de nuevo desde [la herramienta de la página principal](/#tool) o explora el [Blog](/blog).",
+        "¿Comparas builders para cascarones completos de app/tienda? Usa [Sitio web a prompt de Lovable, Bolt y v0](/blog/website-to-lovable-bolt-v0-prompt). ¿Prefieres Base44? Consulta [Clonar un sitio web con Base44](/blog/clone-website-with-base44). ¿Prefieres una ruta dedicada a v0? Consulta [Clonar un sitio web con v0](/blog/clone-website-with-v0). Empieza de nuevo desde [la herramienta de la página principal](/#tool) o explora el [Blog](/blog).",
       ],
     },
   ],

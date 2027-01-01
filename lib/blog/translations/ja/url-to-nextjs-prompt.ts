@@ -3,7 +3,7 @@ import type { BlogPostTranslation } from "../types";
 const translation: BlogPostTranslation = {
   "title": "任意URLからのHTML→Next.js変換プロンプト",
   "description": "任意の公開URLからのHTML→Next.js変換プロンプト：App Routerブリーフ（layout.tsx、page.tsx、Server vs Client）と任意のフルページスクリーンショット。無料。",
-  "readingTime": "11分",
+  "readingTime": "13分",
   "sections": [
     {
       "heading": "TL;DR：URL からの HTML→Next.js 変換プロンプトとは？",
@@ -38,6 +38,34 @@ const translation: BlogPostTranslation = {
         "既定 Server Components、インタラクティブのみ Client Components",
         "固定ブリーフからタイトル/説明は Metadata API",
         "初回はモックデータのみ。認証やライブ API は不要"
+      ]
+    },
+    {
+      "heading": "HTML→Next.js 変換プロンプト（コピペ用テンプレート）",
+      "paragraphs": [
+        "LinkToPrompt エクスポートを清浄化した後、この **HTML→Next.js 変換プロンプト** を再利用テンプレートとして使います。ブロックを Cursor、Claude Code、GitHub Copilot、v0、Lovable、Bolt に貼り、画像を受け付ける場合はオプションのフルページスクリーンショットを添付します。",
+        "**Goal** — 参照画面をモックデータ付きの Next.js App Router デモに変換。参照仕様のセクション順と主要 CTA ラベルに一致。価格、 testimonial、評価、メトリクス、受賞の捏造はしない。",
+        "**Reference spec** — 清浄化した LinkToPrompt の Rebuild（およびオプションの Design）markdown をここに貼る。ラベル、階層、CTA の動詞については規範として扱う。",
+        "**Visual reference** — フルページスクリーンショットが添付されている場合、間隔、配置、視覚的重みのみに使用。OCR 推測と異なる場合は markdown の文字列を優先。",
+        "**Stack** — Next.js App Router、TypeScript、Tailwind CSS。ルート `app/layout.tsx` でフォント、グローバル CSS、共有 chrome。`app/page.tsx` でこの画面。デフォルトは Server Components；メニュー、フォーム、ダイアログなどのインタラクティブにだけ `'use client'`。画像は `next/image`、内部ナビは `next/link`。Design モードの色/タイポ/余白の役割を Tailwind ユーティリティまたはテーマトークンにマップ。",
+        "**Metadata** — `export const metadata`（または `generateMetadata`）でタイトル/説明が固定ブリーフと一致。プロンプトにない SEO 主張は捏造しない。",
+        "**Non-goals** — 認証なし、ライブ API なし、決済なし、第三者ロゴや商標ワードマークを UI にコピーしない。",
+        "**Process** — (1) ファイルとコンポーネントを概説、(2) `layout.tsx` / `page.tsx` の構造とコピーを実装、(3) `next/link` + `next/image` を配線、(4) スクリーンショットがあれば間隔を合わせる、(5) 停止し受け入れリストとの差分を要約。",
+        "**Acceptance checklist** — 主要ナブラベルが仕様と一致；ヒーロー H1 と主要 CTA が仕様と一致；セクション数と順序が一致；必要な場所だけ Client 島でデフォルト Server Components；捏造統計や testimonial なし；自社ブランディングのみ。"
+      ],
+      "bullets": [
+        "ファイルを依頼する前に Reference spec の下に LinkToPrompt markdown を貼る",
+        "スタック見出しで `app/layout.tsx`、`app/page.tsx`、`next/image`、`next/link` を名指し",
+        "構造優先、ビジュアル仕上げは後",
+        "初回変換パスは公開 URL 1 つ / 画面 1 つ"
+      ]
+    },
+    {
+      "heading": "3 つの短いステップで変換を実行するには？",
+      "paragraphs": [
+        "**1. ページを固定。** [LinkToPrompt](https://www.linktoprompt.com/en) で公開 URL から Rebuild（+ オプションの Design）エクスポートを生成し、製品名を編集、利用可能ならスクリーンショットをダウンロード。",
+        "**2. テンプレートを貼る。** 上のコピペブロックをコーディングツールに入れ、Reference spec の下に清浄化した markdown を挿入、ツールが画像を受け付けるならスクリーンショットを添付。",
+        "**3. 受け入れを確認。** 仕上げパス前にナブラベル、H1、CTA の動詞、セクション順をプロンプトと照合。[AI コーディングツール向けプロンプトエンジニアリング](/blog/prompt-engineering-ai-coding-tools) で停止条件を拡張。"
       ]
     },
     {
@@ -136,6 +164,18 @@ const translation: BlogPostTranslation = {
     {
       "question": "参照サイトのブランディングのまま再構築 UI を出荷できる？",
       "answer": "いいえ。自分のプロジェクトや学習のための構造・階層に使ってください。許可がない限りロゴ、商標、特徴的なブランド資産は差し替えてください。"
+    },
+    {
+      "question": "HTML→Next.js 変換プロンプトには何を含めるべき？",
+      "answer": "明確な App Router スタック見出し（layout.tsx、page.tsx、Server と Client Components、Metadata API）、next/image と next/link の期待、Tailwind またはテーマトークンのマッピング、非目標（認証/ライブ API なし）、清浄化した LinkToPrompt 参照 markdown、そのブリーフのラベルに紐づく受け入れチェックリスト。"
+    },
+    {
+      "question": "初回変換パスで next/image と next/link を使うべき？",
+      "answer": "コーディングツールが実際の App Router スキャフォールドを生成するならはい。ビットマップには next/image、内部ルートには next/link を依頼し、生の img/a ではなく Next.js 規約に沿った初回パスに。意図的に静的 HTML のみをプロトタイプする場合を除く。"
+    },
+    {
+      "question": "コピペテンプレートは Cursor に URL だけ貼るのと何が違う？",
+      "answer": "URL だけではモデルがルートとコピーを発明する。テンプレートは LinkToPrompt から公開 HTML のラベルを固定し、App Router ファイルを名指し、受け入れチェックを設定して、マルチページアプリを推測せず 1 画面を再構築させる。"
     }
   ]
 };
