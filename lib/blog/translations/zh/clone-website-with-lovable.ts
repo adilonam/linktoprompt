@@ -67,7 +67,7 @@ const translation: BlogPostTranslation = {
       paragraphs: [
         "LinkToPrompt 仅读取**公开 HTML**。需登录页面、付费墙与 localhost URL 不在范围。重度 JS 的 SPA 可能提取很薄，因为页面 JS 未完整执行——优先静态营销或文档 URL，或在粘贴到 Lovable 前手动补全缺失区域。",
         "可选截图用于锚定间距与视觉权重；生成提示词从不需要，且 LinkToPrompt 不向 OpenAI 发送截图。上线前务必替换第三方标识与鲜明品牌元素。",
-        "比较完整应用/店铺壳的构建器？使用[网站转 Lovable、Bolt 与 v0 提示词](/blog/website-to-lovable-bolt-v0-prompt)。要 v0 专线？见[用 v0 克隆网站](/blog/clone-website-with-v0)。从[首页工具](/#tool)重新开始或浏览[博客](/blog)。",
+        "比较完整应用/店铺壳的构建器？使用[网站转 Lovable、Bolt 与 v0 提示词](/blog/website-to-lovable-bolt-v0-prompt)。更倾向 Base44？见[用 Base44 克隆网站](/blog/clone-website-with-base44)。要 v0 专线？见[用 v0 克隆网站](/blog/clone-website-with-v0)。从[首页工具](/#tool)重新开始或浏览[博客](/blog)。",
       ],
     },
   ],

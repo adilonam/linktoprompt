@@ -3,7 +3,7 @@ import type { BlogPostTranslation } from "../types";
 const translation: BlogPostTranslation = {
   "title": "HTML 转 Next.js 提示词（任意 URL）",
   "description": "任意公开 URL 的 HTML 转 Next.js 提示词：App Router 简报（layout.tsx、page.tsx、Server vs Client）及可选全页截图。免费。",
-  "readingTime": "11 分钟",
+  "readingTime": "13 分钟",
   "sections": [
     {
       "heading": "TL;DR：什么是从 URL 得到的 HTML 转 Next.js 转换提示词？",
@@ -38,6 +38,34 @@ const translation: BlogPostTranslation = {
         "默认 Server Components；仅交互用 Client Components",
         "用 Metadata API 从固定简报取标题/描述",
         "首轮仅模拟数据；不要鉴权或线上 API"
+      ]
+    },
+    {
+      "heading": "HTML 转 Next.js 转换提示词（可复制粘贴模板）",
+      "paragraphs": [
+        "在清理 LinkToPrompt 导出后，将此作为可复用的 **HTML 转 Next.js 转换提示词**。把该块粘贴到 Cursor、Claude Code、GitHub Copilot、v0、Lovable 或 Bolt，并在工具支持图像时附上可选整页截图。",
+        "**目标** — 将参考屏转为带模拟数据的 Next.js App Router 演示。区块顺序与主 CTA 文案须与参考规格一致。勿编造价格、证言、评分、指标或奖项。",
+        "**参考规格** — 在此粘贴已清理的 LinkToPrompt Rebuild（及可选 Design）Markdown。将其视为标签、层级与 CTA 动词的规范依据。",
+        "**视觉参考** — 若附整页截图，仅用于间距、对齐与视觉重量。与 OCR 猜测冲突时优先采用 Markdown 中的文本字符串。",
+        "**技术栈** — Next.js App Router、TypeScript、Tailwind CSS。根 `app/layout.tsx` 负责字体、全局 CSS 与共享 chrome。`app/page.tsx` 对应本屏。默认 Server Components；仅菜单、表单、对话框等交互处加 `'use client'`。图片用 `next/image`，站内导航用 `next/link`。将 Design 模式的颜色/字体/间距角色映射到 Tailwind 工具类或主题令牌。",
+        "**Metadata** — 添加 `export const metadata`（或 `generateMetadata`），使 title/description 与固定简报一致。勿编造简报中不存在的 SEO 说法。",
+        "**非目标** — 不要鉴权、线上 API、支付，也不要在 UI 中复制第三方标识或注册商标字样。",
+        "**流程** — (1) 列出文件与组件，(2) 实现 `layout.tsx` / `page.tsx` 结构与文案，(3) 接入 `next/link` + `next/image`，(4) 若有截图则对齐间距，(5) 停止并对照验收清单总结偏差。",
+        "**验收清单** — 主导航标签与规格一致；hero H1 与主 CTA 与规格一致；区块数量与顺序一致；默认 Server Components，仅在需要处有 Client 岛；无编造数据或证言；仅使用自有品牌。"
+      ],
+      "bullets": [
+        "在向工具要文件之前，先把 LinkToPrompt Markdown 贴在参考规格下",
+        "在技术栈头中写明 `app/layout.tsx`、`app/page.tsx`、`next/image` 与 `next/link`",
+        "先结构，后视觉润色",
+        "每个公开 URL / 首轮转换只做一屏"
+      ]
+    },
+    {
+      "heading": "如何用三个简短步骤完成转换？",
+      "paragraphs": [
+        "**1. 固定页面。** 在 [LinkToPrompt](https://www.linktoprompt.com/en) 从公开 URL 生成 Rebuild（+ 可选 Design）导出，改好产品名，并在可用时下载截图。",
+        "**2. 粘贴模板。** 把上方可复制块放入编码工具，在参考规格下插入已清理的 Markdown，并在工具接受图像时附上截图。",
+        "**3. 核对验收。** 在任何润色轮之前，对照提示词确认导航标签、H1、CTA 动词与区块顺序。可用 [面向 AI 编码工具的提示工程](/blog/prompt-engineering-ai-coding-tools) 扩展停止条件。"
       ]
     },
     {
@@ -136,6 +164,18 @@ const translation: BlogPostTranslation = {
     {
       "question": "能否用参考站品牌发布重建 UI？",
       "answer": "不能。请把该流程用于自己项目的结构层级或学习。除非获授权，请替换标识、商标与鲜明品牌素材。"
+    },
+    {
+      "question": "HTML 转 Next.js 转换提示词应包含什么？",
+      "answer": "清晰的 App Router 技术栈头（layout.tsx、page.tsx、Server 与 Client Components、Metadata API）、对 next/image 与 next/link 的期望、Tailwind 或主题令牌映射、非目标（无鉴权/线上 API）、已清理的 LinkToPrompt 参考 Markdown，以及与简报标签绑定的验收清单。"
+    },
+    {
+      "question": "首轮转换是否应使用 next/image 与 next/link？",
+      "answer": "当编码工具生成真实 App Router 脚手架时应使用。对位图要求 next/image、对站内路由要求 next/link，使首轮遵循 Next.js 约定而非原生 img/a——除非你刻意只做静态 HTML 原型。"
+    },
+    {
+      "question": "可复制模板与只向 Cursor 粘贴 URL 有何不同？",
+      "answer": "裸 URL 会让模型编造路由与文案。模板冻结 LinkToPrompt 从公开 HTML 得到的标签、点名 App Router 文件并设置验收检查，使智能体重建单屏而非猜测多页应用。"
     }
   ]
 };

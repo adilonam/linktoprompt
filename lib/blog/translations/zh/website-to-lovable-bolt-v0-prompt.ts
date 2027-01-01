@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "网站到 Lovable、Bolt 或 v0 提示 (+ 截图)",
-  "description": "粘贴一个公共 URL 以获取 Lovable、Bolt.new 或 v0 重建提示及可选的全页截图——准备好粘贴到任一三种构建器中。",
+  "title": "网站到 Lovable、Bolt 或 v0 提示词（+ 截图）",
+  "description": "将任意公开网站 URL 转为 Lovable、Bolt.new 或 v0 重建提示词，并可选附整页截图——粘贴到构建器即可。免费，无需登录。",
   "readingTime": "11 分钟",
   "sections": [
     {
@@ -84,7 +84,7 @@ const translation: BlogPostTranslation = {
     {
       "heading": "相关工作流程",
       "paragraphs": [
-        "专用构建器路径：[使用 Bolt.new 克隆网站](/blog/clone-website-with-bolt)，[使用 Lovable 克隆网站](/blog/clone-website-with-lovable)，[使用 v0 克隆网站](/blog/clone-website-with-v0)。构建一个商店或产品网格？请参见 [使用 Bolt 或 Lovable 重建在线商店](/blog/rebuild-online-store-bolt-lovable)。在本地代理中构建？请参见 [如何使用 Cursor 克隆网站](/blog/clone-website-with-cursor)、[GitHub Copilot](/blog/clone-website-with-github-copilot)、[Claude Code](/blog/clone-website-with-claude-code)、[Windsurf 或 Replit Agent](/blog/clone-website-with-windsurf-replit-agent) 或 [Gemini / Google AI Studio](/blog/clone-website-with-gemini)。将 Lovable/Bolt/v0 应用导出到 Next.js App Router？请参见 [Lovable.dev 到 Next.js：AI 提示工作流程](/blog/lovable-to-nextjs-prompt)。",
+        "专用构建器路径：[使用 Bolt.new 克隆网站](/blog/clone-website-with-bolt)，[使用 Lovable 克隆网站](/blog/clone-website-with-lovable)，[使用 v0 克隆网站](/blog/clone-website-with-v0)，[使用 Base44 克隆网站](/blog/clone-website-with-base44)。构建一个商店或产品网格？请参见 [使用 Bolt 或 Lovable 重建在线商店](/blog/rebuild-online-store-bolt-lovable)。在本地代理中构建？请参见 [如何使用 Cursor 克隆网站](/blog/clone-website-with-cursor)、[GitHub Copilot](/blog/clone-website-with-github-copilot)、[Claude Code](/blog/clone-website-with-claude-code)、[Windsurf 或 Replit Agent](/blog/clone-website-with-windsurf-replit-agent) 或 [Gemini / Google AI Studio](/blog/clone-website-with-gemini)。将 Lovable/Bolt/v0 应用导出到 Next.js App Router？请参见 [Lovable.dev 到 Next.js：AI 提示工作流程](/blog/lovable-to-nextjs-prompt)。",
         "Figma / 线框路径：[网站 URL 到 Figma 提示](/blog/website-to-figma-prompt)。多工具 UI 克隆：[使用 AI 复制任何 UI](/blog/clone-web-app-ui-with-ai)。可重用框架：[网页应用克隆提示模板](/blog/web-app-clone-prompt-template)。规格检查清单：[AI 编码工具的提示工程](/blog/prompt-engineering-ai-coding-tools)。免费捕获：[全页网站截图](/blog/full-page-website-screenshot-free)。浏览 [博客](/blog)。"
       ]
     }

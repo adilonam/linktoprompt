@@ -64,7 +64,7 @@ const translation: BlogPostTranslation = {
       "paragraphs": [
         "LinkToPrompt читает **только публичный HTML**. Страницы за auth, paywall и localhost вне области. Тяжёлые JavaScript SPA могут извлекаться слабо — JS страницы не выполняется полностью; предпочитайте статический маркетинг, docs или публичный магазин или допишите регионы вручную перед вставкой в Bolt.",
         "Опциональный скриншот фиксирует отступы и визуальный вес; для генерации промпта не обязателен, и LinkToPrompt не отправляет скриншоты в OpenAI. Всегда заменяйте чужие логотипы и узнаваемый брендинг перед релизом.",
-        "Сравнить билдеры для полных app/shop shell? [Сайт в промпт Lovable, Bolt и v0](/blog/website-to-lovable-bolt-v0-prompt). Предпочитаете Lovable или v0? [Клон с Lovable](/blog/clone-website-with-lovable) или [Клон с v0](/blog/clone-website-with-v0). Снова с [инструмента на главной](/#tool) или [Блог](/blog)."
+        "Сравнить билдеры для полных app/shop shell? [Сайт в промпт Lovable, Bolt и v0](/blog/website-to-lovable-bolt-v0-prompt). Предпочитаете Base44? [Клон с Base44](/blog/clone-website-with-base44). Предпочитаете Lovable или v0? [Клон с Lovable](/blog/clone-website-with-lovable) или [Клон с v0](/blog/clone-website-with-v0). Снова с [инструмента на главной](/#tool) или [Блог](/blog)."
       ]
     }
   ],

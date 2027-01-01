@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Сайт в Lovable, Bolt или v0 Prompt (+ скриншот)",
-  "description": "Вставьте публичный URL для создания промпта Lovable, Bolt.new или v0 с опциональным полноэкранным скриншотом — готово для вставки в любой из трёх билдоров.",
+  "title": "Сайт в промпт Lovable, Bolt или v0 (+ скриншот)",
+  "description": "Превратите любой публичный URL в промпт пересборки для Lovable, Bolt.new или v0 плюс опциональный скриншот всей страницы — вставьте в билдер. Бесплатно, без входа.",
   "readingTime": "11 мин",
   "sections": [
     {
@@ -84,7 +84,7 @@ const translation: BlogPostTranslation = {
     {
       "heading": "Связанные рабочие процессы",
       "paragraphs": [
-        "Специализированные пути для билдоров: [Клонировать сайт с Bolt.new](/blog/clone-website-with-bolt), [Клонировать сайт с Lovable](/blog/clone-website-with-lovable), [Клонировать сайт с v0](/blog/clone-website-with-v0). Строите витрину или продуктовую сетку? Смотрите [Перестроить онлайн-магазин с Bolt или Lovable](/blog/rebuild-online-store-bolt-lovable). Строите локально с агентом? Смотрите [Как клонировать сайт с Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf или Replit Agent](/blog/clone-website-with-windsurf-replit-agent), или [Gemini / Google AI Studio](/blog/clone-website-with-gemini). Экспорт приложения Lovable/Bolt/v0 в Next.js App Router? Смотрите [Lovable.dev в Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt).",
+        "Специализированные пути для билдоров: [Клонировать сайт с Bolt.new](/blog/clone-website-with-bolt), [Клонировать сайт с Lovable](/blog/clone-website-with-lovable), [Клонировать сайт с v0](/blog/clone-website-with-v0), [Клонировать сайт с Base44](/blog/clone-website-with-base44). Строите витрину или продуктовую сетку? Смотрите [Перестроить онлайн-магазин с Bolt или Lovable](/blog/rebuild-online-store-bolt-lovable). Строите локально с агентом? Смотрите [Как клонировать сайт с Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf или Replit Agent](/blog/clone-website-with-windsurf-replit-agent), или [Gemini / Google AI Studio](/blog/clone-website-with-gemini). Экспорт приложения Lovable/Bolt/v0 в Next.js App Router? Смотрите [Lovable.dev в Next.js: AI prompt workflow](/blog/lovable-to-nextjs-prompt).",
         "Путь Figma / вайрфрейм: [Промпт с URL сайта в Figma](/blog/website-to-figma-prompt). Мультиинструментальное клонирование UI: [Скопировать любой UI с помощью ИИ](/blog/clone-web-app-ui-with-ai). Повторно используемый скелет: [Шаблон промпта для клонирования веб-приложения](/blog/web-app-clone-prompt-template). Чеклист спецификации: [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools). Бесплатные скриншоты: [Полноэкранный скриншот сайта](/blog/full-page-website-screenshot-free). Ознакомьтесь с [Блогом](/blog)."
       ]
     }

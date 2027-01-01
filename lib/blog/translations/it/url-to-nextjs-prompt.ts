@@ -3,7 +3,7 @@ import type { BlogPostTranslation } from "../types";
 const translation: BlogPostTranslation = {
   "title": "Prompt di conversione da HTML a Next.js (da qualsiasi URL)",
   "description": "Prompt di conversione da HTML a Next.js da qualsiasi URL pubblico: brief App Router (layout.tsx, page.tsx, Server vs Client) più screenshot full-page opzionale. Gratuito.",
-  "readingTime": "11 min",
+  "readingTime": "13 min",
   "sections": [
     {
       "heading": "TL;DR: cos’è un prompt di conversione da HTML a Next.js da un URL?",
@@ -38,6 +38,34 @@ const translation: BlogPostTranslation = {
         "Server Components di default; Client Components solo per interattività",
         "Metadata API per titolo/descrizione dal brief congelato",
         "Solo dati mock; niente auth o API live al primo passaggio"
+      ]
+    },
+    {
+      "heading": "Prompt di conversione HTML in Next.js (modello da copiare e incollare)",
+      "paragraphs": [
+        "Usalo come **prompt di conversione HTML in Next.js** riutilizzabile dopo aver pulito l’export LinkToPrompt. Incolla il blocco in Cursor, Claude Code, GitHub Copilot, v0, Lovable o Bolt, poi allega lo screenshot a pagina intera opzionale quando lo strumento accetta immagini.",
+        "**Obiettivo** — Convertire la schermata di riferimento in una demo Next.js App Router con dati mock. Allineare ordine delle sezioni ed etichette CTA principali dalla spec di riferimento. Non inventare prezzi, testimonianze, valutazioni, metriche o premi.",
+        "**Spec di riferimento** — Incolla qui il markdown LinkToPrompt Rebuild (e Design opzionale) pulito. Trattalo come normativo per etichette, gerarchia e verbi CTA.",
+        "**Riferimento visivo** — Se è allegato uno screenshot a pagina intera, usalo solo per spaziatura, allineamento e peso visivo. Preferisci le stringhe testuali del markdown quando differiscono dalle ipotesi OCR.",
+        "**Stack** — Next.js App Router, TypeScript, Tailwind CSS. Root `app/layout.tsx` per font, CSS globale e chrome condiviso. `app/page.tsx` per questa schermata. Server Components di default; aggiungi `'use client'` solo per menu, form, dialoghi o altra interattività. Usa `next/image` per le immagini e `next/link` per la navigazione interna. Mappa i ruoli colore/tipo/spaziatura della modalità Design in utility Tailwind o token di tema.",
+        "**Metadata** — Aggiungi `export const metadata` (o `generateMetadata`) così titolo/descrizione corrispondono al brief congelato. Non inventare claim SEO assenti dal prompt.",
+        "**Non obiettivi** — Nessuna autenticazione, API live, pagamenti né copia di loghi di terzi o marchi registrati nell’UI.",
+        "**Processo** — (1) Abbozza file e componenti, (2) implementa struttura e copy in `layout.tsx` / `page.tsx`, (3) collega `next/link` + `next/image`, (4) allinea la spaziatura allo screenshot se presente, (5) fermati e riassumi le discrepanze rispetto alla lista di accettazione.",
+        "**Checklist di accettazione** — Le etichette di navigazione principale corrispondono alla spec; H1 hero e CTA principale corrispondono; numero e ordine delle sezioni corrispondono; Server Components di default con isole Client solo dove serve; nessuna statistica o testimonianza inventata; solo branding proprio."
+      ],
+      "bullets": [
+        "Incolla il markdown LinkToPrompt sotto Spec di riferimento prima di chiedere i file",
+        "Nomina `app/layout.tsx`, `app/page.tsx`, `next/image` e `next/link` nell’intestazione dello stack",
+        "Prima struttura, poi rifinitura visiva",
+        "Un URL pubblico / una schermata per primo passaggio di conversione"
+      ]
+    },
+    {
+      "heading": "Come eseguire la conversione in tre passi brevi?",
+      "paragraphs": [
+        "**1. Congela la pagina.** Genera un export Rebuild (+ Design opzionale) da un URL pubblico in [LinkToPrompt](https://www.linktoprompt.com/en), modifica i nomi prodotto e scarica lo screenshot se disponibile.",
+        "**2. Incolla il modello.** Inserisci il blocco da copiare sopra nel tuo strumento di coding, inserisci il markdown pulito sotto Spec di riferimento e allega lo screenshot quando lo strumento accetta immagini.",
+        "**3. Verifica l’accettazione.** Conferma etichette di nav, H1, verbi CTA e ordine delle sezioni rispetto al prompt prima di un passaggio di polish. Espandi le condizioni di stop con [Prompt engineering per strumenti di coding IA](/blog/prompt-engineering-ai-coding-tools)."
       ]
     },
     {
@@ -136,6 +164,18 @@ const translation: BlogPostTranslation = {
     {
       "question": "Posso rilasciare l’UI ricostruita con il branding del sito di riferimento?",
       "answer": "No. Usa il workflow per struttura e gerarchia nel tuo progetto o per imparare. Sostituisci loghi, marchi e asset di marca distintivi a meno che tu non abbia permesso."
+    },
+    {
+      "question": "Cosa deve includere un prompt di conversione HTML in Next.js?",
+      "answer": "Un’intestazione stack App Router chiara (layout.tsx, page.tsx, Server vs Client Components, Metadata API), aspettative su next/image e next/link, mapping Tailwind o token di tema, non obiettivi (niente auth/API live), il markdown di riferimento LinkToPrompt pulito e una checklist di accettazione legata alle etichette di quel brief."
+    },
+    {
+      "question": "Usare next/image e next/link già nel primo passaggio di conversione?",
+      "answer": "Sì quando lo strumento genera uno scheletro App Router reale. Chiedi next/image per bitmap e next/link per route interne così il primo passaggio segue le convenzioni Next.js invece di tag img/a grezzi—a meno che non stia prototipando solo HTML statico."
+    },
+    {
+      "question": "In cosa differisce il modello da copiare rispetto a incollare solo un URL in Cursor?",
+      "answer": "Un URL nudo lascia al modello inventare route e copy. Il modello congela le etichette dall’HTML pubblico LinkToPrompt, nomina i file App Router e imposta controlli di accettazione così l’agente ricostruisce una schermata invece di indovinare un’app multi-pagina."
     }
   ]
 };
