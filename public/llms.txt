@@ -34,12 +34,13 @@ Default and `x-default` is `en`. Bare paths like `/` and `/blog` permanently red
 
 ## Blog posts
 
+- /en/blog/clone-website-with-base44 — Clone a website with Base44 (+ screenshot): URL → Base44-ready prompt + optional full-page screenshot → rebuild in Base44 AI chat
 - /en/blog/bolt-to-nextjs-prompt — Bolt.new to Next.js conversion prompt: public Bolt preview URL → AI Markdown + optional full-page screenshot → App Router scaffold in Cursor/Claude Code/Copilot
 - /en/blog/clone-website-with-claude-artifacts — Website clone prompt for Claude Artifacts: URL → AI text prompt + optional full-page screenshot → one-screen Artifact (also reusable for v0, Lovable, Bolt, Cursor)
 - /en/blog/landing-page-prompt-from-url — Landing page prompt from a URL: write a prompt for landing page rebuilds in v0, Lovable, Bolt, or Cursor from a real reference site (+ optional screenshot)
 - /en/blog/screenshot-to-code-vs-url-to-prompt — Screenshot-only vs URL-to-prompt for AI rebuilds: honest comparison of image-only screenshot-to-code vs LinkToPrompt’s HTML text export (+ optional screenshot)
 - /en/blog/what-is-linktoprompt — Link to prompt generator: what is LinkToPrompt? Free URL → AI prompt + optional full-page screenshot (also searched as “link my prompt” / LinkMyPrompt)
-- /en/blog/url-to-nextjs-prompt — HTML to Next.js conversion prompt from any URL: App Router layout.tsx / page.tsx / Server vs Client / Metadata + optional full-page screenshot (builder migrations: Lovable / Bolt guides)
+- /en/blog/url-to-nextjs-prompt — HTML to Next.js conversion prompt from any URL: copy-paste App Router template (layout.tsx / page.tsx / Server vs Client / next/image / next/link / Metadata) + optional full-page screenshot
 - /en/blog/url-to-markdown-ai-context-prompt — URL to Markdown & AI context prompt: Page as context + Download as Markdown (+ optional full-page screenshot) for ChatGPT, Claude, or Cursor
 - /en/blog/url-to-shadcn-tailwind-prompt — URL to shadcn/ui + Tailwind prompt: reusable component brief + optional full-page screenshot for Cursor, v0, Lovable, Bolt, or Claude Code
 - /en/blog/website-to-figma-prompt — Website URL to Figma prompt: structured UI/design-system spec + full-page screenshot for Figma Make / Figma AI / wireframes
@@ -61,7 +62,7 @@ Default and `x-default` is `en`. Bare paths like `/` and `/blog` permanently red
 - /en/blog/web-app-clone-prompt-template — Web app clone prompt: a copy-paste template to clone any site with AI
 - /en/blog/full-page-website-screenshot-free — Free website thumbnail & homepage screenshot: full-page capture + AI prompt (screenshot my website)
 - /en/blog/clone-website-with-cursor — Cursor copy: clone a website with a prompt (URL → prompt + optional full-page screenshot)
-- /en/blog/website-to-lovable-bolt-v0-prompt — Website to Lovable, Bolt, or v0 prompt (+ optional full-page screenshot)
+- /en/blog/website-to-lovable-bolt-v0-prompt — Website to Lovable, Bolt or v0 prompt (+ optional full-page screenshot)
 - /en/blog/screenshot-to-prompt-website-rebuild — Screenshot to prompt: pair a full-page capture with AI text
 - /en/blog/turn-website-into-ai-prompt — Turn a website into an AI prompt + full-page screenshot (free link-to-prompt tool)
 - /en/blog/clone-web-app-ui-with-ai — Web app clone prompt: copy any UI with AI (website cloning prompt + optional full-page screenshot)

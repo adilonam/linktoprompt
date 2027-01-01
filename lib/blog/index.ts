@@ -25,6 +25,7 @@ import { post as urlToHtmlCssPrompt } from "./posts/url-to-html-css-prompt";
 import { post as cloneWebsiteWithV0 } from "./posts/clone-website-with-v0";
 import { post as cloneWebsiteWithLovable } from "./posts/clone-website-with-lovable";
 import { post as cloneWebsiteWithBolt } from "./posts/clone-website-with-bolt";
+import { post as cloneWebsiteWithBase44 } from "./posts/clone-website-with-base44";
 import { post as websiteToFigmaPrompt } from "./posts/website-to-figma-prompt";
 import { post as urlToShadcnTailwindPrompt } from "./posts/url-to-shadcn-tailwind-prompt";
 import { post as urlToMarkdownAiContextPrompt } from "./posts/url-to-markdown-ai-context-prompt";
@@ -36,6 +37,7 @@ import { post as cloneWebsiteWithClaudeArtifacts } from "./posts/clone-website-w
 import { post as boltToNextjsPrompt } from "./posts/bolt-to-nextjs-prompt";
 
 const posts: BlogPost[] = [
+  cloneWebsiteWithBase44,
   boltToNextjsPrompt,
   cloneWebsiteWithClaudeArtifacts,
   landingPagePromptFromUrl,

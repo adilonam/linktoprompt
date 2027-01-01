@@ -317,9 +317,9 @@ const ja: Dictionary = {
     tryTool: "ツールを試す",
   },
   howPage: {
-    metaTitle: "LinkToPromptの仕組み：URLを貼る → プロンプト + スクリーンショット",
+    metaTitle: "使い方：URLからAIプロンプト＋スクショ",
     metaDescription:
-      "LinkToPromptをステップごとに：公開URLを貼り、AI向けテキストプロンプトと任意のフルページスクリーンショットを取得。無料；キャプチャ失敗時もプロンプトは動作。",
+      "LinkToPromptの使い方：公開URLを貼るとAI向けプロンプトと任意のフルページスクショが得られます。無料・ログイン不要。スクショ失敗でもテキストは使えます。",
     eyebrow: "ガイド",
     title: "LinkToPromptの仕組み：URLを貼る → AIプロンプト + スクリーンショット",
     intro:

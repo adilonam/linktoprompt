@@ -317,9 +317,9 @@ const zh: Dictionary = {
     tryTool: "试用工具",
   },
   howPage: {
-    metaTitle: "LinkToPrompt 如何工作：粘贴 URL → 提示词 + 截图",
+    metaTitle: "工作原理：URL 转 AI 提示词 + 截图",
     metaDescription:
-      "LinkToPrompt 分步说明：粘贴任意公开网站 URL，获得可供 AI 使用的文本提示词以及可选整页截图。免费；捕获失败时提示词仍可用。",
+      "LinkToPrompt 如何工作：粘贴任意公开 URL，即可获得可用的 AI 文本提示词和可选整页截图。免费、无需登录；截图失败时文本提示词仍可用。",
     eyebrow: "指南",
     title: "LinkToPrompt 如何工作：粘贴 URL → AI 提示词 + 截图",
     intro:

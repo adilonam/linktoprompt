@@ -323,10 +323,9 @@ const nl: Dictionary = {
     tryTool: "probeer de tool",
   },
   howPage: {
-    metaTitle:
-      "Hoe LinkToPrompt werkt: plak een URL → prompt + screenshot",
+    metaTitle: "Hoe het werkt: URL naar AI-prompt + screenshot",
     metaDescription:
-      "Hoe LinkToPrompt stap voor stap werkt: plak een openbare website-URL, krijg een AI-klare tekstprompt plus een optionele volledige paginascreenshot. Gratis; de prompt werkt nog als vastleggen mislukt.",
+      "Hoe LinkToPrompt werkt: plak een openbare URL voor een AI-prompt plus optionele screenshot. Gratis, zonder login—tekst werkt ook als de opname mislukt.",
     eyebrow: "Gids",
     title:
       "Hoe LinkToPrompt werkt: plak een URL → AI-prompt + screenshot",

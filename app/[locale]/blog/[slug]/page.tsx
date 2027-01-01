@@ -6,6 +6,7 @@ import { isLocale, LOCALES, type Locale } from "@/lib/i18n/locales";
 import { buildPageMetadata } from "@/lib/i18n/metadata";
 import { notFound } from "next/navigation";
 
+/** Posts that should omit the root title.template (keep SERP titles ≤ ~60 chars). */
 const SHORT_TITLE_SLUGS = new Set([
   "what-is-linktoprompt",
   "turn-website-into-ai-prompt",
@@ -24,6 +25,25 @@ const SHORT_TITLE_SLUGS = new Set([
   "clone-website-with-github-copilot",
   "lovable-to-nextjs-prompt",
   "clone-website-with-bolt",
+  "website-to-lovable-bolt-v0-prompt",
+  "clone-website-with-base44",
+  "clone-website-with-gemini",
+  "clone-website-with-lovable",
+  "clone-website-with-v0",
+  "clone-website-with-windsurf-replit-agent",
+  "copy-website-design-system-ai",
+  "rebuild-online-store-bolt-lovable",
+  "reverse-engineer-website-with-ai",
+  "screenshot-to-prompt-website-rebuild",
+  "url-to-html-css-prompt",
+  "url-to-markdown-ai-context-prompt",
+  "url-to-shadcn-tailwind-prompt",
+  "url-to-tailwind-react-prompt",
+  "web-app-clone-prompt-template",
+  "website-to-figma-prompt",
+  "website-to-prd-prompt",
+  "prompt-engineering-ai-coding-tools",
+  "rebuild-landing-page-prompt",
 ]);
 
 export function generateStaticParams() {
@@ -54,8 +74,9 @@ export async function generateMetadata({
     modifiedTime: post.updatedAt || post.publishedAt,
   });
 
-  // Keep these document titles within 60 characters by omitting the long site suffix.
-  if (SHORT_TITLE_SLUGS.has(post.slug)) {
+  // Omit the root title.template when the post is allow-listed or the title is already long,
+  // so SERP titles stay near ≤60 chars instead of appending " | LinkToPrompt — …".
+  if (SHORT_TITLE_SLUGS.has(post.slug) || post.title.length > 45) {
     return { ...metadata, title: { absolute: post.title } };
   }
   return metadata;

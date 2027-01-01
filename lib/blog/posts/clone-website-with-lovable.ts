@@ -81,7 +81,7 @@ export const post: BlogPost = {
       paragraphs: [
         "LinkToPrompt reads **public HTML only**. Auth-gated pages, paywalls, and localhost URLs are out of scope. JavaScript-heavy SPAs may extract thinly because page JS is not fully executed—prefer a static marketing or docs URL, or add missing regions manually before pasting into Lovable.",
         "The optional screenshot grounds spacing and visual weight; it is never required for prompt generation, and LinkToPrompt does not send screenshots to OpenAI. Always replace third-party logos and distinctive branding before shipping.",
-        "Comparing builders for full app/shop shells? Use [Website to Lovable, Bolt & v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). Prefer a dedicated v0 path? See [Clone a website with v0](/blog/clone-website-with-v0). Start again from [the homepage tool](/#tool) or browse the [Blog](/blog).",
+        "Comparing builders for full app/shop shells? Use [Website to Lovable, Bolt & v0 prompt](/blog/website-to-lovable-bolt-v0-prompt). Prefer Base44? See [Clone a website with Base44](/blog/clone-website-with-base44). Prefer a dedicated v0 path? See [Clone a website with v0](/blog/clone-website-with-v0). Start again from [the homepage tool](/#tool) or browse the [Blog](/blog).",
       ],
     },
   ],

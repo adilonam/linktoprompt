@@ -323,10 +323,9 @@ const pt: Dictionary = {
     tryTool: "experimente a ferramenta",
   },
   howPage: {
-    metaTitle:
-      "Como o LinkToPrompt funciona: cole uma URL → prompt + captura",
+    metaTitle: "Como funciona: URL para prompt IA + captura",
     metaDescription:
-      "Como o LinkToPrompt funciona passo a passo: cole qualquer URL pública de site, receba um prompt de texto pronto para IA mais uma captura opcional de página inteira. Grátis; o prompt continua funcionando se a captura falhar.",
+      "Como o LinkToPrompt funciona: cole uma URL pública para um prompt de IA mais captura opcional. Grátis, sem login—o texto funciona se a captura falhar.",
     eyebrow: "Guia",
     title:
       "Como o LinkToPrompt funciona: cole uma URL → prompt de IA + captura",

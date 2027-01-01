@@ -22,6 +22,7 @@ const GUIDE_SLUGS = [
   "url-to-tailwind-react-prompt",
   "clone-website-with-bolt",
   "clone-website-with-lovable",
+  "clone-website-with-base44",
   "redesign-website-with-ai-prompt",
   "website-to-lovable-bolt-v0-prompt",
   "lovable-to-nextjs-prompt",
@@ -51,6 +52,8 @@ export async function generateMetadata({
     path: "/how-it-works",
     title: dict.howPage.metaTitle,
     description: dict.howPage.metaDescription,
+    // Keep SERP title ≈60 chars; do not append root title.template.
+    absoluteTitle: true,
   });
 }
 

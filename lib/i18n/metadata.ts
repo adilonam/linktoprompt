@@ -19,6 +19,8 @@ export function buildPageMetadata(options: {
   openGraphType?: "website" | "article";
   publishedTime?: string;
   modifiedTime?: string;
+  /** Force omitting the root title.template (avoids doubled / overlong document titles). */
+  absoluteTitle?: boolean;
 }): Metadata {
   const barePath = options.path ?? "/";
   const localizedPath = localePath(options.locale, barePath);
@@ -29,9 +31,18 @@ export function buildPageMetadata(options: {
     absoluteLanguages[key] = absoluteUrl(path);
   }
 
+  // Root layout uses title.template ≈ " | LinkToPrompt — …" (~35–45 chars depending on locale).
+  // Long page titles that already include a pipe/brand clause become 90+ character SERP titles.
+  const useAbsoluteTitle =
+    options.absoluteTitle === true ||
+    options.title.includes(" | ") ||
+    options.title.length > 40;
+
   return {
     metadataBase: new URL(SITE_URL),
-    title: options.title,
+    title: useAbsoluteTitle
+      ? { absolute: options.title }
+      : options.title,
     description: options.description,
     keywords: options.keywords,
     alternates: {

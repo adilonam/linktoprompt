@@ -323,10 +323,9 @@ const de: Dictionary = {
     tryTool: "probiere das Tool",
   },
   howPage: {
-    metaTitle:
-      "So funktioniert LinkToPrompt: URL einfügen → Prompt + Screenshot",
+    metaTitle: "So funktioniert's: URL zu KI-Prompt + Screenshot",
     metaDescription:
-      "LinkToPrompt Schritt für Schritt: öffentliche URL einfügen, KI-fertigen Text-Prompt plus optionalen Vollbild-Screenshot. Kostenlos; der Prompt funktioniert auch bei fehlgeschlagener Erfassung.",
+      "So funktioniert LinkToPrompt: URL → KI-Prompt plus optionaler Screenshot. Kostenlos, ohne Login—Text funktioniert auch bei fehlgeschlagener Erfassung.",
     eyebrow: "Anleitung",
     title:
       "So funktioniert LinkToPrompt: URL einfügen → KI-Prompt + Screenshot",
