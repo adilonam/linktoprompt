@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "ウェブアプリクローンプロンプト: AIでどんなUIでもコピー",
-  "description": "ウェブアプリクローン / ウェブサイトクローニングプロンプト: 公開URLを再構築ブリーフとオプションのスクリーンショットに変換し、Cursor、v0、Lovable、またはBolt向けに提供。無料。",
+  "title": "AI を使用して Web サイトの URL から任意の UI をコピー",
+  "description": "パブリック URL から Web アプリのクローン プロンプトに任意の UI をコピーして、Cursor、v0、Lovable、Bolt を指定できます。さらに、オプションでページ全体のスクリーンショットもコピーできます。無料、ログイン不要。",
   "readingTime": "12分",
   "sections": [
     {

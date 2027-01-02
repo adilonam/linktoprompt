@@ -1,181 +1,199 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "任意URLからのHTML→Next.js変換プロンプト",
-  "description": "任意の公開URLからのHTML→Next.js変換プロンプト：App Routerブリーフ（layout.tsx、page.tsx、Server vs Client）と任意のフルページスクリーンショット。無料。",
+  "title": "HTML から Next.js への変換プロンプト (無料)",
+  "description": "任意のパブリック URL (App Router ファイル、サーバーとクライアント、メタデータ) から HTML から Next.js への変換プロンプトを取得し、さらにオプションで全ページのスクリーンショットを取得します。無料ツール。",
   "readingTime": "13分",
   "sections": [
     {
-      "heading": "TL;DR：URL からの HTML→Next.js 変換プロンプトとは？",
+      "heading": "TL;DR: URL から HTML から Next.js への変換プロンプトとは何ですか?",
       "paragraphs": [
-        "**TL;DR —** **HTML から Next.js への変換プロンプト**は、公開ページから抽出した HTML シグナルを Next.js App Router の再構築ブリーフ—`app/layout.tsx`、`app/page.tsx`、Server と Client Components、Metadata API、Tailwind トークン—とオプションのフルページスクリーンショットに変えます。URL を [LinkToPrompt](https://www.linktoprompt.com/en)（または [/#tool](/#tool)）に貼り、**この Web アプリを再構築** および/または **デザインをコピー** を選び、生成後、Cursor、v0、Claude Code、Lovable、Bolt、GitHub Copilot に App Router の骨組みを依頼します。無料・ログイン不要。スクリーンショットが取れなくても **テキストプロンプトは使えます**。",
-        "**Lovable/Bolt/v0 のプレビュー**を App Router に移す場合は別ガイド：[Lovable.dev から Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new から Next.js](/blog/bolt-to-nextjs-prompt)。App Router 規約なしの汎用 React + Tailwind：[URL から React & Tailwind プロンプト](/blog/url-to-tailwind-react-prompt)。shadcn 優先のマッピング：[URL から shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt)。"
+        "**TL;DR —** **HTML to Next.js conversion prompt** は、公開ページから抽出された HTML シグナルを Next.js App Router 再構築ブリーフ—`app/layout.tsx`、`app/page.tsx`、サーバー対Client Components、Metadata API、Tailwind トークンに加え、オプションのフルページに変換します。スクリーンショット。 URL を [LinkToPrompt](https://www.linktoprompt.com/en) (または [/#tool](/#tool)) に貼り付け、**Rebuild this web app** および/または **Copy the design** を選択し、生成してから、Cursor、v0、Claude Code、 App Router 足場の場合は、Lovable、Bolt、または GitHub Copilot。無料、ログイン不要。スクリーンショットが利用できない場合は、**text prompt still works**。",
+        "**Lovable/Bolt/v0 preview** を App Router に移行する場合は、別のガイドになります: [Lovable.dev から Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new から Next.js](/blog/bolt-to-nextjs-prompt)。 App Router 規則なしの汎用 React + Tailwind: [React への URL と Tailwind プロンプト](/blog/url-to-tailwind-react-prompt)。 shadcn-最初のマッピング: [URL から shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt)。"
       ]
     },
     {
-      "heading": "Web サイト URL から HTML→Next.js 変換プロンプトを書くには？",
+      "heading": "Web サイトの URL から HTML から Next.js への変換プロンプトを作成するにはどうすればよいですか?",
       "paragraphs": [
-        "「Next.js で再構築」チャットの多くは、URL だけ貼ると失敗します。モデルがルートやコピーを勝手に作り、App Router の境界を無視します。LinkToPrompt のエクスポートは **公開 HTML が実際に示すもの**—ナビラベル、見出し順、CTA の動詞、デザインの手がかり—を固定し、推測ではなく `layout.tsx` / `page.tsx` / 焦点を絞ったコンポーネントに各帯をマップできます。",
-        "[LinkToPrompt](https://www.linktoprompt.com/en) を開きます。初期 HTML に構造が現れる **公開 http(s) URL** を貼ります（マーケティングページやドキュメントは、重いクライアントレンダリングのシェルより向きやすいです）。セクション順と CTA には **この Web アプリを再構築**、色・タイポ・余白の役割を Tailwind テーマトークンや CSS 変数に落とすときは **デザインをコピー** を追加します。",
-        "生成し、Markdown をざっと確認し、製品名を直し、オプションのフルページスクリーンショットをダウンロードします。先頭にスタック行：「Next.js App Router、TypeScript、Tailwind CSS。既定は Server Components。インタラクティブ部分のみ `'use client'`。タイトル/説明は Metadata API。」製品の流れ：[仕組み](/how-it-works)。"
+        "ほとんどの「Next.js でこれを再構築する」チャットは、裸の URL を貼り付けるだけでは失敗します。モデルはルートを発明し、コピーを発明し、App Router 境界をスキップします。 LinkToPrompt エクスポートでは、**what the public HTML actually shows** (ナビゲーション ラベル、見出し順序、CTA 動詞、デザイン キュー) がフリーズされるため、推測する代わりに、各バンドを `layout.tsx` / `page.tsx` / 焦点を絞ったコンポーネントにマッピングできます。",
+        "[LinkToPrompt](https://www.linktoprompt.com/en) を開きます。最初の HTML の構造が表示される場所に **public http(s) URL** を貼り付けます (マーケティング ページやドキュメントは、通常、クライアントでレンダリングされる重いシェルよりも適切に機能します)。セクションの順序と CTA には **Rebuild this web app** を優先します。色/タイプ/間隔の役割をTailwindテーマトークンまたはCSS変数として表現する必要がある場合は、**Copy the design**を追加します。",
+        "マークダウンを生成し、ざっと目を通し、製品名を修正し、オプションで全ページのスクリーンショットをダウンロードします。スタック行を先頭に追加します: 「Next.js App Router、TypeScript、Tailwind CSS。デフォルトでは Server Components を優先します。`'use client'` はインタラクティブ性のみを追加します。タイトル/説明には Metadata API を使用します。」製品の流れ: [仕組み](/how-it-works)。"
       ],
       "bullets": [
-        "1 つの公開 URL / App Router の初回は 1 画面",
-        "領域は Rebuild、Tailwind/`@theme` にマップするトークンは Design",
-        "スタックヘッダーで `app/layout.tsx`、`app/page.tsx`、コンポーネントファイル名を指定",
-        "画像を受け付けるツールではフルページスクリーンショットを添付"
+        "最初の App Router パスごとに 1 つのパブリック URL / 1 つの画面",
+        "リージョン用に再構築します。 Tailwind/`@theme` にマッピングするトークンの設計",
+        "スタックヘッダー内の`app/layout.tsx`、`app/page.tsx`、およびコンポーネントファイルに名前を付けます",
+        "ツールが画像を受け入れる場合は、ページ全体のスクリーンショットを添付してください"
       ]
     },
     {
-      "heading": "HTML→Next.js 変換プロンプトはコーディングエージェントに何を求めるべき？",
+      "heading": "HTML から Next.js への変換プロンプトはコーディング エージェントに何を要求する必要がありますか?",
       "paragraphs": [
-        "LinkToPrompt ブリーフのあと、どの App Router パーツを出すか伝えます。依頼は **アーキテクチャ形状**—ファイル境界とレンダリング規則—に留め、架空の製品主張は避けます。",
-        "実用的なヘッダー例：ルート `app/layout.tsx`（フォント、グローバル CSS、共有クローム）、画面用 `app/page.tsx`、既定 Server Components、メニュー/フォーム/ダイアログだけ Client Components、`export const metadata`（または `generateMetadata`）をブリーフのタイトル/説明に合わせる。仕上げ前に Design モードの色・タイポ・余白の役割を Tailwind ユーティリティかテーマトークンにマップします。",
-        "Cursor のファイル運用：[Cursor で Web サイトをクローン](/blog/clone-website-with-cursor)。v0 → Next.js エクスポート：[v0 で Web サイトをクローン](/blog/clone-website-with-v0)。仕様の停止条件：[AI コーディングツール向けプロンプトエンジニアリング](/blog/prompt-engineering-ai-coding-tools)。"
+        "LinkToPrompt の概要を取得したら、どの App Router 部分を作成するかをコーディング エージェントに指示します。 **architecture-shaped** (ファイル境界とレンダリング ルール) は製品の主張ではなく、質問に留めてください。",
+        "実際のヘッダーは次のようになります: ルート `app/layout.tsx` (フォント、グローバル CSS、共有 Chrome)、画面用の `app/page.tsx`、デフォルトで Server Components、メニュー/フォーム/ダイアログのみの Client Components、ブリーフ内のページ タイトル/説明に合わせて配置された `export const metadata` (または `generateMetadata`)。洗練する前に、デザインモードの色/タイプ/間隔の役割を Tailwind ユーティリティまたはテーマ トークンにマップします。",
+        "Cursor ファイル習慣の場合: [Cursor](/blog/clone-website-with-cursor) を使用して Web サイトのクローンを作成します。 v0 → Next.js エクスポートの場合: [v0](/blog/clone-website-with-v0) で Web サイトのクローンを作成します。仕様停止条件: [AI コーディング ツールのプロンプト エンジニアリング](/blog/prompt-engineering-ai-coding-tools)。"
       ],
       "bullets": [
-        "`layout.tsx` = 共有シェル、`page.tsx` = この画面の構成",
-        "既定 Server Components、インタラクティブのみ Client Components",
-        "固定ブリーフからタイトル/説明は Metadata API",
-        "初回はモックデータのみ。認証やライブ API は不要"
+        "`layout.tsx` = 共有シェル。 `page.tsx` = この画面の構成",
+        "Server Components デフォルト; Client Components インタラクティブ性のみ",
+        "Metadata API 凍結された概要のタイトル/説明",
+        "モックデータのみ。最初のパスでは認証もライブ API もありません"
       ]
     },
     {
-      "heading": "HTML→Next.js 変換プロンプト（コピペ用テンプレート）",
+      "heading": "HTML から Next.js への変換プロンプト (テンプレートをコピーして貼り付け)",
       "paragraphs": [
-        "LinkToPrompt エクスポートを清浄化した後、この **HTML→Next.js 変換プロンプト** を再利用テンプレートとして使います。ブロックを Cursor、Claude Code、GitHub Copilot、v0、Lovable、Bolt に貼り、画像を受け付ける場合はオプションのフルページスクリーンショットを添付します。",
-        "**Goal** — 参照画面をモックデータ付きの Next.js App Router デモに変換。参照仕様のセクション順と主要 CTA ラベルに一致。価格、 testimonial、評価、メトリクス、受賞の捏造はしない。",
-        "**Reference spec** — 清浄化した LinkToPrompt の Rebuild（およびオプションの Design）markdown をここに貼る。ラベル、階層、CTA の動詞については規範として扱う。",
-        "**Visual reference** — フルページスクリーンショットが添付されている場合、間隔、配置、視覚的重みのみに使用。OCR 推測と異なる場合は markdown の文字列を優先。",
-        "**Stack** — Next.js App Router、TypeScript、Tailwind CSS。ルート `app/layout.tsx` でフォント、グローバル CSS、共有 chrome。`app/page.tsx` でこの画面。デフォルトは Server Components；メニュー、フォーム、ダイアログなどのインタラクティブにだけ `'use client'`。画像は `next/image`、内部ナビは `next/link`。Design モードの色/タイポ/余白の役割を Tailwind ユーティリティまたはテーマトークンにマップ。",
-        "**Metadata** — `export const metadata`（または `generateMetadata`）でタイトル/説明が固定ブリーフと一致。プロンプトにない SEO 主張は捏造しない。",
-        "**Non-goals** — 認証なし、ライブ API なし、決済なし、第三者ロゴや商標ワードマークを UI にコピーしない。",
-        "**Process** — (1) ファイルとコンポーネントを概説、(2) `layout.tsx` / `page.tsx` の構造とコピーを実装、(3) `next/link` + `next/image` を配線、(4) スクリーンショットがあれば間隔を合わせる、(5) 停止し受け入れリストとの差分を要約。",
-        "**Acceptance checklist** — 主要ナブラベルが仕様と一致；ヒーロー H1 と主要 CTA が仕様と一致；セクション数と順序が一致；必要な場所だけ Client 島でデフォルト Server Components；捏造統計や testimonial なし；自社ブランディングのみ。"
+        "LinkToPrompt エクスポートをクリーンアップした後、これを再利用可能な **HTML to Next.js conversion prompt** として使用します。ブロックを Cursor、Claude Code、GitHub Copilot、v0、Lovable、または Bolt に貼り付け、ツールが画像を受け入れるときにオプションのフルページのスクリーンショットを添付します。",
+        "**Goal** — リファレンス画面をモックデータを含む Next.js App Router デモに変換します。参照仕様のセクション順序とプライマリ CTA ラベルを一致させます。価格設定、お客様の声、評価、指標、賞などをでっち上げないでください。",
+        "**Reference spec** — クリーンアップされた LinkToPrompt リビルド (およびオプションのデザイン) マークダウンをここに貼り付けます。これをラベル、階層、CTA 動詞の規範として扱います。",
+        "**Visual reference** — ページ全体のスクリーンショットが添付されている場合は、間隔、配置、視覚的な重みを調整するためにのみ使用してください。 OCR の推測と一致しない場合は、マークダウンのテキスト文字列を優先します。",
+        "**Stack** — Next.js App Router、TypeScript、Tailwind CSS。フォント、グローバル CSS、共有クロムのルート `app/layout.tsx`。この画面では`app/page.tsx`。デフォルトでは Server Components を優先します。 `'use client'` は、メニュー、フォーム、ダイアログ、またはその他の対話機能の場合にのみ追加します。画像には `next/image` を使用し、内部ナビゲーションには `next/link` を使用します。デザインモードの色/タイプ/間隔の役割を Tailwind ユーティリティまたはテーマ トークンにマップします。",
+        "**Metadata** — タイトル/説明が凍結された概要と一致するように、`export const metadata` (または `generateMetadata`) を追加します。プロンプトにない SEO の主張をでっち上げないでください。",
+        "**Non-goals** — 認証なし、ライブ API なし、支払いなし、サードパーティのロゴや商標ワードマークの UI へのコピーなし。",
+        "**Process** — (1) ファイルとコンポーネントのアウトラインを作成する、(2) `layout.tsx` / `page.tsx` 構造を実装してコピーする、(3) `next/link` + `next/image` を配線する、(4) 存在する場合はスクリーンショットに間隔を揃える、(5) 受け入れリストとの不一致を停止して要約する。",
+        "**Acceptance checklist** — プライマリ ナビゲーション ラベルは仕様に一致します。ヒーロー H1 とプライマリ CTA は仕様に一致します。セクション数と順序の一致。 Server Components はデフォルトで必要な場合にのみクライアント アイランドを使用します。でっち上げられた統計や証言はありません。自社ブランドのみ。"
       ],
       "bullets": [
-        "ファイルを依頼する前に Reference spec の下に LinkToPrompt markdown を貼る",
-        "スタック見出しで `app/layout.tsx`、`app/page.tsx`、`next/image`、`next/link` を名指し",
-        "構造優先、ビジュアル仕上げは後",
-        "初回変換パスは公開 URL 1 つ / 画面 1 つ"
+        "ファイルを要求する前に、リファレンス仕様の下に LinkToPrompt マークダウンを貼り付けます",
+        "スタックヘッダーに `app/layout.tsx`、`app/page.tsx`、`next/image`、`next/link` という名前を付けます。",
+        "構造が第一、ビジュアルの磨きが二番目",
+        "最初のコンバージョン パスごとに 1 つの公開 URL / 1 つの画面"
       ]
     },
     {
-      "heading": "3 つの短いステップで変換を実行するには？",
+      "heading": "3 つの短いステップで変換を実行するにはどうすればよいでしょうか?",
       "paragraphs": [
-        "**1. ページを固定。** [LinkToPrompt](https://www.linktoprompt.com/en) で公開 URL から Rebuild（+ オプションの Design）エクスポートを生成し、製品名を編集、利用可能ならスクリーンショットをダウンロード。",
-        "**2. テンプレートを貼る。** 上のコピペブロックをコーディングツールに入れ、Reference spec の下に清浄化した markdown を挿入、ツールが画像を受け付けるならスクリーンショットを添付。",
-        "**3. 受け入れを確認。** 仕上げパス前にナブラベル、H1、CTA の動詞、セクション順をプロンプトと照合。[AI コーディングツール向けプロンプトエンジニアリング](/blog/prompt-engineering-ai-coding-tools) で停止条件を拡張。"
+        "**1. Freeze the page.** [LinkToPrompt](https://www.linktoprompt.com/en) のパブリック URL からリビルド (+ オプションのデザイン) エクスポートを生成し、製品名を編集し、可能な場合はスクリーンショットをダウンロードします。",
+        "**2. Paste the template.** 上記のコピー＆ペーストブロックをコーディングツールに挿入し、クリーンアップされたマークダウンを「参照仕様」の下に挿入し、ツールが画像を受け入れるときにスクリーンショットを添付します。",
+        "**3. Check acceptance.** ポリッシュパスの前に、プロンプトに対してナビラベル、H1、CTA動詞、セクションの順序を確認します。 [AIコーディングツール向けプロンプトエンジニアリング](/blog/prompt-engineering-ai-coding-tools)で停止条件を拡張します。"
       ]
     },
     {
-      "heading": "HTML/CSS と React + Tailwind と Next.js App Router でプロンプトはどう変わる？",
+      "heading": "HTML から Next.js への変換プロンプト vs Lovable.dev から Next.js — どちらのガイドですか?",
       "paragraphs": [
-        "LinkToPrompt のエクスポートは同じ固定ブリーフです。違いは **スタックヘッダーとファイルマップ** です。下表は **アーキテクチャ上の事実のみ**—ランキング、ベンチマーク、性能の妄想は含みません。"
+        "**HTML to Next.js conversion prompt** を検索した場合は、このページが正しい出発点です。**any public website URL** を [LinkToPrompt](https://www.linktoprompt.com/en) (または [/#tool](/#tool)) に貼り付け、パブリック HTML を再構築ブリーフ (+ オプションのフルページのスクリーンショット) にフリーズしてから、コーディング エージェントに App Router を依頼します。足場 (`layout.tsx`、`page.tsx`、サーバー vs Client Components、Metadata API)。",
+        "**Lovable.dev to Next.js conversion prompt** (または Bolt/v0 プレビュー → App Router パス) を検索した場合は、代わりに専用の移行ガイドを使用してください: [Lovable.dev から Next.js](/blog/lovable-to-nextjs-prompt) および [Bolt.new からNext.js](/blog/bolt-to-nextjs-prompt)。これらは、すでに公開されている **builder preview URL** から始まります。このガイドは、Lovable/Bolt/v0 エクスポートではない、通常の公開マーケティング/ドキュメント/製品 URL から始まります。",
+        "どちらの場合も、LinkToPrompt は **public HTML** のみを読み取り、OpenAI でテキスト プロンプトを構築し、**not** が OpenAI に送信されるオプションのスクリーンショットを表示できます。まずはビルダー内に留まりますか？ [Web サイトから Lovable、Bolt または v0 プロンプト](/blog/website-to-lovable-bolt-v0-prompt) を参照してください。"
+      ],
+      "bullets": [
+        "任意のパブリック HTML URL → この HTML から Next.js への変換プロンプト ガイド",
+        "Lovable/Bolt/v0 プレビュー URL → Lovable または Bolt ～ Next.js ガイド",
+        "どちらの方法でも同じ LinkToPrompt ツール: URL を貼り付け → プロンプト (+ オプションのスクリーンショット)",
+        "無料、ログイン不要。スクリーンショットのキャプチャが失敗した場合でもテキスト プロンプトは機能します"
+      ]
+    },
+    {
+      "heading": "HTML/CSS vs React + Tailwind vs Next.js App Router はプロンプトをどのように変更しますか?",
+      "paragraphs": [
+        "LinkToPrompt エクスポートは、同じ凍結されたブリーフです。違いはあなたの**stack header and file map**です。以下の表は、**architecture facts only** を示しています。ランキング、ベンチマーク、または創作されたパフォーマンスに関する主張はありません。"
       ],
       "table": {
         "headers": [
-          "対象スタック",
-          "典型的なファイル / 出力の焦点",
-          "プロンプトで強調すること",
-          "関連 LinkToPrompt ガイド"
+          "ターゲットスタック",
+          "一般的なファイル/出力の焦点",
+          "プロンプトで強調すべきこと",
+          "関連する LinkToPrompt ガイド"
         ],
         "rows": [
           [
-            "静的 HTML & CSS",
+            "静的HTMLとCSS",
             "単一ページのマークアップ + スタイルシート",
-            "ランドマーク、クラス命名、フレームワークランタイムなし",
-            "URL から HTML & CSS プロンプト"
+            "ランドマーク、クラス命名、フレームワーク ランタイムなし",
+            "HTML および CSS プロンプトへの URL"
           ],
           [
-            "React + Tailwind（汎用）",
-            "コンポーネント + ユーティリティクラス",
-            "コンポーネントツリー、props、モックデータ。フレームワーク非依存",
-            "URL から React & Tailwind プロンプト"
+            "反応 + Tailwind (汎用)",
+            "コンポーネント + ユーティリティ クラス",
+            "コンポーネントツリー、プロップ、モックデータ。フレームワークに依存しない",
+            "React と Tailwind プロンプトへの URL"
           ],
           [
             "Next.js App Router",
-            "`app/layout.tsx`、`app/page.tsx`、Server/Client 分割、Metadata",
-            "ルートセグメント、RSC 既定、metadata、Tailwind トークン",
-            "本ガイド（HTML→Next.js 変換プロンプト）"
+            "`app/layout.tsx`、`app/page.tsx`、サーバー/クライアント分割、メタデータ",
+            "ルートセグメント、RSCデフォルト、メタデータ、Tailwindトークン",
+            "このガイド (HTML から Next.js への変換プロンプト)"
           ],
           [
             "Lovable/Bolt/v0 プレビュー → Next.js",
-            "ビルダープレビュー URL を App Router に移行",
-            "公開プレビュー URL をソースにし、その後 App Router 骨組み",
-            "Lovable.dev から Next.js"
+            "ビルダー プレビュー URL を App Router に移行する",
+            "ソースとしてのパブリック プレビュー URL。次に App Router 足場",
+            "Lovable.dev ～ Next.js"
           ]
         ]
       }
     },
     {
-      "heading": "オプションのフルページスクリーンショットはいつ添付する？",
+      "heading": "オプションの全ページのスクリーンショットをいつ添付する必要がありますか?",
       "paragraphs": [
-        "テキストは **ラベル、階層、トークンの役割** を固定します。フルページスクリーンショットは **視覚的な重み**— airy か dense か、固定幅か fluid か、ヒーローの切り方、カード密度—を固定します。コーディングツールがマルチモーダル入力を受け付けるときに画像を添付します。",
-        "**Cursor / Claude Code / GitHub Copilot：** `references/page-spec.md` と `references/page.png` を保存し、両方を @ 参照。App Router のパスと Tailwind ユーティリティ、プロンプトラベルに対する受け入れチェックを要求します。",
-        "**v0 / Lovable / Bolt：** 短いスタック行 + 切り詰めた Rebuild/Design ブロックを貼り、画像を添付し、1 画面を依頼。キャプチャ失敗時はテキストプロンプトで続行—LinkToPrompt はスクリーンショット成功の有無で生成を止めません。",
-        "スクリーンショットは表示・ダウンロード用にサーバープロキシ経由で取得されます。LinkToPrompt が OpenAI に送ることは **ありません**。組み合わせ：[Web サイト再構築向けスクリーンショット→プロンプト](/blog/screenshot-to-prompt-website-rebuild)。無料キャプチャ：[Web サイトサムネイルとホームページスクリーンショット](/blog/full-page-website-screenshot-free)。"
+        "テキストロック**labels, hierarchy, and token roles**。フルページのスクリーンショットは、**visual weight** — エアリーと高密度、固定と流動的な幅、ヒーロー クロップ、カード密度をロックします。コーディング ツールがマルチモーダル入力を受け入れる場合は、画像を添付します。",
+        "**Cursor / Claude Code / GitHub Copilot:** `references/page-spec.md` と `references/page.png` を保存し、両方を @ メンションします。App Router ファイル パスと Tailwind ユーティリティ、およびプロンプト ラベルに対する受け入れチェックが必要です。",
+        "**v0 / Lovable / Bolt:** 短いスタック ライン + トリミングされたリビルド/デザイン ブロックを貼り付けます。画像を添付します。 1 つの画面を要求します。キャプチャが失敗した場合は、テキスト プロンプトを続行します。LinkToPrompt は、スクリーンショットの成功時に生成をブロックしません。",
+        "スクリーンショットは、表示およびダウンロードのためにサーバー プロキシを通じてキャプチャされます。それらは **not** が LinkToPrompt によって OpenAI に送信されます。ペアリングのメモ: [Web サイトの再構築を促すスクリーンショット](/blog/screenshot-to-prompt-website-rebuild)。無料のキャプチャ オプション: [ウェブサイトのサムネイルとホームページのスクリーンショット](/blog/full-page-website-screenshot-free)。"
       ]
     },
     {
-      "heading": "HTML ベースの URL 抽出の限界は？",
+      "heading": "HTML ベースの URL 抽出の制限は何ですか?",
       "paragraphs": [
-        "LinkToPrompt は **公開 HTML** のみを読み、JavaScript 依存の重いページは完全には実行しません。SPA、ペイウォールアプリ、ログイン専用ダッシュボードは薄く抽出されることがあります—静的なマーケティング URL を使うか、App Router ファイルを依頼する前に欠けた領域を手で足します。",
-        "OpenAI は抽出 HTML を処理してテキストプロンプトを生成します。オプションのスクリーンショットは表示・ダウンロード用のみで、LinkToPrompt から OpenAI には送られません。製品は URL、プロンプト、スクリーンショットをサーバー側に保存しません。生成は IP ごとにレート制限されます。",
-        "App Router の上に shadcn プリミティブが必要？[URL から shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt)。Next.js ルートを名指ししない汎用 React ツリー？[URL から React & Tailwind](/blog/url-to-tailwind-react-prompt)。"
+        "LinkToPrompt reads **public HTML** only and does not fully run JavaScript-heavy pages. SPA、ペイウォール アプリ、およびログイン専用ダッシュボードは、薄く抽出する可能性があります。静的なマーケティング URL を優先するか、App Router ファイルの入力を求める前に欠落しているリージョンを手動で追加します。",
+        "OpenAI は、抽出された HTML コンテンツを処理してテキスト プロンプトを生成します。オプションのスクリーンショットは表示/ダウンロード専用であり、LinkToPrompt によってOpenAI に送信されることはありません。この製品は、URL、プロンプト、またはスクリーンショットをサーバー側に保存しません。生成は IP ごとにレート制限されます。",
+        "App Router の上に shadcn プリミティブが必要ですか? [URL から shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt) を参照してください。 Next.js ルートに名前を付けずに汎用の React ツリーを使用したいですか? [反応する URL と Tailwind](/blog/url-to-tailwind-react-prompt) を参照してください。"
       ]
     },
     {
-      "heading": "この変換プロンプトと相性のよい関連ワークフローは？",
+      "heading": "この変換プロンプトと組み合わせられる関連ワークフローはどれですか?",
       "paragraphs": [
-        "[LinkToPrompt](https://www.linktoprompt.com/en) または [/#tool](/#tool) から。製品ツアー：[仕組み](/how-it-works)。Lovable プレビュー → App Router：[Lovable から Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new から Next.js](/blog/bolt-to-nextjs-prompt)。ランディングビルダー：[URL からランディングページプロンプト](/blog/landing-page-prompt-from-url)。Cursor：[Cursor でクローン](/blog/clone-website-with-cursor)。続きは [ブログ](/blog)。"
+        "[LinkToPrompt](https://www.linktoprompt.com/en) または [/#tool](/#tool) から開始します。製品ツアー: [仕組み](/how-it-works)。ビルダープレビュー → App Router: [Lovable から Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new から Next.js](/blog/bolt-to-nextjs-prompt)。ランディング ビルダー: [URL からのランディング ページ プロンプト](/blog/landing-page-prompt-from-url)。 Cursor: [Cursor](/blog/clone-website-with-cursor) でクローンを作成します。詳細については、[ブログ](/blog)をご覧ください。"
       ]
     }
   ],
   "faq": [
     {
-      "question": "HTML から Next.js への変換プロンプトとは？",
-      "answer": "LinkToPrompt で公開 URL から始めることが多い、構造化された再構築ブリーフで、抽出した公開 HTML に基づき AI コーディングツールに Next.js App Router の骨組み（layout.tsx、page.tsx、Server と Client Components、Metadata API、Tailwind）とオプションのフルページスクリーンショットを求めます。"
+      "question": "HTML から Next.js への変換プロンプトとは何ですか?",
+      "answer": "これは、構造化された再構築ブリーフであり、通常は LinkToPrompt 経由でパブリック URL から開始され、抽出されたパブリック HTML に基づいて AI コーディング ツールに Next.js App Router スキャフォールド (layout.tsx、page.tsx、サーバー対 Client Components、Metadata API、Tailwind) と、オプションのフルページ スクリーンショットを要求します。"
     },
     {
-      "question": "Web サイト URL を Next.js App Router プロンプトにするには？",
-      "answer": "LinkToPrompt に公開 URL を貼り、Rebuild および/または Design プロンプトとオプションのフルページスクリーンショットを生成し、Next.js App Router + TypeScript + Tailwind のスタック行（layout.tsx、page.tsx、Server と Client Components、Metadata API）を先頭に付け、Cursor、v0、Claude Code、Lovable、Bolt、GitHub Copilot に貼ります。"
+      "question": "Web サイトの URL を Next.js App Router プロンプトにするにはどうすればよいですか?",
+      "answer": "Paste a public URL into LinkToPrompt, generate a Rebuild and/or Design prompt plus an optional full-page screenshot, prepend a Next.js App Router + TypeScript + Tailwind stack line (layout.tsx, page.tsx, Server vs Client Components, Metadata API) を入力し、Cursor、v0、Claude Code、Lovable、Bolt、または GitHub Copilot に貼り付けます。"
     },
     {
-      "question": "LinkToPrompt とは？",
-      "answer": "LinkToPrompt は、任意の公開 Web サイト URL を AI 向けテキストプロンプト（構造化されたデザインシステム詳細を含むことが多い）とオプションのフルページスクリーンショットに変える無料 Web ツールです。ログイン不要で、URL、プロンプト、スクリーンショットをサーバー側に保存しません。"
+      "question": "LinkToPromptとは何ですか?",
+      "answer": "LinkToPrompt は、公開 Web サイトの URL を AI 対応のテキスト プロンプト (多くの場合、構造化設計システムの詳細を含む) に変換し、さらにオプションでページ全体のスクリーンショットを作成する無料の Web ツールです。ログインは必要なく、URL、プロンプト、スクリーンショットはサーバー側に保存されません。"
     },
     {
-      "question": "Lovable→Next.js や React + Tailwind ガイドとの違いは？",
-      "answer": "本ガイドは任意の公開 Web サイト URL から始め、Next.js App Router の規約（HTML→Next.js 変換プロンプト）を対象にします。Lovable→Next.js は Lovable/Bolt/v0 プレビュー URL の移行専用です。React + Tailwind はルーティングと Metadata についてフレームワーク非依存です。"
+      "question": "これは、Lovable から Next.js または React + Tailwind ガイドとどう違うのですか?",
+      "answer": "このガイドは、公開 Web サイトの URL から始まり、Next.js App Router の規則 (HTML から Next.js への変換プロンプト) を対象としています。 Lovable から Next.js へのガイドは、Lovable/Bolt/v0 プレビュー URL の移行に特化しています。 React + Tailwind ガイドは、ルーティングとメタデータに関してフレームワークに依存しません。"
     },
     {
-      "question": "Next.js 再構築にフルページスクリーンショットは必須？",
-      "answer": "いいえ。テキストプロンプトは公開 HTML だけから生成されます。オプションのスクリーンショットは余白や視覚的重みの補助です。キャプチャに失敗したらテキストプロンプトで続けてください。"
+      "question": "Lovable.dev から Next.js への変換プロンプトを検索しました。これは正しいページですか?",
+      "answer": "公開 Web サイトの URL から HTML から Next.js への変換プロンプトを表示するには、このページを使用します。すでに公開されている Lovable.dev (または Bolt/v0) プレビュー URL の場合は、代わりに専用の Lovable ～ Next.js または Bolt ～ Next.js ガイドを使用してください。どちらのワークフローも、ホームページ ツールの LinkToPrompt で開始されます。"
     },
     {
-      "question": "Next.js App Router では Rebuild とデザインをコピーのどちら？",
-      "answer": "Rebuild はページ・コンポーネントファイルにマップするセクション順、ランドマーク、CTA 用。デザインをコピーは Tailwind テーマトークンや CSS 変数にマップする色・タイポ・余白の役割用。多くのチームは両方を 1 つの参照ファイルにまとめます。"
+      "question": "Next.js の再構築にはページ全体のスクリーンショットが必要ですか?",
+      "answer": "いいえ。テキスト プロンプトはパブリック HTML から独自に生成されます。オプションのスクリーンショットは、間隔と視覚的な重み付けに役立ちます。キャプチャが失敗した場合は、テキスト プロンプトを続行します。"
     },
     {
-      "question": "JavaScript 重い SPA でも使える？",
-      "answer": "LinkToPrompt は公開 HTML を読み、ページの JavaScript は完全には実行しないため、SPA は薄く抽出されることがあります。より静的な公開 URL を使うか、プロンプト前に欠けた領域を手で足してください。"
+      "question": "Next.js App Router のデザインはリビルドまたはコピーを使用する必要がありますか?",
+      "answer": "ページおよびコンポーネント ファイルにマップするセクションの順序、ランドマーク、CTA には再構築を使用します。 Tailwind テーマ トークンまたは CSS 変数にマップする色、タイプ、間隔の役割のデザインをコピーします。多くのチームは両方を 1 つの参照ファイルにマージします。"
     },
     {
-      "question": "参照サイトのブランディングのまま再構築 UI を出荷できる？",
-      "answer": "いいえ。自分のプロジェクトや学習のための構造・階層に使ってください。許可がない限りロゴ、商標、特徴的なブランド資産は差し替えてください。"
+      "question": "これは、JavaScript の負荷が高い SPA でも機能しますか?",
+      "answer": "LinkToPrompt はパブリック HTML を読み取り、ページ JavaScript を完全には実行しないため、SPA は薄く抽出する可能性があります。より静的なパブリック URL を選択するか、プロンプトが表示される前に欠落しているリージョンを手動で追加してください。"
     },
     {
-      "question": "HTML→Next.js 変換プロンプトには何を含めるべき？",
-      "answer": "明確な App Router スタック見出し（layout.tsx、page.tsx、Server と Client Components、Metadata API）、next/image と next/link の期待、Tailwind またはテーマトークンのマッピング、非目標（認証/ライブ API なし）、清浄化した LinkToPrompt 参照 markdown、そのブリーフのラベルに紐づく受け入れチェックリスト。"
+      "question": "再構築された UI を参照サイトのブランディングとともに出荷できますか?",
+      "answer": "いいえ。ワークフローは、独自のプロジェクトまたは学習の構造と階層に使用します。許可がない限り、ロゴ、商標、および独特のブランド資産を置き換えることはできません。"
     },
     {
-      "question": "初回変換パスで next/image と next/link を使うべき？",
-      "answer": "コーディングツールが実際の App Router スキャフォールドを生成するならはい。ビットマップには next/image、内部ルートには next/link を依頼し、生の img/a ではなく Next.js 規約に沿った初回パスに。意図的に静的 HTML のみをプロトタイプする場合を除く。"
+      "question": "HTML から Next.js への変換プロンプトには何を含めるべきですか?",
+      "answer": "明確な App Router スタック ヘッダー (layout.tsx、page.tsx、サーバーと Client Components、Metadata API)、next/image および next/link の期待値、Tailwind またはテーマとトークンのマッピング、非目標 (認証/ライブ API なし)、クリーンな LinkToPrompt 参照マークダウン、およびその概要内のラベルに関連付けられた受け入れチェックリスト。"
     },
     {
-      "question": "コピペテンプレートは Cursor に URL だけ貼るのと何が違う？",
-      "answer": "URL だけではモデルがルートとコピーを発明する。テンプレートは LinkToPrompt から公開 HTML のラベルを固定し、App Router ファイルを名指し、受け入れチェックを設定して、マルチページアプリを推測せず 1 画面を再構築させる。"
+      "question": "最初の変換パスでは next/image と next/link を使用する必要がありますか?",
+      "answer": "コーディング ツールが実際の App Router スキャフォールドを生成している場合は、はい。ビットマップ アセットの場合は next/image を要求し、内部ルートの場合は next/link を要求します。これにより、最初のパスは生の img/a タグではなく Next.js 規則に従います (意図的に静的 HTML のみのプロトタイピングを行っている場合を除く)。"
+    },
+    {
+      "question": "テンプレートをコピー＆ペーストするのは、単に URL を Cursor に貼り付けるのとどう違うのですか?",
+      "answer": "裸の URL では、ルートを作成してコピーするモデルが残ります。このテンプレートは、LinkToPrompt からのパブリック HTML ラベルを凍結し、App Router ファイルに名前を付け、受け入れチェックを設定して、エージェントが複数ページのアプリを推測するのではなく 1 つの画面を再構築するようにします。"
     }
   ]
 };

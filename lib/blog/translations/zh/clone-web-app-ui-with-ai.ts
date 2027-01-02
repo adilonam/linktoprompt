@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Web 应用克隆提示：使用 AI 复制任何 UI",
-  "description": "Web 应用克隆/网站克隆提示：将公共 URL 转换为重建简报，以及可选的屏幕截图，适用于 Cursor、v0、Lovable 或 Bolt。免费。",
+  "title": "从网站 URL 复制任何带有 AI 的 UI",
+  "description": "将任何 UI 从公共 URL 复制到 Cursor、v0、Lovable 或 Bolt 的 Web 应用程序克隆提示中，以及可选的全页屏幕截图。免费，无需登录。",
   "readingTime": "12 分钟",
   "sections": [
     {

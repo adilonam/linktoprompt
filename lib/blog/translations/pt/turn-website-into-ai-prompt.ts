@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Transformar site em prompt de IA + captura de página inteira",
-  "description": "Cole qualquer URL público para transformar um site num prompt de IA mais captura de ecrã de página inteira opcional. Ferramenta gratuita link para prompt—sem login; o texto funciona se a captura falhar.",
+  "title": "Transforme qualquer site em um prompt de IA (gratuito)",
+  "description": "Cole um URL público e obtenha um prompt de IA pronto para uso, além de uma captura de tela de página inteira opcional. Gratuito, sem login – o prompt de texto ainda funciona se a captura falhar.",
   "readingTime": "11 min",
   "sections": [
     {

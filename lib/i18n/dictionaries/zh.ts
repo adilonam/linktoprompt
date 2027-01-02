@@ -64,7 +64,7 @@ const zh: Dictionary = {
   },
   home: {
     brand: "LinkToPrompt",
-    headline: "将任意网站链接转为 AI 提示词",
+    headline: "将任意网站 URL 转为 AI 提示词 + 截图",
     subhead:
       "粘贴公开 URL，即可免费获得可用的 AI 文本提示词和可选整页截图。无需登录——即使截图失败，提示词仍可用。",
     ctaTry: "粘贴 URL — 免费",
@@ -139,7 +139,7 @@ const zh: Dictionary = {
       {
         question: "LinkToPrompt 做什么？",
         answer:
-          "LinkToPrompt 获取您提供的 URL 的公开 HTML，提取有用的页面信号，并生成可粘贴到 ChatGPT、Claude、Cursor、v0、Lovable 或 Bolt 等工具的精炼 AI 提示词。",
+          "LinkToPrompt（也称 Link to Prompt）会把公开 URL 转成可粘贴的 AI 文本提示词，并可选提供整页截图。它读取公开 HTML、提取页面信号，并生成适用于 ChatGPT、Claude、Cursor、v0、Lovable 或 Bolt 的提示词。截图失败时，文本提示词仍可用。",
       },
       {
         question: "会在页面上执行 JavaScript 吗？",
@@ -317,9 +317,9 @@ const zh: Dictionary = {
     tryTool: "试用工具",
   },
   howPage: {
-    metaTitle: "工作原理：URL 转 AI 提示词 + 截图",
+    metaTitle: "LinkToPrompt 如何运作 — 免费三步",
     metaDescription:
-      "LinkToPrompt 如何工作：粘贴任意公开 URL，即可获得可用的 AI 文本提示词和可选整页截图。免费、无需登录；截图失败时文本提示词仍可用。",
+      "了解 LinkToPrompt 如何将任意公开 URL 转为 AI 文本提示词和可选整页截图。免费、无需登录；截图失败时文本提示词仍可用。",
     eyebrow: "指南",
     title: "LinkToPrompt 如何工作：粘贴 URL → AI 提示词 + 截图",
     intro:

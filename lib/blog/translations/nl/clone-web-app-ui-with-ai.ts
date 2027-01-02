@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Web App Kloon Prompt: Kopieer Elke UI Met AI",
-  "description": "Web app kloon / website klonen prompt: verander een openbare URL in een herbouw-briefing plus optionele screenshot voor Cursor, v0, Lovable, of Bolt. Gratis.",
+  "title": "Kopieer elke gebruikersinterface met AI vanaf een website-URL",
+  "description": "Kopieer elke gebruikersinterface van een openbare URL naar een kloonprompt van een webapp voor Cursor, v0, Lovable of Bolt, plus een optionele schermgrootte van een volledige pagina. Gratis, geen login.",
   "readingTime": "12 min",
   "sections": [
     {

@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Website naar Lovable, Bolt of v0 Prompt (+ Screenshot)",
-  "description": "Zet elke openbare website-URL om in een Lovable-, Bolt.new- of v0-herbouwprompt plus optionele volledige pagina-screenshot—plak in de builder. Gratis, geen login.",
+  "title": "Lovable, Bolt & v0 Prompt vanaf elke website",
+  "description": "Verander elke openbare website in een Lovable-, Bolt.new- of v0-rebuild-prompt plus een optionele schermvullende schermafbeelding en plak deze vervolgens in de builder. Gratis, geen login.",
   "readingTime": "11 min",
   "sections": [
     {

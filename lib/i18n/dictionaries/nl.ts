@@ -65,7 +65,7 @@ const nl: Dictionary = {
   },
   home: {
     brand: "LinkToPrompt",
-    headline: "Zet elke websitelink om in een AI-prompt",
+    headline: "Zet elke website-URL om in AI-prompt + screenshot",
     subhead:
       "Plak een openbare URL voor een gratis AI-klare tekstprompt en optionele volledige paginascreenshot. Geen login—de prompt werkt als de capture mislukt.",
     ctaTry: "Plak een URL — gratis",
@@ -140,7 +140,7 @@ const nl: Dictionary = {
       {
         question: "Wat doet LinkToPrompt?",
         answer:
-          "LinkToPrompt haalt de openbare HTML van een URL die je opgeeft, extraheert nuttige paginasignalen en genereert een verfijnde AI-prompt die je in tools zoals ChatGPT, Claude, Cursor, v0, Lovable of Bolt kunt plakken.",
+          "LinkToPrompt (ook Link to Prompt genoemd) zet een openbare URL om in een AI-klare tekstprompt plus optioneel een volledige-pagina-screenshot. Het leest openbare HTML, haalt paginasignalen op en maakt een prompt voor ChatGPT, Claude, Cursor, v0, Lovable of Bolt. De tekstprompt werkt ook als de screenshot faalt.",
       },
       {
         question: "Voert het JavaScript op de pagina uit?",
@@ -323,9 +323,9 @@ const nl: Dictionary = {
     tryTool: "probeer de tool",
   },
   howPage: {
-    metaTitle: "Hoe het werkt: URL naar AI-prompt + screenshot",
+    metaTitle: "Hoe LinkToPrompt werkt — gratis in 3 stappen",
     metaDescription:
-      "Hoe LinkToPrompt werkt: plak een openbare URL voor een AI-prompt plus optionele screenshot. Gratis, zonder login—tekst werkt ook als de opname mislukt.",
+      "Hoe LinkToPrompt werkt: plak een openbare URL voor een AI-klare tekstprompt plus optioneel volledige-pagina-screenshot. Gratis, geen login; tekst werkt als screenshot faalt.",
     eyebrow: "Gids",
     title:
       "Hoe LinkToPrompt werkt: plak een URL → AI-prompt + screenshot",

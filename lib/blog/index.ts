@@ -35,8 +35,10 @@ import { post as screenshotToCodeVsUrlToPrompt } from "./posts/screenshot-to-cod
 import { post as landingPagePromptFromUrl } from "./posts/landing-page-prompt-from-url";
 import { post as cloneWebsiteWithClaudeArtifacts } from "./posts/clone-website-with-claude-artifacts";
 import { post as boltToNextjsPrompt } from "./posts/bolt-to-nextjs-prompt";
+import { post as cloneWebsiteWithReplitAgent } from "./posts/clone-website-with-replit-agent";
 
 const posts: BlogPost[] = [
+  cloneWebsiteWithReplitAgent,
   cloneWebsiteWithBase44,
   boltToNextjsPrompt,
   cloneWebsiteWithClaudeArtifacts,

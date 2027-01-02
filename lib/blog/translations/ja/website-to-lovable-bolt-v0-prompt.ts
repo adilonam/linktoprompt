@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "ウェブサイトを Lovable、Bolt、または v0 プロンプト (+ スクリーンショット)",
-  "description": "任意の公開 URL を Lovable、Bolt.new、v0 向けリビルドプロンプトとオプションのフルページスクリーンショットに変換—ビルダーに貼り付け。無料、ログイン不要。",
+  "title": "あらゆるウェブサイトからの Lovable、Bolt、v0 プロンプト",
+  "description": "公開 Web サイトを Lovable、Bolt.new、または v0 の再構築プロンプトと、オプションで全ページのスクリーンショットに変換し、ビルダーに貼り付けます。無料、ログイン不要。",
   "readingTime": "11分",
   "sections": [
     {

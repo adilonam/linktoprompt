@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "website-to-lovable-bolt-v0-prompt",
-  title: "Website to Lovable, Bolt or v0 Prompt (+ Screenshot)",
+  title: "Lovable, Bolt & v0 Prompt From Any Website",
   description:
-    "Turn any public website URL into a Lovable, Bolt.new, or v0 rebuild prompt plus optional full-page screenshot—paste into the builder. Free, no login.",
+    "Turn any public website into a Lovable, Bolt.new, or v0 rebuild prompt plus optional full-page screenshot—then paste into the builder. Free, no login.",
   publishedAt: "2026-12-04",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   keywords: [
     "website to Lovable",
     "website to Bolt",

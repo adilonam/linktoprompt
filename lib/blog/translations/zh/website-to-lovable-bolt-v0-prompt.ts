@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "网站到 Lovable、Bolt 或 v0 提示词（+ 截图）",
-  "description": "将任意公开网站 URL 转为 Lovable、Bolt.new 或 v0 重建提示词，并可选附整页截图——粘贴到构建器即可。免费，无需登录。",
+  "title": "来自任何网站的 Lovable、Bolt 和 v0 提示",
+  "description": "将任何公共网站变成 Lovable、Bolt.new 或 v0 重建提示以及可选的全页屏幕截图 - 然后粘贴到构建器中。免费，无需登录。",
   "readingTime": "11 分钟",
   "sections": [
     {

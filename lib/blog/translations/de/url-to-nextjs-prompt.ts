@@ -1,181 +1,199 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "HTML-zu-Next.js-Konvertierungs-Prompt (von jeder URL)",
-  "description": "HTML-zu-Next.js-Konvertierungs-Prompt von jeder öffentlichen URL: App-Router-Briefing (layout.tsx, page.tsx, Server vs Client) plus optionaler Ganzseiten-Screenshot. Kostenlos.",
+  "title": "HTML-zu-Next.js-Konvertierungsaufforderung (kostenlos)",
+  "description": "Erhalten Sie eine HTML-zu-Next.js-Konvertierungsaufforderung von einer beliebigen öffentlichen URL – App Router-Dateien, Server vs. Client, Metadaten – sowie optional einen ganzseitigen Screenshot. Kostenloses Tool.",
   "readingTime": "13 Min.",
   "sections": [
     {
-      "heading": "TL;DR: Was ist ein HTML-zu-Next.js-Konvertierungs-Prompt aus einer URL?",
+      "heading": "TL;DR: Was ist eine HTML-zu-Next.js-Konvertierungsaufforderung von einer URL?",
       "paragraphs": [
-        "**TL;DR —** Ein **HTML-zu-Next.js-Konvertierungs-Prompt** verwandelt die extrahierten HTML-Signale einer öffentlichen Seite in ein Next.js-App-Router-Rebuild-Briefing—`app/layout.tsx`, `app/page.tsx`, Server vs. Client Components, Metadata API, Tailwind-Tokens—plus einen optionalen Ganzseiten-Screenshot. URL einfügen bei [LinkToPrompt](https://www.linktoprompt.com/en) (oder [/#tool](/#tool)), **Diese Web-App neu aufbauen** und/oder **Design kopieren** wählen, generieren, dann Cursor, v0, Claude Code, Lovable, Bolt oder GitHub Copilot um das App-Router-Gerüst bitten. Kostenlos, ohne Login. Ist der Screenshot nicht verfügbar, **funktioniert der Text-Prompt weiterhin**.",
-        "Eine **Lovable/Bolt/v0-Vorschau** in den App Router zu migrieren ist ein anderer Leitfaden: [Lovable.dev zu Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new zu Next.js](/blog/bolt-to-nextjs-prompt). Generisches React + Tailwind ohne App-Router-Konventionen: [URL zu React & Tailwind Prompt](/blog/url-to-tailwind-react-prompt). shadcn-zuerst-Zuordnung: [URL zu shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt)."
+        "**TL;DR —** Ein **HTML to Next.js conversion prompt** wandelt die extrahierten HTML-Signale einer öffentlichen Seite in einen Next.js App Router-Rebuild-Brief um – `app/layout.tsx`, `app/page.tsx`, Server vs. Client Components, Metadata API, Tailwind-Token – plus eine optionale Ganzseite Screenshot. Fügen Sie die URL bei [LinkToPrompt](https://www.linktoprompt.com/en) (oder [/#tool](/#tool)) ein, wählen Sie **Rebuild this web app** und/oder **Copy the design**, generieren Sie, fragen Sie dann Cursor, v0, Claude Code, Lovable, Bolt oder GitHub Copilot für das App Router-Gerüst. Kostenlos, kein Login. Wenn der Screenshot nicht verfügbar ist, wird der **text prompt still works**.",
+        "Die Migration eines **Lovable/Bolt/v0 preview** in App Router ist ein anderer Leitfaden: [Lovable.dev zu Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new zu Next.js](/blog/bolt-to-nextjs-prompt). Generisches React + Tailwind ohne App Router-Konventionen: [URL zu React & Tailwind Prompt](/blog/url-to-tailwind-react-prompt). shadcn-erste Zuordnung: [URL zu shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt)."
       ]
     },
     {
-      "heading": "Wie schreibt man einen HTML-zu-Next.js-Konvertierungs-Prompt aus einer Website-URL?",
+      "heading": "Wie schreibt man eine HTML-zu-Next.js-Konvertierungsaufforderung von einer Website-URL aus?",
       "paragraphs": [
-        "Die meisten „Baue das in Next.js neu“-Chats scheitern, wenn du nur eine nackte URL einfügst. Das Modell erfindet Routen, erfindet Texte und überspringt App-Router-Grenzen. Ein LinkToPrompt-Export friert **ein, was das öffentliche HTML wirklich zeigt**—Nav-Labels, Überschriftenreihenfolge, CTA-Verben und Design-Hinweise—damit du jeden Block in `layout.tsx` / `page.tsx` / fokussierte Komponenten abbilden kannst statt zu raten.",
-        "Öffne [LinkToPrompt](https://www.linktoprompt.com/en). Füge eine **öffentliche http(s)-URL** ein, bei der die Struktur im initialen HTML sichtbar ist (Marketing-Seiten und Docs funktionieren meist besser als schwere clientseitig gerenderte Shells). Bevorzuge **Diese Web-App neu aufbauen** für Abschnittsreihenfolge und CTAs; ergänze **Design kopieren**, wenn du Farb-/Typ-/Abstandsrollen als Tailwind-Theme-Tokens oder CSS-Variablen brauchst.",
-        "Generieren, Markdown überfliegen, Produktnamen korrigieren und den optionalen Ganzseiten-Screenshot herunterladen. Voranstellen eine Stack-Zeile: „Next.js App Router, TypeScript, Tailwind CSS. Standardmäßig Server Components; `'use client'` nur für Interaktivität. Metadata API für Titel/Beschreibung.“ Produktablauf: [So funktioniert’s](/how-it-works)."
+        "Die meisten „Dies in Next.js neu erstellen“-Chats schlagen fehl, wenn Sie nur eine nackte URL einfügen. Das Modell erfindet Routen, erfindet Kopien und überspringt App Router-Grenzen. Ein LinkToPrompt-Export friert **what the public HTML actually shows** ein – Navigationsbeschriftungen, Überschriftenreihenfolge, CTA-Verben und Designhinweise –, sodass Sie jedes Band den `layout.tsx` / `page.tsx` / fokussierten Komponenten zuordnen können, anstatt zu raten.",
+        "Öffnen Sie [LinkToPrompt](https://www.linktoprompt.com/en). Fügen Sie ein **public http(s) URL** ein, wo die Struktur im ursprünglichen HTML angezeigt wird (Marketingseiten und -dokumente funktionieren normalerweise besser als umfangreiche, vom Client gerenderte Shells). Bevorzugen Sie **Rebuild this web app** für die Reihenfolge der Abschnitte und CTAs; Fügen Sie **Copy the design** hinzu, wenn Sie Farb-/Typ-/Abstandsrollen benötigen, die als Tailwind-Design-Tokens oder CSS-Variablen ausgedrückt werden sollen.",
+        "Generieren Sie, überfliegen Sie den Markdown, korrigieren Sie Produktnamen und laden Sie den optionalen ganzseitigen Screenshot herunter. Stellen Sie eine Stapelzeile voran: „Next.js App Router, TypeScript, Tailwind CSS. Bevorzugen Sie standardmäßig Server Components; fügen Sie `'use client'` nur für Interaktivität hinzu. Verwenden Sie Metadata API für Titel/Beschreibung.“ Produktfluss: [Wie es funktioniert](/how-it-works)."
       ],
       "bullets": [
-        "Eine öffentliche URL / ein Screen pro erstem App-Router-Durchlauf",
-        "Rebuild für Regionen; Design für Tokens, die du auf Tailwind/`@theme` mapst",
-        "`app/layout.tsx`, `app/page.tsx` und Komponentendateien im Stack-Header benennen",
-        "Ganzseiten-Screenshot anhängen, wenn das Tool Bilder akzeptiert"
+        "Eine öffentliche URL/ein Bildschirm pro erstem App Router-Durchgang",
+        "Wiederaufbau für Regionen; Design für Token, die Sie Tailwind/`@theme` zuordnen",
+        "Benennen Sie `app/layout.tsx`, `app/page.tsx` und Komponentendateien im Stack-Header",
+        "Hängen Sie den ganzseitigen Screenshot an, wenn das Tool Bilder akzeptiert"
       ]
     },
     {
-      "heading": "Was sollte ein HTML-zu-Next.js-Konvertierungs-Prompt vom Coding-Agenten verlangen?",
+      "heading": "Wonach sollte eine HTML-zu-Next.js-Konvertierungsaufforderung den Codierungsagenten fragen?",
       "paragraphs": [
-        "Nach dem LinkToPrompt-Briefing sagst du dem Coding-Agenten, welche App-Router-Teile er erzeugen soll. Die Anfrage **architekturgeformt** halten—Dateigrenzen und Rendering-Regeln—keine erfundenen Produktaussagen.",
-        "Ein praktischer Header sieht so aus: Root-`app/layout.tsx` (Schriften, globales CSS, gemeinsame Chrome), `app/page.tsx` für den Screen, Server Components standardmäßig, Client Components nur für Menüs/Formulare/Dialoge, und `export const metadata` (oder `generateMetadata`) passend zu Titel/Beschreibung im Briefing. Mappe Design-Modus-Farb-/Typ-/Abstandsrollen auf Tailwind-Utilities oder Theme-Tokens, bevor du polierst.",
-        "Für Cursor-Dateigewohnheiten: [Website mit Cursor klonen](/blog/clone-website-with-cursor). Für v0 → Next.js-Export: [Website mit v0 klonen](/blog/clone-website-with-v0). Spec-Stop-Bedingungen: [Prompt Engineering für KI-Coding-Tools](/blog/prompt-engineering-ai-coding-tools)."
+        "Nachdem Sie das LinkToPrompt-Briefing erhalten haben, teilen Sie dem Programmierer mit, welche App Router-Teile produziert werden sollen. Behalten Sie die Frage **architecture-shaped** bei – Dateigrenzen und Rendering-Regeln – und keine erfundenen Produktansprüche.",
+        "Ein praktischer Header sieht so aus: Root `app/layout.tsx` (Schriftarten, globales CSS, Shared Chrome), `app/page.tsx` für den Bildschirm, Server Components standardmäßig, Client Components nur für Menüs/Formulare/Dialoge und `export const metadata` (oder `generateMetadata`), ausgerichtet auf den Seitentitel/die Beschreibung im Briefing. Ordnen Sie die Farb-/Typ-/Abstandsrollen im Designmodus vor dem Polieren den Tailwind-Dienstprogrammen oder Design-Tokens zu.",
+        "Für Cursor-Dateigewohnheiten: [Klonen Sie eine Website mit Cursor](/blog/clone-website-with-cursor). Für v0 → Next.js-Export: [Klonen Sie eine Website mit v0](/blog/clone-website-with-v0). Spec-Stop-Bedingungen: [Prompt Engineering für AI-Codierungstools](/blog/prompt-engineering-ai-coding-tools)."
       ],
       "bullets": [
-        "`layout.tsx` = gemeinsame Hülle; `page.tsx` = Komposition dieses Screens",
+        "`layout.tsx` = gemeinsam genutzte Shell; `page.tsx` = die Zusammensetzung dieses Bildschirms",
         "Server Components Standard; Client Components nur für Interaktivität",
-        "Metadata API für Titel/Beschreibung aus dem eingefrorenen Briefing",
-        "Nur Mock-Daten; kein Auth oder Live-APIs im ersten Durchlauf"
+        "Metadata API für Titel/Beschreibung aus dem eingefrorenen Brief",
+        "Nur Scheindaten; Keine Authentifizierung oder Live-APIs beim ersten Durchgang"
       ]
     },
     {
-      "heading": "HTML-zu-Next.js-Konvertierungs-Prompt (Copy-Paste-Vorlage)",
+      "heading": "HTML-zu-Next.js-Konvertierungsaufforderung (Vorlage kopieren und einfügen)",
       "paragraphs": [
-        "Nutze dies als wiederverwendbaren **HTML-zu-Next.js-Konvertierungs-Prompt**, nachdem du den LinkToPrompt-Export bereinigt hast. Füge den Block in Cursor, Claude Code, GitHub Copilot, v0, Lovable oder Bolt ein und hänge den optionalen Ganzseiten-Screenshot an, wenn das Tool Bilder akzeptiert.",
-        "**Goal** — Den Referenz-Screen in eine Next.js-App-Router-Demo mit Mock-Daten konvertieren. Abschnittsreihenfolge und primäre CTA-Labels der Referenzspec treffen. Keine erfundenen Preise, Testimonials, Bewertungen, Metriken oder Auszeichnungen.",
-        "**Reference spec** — Bereinigtes LinkToPrompt-Rebuild-Markdown (und optional Design) hier einfügen. Als normativ für Labels, Hierarchie und CTA-Verben behandeln.",
-        "**Visual reference** — Bei angehängtem Ganzseiten-Screenshot nur für Abstand, Ausrichtung und visuelles Gewicht nutzen. Textstrings aus dem Markdown bevorzugen, wenn sie von OCR-Raten abweichen.",
-        "**Stack** — Next.js App Router, TypeScript, Tailwind CSS. Root-`app/layout.tsx` für Schriften, globales CSS und gemeinsame Chrome. `app/page.tsx` für diesen Screen. Server Components standardmäßig; `'use client'` nur für Menüs, Formulare, Dialoge oder andere Interaktivität. `next/image` für Bilder und `next/link` für interne Navigation. Design-Modus-Farb-/Typ-/Abstandsrollen auf Tailwind-Utilities oder Theme-Tokens mappen.",
-        "**Metadata** — `export const metadata` (oder `generateMetadata`) hinzufügen, damit Titel/Beschreibung dem eingefrorenen Briefing entsprechen. Keine SEO-Claims erfinden, die nicht im Prompt stehen.",
-        "**Non-goals** — Keine Authentifizierung, keine Live-APIs, keine Zahlungen, keine Dritt-Logos oder Markenwortmarken in der UI.",
-        "**Process** — (1) Dateien und Komponenten skizzieren, (2) `layout.tsx` / `page.tsx`-Struktur und Copy implementieren, (3) `next/link` + `next/image` verdrahten, (4) Abstand am Screenshot ausrichten falls vorhanden, (5) stoppen und Abweichungen zur Acceptance-Liste zusammenfassen.",
-        "**Acceptance checklist** — Primäre Nav-Labels treffen die Spec; Hero-H1 und primärer CTA treffen die Spec; Abschnittsanzahl und -reihenfolge stimmen; Server Components standardmäßig mit Client-Inseln nur wo nötig; keine erfundenen Stats oder Testimonials; nur eigenes Branding."
+        "Verwenden Sie dies als wiederverwendbares **HTML to Next.js conversion prompt**, nachdem Sie den LinkToPrompt-Export bereinigt haben. Fügen Sie den Block in Cursor, Claude Code, GitHub Copilot, v0, Lovable oder Bolt ein und hängen Sie dann den optionalen ganzseitigen Screenshot an, wenn das Tool Bilder akzeptiert.",
+        "**Goal** – Konvertieren Sie den Referenzbildschirm in eine Next.js App Router-Demo mit Scheindaten. Abschnittsreihenfolge und primäre CTA-Beschriftungen aus der Referenzspezifikation abgleichen. Erfinden Sie keine Preise, Erfahrungsberichte, Bewertungen, Kennzahlen oder Auszeichnungen.",
+        "**Reference spec** – Fügen Sie hier den bereinigten LinkToPrompt Rebuild-Markdown (und optionalen Design-Markdown) ein. Behandeln Sie es als normativ für Bezeichnungen, Hierarchie und CTA-Verben.",
+        "**Visual reference** – Wenn ein ganzseitiger Screenshot angehängt ist, verwenden Sie ihn nur für Abstand, Ausrichtung und visuelle Gewichtung. Bevorzugen Sie Textzeichenfolgen aus dem Markdown, wenn sie nicht mit den OCR-Vermutungen übereinstimmen.",
+        "**Stack** – Next.js App Router, TypeScript, Tailwind CSS. Root `app/layout.tsx` für Schriftarten, globales CSS und Shared Chrome. `app/page.tsx` für diesen Bildschirm. Bevorzugen Sie standardmäßig Server Components; Fügen Sie `'use client'` nur für Menüs, Formulare, Dialoge oder andere Interaktivität hinzu. Verwenden Sie `next/image` für Bilder und `next/link` für die interne Navigation. Ordnen Sie die Farb-/Typ-/Abstandsrollen im Designmodus Tailwind-Dienstprogrammen oder Design-Tokens zu.",
+        "**Metadata** – Fügen Sie `export const metadata` (oder `generateMetadata`) hinzu, damit Titel/Beschreibung mit dem eingefrorenen Brief übereinstimmen. Erfinden Sie keine SEO-Behauptungen, die nicht in der Eingabeaufforderung enthalten sind.",
+        "**Non-goals** – Keine Authentifizierung, keine Live-APIs, keine Zahlungen, kein Kopieren von Logos Dritter oder markenrechtlich geschützten Wortmarken in die Benutzeroberfläche.",
+        "**Process** – (1) Dateien und Komponenten skizzieren, (2) Struktur `layout.tsx` / `page.tsx` implementieren und kopieren, (3) `next/link` + `next/image` verbinden, (4) Abstände an den Screenshot anpassen, falls vorhanden, (5) Abweichungen stoppen und anhand der Akzeptanzliste zusammenfassen.",
+        "**Acceptance checklist** – Primäre Navigationsbeschriftungen entsprechen der Spezifikation; Held H1 und primärer CTA stimmen mit der Spezifikation überein; Abschnittsanzahl und Reihenfolge stimmen überein; Server Components standardmäßig mit Client-Inseln nur dort, wo sie benötigt werden; keine erfundenen Statistiken oder Erfahrungsberichte; Nur eigenes Branding."
       ],
       "bullets": [
-        "LinkToPrompt-Markdown unter Reference spec einfügen, bevor du Dateien verlangst",
-        "`app/layout.tsx`, `app/page.tsx`, `next/image` und `next/link` im Stack-Header nennen",
-        "Struktur zuerst, visuelles Polish danach",
-        "Eine öffentliche URL / ein Screen pro erstem Konvertierungs-Durchlauf"
+        "Fügen Sie LinkToPrompt Markdown unter Referenzspezifikation ein, bevor Sie nach Dateien fragen",
+        "Benennen Sie `app/layout.tsx`, `app/page.tsx`, `next/image` und `next/link` im Stack-Header",
+        "Zuerst die Struktur, dann der optische Schliff",
+        "Eine öffentliche URL/ein Bildschirm pro erstem Conversion-Durchgang"
       ]
     },
     {
-      "heading": "Wie läuft die Konvertierung in drei kurzen Schritten?",
+      "heading": "Wie führen Sie die Konvertierung in drei kurzen Schritten durch?",
       "paragraphs": [
-        "**1. Seite einfrieren.** Rebuild-Export (+ optionales Design) aus einer öffentlichen URL in [LinkToPrompt](https://www.linktoprompt.com/en) erzeugen, Produktnamen bearbeiten und Screenshot herunterladen, falls verfügbar.",
-        "**2. Vorlage einfügen.** Den Copy-Paste-Block oben ins Coding-Tool, bereinigtes Markdown unter Reference spec, Screenshot anhängen wenn das Tool Bilder akzeptiert.",
-        "**3. Acceptance prüfen.** Nav-Labels, H1, CTA-Verben und Abschnittsreihenfolge am Prompt bestätigen, bevor du polierst. Stop-Bedingungen mit [Prompt Engineering für KI-Coding-Tools](/blog/prompt-engineering-ai-coding-tools) erweitern."
+        "**1. Freeze the page.** Generieren Sie einen Rebuild-Export (+ optionales Design) von einer öffentlichen URL in [LinkToPrompt](https://www.linktoprompt.com/en), bearbeiten Sie Produktnamen und laden Sie den Screenshot herunter, falls verfügbar.",
+        "**2. Paste the template.** Fügen Sie den obigen Block zum Kopieren und Einfügen in Ihr Codierungstool ein, fügen Sie den bereinigten Markdown unter „Referenzspezifikation“ ein und hängen Sie den Screenshot an, wenn das Tool Bilder akzeptiert.",
+        "**3. Check acceptance.** Bestätigen Sie Navigationsbeschriftungen, H1-, CTA-Verben und Abschnittsreihenfolge anhand der Eingabeaufforderung, bevor Sie einen Polnischdurchgang durchführen. Erweitern Sie Stoppbedingungen mit [Prompt Engineering für KI-Codierungstools](/blog/prompt-engineering-ai-coding-tools)."
       ]
     },
     {
-      "heading": "Wie ändert sich der Prompt bei HTML/CSS vs. React + Tailwind vs. Next.js App Router?",
+      "heading": "HTML-zu-Next.js-Konvertierungsaufforderung vs. Lovable.dev zu Next.js – welche Anleitung?",
       "paragraphs": [
-        "Der LinkToPrompt-Export ist dasselbe eingefrorene Briefing. Der Unterschied ist dein **Stack-Header und Datei-Map**. Die Tabelle unten listet **nur Architektur-Fakten**—keine Rankings, Benchmarks oder erfundene Performance-Aussagen."
+        "Wenn Sie nach einem **HTML to Next.js conversion prompt** gesucht haben, ist diese Seite der richtige Ausgangspunkt: Fügen Sie **any public website URL** in [LinkToPrompt](https://www.linktoprompt.com/en) (oder [/#tool](/#tool)) ein, frieren Sie den öffentlichen HTML-Code in einem Rebuild-Brief ein (+ optionaler ganzseitiger Screenshot) und fragen Sie dann Ihren Programmieragenten nach einem App Router Gerüst (`layout.tsx`, `page.tsx`, Server vs. Client Components, Metadata API).",
+        "Wenn Sie nach einem **Lovable.dev to Next.js conversion prompt**-Pfad (oder einem Bolt/v0-Vorschaupfad → App Router-Pfad) gesucht haben, verwenden Sie stattdessen die speziellen Migrationshandbücher: [Lovable.dev zu Next.js](/blog/lovable-to-nextjs-prompt) und [Bolt.new zu Next.js](/blog/bolt-to-nextjs-prompt). Diese beginnen mit einem **builder preview URL**, das Sie bereits veröffentlicht haben; Dieser Leitfaden beginnt mit einer normalen öffentlichen Marketing-/Dokumenten-/Produkt-URL, die kein Lovable/Bolt/v0-Export ist.",
+        "In beiden Fällen liest LinkToPrompt nur **public HTML**, erstellt die Textaufforderung mit OpenAI und kann einen optionalen Screenshot anzeigen, der **not** an OpenAI gesendet wird. Zuerst im Baukasten bleiben? Siehe [Website bis Lovable, Bolt oder v0 Eingabeaufforderung](/blog/website-to-lovable-bolt-v0-prompt)."
+      ],
+      "bullets": [
+        "Jede öffentliche HTML-URL → diese Anleitung zur Konvertierung von HTML in Next.js",
+        "Lovable/Bolt/v0 Vorschau-URL → Lovable oder Bolt bis Next.js Anleitungen",
+        "In beiden Fällen das gleiche LinkToPrompt-Tool: URL einfügen → Eingabeaufforderung (+ optionaler Screenshot)",
+        "Kostenlos, kein Login; Die Textaufforderung funktioniert weiterhin, wenn die Screenshot-Aufnahme fehlschlägt"
+      ]
+    },
+    {
+      "heading": "Wie ändert HTML/CSS vs. React + Tailwind vs. Next.js App Router die Eingabeaufforderung?",
+      "paragraphs": [
+        "Der LinkToPrompt-Export ist derselbe eingefrorene Brief. Der Unterschied ist Ihr **stack header and file map**. Die folgende Tabelle listet **architecture facts only** auf – keine Rankings, Benchmarks oder erfundene Leistungsansprüche."
       ],
       "table": {
         "headers": [
-          "Ziel-Stack",
-          "Typischer Datei- / Output-Fokus",
-          "Worauf der Prompt betonen sollte",
-          "Verwandter LinkToPrompt-Leitfaden"
+          "Zielstapel",
+          "Typischer Datei-/Ausgabefokus",
+          "Was die Eingabeaufforderung hervorheben sollte",
+          "Zugehöriger LinkToPrompt-Leitfaden"
         ],
         "rows": [
           [
-            "Statisches HTML & CSS",
-            "Einzelnes Seiten-Markup + Stylesheet",
-            "Landmarks, Klassennamen, kein Framework-Runtime",
-            "URL zu HTML & CSS Prompt"
+            "Statisches HTML und CSS",
+            "Einzelseiten-Markup + Stylesheet",
+            "Orientierungspunkte, Klassenbenennung, keine Framework-Laufzeit",
+            "URL zur HTML- und CSS-Eingabeaufforderung"
           ],
           [
-            "React + Tailwind (generisch)",
-            "Komponenten + Utility-Klassen",
-            "Komponentenbaum, Props, Mock-Daten; framework-agnostisch",
-            "URL zu React & Tailwind Prompt"
+            "Reagieren + Tailwind (generisch)",
+            "Komponenten + Dienstprogrammklassen",
+            "Komponentenbaum, Requisiten, Scheindaten; Framework-agnostisch",
+            "URL zur Reaktions- und Tailwind-Eingabeaufforderung"
           ],
           [
             "Next.js App Router",
-            "`app/layout.tsx`, `app/page.tsx`, Server/Client-Split, Metadata",
-            "Routensegment, RSC-Defaults, Metadata, Tailwind-Tokens",
-            "Dieser Leitfaden (HTML-zu-Next.js-Konvertierungs-Prompt)"
+            "`app/layout.tsx`, `app/page.tsx`, Server/Client-Aufteilung, Metadaten",
+            "Routensegment, RSC-Standardeinstellungen, Metadaten, Tailwind-Tokens",
+            "Diese Anleitung (HTML-zu-Next.js-Konvertierungsaufforderung)"
           ],
           [
-            "Lovable/Bolt/v0-Vorschau → Next.js",
-            "Builder-Vorschau-URL in App Router migrieren",
-            "Öffentliche Vorschau-URL als Quelle; dann App-Router-Gerüst",
-            "Lovable.dev zu Next.js"
+            "Lovable/Bolt/v0 Vorschau → Next.js",
+            "Migrieren Sie eine Builder-Vorschau-URL nach App Router",
+            "Öffentliche Vorschau-URL als Quelle; dann App Router Gerüst",
+            "Lovable.dev bis Next.js"
           ]
         ]
       }
     },
     {
-      "heading": "Wann solltest du den optionalen Ganzseiten-Screenshot anhängen?",
+      "heading": "Wann sollten Sie den optionalen ganzseitigen Screenshot anhängen?",
       "paragraphs": [
-        "Text fixiert **Labels, Hierarchie und Token-Rollen**. Ein Ganzseiten-Screenshot fixiert **visuelles Gewicht**—luftig vs. dicht, feste vs. fluide Breite, Hero-Crop, Karten-Dichte. Bild anhängen, wenn das Coding-Tool multimodale Eingabe akzeptiert.",
-        "**Cursor / Claude Code / GitHub Copilot:** Speichere `references/page-spec.md` und `references/page.png`, @-erwähne beides, verlange App-Router-Dateipfade und Tailwind-Utilities sowie Abnahmeprüfungen gegen Prompt-Labels.",
-        "**v0 / Lovable / Bolt:** Kurze Stack-Zeile + gekürzten Rebuild/Design-Block einfügen; Bild anhängen; einen Screen anfordern. Schlägt die Aufnahme fehl, mit dem Text-Prompt weitermachen—LinkToPrompt blockiert die Generierung nie wegen Screenshot-Erfolg.",
-        "Screenshots werden über einen Server-Proxy für Anzeige und Download erfasst; sie werden von LinkToPrompt **nicht** an OpenAI gesendet. Pairing-Hinweise: [Screenshot zu Prompt für Website-Rebuilds](/blog/screenshot-to-prompt-website-rebuild). Kostenlose Capture-Optionen: [Website-Thumbnail & Homepage-Screenshot](/blog/full-page-website-screenshot-free)."
+        "Textsperren **labels, hierarchy, and token roles**. Ein ganzseitiger Screenshot sperrt **visual weight** – luftige vs. dichte, feste vs. flüssige Breite, Hero-Crop, Kartendichte. Hängen Sie das Bild an, wenn das Codierungstool multimodale Eingaben akzeptiert.",
+        "**Cursor / Claude Code / GitHub Copilot:** Speichern Sie `references/page-spec.md` und `references/page.png`, erwähnen Sie beide mit @, erfordern Sie App Router-Dateipfade und Tailwind-Dienstprogramme sowie Akzeptanzprüfungen anhand von Eingabeaufforderungsbezeichnungen.",
+        "**v0 / Lovable / Bolt:** Fügen Sie eine Short-Stack-Linie + einen zugeschnittenen Rebuild/Design-Block ein; Hängen Sie das Bild an. Fragen Sie nach einem Bildschirm. Wenn die Aufnahme fehlschlägt, fahren Sie mit der Textaufforderung fort – LinkToPrompt blockiert niemals die Generierung bei erfolgreichem Screenshot.",
+        "Screenshots werden über einen Server-Proxy zur Anzeige und zum Herunterladen erfasst; Sie werden von **not** von LinkToPrompt an OpenAI gesendet. Kopplungshinweise: [Screenshot zur Aufforderung zum Neuaufbau der Website](/blog/screenshot-to-prompt-website-rebuild). Kostenlose Aufnahmeoptionen: [Miniaturansicht der Website und Screenshot der Startseite](/blog/full-page-website-screenshot-free)."
       ]
     },
     {
-      "heading": "Was sind die Grenzen der HTML-basierten URL-Extraktion?",
+      "heading": "Wo liegen die Grenzen der HTML-basierten URL-Extraktion?",
       "paragraphs": [
-        "LinkToPrompt liest nur **öffentliches HTML** und führt JavaScript-lastige Seiten nicht vollständig aus. SPAs, Paywall-Apps und Login-only-Dashboards können dünn extrahieren—bevorzuge eine statische Marketing-URL oder ergänze fehlende Regionen manuell, bevor du App-Router-Dateien promptest.",
-        "OpenAI verarbeitet extrahierten HTML-Inhalt zur Erzeugung des Text-Prompts. Optionale Screenshots dienen nur Anzeige/Download und werden von LinkToPrompt nicht an OpenAI gesendet. Das Produkt speichert URLs, Prompts oder Screenshots nicht serverseitig. Die Generierung ist pro IP ratenbegrenzt.",
-        "shadcn-Primitives auf dem App Router? Siehe [URL zu shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt). Lieber einen generischen React-Baum ohne Next.js-Routen? Siehe [URL zu React & Tailwind](/blog/url-to-tailwind-react-prompt)."
+        "LinkToPrompt liest nur **public HTML** und führt JavaScript-lastige Seiten nicht vollständig aus. SPAs, Paywall-Apps und Dashboards, die nur auf die Anmeldung beschränkt sind, können nur in geringem Umfang extrahiert werden. Bevorzugen Sie eine statische Marketing-URL oder fügen Sie fehlende Regionen manuell hinzu, bevor Sie zur Eingabe von App Router-Dateien aufgefordert werden.",
+        "OpenAI verarbeitet extrahierten HTML-Inhalt, um die Textaufforderung zu generieren. Optionale Screenshots dienen nur der Anzeige/dem Download und werden nicht von LinkToPrompt an OpenAI gesendet. Das Produkt speichert serverseitig keine URLs, Eingabeaufforderungen oder Screenshots. Die Generierung ist pro IP ratenbegrenzt.",
+        "Benötigen Sie shadcn-Grundelemente zusätzlich zu App Router? Siehe [URL zu shadcn/ui + Tailwind](/blog/url-to-shadcn-tailwind-prompt). Bevorzugen Sie einen generischen Reaktionsbaum ohne Benennung von Next.js-Routen? Siehe [URL zum Reagieren & Tailwind](/blog/url-to-tailwind-react-prompt)."
       ]
     },
     {
-      "heading": "Welche verwandten Workflows passen zu diesem Konvertierungs-Prompt?",
+      "heading": "Welche zugehörigen Workflows passen zu dieser Konvertierungsaufforderung?",
       "paragraphs": [
-        "Start bei [LinkToPrompt](https://www.linktoprompt.com/en) oder [/#tool](/#tool). Produkt-Tour: [So funktioniert’s](/how-it-works). Lovable-Vorschau → App Router: [Lovable zu Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new zu Next.js](/blog/bolt-to-nextjs-prompt). Landing-Builder: [Landing-Page-Prompt aus einer URL](/blog/landing-page-prompt-from-url). Cursor: [Mit Cursor klonen](/blog/clone-website-with-cursor). Mehr im [Blog](/blog)."
+        "Beginnen Sie bei [LinkToPrompt](https://www.linktoprompt.com/en) oder [/#tool](/#tool). Produkttour: [So funktioniert es](/how-it-works). Builder-Vorschau → App Router: [Lovable bis Next.js](/blog/lovable-to-nextjs-prompt) · [Bolt.new bis Next.js](/blog/bolt-to-nextjs-prompt). Landing-Builder: [Landingpage-Eingabeaufforderung von einer URL](/blog/landing-page-prompt-from-url). Cursor: [Klonen mit Cursor](/blog/clone-website-with-cursor). Mehr zum [Blog](/blog)."
       ]
     }
   ],
   "faq": [
     {
-      "question": "Was ist ein HTML-zu-Next.js-Konvertierungs-Prompt?",
-      "answer": "Ein strukturiertes Rebuild-Briefing—meist von einer öffentlichen URL über LinkToPrompt gestartet—das ein KI-Coding-Tool um ein Next.js-App-Router-Gerüst (layout.tsx, page.tsx, Server vs. Client Components, Metadata API, Tailwind) auf Basis extrahierten öffentlichen HTML bittet, plus optionaler Ganzseiten-Screenshot."
+      "question": "Was ist eine HTML-zu-Next.js-Konvertierungsaufforderung?",
+      "answer": "Es handelt sich um einen strukturierten Umbauauftrag – der normalerweise von einer öffentlichen URL über LinkToPrompt gestartet wird –, der ein KI-Codierungstool nach einem Next.js App Router-Gerüst (layout.tsx, page.tsx, Server vs. Client Components, Metadata API, Tailwind) basierend auf extrahiertem öffentlichem HTML sowie einem optionalen ganzseitigen Screenshot fragt."
     },
     {
-      "question": "Wie mache ich aus einer Website-URL einen Next.js-App-Router-Prompt?",
-      "answer": "Öffentliche URL in LinkToPrompt einfügen, Rebuild- und/oder Design-Prompt plus optionalen Ganzseiten-Screenshot generieren, eine Next.js-App-Router-+-TypeScript-+-Tailwind-Stack-Zeile voranstellen (layout.tsx, page.tsx, Server vs. Client Components, Metadata API), dann in Cursor, v0, Claude Code, Lovable, Bolt oder GitHub Copilot einfügen."
+      "question": "Wie verwandle ich eine Website-URL in eine Next.js App Router-Eingabeaufforderung?",
+      "answer": "Fügen Sie eine öffentliche URL in LinkToPrompt ein, generieren Sie eine Rebuild- und/oder Design-Eingabeaufforderung sowie einen optionalen ganzseitigen Screenshot, stellen Sie eine Next.js App Router + TypeScript + Tailwind-Stack-Zeile voran (layout.tsx, page.tsx, Server vs Client Components, Metadata API) und fügen Sie sie dann ein in Cursor, v0, Claude Code, Lovable, Bolt oder GitHub Copilot."
     },
     {
       "question": "Was ist LinkToPrompt?",
-      "answer": "LinkToPrompt ist ein kostenloses Web-Tool, das jede öffentliche Website-URL in einen KI-fertigen Text-Prompt (oft mit strukturierten Design-System-Details) plus optionalen Ganzseiten-Screenshot verwandelt. Kein Login nötig; URLs, Prompts oder Screenshots werden nicht serverseitig gespeichert."
+      "answer": "LinkToPrompt ist ein kostenloses Web-Tool, das jede öffentliche Website-URL in eine KI-fähige Textaufforderung (häufig einschließlich strukturierter Designsystemdetails) sowie optional in einen ganzseitigen Screenshot umwandelt. Es ist keine Anmeldung erforderlich und es werden keine URLs, Eingabeaufforderungen oder Screenshots serverseitig gespeichert."
     },
     {
-      "question": "Worin unterscheidet sich das von Lovable-zu-Next.js- oder React-+-Tailwind-Leitfäden?",
-      "answer": "Dieser Leitfaden startet von jeder öffentlichen Website-URL und zielt auf Next.js-App-Router-Konventionen (ein HTML-zu-Next.js-Konvertierungs-Prompt). Der Lovable-zu-Next.js-Leitfaden gilt speziell für die Migration einer Lovable/Bolt/v0-Vorschau-URL. Der React-+-Tailwind-Leitfaden bleibt beim Routing und Metadata framework-agnostisch."
+      "question": "Wie unterscheidet sich das von den Anleitungen Lovable zu Next.js oder React + Tailwind?",
+      "answer": "Dieser Leitfaden beginnt mit einer beliebigen öffentlichen Website-URL und zielt auf Next.js App Router-Konventionen ab (eine Aufforderung zur Konvertierung von HTML in Next.js). Die Anleitung Lovable zu Next.js ist speziell für die Migration einer Lovable/Bolt/v0-Vorschau-URL gedacht. Der React + Tailwind-Leitfaden bleibt Framework-unabhängig in Bezug auf Routing und Metadaten."
     },
     {
-      "question": "Brauche ich den Ganzseiten-Screenshot für einen Next.js-Rebuild?",
-      "answer": "Nein. Der Text-Prompt entsteht allein aus öffentlichem HTML. Der optionale Screenshot hilft bei Abstand und visuellem Gewicht. Schlägt die Aufnahme fehl, mit dem Text-Prompt weitermachen."
+      "question": "Ich habe nach einer Aufforderung zur Konvertierung von Lovable.dev zu Next.js gesucht – ist das die richtige Seite?",
+      "answer": "Verwenden Sie diese Seite für eine Aufforderung zur Konvertierung von HTML in Next.js von einer beliebigen öffentlichen Website-URL. Für eine Lovable.dev (oder Bolt/v0) Vorschau-URL, die Sie bereits veröffentlicht haben, verwenden Sie stattdessen die speziellen Anleitungen Lovable bis Next.js oder Bolt bis Next.js. Beide Workflows starten in LinkToPrompt im Homepage-Tool."
     },
     {
-      "question": "Rebuild oder Design kopieren für Next.js App Router?",
-      "answer": "Rebuild für Abschnittsreihenfolge, Landmarks und CTAs, die du auf Seiten- und Komponentendateien mapst. Design kopieren für Farb-, Typ- und Abstandsrollen, die du auf Tailwind-Theme-Tokens oder CSS-Variablen mapst. Viele Teams mergen beides in eine Referenzdatei."
+      "question": "Benötige ich den ganzseitigen Screenshot für einen Next.js-Neuaufbau?",
+      "answer": "Nein. Die Textaufforderung wird selbst aus öffentlichem HTML generiert. Der optionale Screenshot hilft bei Abstand und visueller Gewichtung. Wenn die Erfassung fehlschlägt, fahren Sie mit der Textaufforderung fort."
     },
     {
-      "question": "Funktioniert das bei einer JavaScript-lastigen SPA?",
-      "answer": "LinkToPrompt liest öffentliches HTML und führt Seiten-JavaScript nicht vollständig aus; SPAs können dünn extrahieren. Bevorzuge eine statischere öffentliche URL oder ergänze fehlende Regionen manuell vor dem Prompten."
+      "question": "Sollte ich das Design für Next.js App Router neu erstellen oder kopieren verwenden?",
+      "answer": "Verwenden Sie „Neu erstellen“ für die Abschnittsreihenfolge, Orientierungspunkte und CTAs, die Sie Seiten- und Komponentendateien zuordnen. Verwenden Sie „Kopieren Sie das Design“ für Farb-, Typ- und Abstandsrollen, die Sie Tailwind Design-Tokens oder CSS-Variablen zuordnen möchten. Viele Teams führen beides in einer Referenzdatei zusammen."
     },
     {
-      "question": "Kann ich die neu gebaute UI mit dem Branding der Referenzseite ausliefern?",
-      "answer": "Nein. Nutze den Workflow für Struktur und Hierarchie in deinem eigenen Projekt oder zum Lernen. Ersetze Logos, Marken und markante Brand-Assets, sofern du keine Erlaubnis hast."
+      "question": "Funktioniert dies auf einem JavaScript-lastigen SPA?",
+      "answer": "LinkToPrompt liest öffentliches HTML und führt Seite JavaScript nicht vollständig aus, sodass SPAs möglicherweise nur dünn extrahieren. Bevorzugen Sie eine statischere öffentliche URL oder fügen Sie fehlende Regionen manuell hinzu, bevor Sie dazu aufgefordert werden."
     },
     {
-      "question": "Was sollte ein HTML-zu-Next.js-Konvertierungs-Prompt enthalten?",
-      "answer": "Einen klaren App-Router-Stack-Header (layout.tsx, page.tsx, Server vs. Client Components, Metadata API), Erwartungen zu next/image und next/link, Tailwind- oder Theme-Token-Mapping, Non-Goals (kein Auth/Live-APIs), bereinigtes LinkToPrompt-Referenz-Markdown und eine Acceptance-Checkliste an Labels im Briefing."
+      "question": "Kann ich die neu erstellte Benutzeroberfläche mit dem Branding der Referenzseite versenden?",
+      "answer": "Nein. Nutzen Sie den Workflow für Struktur und Hierarchie für Ihr eigenes Projekt oder zum Lernen. Ersetzen Sie Logos, Markenzeichen und unverwechselbare Markenwerte, es sei denn, Sie haben die entsprechende Erlaubnis."
     },
     {
-      "question": "Soll ich next/image und next/link im ersten Konvertierungs-Durchlauf nutzen?",
-      "answer": "Ja, wenn das Coding-Tool ein echtes App-Router-Scaffold erzeugt. Fordere next/image für Bitmaps und next/link für interne Routen, damit der erste Durchlauf Next.js-Konventionen folgt statt roher img/a-Tags—außer du prototypst bewusst nur statisches HTML."
+      "question": "Was sollte eine HTML-zu-Next.js-Konvertierungsaufforderung enthalten?",
+      "answer": "Ein klarer App Router-Stack-Header (layout.tsx, page.tsx, Server vs. Client Components, Metadata API), Next/Image- und Next/Link-Erwartungen, Tailwind oder Theme-Token-Mapping, Nichtziele (keine Authentifizierungs-/Live-APIs), der bereinigte LinkToPrompt-Referenz-Markdown und eine Akzeptanz-Checkliste, die mit den Labels in diesem Brief verknüpft ist."
     },
     {
-      "question": "Worin unterscheidet sich die Copy-Paste-Vorlage vom bloßen Einfügen einer URL in Cursor?",
-      "answer": "Eine bloße URL lässt das Modell Routen und Copy erfinden. Die Vorlage friert öffentliche-HTML-Labels aus LinkToPrompt ein, benennt App-Router-Dateien und setzt Acceptance-Checks, damit der Agent einen Screen nachbaut statt eine Multi-Page-App zu raten."
+      "question": "Sollte ich im ersten Konvertierungsdurchgang next/image und next/link verwenden?",
+      "answer": "Ja, wenn das Codierungstool ein echtes App Router-Gerüst generiert. Fragen Sie nach „next/image“ für Bitmap-Assets und „next/link“ für interne Routen, damit der erste Durchgang den Next.js-Konventionen statt den rohen img/a-Tags folgt – es sei denn, Sie erstellen absichtlich nur statisches HTML als Prototyp."
+    },
+    {
+      "question": "Wie unterscheidet sich die Copy-Paste-Vorlage vom einfachen Einfügen einer URL in Cursor?",
+      "answer": "Eine bloße URL überlässt es dem Modell, Routen zu erfinden und zu kopieren. Die Vorlage friert öffentliche HTML-Beschriftungen von LinkToPrompt ein, benennt App Router-Dateien und legt Akzeptanzprüfungen fest, sodass der Agent einen Bildschirm neu aufbaut, anstatt eine mehrseitige App zu erraten."
     }
   ]
 };

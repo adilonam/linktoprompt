@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "turn-website-into-ai-prompt",
-  title: "Turn Website Into AI Prompt + Full-Page Screenshot",
+  title: "Turn Any Website Into an AI Prompt (Free)",
   description:
-    "Paste any public URL to turn a website into an AI prompt plus optional full-page screenshot. Free link-to-prompt tool—no login; text works if capture fails.",
+    "Paste a public URL and get a ready-to-use AI prompt plus optional full-page screenshot. Free, no login—the text prompt still works if capture fails.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-30",
+  updatedAt: "2027-01-02",
   keywords: [
     "turn website into AI prompt",
     "website to prompt",

@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Prompt de Clonación de Aplicaciones Web: Copia Cualquier Interfaz de Usuario con IA",
-  "description": "Prompt de clonación de aplicaciones web / sitios web: convierte una URL pública en un resumen de reconstrucción más una captura de pantalla opcional para Cursor, v0, Lovable o Bolt. Gratis.",
+  "title": "Copie cualquier interfaz de usuario con IA desde la URL de un sitio web",
+  "description": "Copie cualquier interfaz de usuario de una URL pública en un mensaje de clonación de aplicación web para Cursor, v0, Lovable o Bolt, además de una captura de pantalla opcional de página completa. Gratis, sin iniciar sesión.",
   "readingTime": "12 min",
   "sections": [
     {

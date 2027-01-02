@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Сайт в промпт Lovable, Bolt или v0 (+ скриншот)",
-  "description": "Превратите любой публичный URL в промпт пересборки для Lovable, Bolt.new или v0 плюс опциональный скриншот всей страницы — вставьте в билдер. Бесплатно, без входа.",
+  "title": "Lovable, Bolt и v0 промпт с любого сайта",
+  "description": "Превратите любой общедоступный веб-сайт в приглашение на перестройку Lovable, Bolt.new или v0, а также дополнительный полностраничный снимок экрана, а затем вставьте его в конструктор. Бесплатно, без входа.",
   "readingTime": "11 мин",
   "sections": [
     {

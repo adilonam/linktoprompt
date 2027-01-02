@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "url-to-nextjs-prompt",
-  title: "HTML to Next.js Conversion Prompt (From Any URL)",
+  title: "HTML to Next.js Conversion Prompt (Free)",
   description:
-    "HTML to Next.js conversion prompt from any public URL: App Router brief (layout.tsx, page.tsx, Server vs Client) plus optional full-page screenshot. Free.",
+    "Get an HTML to Next.js conversion prompt from any public URL—App Router files, Server vs Client, Metadata—plus optional full-page screenshot. Free tool.",
   publishedAt: "2026-12-26",
-  updatedAt: "2027-01-01",
+  updatedAt: "2027-01-02",
   keywords: [
     "HTML to Next.js conversion prompt",
     "html to next.js conversion",
@@ -90,6 +90,21 @@ export const post: BlogPost = {
         "**1. Freeze the page.** Generate a Rebuild (+ optional Design) export from a public URL in [LinkToPrompt](https://www.linktoprompt.com/en), edit product names, and download the screenshot if available.",
         "**2. Paste the template.** Put the copy-paste block above into your coding tool, insert the cleaned markdown under Reference spec, and attach the screenshot when the tool accepts images.",
         "**3. Check acceptance.** Confirm nav labels, H1, CTA verbs, and section order against the prompt before any polish pass. Expand stop conditions with [Prompt engineering for AI coding tools](/blog/prompt-engineering-ai-coding-tools).",
+      ],
+    },
+    {
+      heading:
+        "HTML to Next.js conversion prompt vs Lovable.dev to Next.js — which guide?",
+      paragraphs: [
+        "If you searched for an **HTML to Next.js conversion prompt**, this page is the right starting point: paste **any public website URL** into [LinkToPrompt](https://www.linktoprompt.com/en) (or [/#tool](/#tool)), freeze the public HTML into a rebuild brief (+ optional full-page screenshot), then ask your coding agent for an App Router scaffold (`layout.tsx`, `page.tsx`, Server vs Client Components, Metadata API).",
+        "If you searched for a **Lovable.dev to Next.js conversion prompt** (or a Bolt/v0 preview → App Router path), use the dedicated migration guides instead: [Lovable.dev to Next.js](/blog/lovable-to-nextjs-prompt) and [Bolt.new to Next.js](/blog/bolt-to-nextjs-prompt). Those start from a **builder preview URL** you already published; this guide starts from a normal public marketing/docs/product URL that is not a Lovable/Bolt/v0 export.",
+        "In both cases LinkToPrompt only reads **public HTML**, builds the text prompt with OpenAI, and can show an optional screenshot that is **not** sent to OpenAI. Stay inside the builder first? See [Website to Lovable, Bolt or v0 prompt](/blog/website-to-lovable-bolt-v0-prompt).",
+      ],
+      bullets: [
+        "Any public HTML URL → this HTML to Next.js conversion prompt guide",
+        "Lovable/Bolt/v0 preview URL → Lovable or Bolt to Next.js guides",
+        "Same LinkToPrompt tool either way: paste URL → prompt (+ optional screenshot)",
+        "Free, no login; text prompt still works if screenshot capture fails",
       ],
     },
     {
@@ -180,6 +195,12 @@ export const post: BlogPost = {
         "How is this different from Lovable to Next.js or React + Tailwind guides?",
       answer:
         "This guide starts from any public website URL and targets Next.js App Router conventions (an HTML to Next.js conversion prompt). The Lovable to Next.js guide is specifically for migrating a Lovable/Bolt/v0 preview URL. The React + Tailwind guide stays framework-agnostic about routing and Metadata.",
+    },
+    {
+      question:
+        "I searched for a Lovable.dev to Next.js conversion prompt—is this the right page?",
+      answer:
+        "Use this page for an HTML to Next.js conversion prompt from any public website URL. For a Lovable.dev (or Bolt/v0) preview URL you already published, use the dedicated Lovable to Next.js or Bolt to Next.js guides instead. Both workflows start in LinkToPrompt on the homepage tool.",
     },
     {
       question: "Do I need the full-page screenshot for a Next.js rebuild?",

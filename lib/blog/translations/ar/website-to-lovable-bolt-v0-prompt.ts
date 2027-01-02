@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "موقع إلى Lovable أو Bolt أو v0 Prompt (+ لقطة شاشة)",
-  "description": "حوّل أي رابط موقع عام إلى موجّه إعادة بناء Lovable أو Bolt.new أو v0 مع لقطة شاشة كاملة اختيارية—الصق في المنشئ. مجانًا، دون تسجيل دخول.",
+  "title": "موجه Lovable وBolt وv0 من أي موقع",
+  "description": "قم بتحويل أي موقع ويب عام إلى مطالبة إعادة البناء Lovable أو Bolt.new أو v0 بالإضافة إلى لقطة شاشة اختيارية بملء الصفحة - ثم الصقها في المُنشئ. مجانا، لا يوجد تسجيل الدخول.",
   "readingTime": "11 دقيقة",
   "sections": [
     {

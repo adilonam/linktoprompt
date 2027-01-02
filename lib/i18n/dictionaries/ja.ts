@@ -64,7 +64,7 @@ const ja: Dictionary = {
   },
   home: {
     brand: "LinkToPrompt",
-    headline: "あらゆるウェブサイトのリンクをAIプロンプトに",
+    headline: "任意のURLをAIプロンプト＋スクリーンショットに",
     subhead:
       "公開URLを貼るだけで、無料のAI向けテキストプロンプトと任意のフルページスクリーンショットを取得。ログイン不要—キャプチャ失敗でもプロンプトは使えます。",
     ctaTry: "URLを貼る — 無料",
@@ -139,7 +139,7 @@ const ja: Dictionary = {
       {
         question: "LinkToPromptは何をしますか？",
         answer:
-          "LinkToPromptは指定したURLの公開HTMLを取得し、有用なページシグナルを抽出し、ChatGPT、Claude、Cursor、v0、Lovable、Boltなどに貼り付けられる洗練されたAIプロンプトを生成します。",
+          "LinkToPrompt（別名 Link to Prompt）は、公開URLをAI向けテキストプロンプトと任意のフルページスクリーンショットに変換します。公開HTMLを読み取り、ページ信号を抽出し、ChatGPT、Claude、Cursor、v0、Lovable、Bolt向けのプロンプトを生成します。スクリーンショットがなくてもテキストプロンプトは使えます。",
       },
       {
         question: "ページでJavaScriptを実行しますか？",
@@ -317,9 +317,9 @@ const ja: Dictionary = {
     tryTool: "ツールを試す",
   },
   howPage: {
-    metaTitle: "使い方：URLからAIプロンプト＋スクショ",
+    metaTitle: "LinkToPromptの使い方 — 無料3ステップ",
     metaDescription:
-      "LinkToPromptの使い方：公開URLを貼るとAI向けプロンプトと任意のフルページスクショが得られます。無料・ログイン不要。スクショ失敗でもテキストは使えます。",
+      "LinkToPromptの使い方：公開URLを貼るとAI向けテキストプロンプトと任意のフルページスクリーンショットが得られます。無料・ログイン不要。スクショが失敗してもテキストは使えます。",
     eyebrow: "ガイド",
     title: "LinkToPromptの仕組み：URLを貼る → AIプロンプト + スクリーンショット",
     intro:

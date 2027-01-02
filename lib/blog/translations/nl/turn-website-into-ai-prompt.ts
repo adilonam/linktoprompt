@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Website omzetten in AI-prompt + full-page screenshot",
-  "description": "Plak een openbare URL om een website om te zetten in een AI-prompt plus optionele full-page screenshot. Gratis link-naar-prompt tool—geen login; tekst werkt als de capture faalt.",
+  "title": "Verander elke website in een AI-prompt (gratis)",
+  "description": "Plak een openbare URL en ontvang een kant-en-klare AI-prompt plus optioneel screenshot van een volledige pagina. Gratis, geen login: de tekstprompt werkt nog steeds als het vastleggen mislukt.",
   "readingTime": "11 min",
   "sections": [
     {

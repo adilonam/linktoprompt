@@ -65,7 +65,7 @@ const es: Dictionary = {
   },
   home: {
     brand: "LinkToPrompt",
-    headline: "Convierte cualquier enlace web en un prompt de IA",
+    headline: "Convierte cualquier URL en prompt de IA + captura",
     subhead:
       "Pega una URL pública y obtén gratis un prompt de texto listo para IA y una captura opcional de página completa. Sin login: el prompt funciona si falla la captura.",
     ctaTry: "Pega una URL — gratis",
@@ -140,7 +140,7 @@ const es: Dictionary = {
       {
         question: "¿Qué hace LinkToPrompt?",
         answer:
-          "LinkToPrompt obtiene el HTML público de una URL que proporcionas, extrae señales útiles de la página y genera un prompt de IA pulido que puedes pegar en herramientas como ChatGPT, Claude, Cursor, v0, Lovable o Bolt.",
+          "LinkToPrompt (también llamado Link to Prompt) convierte una URL pública en un prompt de texto listo para IA y una captura de página completa opcional. Lee el HTML público, extrae señales de la página y genera un prompt pulido para ChatGPT, Claude, Cursor, v0, Lovable o Bolt. El prompt de texto sigue funcionando si la captura no está disponible.",
       },
       {
         question: "¿Ejecuta JavaScript en la página?",
@@ -323,9 +323,9 @@ const es: Dictionary = {
     tryTool: "prueba la herramienta",
   },
   howPage: {
-    metaTitle: "Cómo funciona: URL a prompt IA + captura",
+    metaTitle: "Cómo funciona LinkToPrompt — gratis en 3 pasos",
     metaDescription:
-      "Cómo funciona LinkToPrompt: pega una URL pública y obtén un prompt de IA más captura opcional. Gratis, sin login; el texto funciona si falla la captura.",
+      "Cómo funciona LinkToPrompt: pega cualquier URL pública y obtén un prompt de IA más captura de página completa opcional. Gratis, sin login; el texto sigue si falla la captura.",
     eyebrow: "Guía",
     title:
       "Cómo funciona LinkToPrompt: pega una URL → prompt de IA + captura",

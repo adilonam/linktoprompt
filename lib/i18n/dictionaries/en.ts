@@ -63,7 +63,7 @@ const en: Dictionary = {
   },
   home: {
     brand: "LinkToPrompt",
-    headline: "Turn any website link into an AI prompt",
+    headline: "Turn any website URL into an AI prompt + screenshot",
     subhead:
       "Paste a public URL to get a free AI-ready text prompt and optional full-page screenshot. No login—the prompt still works if capture fails.",
     ctaTry: "Paste a URL — free",
@@ -138,7 +138,7 @@ const en: Dictionary = {
       {
         question: "What does LinkToPrompt do?",
         answer:
-          "LinkToPrompt fetches the public HTML of a URL you provide, extracts useful page signals, and generates a polished AI prompt you can paste into tools like ChatGPT, Claude, Cursor, v0, Lovable, or Bolt.",
+          "LinkToPrompt (also called Link to Prompt) turns a public URL into both an AI-ready text prompt and an optional full-page screenshot. It fetches public HTML, extracts page signals, and generates a polished prompt you can paste into ChatGPT, Claude, Cursor, v0, Lovable, or Bolt. The text prompt still works if the screenshot is unavailable.",
       },
       {
         question: "Does it run JavaScript on the page?",
@@ -318,9 +318,9 @@ const en: Dictionary = {
     tryTool: "try the tool",
   },
   howPage: {
-    metaTitle: "How It Works: URL to AI Prompt + Screenshot",
+    metaTitle: "How LinkToPrompt Works — Free in 3 Steps",
     metaDescription:
-      "How LinkToPrompt works: paste any public URL for an AI-ready text prompt plus optional full-page screenshot. Free, no login—text still works if capture fails.",
+      "See how LinkToPrompt turns any public URL into an AI-ready text prompt and optional full-page screenshot. Free, no login; text still works if capture fails.",
     eyebrow: "Guide",
     title:
       "How LinkToPrompt works: free URL → AI prompt + full-page screenshot",

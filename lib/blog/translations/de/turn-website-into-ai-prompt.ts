@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Website in KI-Prompt verwandeln + Ganzseiten-Screenshot",
-  "description": "Füge eine beliebige öffentliche URL ein, um eine Website in einen KI-Prompt plus optionalen Ganzseiten-Screenshot zu verwandeln. Kostenloses Link-zu-Prompt-Tool—ohne Anmeldung; Text funktioniert, wenn die Aufnahme fehlschlägt.",
+  "title": "Verwandeln Sie jede Website in eine KI-Eingabeaufforderung (kostenlos)",
+  "description": "Fügen Sie eine öffentliche URL ein und erhalten Sie eine gebrauchsfertige KI-Eingabeaufforderung sowie optional einen ganzseitigen Screenshot. Kostenlos, keine Anmeldung erforderlich – die Textaufforderung funktioniert weiterhin, wenn die Erfassung fehlschlägt.",
   "readingTime": "11 Min.",
   "sections": [
     {

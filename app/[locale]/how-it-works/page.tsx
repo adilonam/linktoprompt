@@ -23,6 +23,7 @@ const GUIDE_SLUGS = [
   "clone-website-with-bolt",
   "clone-website-with-lovable",
   "clone-website-with-base44",
+  "clone-website-with-replit-agent",
   "redesign-website-with-ai-prompt",
   "website-to-lovable-bolt-v0-prompt",
   "lovable-to-nextjs-prompt",
@@ -157,6 +158,22 @@ export default async function HowItWorksPage({
         {dict.howPage.title}
       </h1>
       <p className="mt-4 text-lg text-navy/70">{dict.howPage.intro}</p>
+      <div className="mt-6 flex flex-wrap gap-3">
+        <LocaleLink
+          locale={locale}
+          href="/#tool"
+          className="inline-flex h-12 items-center rounded-xl bg-[linear-gradient(135deg,#1D1A49_0%,#3880F4_100%)] px-5 text-sm font-semibold text-white shadow-md shadow-blue-500/25 transition hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
+        >
+          {dict.home.ctaTry}
+        </LocaleLink>
+        <LocaleLink
+          locale={locale}
+          href="/faq"
+          className="inline-flex h-12 items-center rounded-xl border border-navy/15 bg-white/70 px-5 text-sm font-semibold text-navy transition hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+        >
+          {dict.nav.faq}
+        </LocaleLink>
+      </div>
       <div className="mt-10 space-y-6">
         {steps.map((step, index) => (
           <section

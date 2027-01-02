@@ -1,8 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  "title": "Web-App-Klon-Prompt: Jede Benutzeroberfläche mit KI kopieren",
-  "description": "Web-App-Klon / Website-Klon-Prompt: Verwandeln Sie eine öffentliche URL in ein Rebuild-Briefing plus optionalen Screenshot für Cursor, v0, Lovable oder Bolt. Kostenlos.",
+  "title": "Kopieren Sie jede Benutzeroberfläche mit KI von einer Website-URL",
+  "description": "Kopieren Sie eine beliebige Benutzeroberfläche von einer öffentlichen URL in eine Web-App-Klon-Eingabeaufforderung für Cursor, v0, Lovable oder Bolt – plus optionalem ganzseitigen Screenshot. Kostenlos, kein Login.",
   "readingTime": "12 Min.",
   "sections": [
     {

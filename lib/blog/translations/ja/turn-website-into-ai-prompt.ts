@@ -1,9 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  title: "ウェブサイトをAIプロンプトに変換（＋フルページスクリーンショット）",
-  description:
-    "任意の公開URLを貼り付けてウェブサイトをAIプロンプトと任意のフルページスクリーンショットに変換。無料のリンク→プロンプトツール—ログイン不要。キャプチャ失敗時もテキストは使えます。",
+  title: "あらゆる Web サイトを AI プロンプトに変える (無料)",
+  description: "パブリック URL を貼り付けると、すぐに使用できる AI プロンプトと、オプションで全ページのスクリーンショットが表示されます。無料、ログイン不要 - キャプチャが失敗した場合でもテキスト プロンプトは機能します。",
   "readingTime": "11分",
   "sections": [
     {

@@ -1,9 +1,8 @@
 import type { BlogPostTranslation } from "../types";
 
 const translation: BlogPostTranslation = {
-  title: "将网站转为 AI 提示词（+ 全页截图）",
-  description:
-    "粘贴任意公开 URL，将网站转为 AI 提示词及可选全页截图。免费链接转提示词工具——无需登录；截图失败时文本仍可用。",
+  title: "将任何网站变成人工智能提示（免费）",
+  description: "粘贴公共 URL 并获取即用型 AI 提示以及可选的全页屏幕截图。免费，无需登录——如果捕获失败，文本提示仍然有效。",
   "readingTime": "11 分钟",
   "sections": [
     {

@@ -65,7 +65,7 @@ const de: Dictionary = {
   },
   home: {
     brand: "LinkToPrompt",
-    headline: "Jeden Website-Link in einen KI-Prompt verwandeln",
+    headline: "Jede Website-URL in KI-Prompt + Screenshot",
     subhead:
       "Öffentliche URL einfügen: kostenloser KI-fertiger Text-Prompt und optionaler Vollbild-Screenshot. Kein Login—der Prompt funktioniert auch bei fehlender Erfassung.",
     ctaTry: "URL einfügen — kostenlos",
@@ -140,7 +140,7 @@ const de: Dictionary = {
       {
         question: "Was macht LinkToPrompt?",
         answer:
-          "LinkToPrompt lädt das öffentliche HTML einer von dir angegebenen URL, extrahiert nützliche Seitensignale und erzeugt einen ausgereiften KI-Prompt für Tools wie ChatGPT, Claude, Cursor, v0, Lovable oder Bolt.",
+          "LinkToPrompt (auch Link to Prompt genannt) macht aus einer öffentlichen URL einen KI-fertigen Text-Prompt und optional einen vollseitigen Screenshot. Es liest öffentliches HTML, extrahiert Seitensignale und erzeugt einen Prompt für ChatGPT, Claude, Cursor, v0, Lovable oder Bolt. Der Text-Prompt funktioniert auch, wenn der Screenshot fehlt.",
       },
       {
         question: "Wird JavaScript auf der Seite ausgeführt?",
@@ -323,9 +323,9 @@ const de: Dictionary = {
     tryTool: "probiere das Tool",
   },
   howPage: {
-    metaTitle: "So funktioniert's: URL zu KI-Prompt + Screenshot",
+    metaTitle: "So funktioniert LinkToPrompt — gratis in 3 Schritten",
     metaDescription:
-      "So funktioniert LinkToPrompt: URL → KI-Prompt plus optionaler Screenshot. Kostenlos, ohne Login—Text funktioniert auch bei fehlgeschlagener Erfassung.",
+      "So funktioniert LinkToPrompt: Öffentliche URL einfügen für einen KI-fertigen Text-Prompt plus optionalen Vollbild-Screenshot. Kostenlos, ohne Login; Text funktioniert ohne Screenshot.",
     eyebrow: "Anleitung",
     title:
       "So funktioniert LinkToPrompt: URL einfügen → KI-Prompt + Screenshot",

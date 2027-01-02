@@ -27,6 +27,7 @@ const SHORT_TITLE_SLUGS = new Set([
   "clone-website-with-bolt",
   "website-to-lovable-bolt-v0-prompt",
   "clone-website-with-base44",
+  "clone-website-with-replit-agent",
   "clone-website-with-gemini",
   "clone-website-with-lovable",
   "clone-website-with-v0",

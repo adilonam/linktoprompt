@@ -2,11 +2,11 @@ import type { BlogPost } from "../types";
 
 export const post: BlogPost = {
   slug: "clone-web-app-ui-with-ai",
-  title: "Web App Clone Prompt: Copy Any UI With AI",
+  title: "Copy Any UI With AI From a Website URL",
   description:
-    "Web app clone / website cloning prompt: turn a public URL into a rebuild brief plus optional screenshot for Cursor, v0, Lovable, or Bolt. Free.",
+    "Copy any UI from a public URL into a web-app clone prompt for Cursor, v0, Lovable, or Bolt—plus optional full-page screenshot. Free, no login.",
   publishedAt: "2026-12-02",
-  updatedAt: "2026-12-29",
+  updatedAt: "2027-01-02",
   keywords: [
     "web app clone",
     "website cloning prompt",
@@ -89,7 +89,7 @@ export const post: BlogPost = {
       heading: "Which related workflows pair with a web app clone?",
       paragraphs: [
         "Static path: [URL to HTML & CSS prompt](/blog/url-to-html-css-prompt). Tokens: [Copy website design system](/blog/copy-website-design-system-ai). Template: [Web app clone prompt template](/blog/web-app-clone-prompt-template). Reverse engineer first: [Reverse engineer a website with AI](/blog/reverse-engineer-website-with-ai).",
-        "Tool paths: [v0](/blog/clone-website-with-v0), [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), [Gemini](/blog/clone-website-with-gemini), [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). More on the [Blog](/blog).",
+        "Tool paths: [v0](/blog/clone-website-with-v0), [Cursor](/blog/clone-website-with-cursor), [GitHub Copilot](/blog/clone-website-with-github-copilot), [Claude Code](/blog/clone-website-with-claude-code), [Replit Agent](/blog/clone-website-with-replit-agent), [Windsurf or Replit Agent](/blog/clone-website-with-windsurf-replit-agent), [Gemini](/blog/clone-website-with-gemini), [Lovable to Next.js](/blog/lovable-to-nextjs-prompt). More on the [Blog](/blog).",
       ],
     },
   ],
